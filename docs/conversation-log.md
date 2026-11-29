@@ -861,3 +861,6 @@ The owner said it's time for new TikTok Shop products, since there's no traction
 
 ## 2026-11-28: Bob daily run
 Published Snow Day Committee (https://www.etsy.com/listing/4627679915). New "Official Nice List" fronts on the kids and toddler Nice List tees, and "Official Grandma" on the Grandma crewneck. Nice List kids photo pack queued (one of the listings Etsy emailed about). New draft Bottomless Brunch Society (T21) with worn kit. Confirmed the 4 Mixtape crewnecks and Arcade After Dark are live on TikTok.
+
+## 2026-11-29: Archie daily check
+Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (Hot Cocoa 79 views, Nice List 84). Black Friday reel limited to Nov 29; added a Cyber Monday re-post of the Cyber Specials reel for Nov 30 with new captions. Owner to-do updated. From Dec 1, when Metricool's monthly cap resets, key posts will also go into Metricool as a backup that doesn't depend on the Mac.

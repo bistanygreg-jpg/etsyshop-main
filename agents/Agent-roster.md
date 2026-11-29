@@ -78,6 +78,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-26 | No uploads; Metricool empty. Confirmed the Cyber Specials reel (TikTok 47 views, IG) and the Nice List IG reel posted. Mixtape 00–02 were already live, so 03–07 moved up a day (Dial-Up today). Closed 8 stale owner to-dos on HQ. Filed the 6 new photo packs. |
 | 2026-11-27 | No uploads; Metricool empty. TikTok reels at 75 and 62 views. No Mac run on Thanksgiving, so the Black Friday reel became a NOW row, and the Mac job got a catch-up rule (missed rows post next run, oldest first, no duplicates). |
 | 2026-11-28 | Mac agent silent since Nov 25 (2 runs missed). Black Friday reel re-dated to today on all networks; owner Mac to-do updated (check the task and Run now). No uploads; Metricool empty. |
+| 2026-11-29 | Mac agent silent 3 days. Black Friday reel limited to Nov 29; Cyber Monday re-post of the Cyber Specials reel added for Nov 30. TikToks pre-scheduled earlier went out (79 and 84 views). Plan: Metricool backup from Dec 1. |
 
 ## Reach activity log
 

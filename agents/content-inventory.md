@@ -250,3 +250,9 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Missed:** no Mac agent run since Wed Nov 25, 5:40 PM. The Black Friday reel never posted, and the upload queue, Ads pause and Mixtape posts are waiting.
 - **Fix:** the Black Friday reel is a NOW row for today on TikTok and IG/FB. The video says "Black Friday weekend", so it fits through Sunday. The TikTok caption now opens "Black Friday weekend". Owner to-do updated: check the desktop task is on and press Run now.
 
+## 2026-11-29 (Archie)
+- **Dropbox:** no uploads. **Metricool:** empty (resets Dec 1).
+- **Posted:** TikTok Hot Cocoa reel (Nov 26, 8 PM): 79 views. Nice List TikTok: 84.
+- **Missed:** the Mac agent has been silent since Nov 25 (3 runs). The Black Friday reel and the Sat pin never posted.
+- **Fix:** the Black Friday reel is now Nov 29 only, then retired. Added a Cyber Monday (Nov 30) re-post of `social/wk-nov23-motion-pack/01-cyber-specials-reel.mp4` with new TikTok, IG and FB captions. The Pinterest pins post through the catch-up rule. Owner to-do updated: press Run now. Plan: from Dec 1 (Metricool cap reset), schedule key posts in Metricool as a backup that doesn't need the Mac.
+

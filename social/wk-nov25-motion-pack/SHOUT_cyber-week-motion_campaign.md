@@ -14,8 +14,9 @@ This pack continues `social/wk-nov23-motion-pack/` (Mon: Cyber Specials reel; Tu
 | Wed Nov 25, 7:00 PM | TikTok | same | |
 | Thu Nov 26 (Thanksgiving), 6:00 PM | IG Reel + FB Reel | `04-hot-cocoa-social-club-reel.mp4` (9.5 s) | Hot Cocoa Social Club tee |
 | Thu Nov 26, 8:00 PM | TikTok | same | |
-| **NOW: Sat Nov 28, post at the start of today's run** (catch-up; missed Nov 27 because the Mac job didn't run) | IG Reel + FB Reel | `05-black-friday-skip-the-lines-reel.mp4` (10.5 s) | Mega Bundle and Nice List Kit |
-| **NOW: Sat Nov 28, post at the start of today's run** (catch-up; missed Nov 27) | TikTok | same | |
+| **Sun Nov 29 ONLY: post at the start of the run if it's still Nov 29 ("Black Friday weekend"). From Mon Nov 30, skip it (out of date) and post the Cyber Monday row below instead** | IG Reel + FB Reel | `05-black-friday-skip-the-lines-reel.mp4` (10.5 s) | Mega Bundle and Nice List Kit |
+| **Sun Nov 29 ONLY (same rule)** | TikTok | same | |
+| **Mon Nov 30 (Cyber Monday): TikTok at the start of the run, IG + FB right after** | TikTok, Instagram, Facebook | `social/wk-nov23-motion-pack/01-cyber-specials-reel.mp4` (re-post for Cyber Monday) | Mega Bundle and Nice List Kit |
 | Sat Nov 28, 8:00 PM | Pinterest | `06-pin-mega-bundle-2x3.jpg` | https://www.etsy.com/listing/4609141967 |
 | Sun Nov 29, 8:00 PM | Pinterest | `07-pin-nice-list-kit-2x3.jpg` | https://www.etsy.com/listing/4609111971 |
 
@@ -58,6 +59,15 @@ AI design tools were used in creating this design.
 **TikTok:**
 Black Friday weekend: skip the lines 🎄 Christmas Eve printables, 25% off, done tonight. Link in bio. AI design tools were used in creating this design.
 #blackfriday #christmasprintables #christmaseve #momhacks #cyberweek
+
+### Cyber Monday re-post (Mon Nov 30)
+**TikTok:**
+Cyber Monday 🎄 Christmas Eve printables, 25% off through Dec 1. Type their name, print tonight. Link in bio. AI design tools were used in creating this design.
+#cybermonday #christmasprintables #christmaseve #momhacks #santaletter
+**Instagram and Facebook:**
+Cyber Monday 🎄 Our Christmas Eve printables are 25% off through Dec 1: the Nice List Kit is $5.24 and the 13-page Christmas Eve Mega Bundle is $9.74. Type their name, print at home, done tonight. Link in bio.
+AI design tools were used in creating this design.
+#cybermonday #christmasprintables #christmaseve #christmasevebox #santaletter #nicelist #momhacks #printables #instantdownload #kidschristmas
 
 ### 06 and 07: Pinterest pins
 - **06 title:** Christmas Eve Box Printables for Kids | Santa Letter, Magic Key, Boarding Pass
