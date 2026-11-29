@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>body{margin:0;background:transparent}.wrap{padding:30px}</style>
+</head><body>
+<!-- Retail v3, Nov 29: T27 Mile Club 2027 (New Year running goals, year-round). Left-chest front + statement back with a 12-month tally, Comfort Colors 1717. Forest green + gold. -->
+<svg width="0" height="0" style="position:absolute"><defs>
+ <g id="marker" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-26" y="-56" width="52" height="64" rx="8"/>
+  <path d="M0 8 L0 52"/><path d="M-30 52 Q-10 44 0 52 Q12 60 34 52"/>
+ </g>
+</defs></svg>
+
+<div class="wrap" id="d_mile_front"><svg width="1800" height="1100" viewBox="0 0 600 366">
+ <g transform="translate(300 74) scale(.9)" style="color:#B8862F"><use href="#marker"/>
+  <text x="0" y="-30" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="16" letter-spacing="2" fill="#B8862F">MI</text>
+  <text x="0" y="-1" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="30" fill="#B8862F">1</text></g>
+ <text x="300" y="215" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="600" font-size="78" fill="#23483A">Mile Club</text>
+ <text x="300" y="295" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="40" letter-spacing="14" fill="#B8862F">EST. 2027</text>
+</svg></div>
+<div class="wrap" id="d_mile_back"><svg width="3000" height="3200" viewBox="0 0 1000 1066">
+ <text x="500" y="90" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="32" letter-spacing="5" fill="#B8862F">EARLY ALARMS · COLD MORNINGS · ONE MORE MILE</text>
+ <line x1="120" y1="132" x2="880" y2="132" stroke="#23483A" stroke-width="4"/>
+ <text x="500" y="420" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="300" fill="#23483A" letter-spacing="-6">MILE</text>
+ <text x="500" y="600" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="600" font-size="160" fill="#B8862F">club</text>
+ <line x1="120" y1="680" x2="880" y2="680" stroke="#23483A" stroke-width="4"/>
+ <g font-family="Barlow Condensed" font-weight="700" font-size="30" letter-spacing="3" fill="#23483A" text-anchor="middle">
+  MONTHS
+ </g>
+ <g id="tally"></g>
+ <text x="500" y="1035" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="40" letter-spacing="12" fill="#23483A">MEMBER · CLASS OF 2027</text>
+</svg></div>
+<script>
+// 12-month tally: month label over a gold tally mark, 6 per row
+const g=document.getElementById('tally'),NS='http://www.w3.org/2000/svg';
+const M=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+M.forEach((m,i)=>{const x=175+(i%6)*130,y=i<6?750:880;
+ const t=document.createElementNS(NS,'text');Object.entries({x,y,'text-anchor':'middle','font-family':'Barlow Condensed','font-weight':700,'font-size':30,'letter-spacing':3,fill:'#23483A'}).forEach(([k,v])=>t.setAttribute(k,v));t.textContent=m;g.appendChild(t);
+ const r=document.createElementNS(NS,'rect');Object.entries({x:x-34,y:y+18,width:68,height:68,rx:10,fill:'none',stroke:'#B8862F','stroke-width':5}).forEach(([k,v])=>r.setAttribute(k,v));g.appendChild(r);});
+document.querySelector('#d_mile_back g[font-family]').remove();
+</script>
+</body></html>

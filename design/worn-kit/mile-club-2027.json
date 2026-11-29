@@ -1,0 +1,34 @@
+{
+ "name": "Mile Club 2027",
+ "kicker": "For the runner starting 2027 strong",
+ "feel": [
+  "Early alarms.",
+  "One more mile."
+ ],
+ "back_line": "A 12-month tally on the back",
+ "close": "For the runner who's<br>already planning January.",
+ "palette": {
+  "ink": "#23483A",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

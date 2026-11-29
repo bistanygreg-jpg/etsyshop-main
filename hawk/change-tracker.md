@@ -59,6 +59,9 @@
 | Nov 28 | New listing: Snow Day Committee tee | 4627679915 | Etsy search (snow day, teacher, winter) | |
 | Nov 28 | Redesigned fronts: Nice List kids and toddler tees, Grandma crewneck | 4614995081, 4615786877, 4623248557 | Visits and click-through | |
 | Nov 28 | Mixtape: 4 crewnecks live on TikTok Shop | Mixtape store | TikTok Shop product views and sales | |
+| Nov 29 | New listing: Sourdough Starter Club tee | 4628361454 | Etsy search (sourdough, baker gifts) | |
+| Nov 29 | Redesigned fronts: Nice List adult tee, adult crewneck, youth sweatshirt ("Certified by the North Pole / Official Nice List") | 4615786815, 4618716977, 4618716653 | Visits and click-through | |
+| Dec 1–2 (booked Nov 29) | Metricool backup posts: "Last day" Cyber reel (IG/FB/TikTok 10 AM Dec 1), Mega Bundle pin (8 PM Dec 1), Nice List Kit pin (8 PM Dec 2) | 4609141967, 4609111971 | TikTok/Social visits, Pinterest outbound clicks | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
@@ -67,4 +70,3 @@
 | Nov 16 (30 days, baseline) | 34 | 41 | 0 | $0 | 1 | 4 | 81 / 3 / $0.89 | 11 total | 10 | – |
 | Nov 23 | | | | | | | | | | |
 | Nov 27 (owner screenshot, traffic sources only) | 17 (sum of sources) | ? | ? (none reported) | ? | 0 | 6 (app & other pages) | 1 visit (spend ?) | 0 / 0 / 0 / 0 (Etsy counts 0 social) | 7 | ? |
-| 2026-12-01 | Metricool backup posts: "Last day" Cyber reel (IG/FB/TikTok 10 AM), Mega Bundle pin (8 PM); Dec 2 Nice List Kit pin | 4609141967, 4609111971 | TikTok/Social visits, Pinterest outbound clicks | |

@@ -93,3 +93,9 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Today's design: Bottomless Brunch Society (T21) 6b0b1a7f56149969bd0fd311, berry + gold, cheers-glasses left-chest + statement back, $28.99. Phrase checked ("Sunday Brunch Society" was too close to existing tees). Source `design/apparel-kit/retail8.html`; worn kit `listings/worn-kit/bottomless-brunch-society/`.
 - Mixtape check: all 4 new crewnecks and Arcade After Dark are live on TikTok.
 - Queue: Sourdough Nov 29, Puzzle Night Nov 30, Brunch Dec 1.
+
+## 2026-11-29 (Bob, 1:13 PM run)
+- Published 1 listing: Sourdough Starter Club https://www.etsy.com/listing/4628361454 (Printify 6b087773ba427acd1209533d); worn kit moved to "to do" in the upload queue.
+- Redesign rollout: Nice List adult tee (6af4b0a6de177f851404c14f), adult crewneck (6af8a55ebcb33a709a0b3542) and youth sweatshirt (6af8a55c6d67bf35520c56b1) now read "Certified by the North Pole / Official Nice List / Member 2026" (art `rv3_nicelist`). Backs and prices kept. The Nice List line is done; next up is the Cookie line (Cookie Taster kids/toddler tees and youth sweatshirt, Cookie Baker adult tee).
+- Today's design: Mile Club 2027 (T27) 6b0c6c2c4d4072425d0c1997, Comfort Colors $28.99/$30.99/$33.99, forest green + gold, mile-marker left-chest front + statement back with a January–December tally. Source `design/apparel-kit/retail9.html`; worn kit `listings/worn-kit/mile-club-2027/`. Phrase check: no big seller sells "Mile Club 2027" word for word. Rubric: concept 4, hierarchy 5, type 5, craft 4, thumbnail 4, print-ready 4. The back was moved down (y 0.47, scale 0.8) so the kicker clears the collar.
+- Queue: Puzzle Night Nov 30, Brunch Dec 1, Mile Club Dec 2.

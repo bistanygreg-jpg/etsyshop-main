@@ -868,3 +868,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## 2026-11-29: keep the momentum (owner chat)
 - The owner shared today's stats: 20 views, 2 visits, 0 orders. Logged in `hawk/Hawk-log.md`.
 - The Mac Chrome task has been silent since Nov 25, so I used Metricool's December quota as a backup: 446426743 (Dec 1 10 AM, last-day Cyber reel, IG/FB/TikTok), 446426795 (Dec 1 8 PM, Mega Bundle pin), 446426844 (Dec 2 8 PM, Nice List Kit pin). Media pinned to commit 836d696. I marked the Nov 28/29 pin rows as skip, so the Mac job doesn't post them twice.
+
+## 2026-11-29 (Bob run)
+- Published Sourdough Starter Club (4628361454). Redesigned the Nice List adult tee, crewneck and youth sweatshirt. Built a new draft, Mile Club 2027 (T27), and its worn kit. Details in `listings/printify/log.md`.

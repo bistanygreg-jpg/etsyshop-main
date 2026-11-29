@@ -67,11 +67,11 @@ Skip:
 | T24 | ✅ Built Nov 26 (Sourdough Starter Club) · **Sourdough Starter Club**: a jar-of-starter monoline icon; back "Fed daily · named · probably alive" | Comfort Colors tee | Year-round | Home-baking hobby identity; gifts for bakers |
 | T25 | ✅ Built Nov 27 (Puzzle Night Society) · **Puzzle Night Society**: a jigsaw-piece badge; back "Edges first · snacks second" | Comfort Colors crewneck | Jan–Mar | Indoor winter hobby; family and couple gifts |
 
-Unbuilt and available to Bob: T19, T22, T26, T27 (T17 is held). Bob added T26–T27 below for Reach to vet.
+Unbuilt and available to Bob: T19, T22, T26 (T27 built Nov 29 as Mile Club 2027) (T17 is held). Bob added T26–T27 below for Reach to vet.
 
 ## Ideas added by Bob, Nov 27 (IP-safe, for Reach to vet)
 | ID | Idea | Product | Season | Why |
 |---|---|---|---|---|
 | T26 | **Garden Club (seed-starting)**: "Seed Starting Society" with a seedling monoline; back "Grow lights on · patience required" | Comfort Colors tee | Feb–May | Spring hobby; Mother's Day gifts |
-| T27 | **New Year reading or running goals**: "Mile Club" or "Page Club" badge with a yearly tally on the back | Comfort Colors tee | Jan | Resolution season, year-round identity |
+| T27 | ✅ Built Nov 29: Mile Club 2027 (6b0c6c2c4d4072425d0c1997) · **New Year reading or running goals**: "Mile Club" or "Page Club" badge with a yearly tally on the back | Comfort Colors tee | Jan | Resolution season, year-round identity |
 

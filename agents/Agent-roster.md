@@ -132,6 +132,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 26 | Published Rest Day (4626334094); redesigned the Big Brother/Sister youth sweatshirts and the Grandma tee (new adult "Official" lockup); new draft Sourdough Starter Club (T24) + worn kit; Grandma photo pack queued (youth sweatshirt cameras not found yet). |
 | Nov 27 | Published Field Trip Survivors (4627001872); redesigned the Grandpa, Aunt and Uncle tees; photo packs and story photos for those 3; new draft Puzzle Night Society (T25) + worn kit; trend list T26–T27 added. |
 | Nov 28 | Published Snow Day (4627679915); redesigned the Nice List kids and toddler tees and the Grandma crewneck; Nice List kids photo pack queued; new draft Bottomless Brunch Society (T21) + worn kit; Mixtape crewnecks confirmed live. |
+| Nov 29 | Published Sourdough Starter Club (4628361454); redesigned the Nice List adult tee, crewneck and youth sweatshirt (the Nice List line is done); new draft Mile Club 2027 (T27) with a worn kit; queue: Puzzle Night, Brunch, Mile Club |
 
 ## Open items from Hawk's pipeline (Nov 9)
 

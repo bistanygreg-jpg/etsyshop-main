@@ -9,6 +9,7 @@ Cloud agents (Bob, Penny, Archie) add rows. The Mac agent uploads in Etsy Shop M
 | to do | 4609111971 | Nice List Kit | `listings/images/` | nice-list-kit_lifestyle.jpg first, then existing | – |
 | to do | 4627001872 | Field Trip Survivors Club tee | `listings/worn-kit/field-trip-survivors/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | field-trip-survivors-worn.mp4 |
 | to do | 4627679915 | Snow Day Committee tee | `listings/worn-kit/snow-day-committee/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | snow-day-committee-worn.mp4 |
+| to do | 4628361454 | Sourdough Starter Club tee | `listings/worn-kit/sourdough-starter-club/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | sourdough-starter-club-worn.mp4 |
 
 | to do | 4618717339 | Big Cousin toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-cousin/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-cousin-video.mp4 |
 | to do | 4617297514 | Big Brother toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-brother/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-brother-video.mp4 |
