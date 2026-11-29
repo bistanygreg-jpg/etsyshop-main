@@ -874,3 +874,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-11-29 (Shout weekly run)
 - Built the "Promoted by Santa" family-reveal reel (`social/wk-nov30-motion-pack/`). Scheduled the week in Metricool (December quota): the reel on TikTok, IG and FB on Dec 1 at 7 PM, then a worn-kit TikTok each night at 7 PM, Dec 2–6. The IG/FB versions are in the pack for the Mac job. Metricool December count: 9 posts.
+
+## 2026-11-29 (Riff weekly run)
+- Last week's Mixtape results (all 8 posts live): Burning a CD 262 views (best, a specific POV moment), the brand intro 124, then Pixel 41, Skate Park 26, Sleepover 22, Dial-Up 22, Totally Analog 11, Roller Rink 8. 802 views in 7 days, 0 viewer comments.
+- Built `mixtape/wk-nov30-pack/`: Arcade After Dark (Mon; its product is now live), 3 crewneck POV videos (Burning a CD, Sleepover, Totally Analog) and 3 "take me back" voiceover nostalgia posts (dial-up, video store, streetlights), each ending on a question. Generators: `mixtape/tools/gen_crew.py` and `gen_nost.py`.
+- Printify Mixtape store: all 12 products are live (8 tees + 4 crewnecks); none are stuck.
