@@ -208,3 +208,7 @@ Read (Claude, with the owner):
 - **Social media 0** despite TikTok reels reaching 47–261 views. Viewers watch but don't tap through to the bio link. Some TikTok in-app taps may be counted as Direct (7).
 - **Etsy Ads: 1 visit a week.** The 7-day test (approved Nov 10) has run well past 7 days; 0 orders so far. Spend not shown in this screenshot.
 - Orders, revenue and listing views weren't in this screenshot.
+
+## Nov 29, 2026: owner screenshot (Etsy "Today")
+- Today: 20 views, 2 visits, 0 orders, $0.00. Shop total: 0 sales. Checkpoint $200 by Nov 30: **$0, behind**.
+- With the Mac task silent since Nov 25, the shop has no new posts and no photo uploads. Backup: 3 Metricool posts for Dec 1–2 (see the change tracker).

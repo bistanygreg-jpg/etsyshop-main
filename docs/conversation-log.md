@@ -864,3 +864,7 @@ Published Snow Day Committee (https://www.etsy.com/listing/4627679915). New "Off
 
 ## 2026-11-29: Archie daily check
 Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (Hot Cocoa 79 views, Nice List 84). Black Friday reel limited to Nov 29; added a Cyber Monday re-post of the Cyber Specials reel for Nov 30 with new captions. Owner to-do updated. From Dec 1, when Metricool's monthly cap resets, key posts will also go into Metricool as a backup that doesn't depend on the Mac.
+
+## 2026-11-29: keep the momentum (owner chat)
+- The owner shared today's stats: 20 views, 2 visits, 0 orders. Logged in `hawk/Hawk-log.md`.
+- The Mac Chrome task has been silent since Nov 25, so I used Metricool's December quota as a backup: 446426743 (Dec 1 10 AM, last-day Cyber reel, IG/FB/TikTok), 446426795 (Dec 1 8 PM, Mega Bundle pin), 446426844 (Dec 2 8 PM, Nice List Kit pin). Media pinned to commit 836d696. I marked the Nov 28/29 pin rows as skip, so the Mac job doesn't post them twice.

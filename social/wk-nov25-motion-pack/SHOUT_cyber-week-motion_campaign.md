@@ -20,6 +20,10 @@ This pack continues `social/wk-nov23-motion-pack/` (Mon: Cyber Specials reel; Tu
 | Sat Nov 28, 8:00 PM | Pinterest | `06-pin-mega-bundle-2x3.jpg` | https://www.etsy.com/listing/4609141967 |
 | Sun Nov 29, 8:00 PM | Pinterest | `07-pin-nice-list-kit-2x3.jpg` | https://www.etsy.com/listing/4609111971 |
 
+**Metricool backup (Nov 29, owner: "keep the momentum rolling"; the Mac task has been silent since Nov 25):** these are booked in Metricool on the December quota, so the Mac job must NOT post them again:
+- Tue Dec 1, 10:00 AM: "Last day" Cyber Specials reel (`social/wk-nov23-motion-pack/01-cyber-specials-reel.mp4`) on IG Reel + FB Reel + TikTok, Metricool id 446426743.
+- Tue Dec 1, 8:00 PM: pin 06 (Mega Bundle), id 446426795. Wed Dec 2, 8:00 PM: pin 07 (Nice List Kit), id 446426844. Sale line removed, because pins stay up after the sale. **So skip the Sat Nov 28 and Sun Nov 29 pin rows below (no catch-up).**
+
 Sound: add an instrumental from the app's own library at posting time. Use cozy acoustic for #04 and upbeat festive for #03 and #05.
 
 Prices: Cyber Specials are 25% off Nov 23 to Dec 1. Nice List Kit $6.99 → $5.24; Mega Bundle $12.99 → $9.74. Shirts are full price ($28.99), with an Order by Dec 8 for Christmas note. **If Hawk's Nov 23 check shows the shop did not join Cyber Specials, don't post #03, #05, #06 or #07 until the prices are fixed.**
