@@ -871,3 +871,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-11-29 (Bob run)
 - Published Sourdough Starter Club (4628361454). Redesigned the Nice List adult tee, crewneck and youth sweatshirt. Built a new draft, Mile Club 2027 (T27), and its worn kit. Details in `listings/printify/log.md`.
+
+## 2026-11-29 (Shout weekly run)
+- Built the "Promoted by Santa" family-reveal reel (`social/wk-nov30-motion-pack/`). Scheduled the week in Metricool (December quota): the reel on TikTok, IG and FB on Dec 1 at 7 PM, then a worn-kit TikTok each night at 7 PM, Dec 2–6. The IG/FB versions are in the pack for the Mac job. Metricool December count: 9 posts.

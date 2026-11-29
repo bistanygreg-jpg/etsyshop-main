@@ -52,6 +52,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Metricool fallback pack (18 posts) | Trend carousels, TikTok shirt and golf series, pins | IG, FB, TikTok, Pinterest (Chrome job) | Nov 13–22, 2026 | Approved Nov 14; waiting on the Mac Chrome job to run | `social/wk-nov12-fallback-pack/SHOUT_metricool-fallback_campaign.md` |
 | New this week: family shirts (2 posts) | Nice List family tees, Cookie Taster tees, Grandma/Grandpa/Aunt tees, toddler sweatshirts | IG, FB (Chrome job) | Nov 19–20, 2026 | Waiting on HQ card `ap-shout-new-nov19` | `social/wk-nov19-new-pack/SHOUT_new-this-week_campaign.md` |
 | Nov 22 | `SHOUT_cyber-week-motion_campaign.md` (social/wk-nov25-motion-pack): 3 reels (Nice List Kit, Hot Cocoa, Black Friday) + 2 pins, Nov 25–29; card `ap-shout-motion-nov25` | Hawk: hold rate, watch time, link taps, social and Pinterest visits Nov 23–29 |
+| Nov 29 | `SHOUT_wk-nov30_campaign.md` (social/wk-nov30-motion-pack): new "Promoted by Santa" reveal reel + 5 worn-kit TikToks, Dec 1–6, all scheduled in Metricool (ids 446736400–446736652); IG/FB copies for the Mac job. Hawk: TikTok views per post, Social/Direct visits, shirt orders before Dec 8 |
 
 ## Archie activity log
 
