@@ -4,18 +4,18 @@ Cloud agents (Bob, Penny, Archie) add rows. The Mac agent uploads in Etsy Shop M
 
 | Status | Listing ID | Product | Folder | Photo order to set | Video |
 |---|---|---|---|---|---|
-| to do | 4624014130 | Night Shift Society tee | `listings/worn-kit/night-shift-society/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | night-shift-worn.mp4 |
-| to do | 4609141967 | Christmas Eve Mega Bundle | `listings/images/` | christmas-eve-mega-bundle_lifestyle.jpg first, then existing | – |
-| to do | 4609111971 | Nice List Kit | `listings/images/` | nice-list-kit_lifestyle.jpg first, then existing | – |
-| to do | 4627001872 | Field Trip Survivors Club tee | `listings/worn-kit/field-trip-survivors/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | field-trip-survivors-worn.mp4 |
-| to do | 4627679915 | Snow Day Committee tee | `listings/worn-kit/snow-day-committee/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | snow-day-committee-worn.mp4 |
+| done Nov 29 | 4624014130 | Night Shift Society tee | `listings/worn-kit/night-shift-society/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | night-shift-worn.mp4 |
+| done Nov 29 | 4609141967 | Christmas Eve Mega Bundle | `listings/images/` | christmas-eve-mega-bundle_lifestyle.jpg first, then existing | – |
+| done Nov 29 | 4609111971 | Nice List Kit | `listings/images/` | nice-list-kit_lifestyle.jpg first, then existing | – |
+| done Nov 29 | 4627001872 | Field Trip Survivors Club tee | `listings/worn-kit/field-trip-survivors/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | field-trip-survivors-worn.mp4 |
+| done Nov 29 | 4627679915 | Snow Day Committee tee | `listings/worn-kit/snow-day-committee/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | snow-day-committee-worn.mp4 |
 | to do | 4628361454 | Sourdough Starter Club tee | `listings/worn-kit/sourdough-starter-club/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | sourdough-starter-club-worn.mp4 |
 
-| to do | 4618717339 | Big Cousin toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-cousin/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-cousin-video.mp4 |
-| to do | 4617297514 | Big Brother toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-brother/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-brother-video.mp4 |
-| to do | 4617297824 | Big Sister toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-sister/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-sister-video.mp4 |
-| to do | 4609448036 | Big Brother kids tee (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/kids-tee-big-brother/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | kids-tee-big-brother-video.mp4 |
-| to do | 4615009470 | Big Sister kids tee (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/kids-tee-big-sister/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | kids-tee-big-sister-video.mp4 |
+| done Nov 29 | 4618717339 | Big Cousin toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-cousin/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-cousin-video.mp4 |
+| done Nov 29 | 4617297514 | Big Brother toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-brother/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-brother-video.mp4 |
+| done Nov 29 | 4617297824 | Big Sister toddler sweatshirt (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/toddler-sweatshirt-big-sister/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | toddler-sweatshirt-big-sister-video.mp4 |
+| done Nov 29 | 4609448036 | Big Brother kids tee (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/kids-tee-big-brother/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | kids-tee-big-brother-video.mp4 |
+| done Nov 29 | 4615009470 | Big Sister kids tee (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/kids-tee-big-sister/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | kids-tee-big-sister-video.mp4 |
 | to do | 4613415513 | Big Cousin kids tee (photo pack: Etsy asked for 10+ photos and a video, Nov 25) | `listings/photo-pack/kids-tee-big-cousin/` | Keep the existing Printify photos first, then add 01-hero to 10-order (Etsy allows 20 photos in total) | kids-tee-big-cousin-video.mp4 |
 | to do | 4614995197 | Official Grandma tee (photo pack, Nov 26) | `listings/photo-pack/adult-tee-grandma/` | **11-gift-box first** (new thumbnail), then the existing Printify photos, then 01-hero to 10-order, 12-group-chat and 13-family-set (17 in total) | adult-tee-grandma-video.mp4 |
 | to do | 4617297232 | Official Grandpa tee (photo pack + story photos, Nov 27) | `listings/photo-pack/adult-tee-grandpa/` | **11-gift-box first**, then the existing Printify photos, then 01-hero to 10-order, 12-group-chat, 13-family-set | adult-tee-grandpa-video.mp4 |
@@ -35,5 +35,5 @@ Still missing worn kits (Bob builds them; Penny queues them once built): Hot Coc
 | Status | When | Change |
 |---|---|---|
 | to do | **Tue Dec 1 or later run, before Dec 15** | Marketing → Sales and discounts → Create a sale: **20% off, Dec 15 to Dec 23, printables only** (the digital listings: Nice List Kit, Christmas Eve Mega Bundle, Wish List, Countdown Kit, Scavenger Hunt, Elf Letters, Tooth Fairy kits, sports award, plus the Complete Bundle and NYE kit if live). **No shirts, sweatshirts or prints** (at 20% off they fall below the 20% margin floor). Name it HOLIDAY20. Approved by the owner Nov 12 (card `ap-penny-listings-nov11`). Add one feed line when it's set up. |
-| to do | next run | CYBER26 narrowed to printables (job step 2b in `docs/shout-chrome-posting.md`). |
+| locked Nov 29 (Etsy only offers "End sale early"; left as is, ends Dec 2) | next run | CYBER26 narrowed to printables (job step 2b in `docs/shout-chrome-posting.md`). |
 
