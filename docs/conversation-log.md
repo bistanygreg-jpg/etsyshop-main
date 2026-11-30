@@ -893,3 +893,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - The owner's Violations screen shows **two** TikTok Shop video violations, 4 days old, −4 points each (−8). Added Mac job step 3d: a daily read-only check of TikTok Shop account health, logged on HQ.
 - The owner approved one Mixtape sample crewneck (Can't Talk Burning a CD, black, about $33 + tax) for real filmed footage. HQ card `ap-mixtape-sample-nov30` is approved; the owner orders in Printify (to-do `t-mixtape-sample-order-nov30`). Mixtape posting stays on hold until the clips arrive.
 - Canva AI video test (owner approved; the main model's AI limit was used up, so the alternative model ran): a hands-only gift-box reveal of the Burning a CD crewneck in a bedroom, from the real Printify photos. The print and lettering are accurate. From about 4 to 9 s a third hand appears, so I cut a clean 6 s version (box opens, lift, laid flat). Not committed (AI footage, kept in the scratchpad). If posted: TikTok "AI-generated content" label on, product link added in the app.
+
+## 2026-11-30 (Bob run)
+- Published Puzzle Night (4629129483). Gave the Cookie Taster kids tee, toddler tee and youth sweatshirt the new "Official Cookie Taster" front. Built a new draft, Seed Starting Society (T26), and its worn kit. Added 3 trend ideas. Details in `listings/printify/log.md`.

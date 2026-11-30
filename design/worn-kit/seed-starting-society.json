@@ -1,0 +1,34 @@
+{
+ "name": "Seed Starting Society",
+ "kicker": "For the gardener with seed trays on every windowsill",
+ "feel": [
+  "Grow lights on.",
+  "Patience required."
+ ],
+ "back_line": "Grow lights on \u00b7 patience required",
+ "close": "For the one who checks<br>on the seedlings first.",
+ "palette": {
+  "ink": "#3E5B3A",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}
