@@ -67,6 +67,8 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
    - From Marketing, then Sales and discounts, check that the current sale is running (Cyber Specials, 25% off printables, Nov 23–Dec 1).
    - Write all of it into one HQ feed doc ("Etsy stats <date>: …"). Read only: change nothing.
 
+3c. **TikTok trend check (Mondays, owner approved Nov 30; read only, free).** In Chrome, open TikTok Creative Center's free "Top products" page (https://ads.tiktok.com/business/creativecenter/top-products/pc/en). Set region United States, last 7 days, and look at the apparel categories (T-shirts, sweatshirts/hoodies, womenswear, menswear). Note the top 10 products: product name, category, and any rising theme you can see (e.g. "90s", "Christmas", "pickleball", "nurse"). Also open "Trends → Hashtags", filtered to apparel or lifestyle, and note 5 rising hashtags. Write it all into one HQ feed doc: "TikTok trends <date>: …". Change nothing and buy nothing. If the page asks to sign up, pay, or confirm an account, stop and leave one HQ to-do instead.
+
 4. **Orders check (daily).** In Shop Manager Orders, count new orders since the last run. Add one HQ feed line with the count and the listings sold, but no buyer names or addresses. Printify fulfils the shirts automatically, and digital downloads are automatic.
 
 5. **Comments and messages (daily).**

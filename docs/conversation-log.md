@@ -879,3 +879,7 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Last week's Mixtape results (all 8 posts live): Burning a CD 262 views (best, a specific POV moment), the brand intro 124, then Pixel 41, Skate Park 26, Sleepover 22, Dial-Up 22, Totally Analog 11, Roller Rink 8. 802 views in 7 days, 0 viewer comments.
 - Built `mixtape/wk-nov30-pack/`: Arcade After Dark (Mon; its product is now live), 3 crewneck POV videos (Burning a CD, Sleepover, Totally Analog) and 3 "take me back" voiceover nostalgia posts (dial-up, video store, streetlights), each ending on a question. Generators: `mixtape/tools/gen_crew.py` and `gen_nost.py`.
 - Printify Mixtape store: all 12 products are live (8 tees + 4 crewnecks); none are stuck.
+
+## 2026-11-30 (owner chat)
+- The owner flagged that the Mixtape videos have no product links. Only Burning a CD has one (likely posted from the phone). TikTok links a product only at posting, and the Mac agent's desktop uploader doesn't offer it. So from now on the owner posts the product videos from the phone app (4 sent today with captions), and the Mac agent posts only the nostalgia rows.
+- The owner approved a weekly TikTok trend check: Mac job step 3c (Mondays, free Creative Center pages, read only, results to the HQ feed).

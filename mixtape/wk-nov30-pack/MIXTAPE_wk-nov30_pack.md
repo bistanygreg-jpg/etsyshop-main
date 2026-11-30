@@ -2,6 +2,8 @@
 
 > **How to post (unchanged from last week):** TikTok Studio's "Allow your video to be saved for scheduled posting?" prompt blocks scheduling on this account, so each row **posts directly (Post, not Schedule) at that day's Mac run**. If a run is missed, post the oldest unposted row next run (max 1 catch-up). Never post a row twice: check the profile first.
 
+> **Owner, Nov 30:** the 4 product rows (Mon, Tue, Thu, Sat) are posted by the owner from the TikTok phone app so the product link attaches. **Mac agent: post only the nostalgia rows (Wed, Fri, Sun)** and skip any row the profile shows as already live.
+
 # Mixtape Mercantile: week of Nov 30 – Dec 6, 2026 (Riff)
 
 **What last week taught us** (views by Nov 29, all 8 posts live, 802 views in 7 days, 0 comments from viewers):
