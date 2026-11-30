@@ -883,3 +883,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## 2026-11-30 (owner chat)
 - The owner flagged that the Mixtape videos have no product links. Only Burning a CD has one (likely posted from the phone). TikTok links a product only at posting, and the Mac agent's desktop uploader doesn't offer it. So from now on the owner posts the product videos from the phone app (4 sent today with captions), and the Mac agent posts only the nostalgia rows.
 - The owner approved a weekly TikTok trend check: Mac job step 3c (Mondays, free Creative Center pages, read only, results to the HQ feed).
+
+## 2026-11-30 (Archie daily run)
+- Dropbox: no uploads. Metricool: 9 posts queued Dec 1–6, all clean; nothing to fix. The TikTok handle changed to @milestonemeaning, so I updated CLAUDE.md and the Mac job steps, and Dec 1 is the check on whether Metricool's TikTok link still works. The Nov 29 Black Friday TikTok went out (15 views). Black Lab Mama isn't in analytics yet.

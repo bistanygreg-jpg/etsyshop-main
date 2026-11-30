@@ -256,3 +256,21 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Missed:** the Mac agent has been silent since Nov 25 (3 runs). The Black Friday reel and the Sat pin never posted.
 - **Fix:** the Black Friday reel is now Nov 29 only, then retired. Added a Cyber Monday (Nov 30) re-post of `social/wk-nov23-motion-pack/01-cyber-specials-reel.mp4` with new TikTok, IG and FB captions. The Pinterest pins post through the catch-up rule. Owner to-do updated: press Run now. Plan: from Dec 1 (Metricool cap reset), schedule key posts in Metricool as a backup that doesn't need the Mac.
 
+
+## 2026-11-30 (Archie)
+- **Dropbox:** `shirts-and-posters/` is still empty. No new uploads.
+- **New assets since Nov 29:**
+  - `social/wk-nov30-motion-pack/01-promoted-by-santa-reel.mp4`, plus its cover (source `social/motion/promoted-by-santa-reel.html`).
+  - Worn kit `listings/worn-kit/mile-club-2027/`.
+  - Nice List redesign before/after mockups in `listings/printify/redesign/`.
+  - Mixtape pack `mixtape/wk-nov30-pack/`: 3 crewneck POV videos and 3 "take me back" voiceover videos.
+- **Metricool calendar (Nov 30 – Dec 14):** 9 posts, all PENDING, December quota. All 9 are clean:
+  - captions carry the AI line;
+  - IG and TikTok AI flags are on;
+  - pins go to board …613 with the right Etsy links;
+  - shirt posts carry the true Dec 8 cutoff;
+  - the only sale wording is on the Dec 1 "last day" post, which is correct.
+  - Nothing is scheduled after Dec 6. Shout's next run (Sun Dec 6) fills Dec 7+.
+- **Went out:** TikTok Black Friday reel, Nov 29 (15 views). TikTok Hot Cocoa reel now 84 views.
+- **Not yet confirmed:** the Black Lab Mama TikTok (Nov 29, 6 PM) isn't in Metricool analytics yet; it may just be lag, so recheck Dec 1. The Cyber Monday TikTok is due at today's 11:50 AM Mac run.
+- **Watch Dec 1:** the TikTok handle is now @milestonemeaning. Metricool's TikTok connection still shows the old handle, so check that the 10 AM Dec 1 TikTok post publishes. If it fails, the owner reconnects TikTok in Metricool (free).

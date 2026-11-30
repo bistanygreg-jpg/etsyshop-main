@@ -56,7 +56,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Weekly TikTok trend check (owner, Nov 30):** on Mondays the Mac agent reads TikTok Creative Center's free top-products and hashtag trends (job step 3c) and posts a "TikTok trends <date>" line on HQ. Riff and Bob use it for Mixtape designs and hooks; Reach folds it into the Tuesday brief. Paid trend tools stay off (no-spend rule).
 - **Product links (Nov 30):** TikTok attaches a Shop product only at posting, and the desktop uploader the Mac agent uses doesn't offer it on this account, so Mixtape product videos are posted by the owner from the TikTok phone app. The Mac agent posts only the nostalgia rows (no product).
 - Don't put Milestone & Meaning products in that store or Mixtape products on Etsy.
-- **From Nov 24 its posting is automated too:** the owner logged the Mixtape TikTok into the Mac's Chrome next to @milestone.and.mea. Its packs live in `mixtape/` (committed so the Mac agent can fetch them; the repo is public). The Mac agent posts them, tags each video's TikTok Shop product, and runs the engagement steps, always checking which account is active. The weekly agent "Riff" builds the next week's Mixtape pack. Default voiceover voice: Kokoro af_nicole (soft).
+- **From Nov 24 its posting is automated too:** the owner logged the Mixtape TikTok into the Mac's Chrome next to @milestonemeaning. Its packs live in `mixtape/` (committed so the Mac agent can fetch them; the repo is public). The Mac agent posts them, tags each video's TikTok Shop product, and runs the engagement steps, always checking which account is active. The weekly agent "Riff" builds the next week's Mixtape pack. Default voiceover voice: Kokoro af_nicole (soft).
 
 ## Owner autonomy rule (Nov 24, 2026): read before any approval step
 
@@ -176,7 +176,7 @@ Agents solve problems themselves first: re-read the memory files, check every re
 ## Social accounts (all through Metricool)
 
 - Metricool brand `milestoneandmeaning`, **brandId 7837631**, timezone America/New_York.
-- Instagram `@milestoneandmeaning`, TikTok `@milestone.and.mea`, Pinterest `MilestoneAndMeaning`, Facebook page id 1421214861075289.
+- Instagram `@milestoneandmeaning`, TikTok `@milestonemeaning` (renamed from @milestone.and.mea by Nov 29; Metricool still lists the old handle), Pinterest `MilestoneAndMeaning`, Facebook page id 1421214861075289.
 - Scheduling media must be at a public URL; Metricool copies it to static.metricool.com when the post is created. This repo is **public** (since Nov 7, 2026), so use `https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/<commit-sha>/<path>`. Push first, and pin to a commit SHA rather than a branch. Everything committed here is public, so never commit secrets or customer data.
 - Cadence (as of Nov 7, 2026): something posts nightly at 8pm ET through Nov 17, plus the 7 trend carousels at 12pm ET on Nov 9, 11, 13, 15, 17, 19 and 21 (IG + FB + TikTok), plus a TikTok-only shirt and golf-poster series at 6pm ET on Nov 10, 14, 16, 18, 20 and 22 (`social/tiktok/SHOUT_shirts-golf-tiktok_campaign.md`). The account's best TikTok times are 10am and 6pm ET. Pinterest pins link to the Etsy listings. IG/TikTok captions say "link in bio" or "Find us on Etsy: MilestoneAndMeaning".
 
