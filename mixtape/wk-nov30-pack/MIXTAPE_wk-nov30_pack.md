@@ -1,4 +1,6 @@
-> **STATUS: READY TO POST** (Mixtape Mercantile, a separate brand). Mac Chrome agent: post on the **Mixtape Mercantile TikTok account only** (@mixtape.mercantile). Check the active account first; switch back to Milestone & Meaning (@milestonemeaning) at the end of the run.
+> **STATUS: ON HOLD (Nov 30): do not post anything from this pack.** TikTok Shop flagged a Mixtape video for "still-frame content" (−4 points, reduced visibility, Nov 25). These videos are animated stills, so they risk more strikes. Waiting on a reworked format.
+
+> ~~STATUS: READY TO POST~~ (Mixtape Mercantile, a separate brand). Mac Chrome agent: post on the **Mixtape Mercantile TikTok account only** (@mixtape.mercantile). Check the active account first; switch back to Milestone & Meaning (@milestonemeaning) at the end of the run.
 
 > **How to post (unchanged from last week):** TikTok Studio's "Allow your video to be saved for scheduled posting?" prompt blocks scheduling on this account, so each row **posts directly (Post, not Schedule) at that day's Mac run**. If a run is missed, post the oldest unposted row next run (max 1 catch-up). Never post a row twice: check the profile first.
 
