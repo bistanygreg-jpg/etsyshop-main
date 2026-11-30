@@ -63,6 +63,8 @@
 | Nov 29 | Redesigned fronts: Nice List adult tee, adult crewneck, youth sweatshirt ("Certified by the North Pole / Official Nice List") | 4615786815, 4618716977, 4618716653 | Visits and click-through | |
 | Dec 1–2 (booked Nov 29) | Metricool backup posts: "Last day" Cyber reel (IG/FB/TikTok 10 AM Dec 1), Mega Bundle pin (8 PM Dec 1), Nice List Kit pin (8 PM Dec 2) | 4609141967, 4609111971 | TikTok/Social visits, Pinterest outbound clicks | |
 | Dec 1–6 (booked Nov 29) | Shout week pack: new "Promoted by Santa" family-reveal reel (TikTok+IG+FB, Dec 1 7 PM) + 5 worn-kit TikToks at 7 PM (Night Shift, Sourdough, Snow Day, Field Trip, Puzzle Night); first week of daily TikTok via Metricool without the Mac | reveal tees, 4624014130, 4628361454, 4627679915, 4627001872, Puzzle Night | TikTok views, Social/Direct visits, shirt orders before Dec 8 | |
+| Nov 30 | New listing: Puzzle Night Society tee | 4629129483 | Etsy search (puzzle gifts, cozy night) | |
+| Nov 30 | Redesigned fronts: Cookie Taster kids tee, toddler tee, youth sweatshirt ("Appointed by Santa / Official Cookie Taster") | 4617297350, 4617288887, 4618724882 | Visits and click-through | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
