@@ -890,3 +890,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## 2026-11-30 (owner chat): TikTok Shop violation
 - The owner shared a TikTok Shop "Violation details" notice: a video posted Nov 25 at 18:42 was flagged under the Still Frame Content Policy, −4 points, with visibility reduced. Nobody on the team knew; the Mac agent's TikTok checks don't open the Shop violation centre.
 - Put the Mixtape wk-nov30 pack on hold and told the owner not to post the 4 product videos sent earlier. Noted it in CLAUDE.md.
+- The owner's Violations screen shows **two** TikTok Shop video violations, 4 days old, −4 points each (−8). Added Mac job step 3d: a daily read-only check of TikTok Shop account health, logged on HQ.
