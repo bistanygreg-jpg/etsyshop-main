@@ -110,4 +110,4 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 ## 2026-12-01 (owner chat, before Bob's run)
 - **Today's 1 listing is already used:** "I Mulled It Over" couples crewneck 6b0e14659376fbc4db09d41d was published this morning (owner-directed couples pun pair). **Bob: don't publish anything else today.**
 - Queue: No Nog Regrets 6b0e14693e54c7dbe7059534 (Dec 2), then Brunch (Dec 3), Mile Club (Dec 4), Seed Starting (Dec 5).
-- Owner direction: punny, clever wording is welcome. AI people wearing our designs are OK in social posts (labeled), not in Etsy listing photos.
+- Owner direction: clever wording is welcome, but puns are overused (owner, Dec 1); a pun is the exception, not the default. AI people wearing our designs are OK in social posts (labeled), not in Etsy listing photos.

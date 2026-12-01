@@ -903,3 +903,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Dec 1 Etsy stats from the owner: 0 views, 0 visits, 0 orders on Cyber Monday. Missed the $200 checkpoint ($0). Asked the owner to check active listings, vacation mode and Etsy notices; proposed a search-term pass.
 - Search-term pass (owner said yes): 16 reveal-shirt listings had titles and tags rewritten via Printify and republished (images off). New titles and tags for the 3 top printables are in `listings/seo-pass-2026-12-01.md`, queued first for the Mac agent.
 - AI couples party photo generated in Canva from the owner's prompt with both real crewnecks as references (media MAHccHZbRm8). The thumbnail looks right; I can't download the full size from here to verify the small subtitle, so the owner checks it in Canva.
+- Owner: "'Pun' is used too much." Brand direction updated: clever, specific wording first; puns only occasionally; copy never labels itself a pun.

@@ -190,7 +190,7 @@ Agents solve problems themselves first: re-read the memory files, check every re
 - Use "link in bio" CTAs. Comment-keyword CTAs ("comment WORD for the link") only work once an auto-DM tool such as ManyChat is set up, and it isn't yet.
 - Golf posters: "Not affiliated with any club or tour."
 - **Etsy listing photos = real Printify mockups** (`images.printify.com`); never invented mockups in listings.
-- **AI people wearing our designs: OK for social media (owner, Dec 1: "I'm OK with AI people showing off our products, primarily for social media").** Conditions: the print must match the real product exactly (check every frame or image; reject garbled text or extra hands), always the platform's AI label plus the AI caption line, and never on Mixtape TikTok Shop videos (still-frame policy). Brand direction (owner, Dec 1): **punny, clever wording** is welcome.
+- **AI people wearing our designs: OK for social media (owner, Dec 1: "I'm OK with AI people showing off our products, primarily for social media").** Conditions: the print must match the real product exactly (check every frame or image; reject garbled text or extra hands), always the platform's AI label plus the AI caption line, and never on Mixtape TikTok Shop videos (still-frame policy). Brand direction (owner, Dec 1): **clever wording** is welcome, but **puns are overused** (owner: "'Pun' is used too much"): lead with wit and specific, relatable observations; a pun is the occasional exception, never the default, and copy never calls itself a "pun".
 - Shout publishes and schedules on Metricool without asking (owner autonomy rule, Nov 24), within the free-plan cap.
 
 ## Brand look
