@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1000px;height:1500px;background:#F3ECDD;font-family:'Fraunces',serif;color:#204D39;display:flex;flex-direction:column}
+.top{height:430px;padding:64px 70px 0;display:flex;flex-direction:column;justify-content:center}
+.kick{font-family:'Barlow Condensed';letter-spacing:.18em;font-size:30px;color:#8D1B1B;text-transform:uppercase;margin-bottom:22px}
+h1{font-weight:800;font-size:66px;line-height:1.06;letter-spacing:-.01em}
+.img{margin:0 50px;height:900px;border-radius:18px;overflow:hidden;background:#fff}
+.img img{width:100%;height:100%;object-fit:cover}
+.foot{flex:1;display:flex;align-items:center;justify-content:space-between;padding:0 60px;font-family:'Barlow Condensed';font-size:30px;letter-spacing:.08em;text-transform:uppercase}
+.foot b{color:#8D1B1B}
+</style></head><body>
+<div class="top"><div class="kick" id="k"></div><h1 id="h"></h1></div>
+<div class="img"><img id="i"></div>
+<div class="foot"><span>Milestone &amp; Meaning · Etsy</span><b>Order by Dec 8 for Christmas</b></div>
+<script>
+const q=new URLSearchParams(location.search);
+k.textContent=q.get('k');h.textContent=q.get('h');i.src=q.get('i');
+</script></body></html>

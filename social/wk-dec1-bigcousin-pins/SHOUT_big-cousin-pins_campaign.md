@@ -1,0 +1,31 @@
+# Shout: Big Cousin Pinterest pins (Dec 2–13, 2026)
+
+From the owner's Etsy action plan (Dec 1), priority 4: promote the two most-viewed listings first, with 5–7 pins each, each pin a different image and headline, all linking to the listing. Google and the Etsy app send us traffic, while Etsy search sends nothing yet. Pinterest pins also rank on Google, so this targets our best source.
+
+- **Images:** 12 pins at 1000x1500 (2:3), built by `design/pins/render.js` from the real Printify photo packs in `listings/photo-pack/`. No AI people.
+- **Board:** Christmas pregnancy / family reveal board if one exists; otherwise the main shop board.
+- **Every pin description ends with:** "AI design tools were used in creating this design."
+- **Spacing:** one pin a day, alternating the two listings, so Pinterest doesn't treat them as repeats.
+
+| Date (8:00 PM ET) | File | Link | Pin title | Description | Posted by |
+|---|---|---|---|---|---|
+| Wed Dec 2 | `01-tsw-hero.jpg` | https://www.etsy.com/listing/4618717339 | Big Cousin Toddler Sweatshirt, Christmas Pregnancy Announcement | A cozy toddler sweatshirt that says "Promoted by Santa: Big Cousin, est. 2027". Let your little one share the new-baby news on Christmas morning. Sizes 2T–7T, printed front and back. Order by Dec 8 for US Christmas delivery. AI design tools were used in creating this design. | Metricool |
+| Thu Dec 3 | `07-kt-front.jpg` | https://www.etsy.com/listing/4613415513 | Big Cousin Shirt for Kids, Christmas Baby Announcement | The cousins find out first, then everyone reads the shirt. "Promoted by Santa: Big Cousin, est. 2027", printed front and back, kids sizes XS–XL. Order by Dec 8 for US Christmas delivery. AI design tools were used in creating this design. | Metricool |
+| Fri Dec 4 | `02-tsw-moment.jpg` | https://www.etsy.com/listing/4618717339 | Christmas Baby Reveal Idea: Big Cousin Sweatshirt | Wrap it as the last gift under the tree. When they put it on, the family reads the big news. Toddler sizes 2T–7T in heather, natural heather or pink. AI design tools were used in creating this design. | Metricool |
+| Sat Dec 5 | `09-kt-hero.jpg` | https://www.etsy.com/listing/4613415513 | Pregnancy Announcement to Grandparents: Big Cousin Kids Tee | Announcing to the grandparents at Christmas? Let the kids wear the news. Big Cousin tee, printed front and back, kids XS–XL. AI design tools were used in creating this design. | Metricool |
+| Sun Dec 6 | `03-tsw-both.jpg` | https://www.etsy.com/listing/4618717339 | Promoted by Santa Big Cousin Sweatshirt, Front and Back | Front: "Promoted by Santa: Big Cousin, est. 2027". Back: the official notice. A toddler sweatshirt for a Christmas pregnancy announcement. AI design tools were used in creating this design. | Mac (Pinterest scheduler) |
+| Mon Dec 7 | `08-kt-both.jpg` | https://www.etsy.com/listing/4613415513 | Big Cousin Announcement Shirt, Printed Front and Back | Santa made it official: a new baby is on the way. A kids tee for a Christmas baby reveal, XS–XL. Last week to order for US Christmas delivery (order by Dec 8). AI design tools were used in creating this design. | Mac |
+| Tue Dec 8 | `04-tsw-colours.jpg` | https://www.etsy.com/listing/4618717339 | Big Cousin Toddler Sweatshirt in 3 Colours | Heather, natural heather or pink, sizes 2T–7T. A new-baby announcement the cousins get to deliver. Order today for US Christmas delivery. AI design tools were used in creating this design. | Mac |
+| Wed Dec 9 | `10-kt-colours.jpg` | https://www.etsy.com/listing/4613415513 | Big Cousin Kids Tee in White, Light Blue or Grey | A Big Cousin shirt for a baby announcement, holiday photo or reveal party. Kids XS–XL. AI design tools were used in creating this design. | Mac |
+| Thu Dec 10 | `05-tsw-detail.jpg` | https://www.etsy.com/listing/4618717339 | Baby Reveal Ideas for Christmas Morning: Big Cousin Crewneck | Wrap it, let them put it on, and watch who reads it first. Toddler Big Cousin sweatshirt, est. 2027. AI design tools were used in creating this design. | Mac |
+| Fri Dec 11 | `11-kt-detail.jpg` | https://www.etsy.com/listing/4613415513 | Big Cousin Est. 2027 Shirt, New Baby Announcement | One shirt, one family photo, zero spoilers. A kids Big Cousin tee for announcing a new baby. AI design tools were used in creating this design. | Mac |
+| Sat Dec 12 | `06-tsw-front.jpg` | https://www.etsy.com/listing/4618717339 | Big Cousin 2027 Toddler Sweatshirt | A new-baby announcement the cousins get to deliver. Cozy fleece crewneck, 2T–7T. AI design tools were used in creating this design. | Mac |
+| Sun Dec 13 | `12-kt-moment.jpg` | https://www.etsy.com/listing/4613415513 | Big Cousin Keepsake Shirt for Kids | A keepsake for the photo album long after the baby arrives. Promoted by Santa: Big Cousin, est. 2027. AI design tools were used in creating this design. | Mac |
+
+The pins after Dec 8 drop the Christmas-delivery line, because orders placed after Dec 8 may not arrive by Christmas. The pins stay up and keep working as general baby-announcement pins.
+
+## Metrics to watch (Hawk, Monday and Thursday stats)
+
+- Etsy visits from Pinterest (Stats → Traffic sources → Social).
+- Visits and favourites on 4618717339 and 4613415513.
+- Pinterest pin impressions, saves and outbound clicks (Pinterest analytics, Mac step 3).
