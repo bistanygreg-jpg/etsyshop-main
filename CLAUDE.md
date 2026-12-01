@@ -222,7 +222,8 @@ Agents solve problems themselves first: re-read the memory files, check every re
 
 ## Canva (connector)
 
-- **The current Canva account works until Nov 30, 2026** (owner, Nov 21). After that the owner moves to a new account, and the Canva connector has to be reconnected in claude.ai.
+- **From Dec 1 the connector is on a Canva Free account** (owner screenshot Dec 1): AI allowance 44% used on Dec 1, resets Dec 31. Canva's better video model needs a paid plan; the free model works and costs nothing. Budget about 1–2 AI videos for the rest of December; no test images.
+- (History) The previous Canva account worked until Nov 30, 2026 (owner, Nov 21). After that the owner moves to a new account, and the Canva connector has to be reconnected in claude.ai.
 - All 25 designs were exported on Nov 21 and sent to the owner as zips (not committed). Before Nov 30: re-export any design made or changed after Nov 21, and share the designs to keep editing with the new account.
 - Don't plan Canva-dependent work for after Nov 30 until the new account is connected. Our own HTML and Playwright pipeline doesn't need Canva.
 
