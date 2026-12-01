@@ -106,3 +106,8 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Today's design: Seed Starting Society (T26) 6b0dbd9bd3674341e90dd984, moss + gold, sprout left-chest front + statement back, $28.99, back placed y 0.47 / scale 0.8 so the kicker clears the collar. Source `design/apparel-kit/retail10.html`; worn kit `listings/worn-kit/seed-starting-society/`. Rubric 4–5 on every line.
 - The trend list was down to 2 unbuilt ideas, so I added T28 (Snack Board Society), T29 (100 Days Smarter Staff Room) and T30 (Backyard Bird Club) for Reach to vet.
 - Queue: Brunch Dec 1, Mile Club Dec 2, Seed Starting Dec 3.
+
+## 2026-12-01 (owner chat, before Bob's run)
+- **Today's 1 listing is already used:** "I Mulled It Over" couples crewneck 6b0e14659376fbc4db09d41d was published this morning (owner-directed couples pun pair). **Bob: don't publish anything else today.**
+- Queue: No Nog Regrets 6b0e14693e54c7dbe7059534 (Dec 2), then Brunch (Dec 3), Mile Club (Dec 4), Seed Starting (Dec 5).
+- Owner direction: punny, clever wording is welcome. AI people wearing our designs are OK in social posts (labeled), not in Etsy listing photos.
