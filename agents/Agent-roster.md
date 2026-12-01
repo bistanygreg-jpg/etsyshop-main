@@ -53,6 +53,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | New this week: family shirts (2 posts) | Nice List family tees, Cookie Taster tees, Grandma/Grandpa/Aunt tees, toddler sweatshirts | IG, FB (Chrome job) | Nov 19–20, 2026 | Waiting on HQ card `ap-shout-new-nov19` | `social/wk-nov19-new-pack/SHOUT_new-this-week_campaign.md` |
 | Nov 22 | `SHOUT_cyber-week-motion_campaign.md` (social/wk-nov25-motion-pack): 3 reels (Nice List Kit, Hot Cocoa, Black Friday) + 2 pins, Nov 25–29; card `ap-shout-motion-nov25` | Hawk: hold rate, watch time, link taps, social and Pinterest visits Nov 23–29 |
 | Nov 29 | `SHOUT_wk-nov30_campaign.md` (social/wk-nov30-motion-pack): new "Promoted by Santa" reveal reel + 5 worn-kit TikToks, Dec 1–6, all scheduled in Metricool (ids 446736400–446736652); IG/FB copies for the Mac job. Hawk: TikTok views per post, Social/Direct visits, shirt orders before Dec 8 |
+| Dec 1 | `SHOUT_couples-party_campaign.md` (social/wk-dec1-couples): first AI-people video, couples party in the Mulled + No Nog crewnecks, Dec 2 6 PM TikTok/IG/FB (448731562). Hawk: shares, saves, crewneck visits |
 
 ## Archie activity log
 

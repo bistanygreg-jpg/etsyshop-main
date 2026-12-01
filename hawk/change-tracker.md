@@ -68,6 +68,7 @@
 | Dec 1 | New listing: "I Mulled It Over" couples pun crewneck (bold print; pair with No Nog Regrets on Dec 2) | Mulled crewneck | Etsy search (couples christmas, mulled wine), social shares | |
 | Dec 1 | Search-term pass: 16 family-reveal shirt titles/tags rewritten ("Promoted by Santa", buyer phrase first, dead tags swapped) | 16 reveal listings | Etsy Search visits | |
 | Dec 1–2 (Mac run) | Search-term pass on the 3 top printables (titles + 13 tags) | 4609141967, 4609111971, 4609242348 | Etsy Search visits (was 0 on Nov 27) | |
+| Dec 2 6 PM | First AI-people video (couples party, labeled AI) on TikTok + IG + FB, Metricool 448731562 | Mulled + No Nog crewnecks | Shares/saves, crewneck listing visits | |
 
 ## Weekly snapshots (last 7 days unless marked)
 

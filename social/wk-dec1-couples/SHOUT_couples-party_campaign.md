@@ -6,7 +6,7 @@ STATUS: READY TO POST (scheduled in Metricool; Mac agent: don't re-post)
 
 | When (ET) | Network | File | Metricool id |
 |---|---|---|---|
-| Wed Dec 2, 6:00 PM | TikTok + Instagram Reel + Facebook Reel | `01-couples-party-ai.mp4` | see below |
+| Wed Dec 2, 6:00 PM | TikTok + Instagram Reel + Facebook Reel | `01-couples-party-ai.mp4` | 448731562 |
 
 **Caption (all networks):**
 The great Christmas party debate: mulled wine or eggnog? 🍷🥛 They each picked a side and wore it. Matching crewnecks, sold separately: one for you, one for your plus-one. Tag the couple who'd wear these. $38.99, order by Dec 8 for Christmas. Link in bio.

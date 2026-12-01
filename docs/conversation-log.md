@@ -907,3 +907,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-11-30 (Hawk weekly run, 7:43 PM ET)
 - $0 of $1,000; the $200-by-Nov-30 checkpoint was missed. Cyber Monday: 0 views. TikTok 413 views on 6 posts, Instagram ~139. Mixtape 802 views and 2 Shop violations. Etsy Search is the gap. Note: 2 listings went up on Nov 30 ET (Puzzle Night + the Mulled crewneck); Dec 1 is skipped to even out the week. Snapshot in `hawk/Hawk-log.md`.
+- Owner said yes to the AI couples party video. Canva's better model now needs a paid plan, so it used the free alternative: 10 s, both real prints readable, correct hands, checked frame by frame. Committed to `social/wk-dec1-couples/` and scheduled in Metricool for Dec 2 at 6 PM on TikTok, IG and FB (448731562), labeled AI. No Nog Regrets publishes Dec 2 as is.
