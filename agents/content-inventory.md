@@ -274,3 +274,15 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Went out:** TikTok Black Friday reel, Nov 29 (15 views). TikTok Hot Cocoa reel now 84 views.
 - **Not yet confirmed:** the Black Lab Mama TikTok (Nov 29, 6 PM) isn't in Metricool analytics yet; it may just be lag, so recheck Dec 1. The Cyber Monday TikTok is due at today's 11:50 AM Mac run.
 - **Watch Dec 1:** the TikTok handle is now @milestonemeaning. Metricool's TikTok connection still shows the old handle, so check that the 10 AM Dec 1 TikTok post publishes. If it fails, the owner reconnects TikTok in Metricool (free).
+
+## 2026-12-01 (Archie)
+- **Dropbox:** `shirts-and-posters/` is still empty.
+- **New assets:**
+  - couples pair art `design/apparel-kit/couples1.html`;
+  - AI couples party video `social/wk-dec1-couples/` (labeled AI, Metricool 448731562, Dec 2 6 PM);
+  - Mixtape AI test videos `mixtape/wk-dec1-ai-test/` (owner posts the CD-player version from the phone);
+  - Seed Starting worn kit;
+  - Cookie Taster before/after mockups.
+- **Metricool Dec 1–14:** 10 posts, all PENDING and clean (AI flags on, true prices, Dec 8 cutoff). The Dec 1 10 AM "last day" post is accurate: CYBER26 ends at midnight tonight. December count: 10 posts (16 network posts). The Canva AI allowance is used up until Dec 31, so new videos come from our own pipeline.
+- **Went out (TikTok):** Black Lab Mama catch-up (Nov 29, 48 views), Cyber Monday (Nov 30, 5 views so far). Nothing missing.
+- **Watch today:** at 10 AM, the first Metricool TikTok under @milestonemeaning.

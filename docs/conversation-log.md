@@ -911,3 +911,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - The owner asked for one AI-people video for Mixtape. Made it in Canva (free model): a woman in the Burning a CD crewneck flips through a CD binder and holds up a CD beside the print. The print is accurate and the motion continuous. Saved in `mixtape/wk-dec1-ai-test/`; the owner posts it from the phone with the product link and the AI label. The rest of Mixtape stays on hold; watch the violations page for 48 hours.
 - Owner felt the sleeve pull looked AI, so I made a second version: the CD goes into a portable CD player and the headphones go on (orange pads). Saved as `burning-a-cd-crewneck-ai-cdplayer.mp4`.
 - Owner: the Canva AI allowance is used up (Dec 1). No Canva AI until it resets Dec 31; noted in CLAUDE.md.
+
+## 2026-12-01 (Archie daily run)
+- Dropbox empty; Metricool Dec 1–14 queue (10 posts) clean; Nov 29–30 TikToks confirmed live. Nothing to fix. Watch item: the 10 AM TikTok under the renamed handle.
