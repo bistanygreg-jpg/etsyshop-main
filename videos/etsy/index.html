@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--ground:#ebe2d1;--paper:#fbf6ec;--cranberry:#8d1b1b;--forest:#204d39;--gold:#c9a24a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1080px;overflow:hidden;background:var(--paper)}
+#root{position:relative;width:1080px;height:1080px;background:var(--paper);font-family:"Poppins",sans-serif}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1080px;background:var(--paper)}
+.win{position:absolute;left:0;top:0;width:1080px;height:864px;overflow:hidden;background:var(--ground)}
+.win img{display:block;width:1080px;height:864px;object-fit:contain}
+.band{position:absolute;left:0;top:864px;width:1080px;height:216px;background:var(--paper);border-top:6px solid var(--cranberry);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 60px}
+.cap{font-family:"Playfair Display",serif;font-weight:700;color:var(--cranberry);font-size:58px;line-height:1.1}
+.sub{font-weight:600;color:var(--forest);font-size:30px;margin-top:12px}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12.5" data-width="1080" data-height="1080">
+      <div id="s1" class="scene clip" data-start="0" data-duration="2.7" data-track-index="0" data-track-kind="graphics">
+        <div class="win"><img id="i1" data-layout-allow-overflow src="assets/p1.jpg" alt="Christmas Eve Mega Bundle photo 1" /></div>
+        <div class="band"><div class="cap" id="c1">13 fillable pages</div><div class="sub" id="b1">US Letter + A4</div></div>
+      </div>
+<div id="s2" class="scene clip" data-start="2.7" data-duration="2.5" data-track-index="0" data-track-kind="graphics">
+        <div class="win"><img id="i2" data-layout-allow-overflow src="assets/p2.png" alt="Christmas Eve Mega Bundle photo 2" /></div>
+        <div class="band"><div class="cap" id="c2">Type their name, print at home</div></div>
+      </div>
+<div id="s3" class="scene clip" data-start="5.2" data-duration="2.2" data-track-index="0" data-track-kind="graphics">
+        <div class="win"><img id="i3" data-layout-allow-overflow src="assets/p3.png" alt="Christmas Eve Mega Bundle photo 3" /></div>
+        <div class="band"><div class="cap" id="c3">Cocoa menu, tags, door hangers</div></div>
+      </div>
+<div id="s4" class="scene clip" data-start="7.4" data-duration="2.2" data-track-index="0" data-track-kind="graphics">
+        <div class="win"><img id="i4" data-layout-allow-overflow src="assets/p4.png" alt="Christmas Eve Mega Bundle photo 4" /></div>
+        <div class="band"><div class="cap" id="c4">Includes the Nice List Kit</div></div>
+      </div>
+<div id="s5" class="scene clip" data-start="9.6" data-duration="2.9" data-track-index="0" data-track-kind="graphics">
+        <div class="win"><img id="i5" data-layout-allow-overflow src="assets/p5.jpg" alt="Christmas Eve Mega Bundle photo 5" /></div>
+        <div class="band"><div class="cap" id="c5">MilestoneAndMeaning</div><div class="sub" id="b5">Instant download on Etsy</div></div>
+      </div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#i1",{scale:1.0,x:-12},{scale:1.08,x:12,duration:2.7,ease:"none"},0);
+tl.fromTo("#c1",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:"power3.out"},0.15);
+tl.fromTo("#b1",{opacity:0},{opacity:1,duration:0.4,ease:"power2.out"},0.45);
+tl.fromTo("#i2",{scale:1.0,x:12},{scale:1.08,x:-12,duration:2.5,ease:"none"},2.7);
+tl.fromTo("#c2",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:"power3.out"},2.85);
+tl.fromTo("#i3",{scale:1.0,x:-12},{scale:1.08,x:12,duration:2.2,ease:"none"},5.2);
+tl.fromTo("#c3",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:"power3.out"},5.3500000000000005);
+tl.fromTo("#i4",{scale:1.0,x:12},{scale:1.08,x:-12,duration:2.2,ease:"none"},7.4);
+tl.fromTo("#c4",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:"power3.out"},7.550000000000001);
+tl.fromTo("#i5",{scale:1.0,x:-12},{scale:1.08,x:12,duration:2.9,ease:"none"},9.6);
+tl.fromTo("#c5",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:"power3.out"},9.75);
+tl.fromTo("#b5",{opacity:0},{opacity:1,duration:0.4,ease:"power2.out"},10.049999999999999);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script></body></html>
