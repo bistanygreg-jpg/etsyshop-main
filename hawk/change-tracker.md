@@ -69,6 +69,10 @@
 | Dec 1 | Search-term pass: 16 family-reveal shirt titles/tags rewritten ("Promoted by Santa", buyer phrase first, dead tags swapped) | 16 reveal listings | Etsy Search visits | |
 | Dec 1–2 (Mac run) | Search-term pass on the 3 top printables (titles + 13 tags) | 4609141967, 4609111971, 4609242348 | Etsy Search visits (was 0 on Nov 27) | |
 | Dec 2 6 PM | First AI-people video (couples party, labeled AI) on TikTok + IG + FB, Metricool 448731562 | Mulled + No Nog crewnecks | Shares/saves, crewneck listing visits | |
+| Dec 1 | Owner's Etsy action plan, P1: Big Cousin toddler sweatshirt + kids tee: buyer phrase first in title, 13 tags (exact + gift phrases), conversational description (who it's for, occasion, sizes, material, shipping). Via Printify, photos untouched | 4618717339, 4613415513 | Etsy search + Etsy app + Google visits to the 2 most-viewed listings | |
+| Dec 1 | P2: same description formula on the other 14 family-reveal shirts (titles/tags were done earlier today) | 14 reveal listings | Etsy search, Google, AI shopping search | |
+| Dec 1–2 (Mac run) | Big Cousin sweatshirt: child photo moved to first; attributes (occasion, holiday, recipient, colour, material) on both, then the 14 reveal shirts | 4618717339, 4613415513 (+14) | Click-through from search (first photo), AI shopping search | |
+| Dec 2–13, 9 PM | 12 Big Cousin Pinterest pins, 1 a day, alternating listings (4 via Metricool Dec 2–5, 8 via Mac/Pinterest scheduler Dec 6–13) | 4618717339, 4613415513 | Pinterest (social) visits; Google | |
 
 ## Weekly snapshots (last 7 days unless marked)
 

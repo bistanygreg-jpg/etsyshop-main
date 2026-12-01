@@ -914,3 +914,12 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-12-01 (Archie daily run)
 - Dropbox empty; Metricool Dec 1–14 queue (10 posts) clean; Nov 29–30 TikToks confirmed live. Nothing to fix. Watch item: the 10 AM TikTok under the renamed handle.
+
+
+## Dec 1, 2026: owner's Etsy action plan (PDF)
+
+- The owner shared an Etsy action plan: more visits and visibility, starting with the 2 most-viewed listings (Big Cousin toddler sweatshirt and kids tee). Google is our top traffic source; Etsy search is 0.
+- P1 done through Printify: new titles, 13 tags and conversational descriptions on both Big Cousin listings. P2: the same description formula on the 14 other family-reveal shirts. Photos untouched (images:false).
+- The Mac queue now has the child photo first on the toddler sweatshirt and attributes on all reveal shirts. Mac stats now run Monday and Thursday and note which listing Google lands on.
+- 12 Big Cousin Pinterest pins (`design/pins/`, `social/wk-dec1-bigcousin-pins/`): 4 in Metricool (ids 449466154, 449466241, 449466319, 449466429), 8 for the Mac.
+- Status table: bottom of `listings/seo-pass-2026-12-01.md`. Reach: Meta catalog check Dec 8 and a monthly copycat search.
