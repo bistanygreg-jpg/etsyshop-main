@@ -212,3 +212,42 @@ Read (Claude, with the owner):
 ## Nov 29, 2026: owner screenshot (Etsy "Today")
 - Today: 20 views, 2 visits, 0 orders, $0.00. Shop total: 0 sales. Checkpoint $200 by Nov 30: **$0, behind**.
 - With the Mac task silent since Nov 25, the shop has no new posts and no photo uploads. Backup: 3 Metricool posts for Dec 1–2 (see the change tracker).
+
+## Week ending Mon Nov 30, 2026 (Hawk, run Nov 30, 7:43 PM ET)
+
+**Goal progress: $0 of $1,000. The $200-by-Nov-30 checkpoint is missed (100% behind). Next checkpoint: $550 by Dec 15, also $0 so far.** Printify: 0 physical orders all-time. Etsy (Mac read Nov 29): 0 orders, $0, 23 visits in 7 days. Owner screenshots: Nov 29, 20 views and 2 visits; **Nov 30 (Cyber Monday), 0 views, 0 visits**.
+
+**What we could verify:**
+- Printify: 60 products, 50 live on Etsy. No orders.
+- Etsy Ads (30 days to Nov 29): 597 views, 11 clicks, $4.10, 0 orders. Ads stay on (owner, Nov 29).
+- CYBER26 couldn't be narrowed (Etsy locked it); 25% off the whole shop ran to Dec 2.
+- Listings added this week: Night Shift worn photos, Rest Day (Nov 26), Field Trip (Nov 27), Snow Day (Nov 28), Sourdough (Nov 29), Puzzle Night (Nov 30) and I Mulled It Over couples crewneck (Nov 30 evening ET). **Budget note:** that makes 2 new listings on Nov 30 ET ($0.40 instead of $0.20). The No Nog Regrets twin goes on Dec 2, and Bob was told Dec 1's slot is used, so the week averages 1 a day.
+- Price changes: none. Reviews: 0.
+
+**Social, Nov 23–30 (Metricool):**
+
+| Network | Posts | Views | Notes |
+|---|---|---|---|
+| TikTok (@milestonemeaning) | 6 | 413 | Black Friday reel 117, Hot Cocoa 84, Nice List 84, Cyber reel 75, Black Lab 48, Cyber Monday 5 (posted same day) |
+| Instagram | 5 reels | ~139 | Black Lab reel 91 (best IG reel yet), Black Friday 47; three reels 0–1 |
+| Mixtape TikTok | 8 live | 802 (7 days to Nov 29) | **2 TikTok Shop still-frame violations (−8 points)**; all Mixtape posting on hold |
+
+No failed Metricool posts (the queue resumes Dec 1). Watch Dec 1 10 AM: the first Metricool TikTok since the handle changed to @milestonemeaning.
+
+**Diagnosis:** people watch the videos (TikTok 400+ a week) but don't reach Etsy, and **Etsy Search sent 0 visits** on Nov 27. Cyber Monday's 0 views points the same way: we're invisible in search. The 0 could also be a listing problem, so the owner was asked to check active listings and vacation mode.
+
+| Listing | Price | Sales signal | Reviews | Photos | Video | Action |
+|---|---|---|---|---|---|---|
+| Christmas Eve Mega Bundle 4609141967 | $12.99 (25% off to Dec 2) | 0 sales, ~3–4 weeks live | 0 | lifestyle first (Nov 29) | ? | **Fix:** new title and tags queued for the Mac agent (Penny, Dec 1) |
+| Nice List Kit 4609111971 | $6.99 | 0 sales | 0 | lifestyle first (Nov 29) | ? | **Fix:** title and tags queued (Penny) |
+| Kids' Wish List 4609242348 | $3.99 | 0 sales | 0 | ? | ? | **Fix:** title and tags queued (Penny) |
+| 16 family-reveal shirts | $20.99–$41.99 | 0 sales | 0 | photo packs uploaded for 5; 10 queued | 5 yes | **Fix done Dec 1:** titles and tags rewritten via the API. **Dec 8 is the last shipping week**, so push hard |
+| Comfort Colors trend tees (12) | $28.99 | 0 sales, all under 30 days | 0 | worn kits for 6 | 6 | Keep; upload the rest of the worn kits |
+| Golf prints (4) | $29.99–$44.99 | 0 sales since Nov 9 (21 days) | 0 | Printify | no | Review at 30 days (Dec 9): fix or retire |
+| NYE kids kit | $5.99 | not listed (PDF location unknown) | – | – | – | **Launch by Dec 5:** needs the owner to say where the PDF is (existing to-do) |
+| Classroom Valentines printable (Reach brief #1) | – | not built | – | – | – | **Launch now** (6–10 weeks before Feb 14): Bob |
+
+**Top 3 actions:**
+1. **Mac agent:** apply the printable title and tag changes (`listings/seo-pass-2026-12-01.md`) at the next run, then the remaining photo-pack rows.
+2. **Shout + Bob:** before Dec 8, drive the family-reveal shirts and the couples pair with the AI party photo or video (owner OK'd AI people for social, labeled).
+3. **Bob:** start the classroom Valentines printable (digital, no shipping cutoff, launches into its 6–10-week window).

@@ -904,3 +904,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Search-term pass (owner said yes): 16 reveal-shirt listings had titles and tags rewritten via Printify and republished (images off). New titles and tags for the 3 top printables are in `listings/seo-pass-2026-12-01.md`, queued first for the Mac agent.
 - AI couples party photo generated in Canva from the owner's prompt with both real crewnecks as references (media MAHccHZbRm8). The thumbnail looks right; I can't download the full size from here to verify the small subtitle, so the owner checks it in Canva.
 - Owner: "'Pun' is used too much." Brand direction updated: clever, specific wording first; puns only occasionally; copy never labels itself a pun.
+
+## 2026-11-30 (Hawk weekly run, 7:43 PM ET)
+- $0 of $1,000; the $200-by-Nov-30 checkpoint was missed. Cyber Monday: 0 views. TikTok 413 views on 6 posts, Instagram ~139. Mixtape 802 views and 2 Shop violations. Etsy Search is the gap. Note: 2 listings went up on Nov 30 ET (Puzzle Night + the Mulled crewneck); Dec 1 is skipped to even out the week. Snapshot in `hawk/Hawk-log.md`.

@@ -76,3 +76,4 @@
 | Nov 16 (30 days, baseline) | 34 | 41 | 0 | $0 | 1 | 4 | 81 / 3 / $0.89 | 11 total | 10 | – |
 | Nov 23 | | | | | | | | | | |
 | Nov 27 (owner screenshot, traffic sources only) | 17 (sum of sources) | ? | ? (none reported) | ? | 0 | 6 (app & other pages) | 1 visit (spend ?) | 0 / 0 / 0 / 0 (Etsy counts 0 social) | 7 | ? |
+| Nov 30 (Mac read Nov 29 + owner screenshots) | 23 (7 days, Mac Nov 29) | ? (Nov 29 today: 20; Nov 30 Cyber Monday today: 0) | 0 | $0 | ? (was 0) | ? | 597 views / 11 clicks / $4.10 (30 days, Mac Nov 29) | IG ~138 views on 2 reels / FB ? / Pin ? / TikTok 413 views on 6 posts | ? | ? |
