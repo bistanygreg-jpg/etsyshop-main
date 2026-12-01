@@ -29,6 +29,13 @@
       "skillPath": "skills/hyperframes-registry/SKILL.md",
       "computedHash": "6867a66011b2cda40600cc9bff07e89197b756e6aa77861d884285ba7a869361"
     },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "commit": "e6337ac1b950fffdc5df80c4fe818a2a7b28ae29",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "computedHash": "ace556dd361b08bae4a5e363bb83a91d51b0b258d9b278384a9382d85c1aa411"
+    },
     "media-use": {
       "source": "heygen-com/hyperframes",
       "commit": "e023664321483be50540828a5fe0ac72e32301c9",
