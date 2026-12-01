@@ -896,3 +896,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-11-30 (Bob run)
 - Published Puzzle Night (4629129483). Gave the Cookie Taster kids tee, toddler tee and youth sweatshirt the new "Official Cookie Taster" front. Built a new draft, Seed Starting Society (T26), and its worn kit. Added 3 trend ideas. Details in `listings/printify/log.md`.
+
+## 2026-12-01 (owner chat)
+- The owner asked why we don't make posts like a viral couples-pun Christmas party photo. Decisions: (1) AI people wearing our designs are OK for social media, labeled and checked for accuracy (Etsy listing photos stay real Printify renders); (2) a bold big-print style for a couples pair; (3) "I like puniness and clever wording".
+- Built the couples pair (Gildan 18000, $38.99): "I Mulled It Over" 6b0e14659376fbc4db09d41d (published Dec 1) and "No Nog Regrets" 6b0e14693e54c7dbe7059534 (Dec 2). Both phrases checked (no big seller uses them word for word). Margin ≥ 20.6% on every size. The queue shifted: Brunch Dec 3, Mile Club Dec 4, Seed Starting Dec 5.
+- Dec 1 Etsy stats from the owner: 0 views, 0 visits, 0 orders on Cyber Monday. Missed the $200 checkpoint ($0). Asked the owner to check active listings, vacation mode and Etsy notices; proposed a search-term pass.

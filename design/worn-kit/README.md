@@ -20,6 +20,6 @@ Config: `name`, `kicker`, `feel` (2 short lines: the moment and the feeling), `b
 
 ## Rules
 - Feeling first, product second: the first beat is the moment, not the shirt.
-- Only real Printify renders of the shirt. Never invented mockups or AI people "wearing" it.
+- Worn kits (Etsy listing photos) use only real Printify renders of the shirt. AI people wearing our designs are OK for social posts only (owner, Dec 1), labeled as AI and checked for print accuracy.
 - Bob makes a worn kit for every new Comfort Colors draft and links it on the HQ batch card.
 - Putting a kit on a **live** Etsy listing (new photo order or video) is an owner action in Shop Manager, or needs the owner's OK. Changing live listings through the API was blocked by the permission check on Nov 22.
