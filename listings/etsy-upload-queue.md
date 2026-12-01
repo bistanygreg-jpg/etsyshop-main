@@ -35,6 +35,7 @@ Still missing worn kits (Bob builds them; Penny queues them once built): Hot Coc
 
 | Status | When | Change |
 |---|---|---|
+| to do | **next run (Dec 1 or 2), first thing** | **Search-term pass (owner asked Dec 1):** in Shop Manager, edit the 3 printables, changing ONLY the title and the 13 tags exactly as written in `listings/seo-pass-2026-12-01.md`: Mega Bundle 4609141967, Nice List Kit 4609111971, Wish List 4609242348. Replace all 13 tags. Keep price, photos, files and description. One feed line: "Etsy: titles and tags updated on 3 printables". |
 | to do | **Tue Dec 1 or later run, before Dec 15** | Marketing → Sales and discounts → Create a sale: **20% off, Dec 15 to Dec 23, printables only** (the digital listings: Nice List Kit, Christmas Eve Mega Bundle, Wish List, Countdown Kit, Scavenger Hunt, Elf Letters, Tooth Fairy kits, sports award, plus the Complete Bundle and NYE kit if live). **No shirts, sweatshirts or prints** (at 20% off they fall below the 20% margin floor). Name it HOLIDAY20. Approved by the owner Nov 12 (card `ap-penny-listings-nov11`). Add one feed line when it's set up. |
 | locked Nov 29 (Etsy only offers "End sale early"; left as is, ends Dec 2) | next run | CYBER26 narrowed to printables (job step 2b in `docs/shout-chrome-posting.md`). |
 

@@ -65,6 +65,9 @@
 | Dec 1–6 (booked Nov 29) | Shout week pack: new "Promoted by Santa" family-reveal reel (TikTok+IG+FB, Dec 1 7 PM) + 5 worn-kit TikToks at 7 PM (Night Shift, Sourdough, Snow Day, Field Trip, Puzzle Night); first week of daily TikTok via Metricool without the Mac | reveal tees, 4624014130, 4628361454, 4627679915, 4627001872, Puzzle Night | TikTok views, Social/Direct visits, shirt orders before Dec 8 | |
 | Nov 30 | New listing: Puzzle Night Society tee | 4629129483 | Etsy search (puzzle gifts, cozy night) | |
 | Nov 30 | Redesigned fronts: Cookie Taster kids tee, toddler tee, youth sweatshirt ("Appointed by Santa / Official Cookie Taster") | 4617297350, 4617288887, 4618724882 | Visits and click-through | |
+| Dec 1 | New listing: "I Mulled It Over" couples pun crewneck (bold print; pair with No Nog Regrets on Dec 2) | Mulled crewneck | Etsy search (couples christmas, mulled wine), social shares | |
+| Dec 1 | Search-term pass: 16 family-reveal shirt titles/tags rewritten ("Promoted by Santa", buyer phrase first, dead tags swapped) | 16 reveal listings | Etsy Search visits | |
+| Dec 1–2 (Mac run) | Search-term pass on the 3 top printables (titles + 13 tags) | 4609141967, 4609111971, 4609242348 | Etsy Search visits (was 0 on Nov 27) | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
