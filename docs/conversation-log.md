@@ -924,3 +924,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - 12 Big Cousin Pinterest pins (`design/pins/`, `social/wk-dec1-bigcousin-pins/`): 4 in Metricool (ids 449466154, 449466241, 449466319, 449466429), 8 for the Mac.
 - Status table: bottom of `listings/seo-pass-2026-12-01.md`. Reach: Meta catalog check Dec 8 and a monthly copycat search.
 - Owner: "We're running out of time." Mac queue got a TODAY FIRST block (printables SEO, Big Cousin photo/attributes, 8 pins pulled to Dec 2–7, Meta domain verify + catalog, approved by the owner). Then the description formula went onto all 30 other live shirts plus the No Nog Regrets draft (Penny's Wednesday work, done today).
+- Bob (1:13 PM run): no publish (the Mulled crewneck used today's slot). Cookie Baker adult tee redesigned. New draft: Snack Board Society (T28) 6b0f0f00d44f481a6a0c9de3 with worn kit; queued for Dec 6.

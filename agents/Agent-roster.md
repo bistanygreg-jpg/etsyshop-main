@@ -139,6 +139,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 28 | Published Snow Day (4627679915); redesigned the Nice List kids and toddler tees and the Grandma crewneck; Nice List kids photo pack queued; new draft Bottomless Brunch Society (T21) + worn kit; Mixtape crewnecks confirmed live. |
 | Nov 29 | Published Sourdough Starter Club (4628361454); redesigned the Nice List adult tee, crewneck and youth sweatshirt (the Nice List line is done); new draft Mile Club 2027 (T27) with a worn kit; queue: Puzzle Night, Brunch, Mile Club |
 | Nov 30 | Published Puzzle Night (4629129483); Cookie Taster kids/toddler/youth sweatshirt redesigned; new draft Seed Starting Society (T26) + worn kit; queue: Brunch, Mile Club, Seed Starting |
+| Dec 1 | No publish (Mulled crewneck used the slot). Cookie Baker adult tee redesigned; new draft Snack Board Society (T28) 6b0f0f00d44f481a6a0c9de3 + worn kit; queue No Nog Dec 2 → Snack Board Dec 6 |
 
 ## Open items from Hawk's pipeline (Nov 9)
 

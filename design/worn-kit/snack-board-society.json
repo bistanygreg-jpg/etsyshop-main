@@ -1,0 +1,34 @@
+{
+ "name": "Snack Board Society",
+ "kicker": "For the friend who always builds the board",
+ "feel": [
+  "Cheese first.",
+  "Catching up second."
+ ],
+ "back_line": "Cheese first \u00b7 catching up second",
+ "close": "For the friend who<br>brings the crackers.",
+ "palette": {
+  "ink": "#5B2333",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

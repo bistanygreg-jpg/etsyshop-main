@@ -111,3 +111,9 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - **Today's 1 listing is already used:** "I Mulled It Over" couples crewneck 6b0e14659376fbc4db09d41d was published this morning (owner-directed couples pun pair). **Bob: don't publish anything else today.**
 - Queue: No Nog Regrets 6b0e14693e54c7dbe7059534 (Dec 2), then Brunch (Dec 3), Mile Club (Dec 4), Seed Starting (Dec 5).
 - Owner direction: clever wording is welcome, but puns are overused (owner, Dec 1); a pun is the exception, not the default. AI people wearing our designs are OK in social posts (labeled), not in Etsy listing photos.
+
+## 2026-12-01 (Bob, 1:13 PM run)
+- Publish: skipped. Today's 1 listing was already used by the "I Mulled It Over" crewneck this morning.
+- Redesign rollout: Cookie Baker adult tee (6af9f6a29e11cae2680c621b, Etsy 4618724776) now reads "Appointed by Santa / Official / COOKIE BAKER / North Pole · 2026" (`rv3_cookiebaker`, placed 0.5 / 0.33 / 0.72), so the whole Cookie line matches. Back and price kept. Before/after: `listings/printify/redesign/adulttee_cookiebaker_*.jpg`. That finishes the family-reveal, Nice List and Cookie lines; next are the trend shirts (Cookie Crew kids, Reindeer in Training, Hibernation Club, Pickleball, Running on Coffee, 100 Days, Plants, Sideline Parent).
+- Today's design: Snack Board Society (T28) 6b0f0f00d44f481a6a0c9de3, plum + gold, charcuterie-board left-chest front + statement back ("Cheese first · catching up second … Members bring the crackers"), Comfort Colors $28.99/$30.99/$33.99, worst margin 21.3%. Phrase check: no "Snack Board Society" shirt found. The first board mark read as a magnifying glass, so it was redrawn as a paddle board. Rubric 4/5/5/4/4/5. Source `design/apparel-kit/retail11.html`; worn kit `listings/worn-kit/snack-board-society/`.
+- Queue: No Nog Regrets Dec 2, Brunch Dec 3, Mile Club Dec 4, Seed Starting Dec 5, Snack Board Dec 6.
