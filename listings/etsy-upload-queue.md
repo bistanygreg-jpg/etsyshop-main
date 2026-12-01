@@ -31,6 +31,16 @@ Rows marked "waiting" are skipped until their status says "to do".
 
 Still missing worn kits (Bob builds them; Penny queues them once built): Hot Cocoa Social Club 4622861183, Black Lab Mama 4622869328, Cookie Exchange 4624014062, Trail Snack 4624014260, Lights Tour 4624782705, Chapter Chasers 4625581199.
 
+## TODAY FIRST (owner, Dec 1: "We're running out of time." Do these before anything else in this file, in this order)
+
+The Dec 8 shirt cutoff is a week away. Printables sell until Dec 24, and Etsy search sends us 0 visits, so these are the fastest free levers.
+
+1. **Printables search-term pass** (row below in "Other Shop Manager changes"): new titles and 13 tags on the Mega Bundle, Nice List Kit and Wish List, exactly as in `listings/seo-pass-2026-12-01.md`.
+2. **Big Cousin first photo + attributes** (rows below).
+3. **Schedule the 8 Big Cousin pins** in Pinterest (Dec 2–7, `docs/shout-chrome-posting.md` step 1).
+4. **Meta catalog (owner approved Dec 1, free).** In Meta Business Suite → Business settings → Brand safety → Domains, add `milestoneandmeaning.etsy.com` and choose the meta-tag method. Paste that tag where Etsy's help article "How Do I Verify My Domain for Facebook Shops?" (help.etsy.com, 360051633874) says. Then click Verify. Once verified, in Commerce Manager → Catalog → Items → Add items → Manual, add the two Big Cousin listings first (milestoneandmeaning.etsy.com/listing/4618717339 and /4613415513, using the listing title, the first 2 description sentences, the price, and the first photo saved from the listing), then the Mega Bundle and Nice List Kit. **No ads, no boosts, no payment details, no checkout setup.** If Meta asks for payment, a business ID document or anything Etsy no longer offers, stop and leave one HQ to-do saying exactly what it asked for.
+5. One HQ feed line listing what got done and what was blocked.
+
 ## Other Shop Manager changes (Mac agent, same run)
 
 | Status | When | Change |
