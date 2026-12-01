@@ -92,6 +92,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-24 | Brief 4 (`research/2026-11-24_weekly-brief.md`): $0 of $200, 6 days left. Found that the whole-shop CYBER26 sale puts every shirt at or below cost, and added a Mac job step to narrow it to printables. The Complete Bundle and NYE kit are still unpublished (PDF location unknown). TikTok: golf and humour hooks break out, product-first posts stall at about 100 views; post at 10 AM. Valentine classroom set from Dec 6. Trend list T23–T25. |
 | 2026-11-10 | Brief 2 (`research/2026-11-10_weekly-brief.md`): $0 and almost no social traffic (0 Pinterest outbound clicks), so Etsy search carries the season. Top ideas: Nice List family set, Grandpa/Aunt/Uncle tees, baby bodysuit. Backlog re-ranked. |
 | 2026-11-08 | First brief (`research/2026-11-08_weekly-brief.md`); started the product-idea backlog, pricing benchmarks and growth playbook. Top ideas: Tooth Fairy Kit and Easter Bunny Kit. |
+| Dec 1 | Brief #5 (`research/2026-12-01_weekly-brief.md`): $0, Nov 30 checkpoint missed; Google is our best source, Etsy search 0. Handoffs: printable pins (Shout), NYE kit rebuild if no PDF by Dec 2 (Bob), classroom Valentines from Dec 6 (Bob), CYBER26 end check (Penny). New T31/T32. |
 
 ## Hawk activity log
 

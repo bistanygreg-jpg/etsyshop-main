@@ -27,6 +27,9 @@
 | D13 | **Classroom Valentines on Etsy cost about $2–6.** What wins: editable name fields, lollipop or pencil holders, non-candy (fidget, Play-Doh) and tween humour cards. (Nov 24) | Medium–low | Build one $4.99 listing with 3 editable sets; Bob starts Dec 6, list by Jan 5. | Bob / Penny |
 | D14 | **Never run a whole-shop percentage sale.** CYBER26 (25%, whole shop) puts every shirt at or below cost (−$0.68 to +$0.05 per sale). Sales must be set to the printables only. (Nov 24) | High (our own cost maths) | Penny sets every future sale to the printables only; this week's is being narrowed by the Mac agent. | Penny |
 | D15 | **Our TikTok:** product-first posts stall at 50–125 views; golf (721) and elf humour (255) broke out; average watch 1–5 s; best time 10 AM ET. (Metricool, Nov 10–22) | Medium (10 posts) | Lead printable reels with a relatable parent moment, then show the product. | Shout |
+| D16 | **Google beats Etsy search for us.** Week to ~Nov 29: Google 8 visits, Etsy app 5, direct 4, ads 2, social 0, Etsy search 0. (Owner's action-plan PDF, Dec 1) | Medium (small numbers) | Listing titles and first description lines are what Google indexes; Pinterest pins also rank on Google. | Penny / Shout |
+| D17 | **Kids NYE packs:** £1.99–$9 for 19–27 pages; free countdown-bag labels are common. (Web search, Dec 1) | Medium–low | A $5.99 kit needs 4+ parts (bag labels, year-in-review, 2027 time capsule, bingo) to beat the free options. | Bob |
+| D18 | **Identity hooks travel further than product pitches** on our social: Black Lab IG reel 92 views vs 0–1 for product reels; TikTok Black Friday "skip the lines" 117. (Metricool, Nov 24–Dec 1) | Medium | Open printable reels with the parent moment ("the 10 PM Christmas Eve scramble"), not the product. | Shout |
 
 Sources:
 - [Printify: sell digital downloads](https://printify.com/blog/how-to-sell-digital-downloads-on-etsy/)
@@ -69,3 +72,4 @@ Sources:
 | Nov 16 | r/EtsySellers thread shared by the owner (`reddit.com/r/EtsySellers/s/cFz2U2g3zQ`) | Not readable here (Reddit is blocked). Waiting for the owner to paste the text. | – |
 | Nov 24 | Vendor guides (Insight Agent, HitPaw, Gelato) | Cyber Monday favours digital downloads because buyers are deal-hunting and nothing ships. Guides suggest 10–20% off to protect margin. Etsy Cyber Specials 2026 runs Nov 24 – Dec 2. | Yes: our 25% on printables is fine (no production cost); not on shirts. |
 | Nov 24 | Our own HQ data | The approved $19.99 bundle was still unpublished 6 days later because its PDFs weren't saved anywhere an agent could reach. | Lesson: every built sellable file gets a logged private location the day it's built. |
+| Dec 1 | Owner's Etsy action plan (PDF) | Google, not Etsy search, is where our visits come from; the 2 most-viewed listings were both Big Cousin. | Yes: copy rewritten for Google and AI search on all 46 shirts and 3 printables (Dec 1). |

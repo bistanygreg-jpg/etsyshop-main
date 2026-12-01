@@ -42,3 +42,9 @@ Since Nov 10 the owner wants shirts and sweatshirts only. Ranked for the Christm
 | 100th Day of School crown + certificate + activity pages | $3.99 | Pairs with the live 100 Days teacher tee; January teacher buying | Low–medium | Competitor read next week |
 | Snow Day Committee Comfort Colors tee (trend T23) | $28.99 | January cozy-winter and teacher crossover; retail standard | Low–medium | Trend list for Bob |
 | Complete Christmas Bundle / NYE kit | $19.99 / $5.99 | Approved Nov 18 | – | **Still not live** (PDF location unknown); top action this week |
+
+## Dec 1 (Reach brief #5)
+1. Classroom Valentines printable, $4.99, 3 editable sets: Bob from Dec 6, list by Dec 20 (medium).
+2. Room Parent Committee tee (T31): Jan–Feb (medium–low).
+3. Soup Season Society tee (T32): January cozy (low–medium).
+NYE kids kit: rebuild Dec 3 if the PDF isn't found by Dec 2.

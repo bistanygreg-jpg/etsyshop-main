@@ -28,3 +28,9 @@
 - NYE kids: mostly free; a 19-page paid pack at about £1.99 (Stan Store).
 - Classroom Valentines (Etsy): about $2–6.
 - **Margin check:** at 25% off, every shirt is at or below cost (kids tee +$0.05, CC tee −$0.36, crewneck −$0.57, youth sweatshirt −$0.68). Percentage sales apply to the printables only.
+
+## Dec 1 (web search snippets, medium–low confidence)
+- Classroom Valentines: $2–5 typical; tween humour set $11.49; heavy 50–70% sales.
+- Kids NYE packs: £1.99 (19 pages), $3.00 (family pack), $9.00 (27 pages).
+- Christmas Eve box bundles (Payhip, Canva-editable): $11–13.
+- 100th day bundles: about $5.99; Etsy SVG sets $1.65–3.00.

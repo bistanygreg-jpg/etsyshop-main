@@ -20,3 +20,9 @@ Each action names the agent that owns it. Evidence: [ListingView, Etsy algorithm
 | 14 | **TikTok first, 10 AM ET:** TikTok is about 96% of our reach. Metricool's best weekday time is 10 AM, then 6 PM, then 12 PM. Post at least one TikTok a day at 10 AM. | Metricool, Nov 24 | Shout | Active |
 | 15 | **Hook types that broke out:** golf "gift for the golfer" (721 views) and relatable parent humour (elf, 255). Product-first posts stall at about 100. Lead with the moment, show the product at the end. | Metricool, Nov 10–22 | Shout | Test |
 | 16 | **Sales on printables only.** Whole-shop percentage sales put shirts below cost. | Cost maths, Nov 24 | Penny | Active |
+
+## Dec 1 (Reach brief #5)
+- Our traffic comes from Google, not Etsy search (owner PDF). Write titles and first description lines for Google and AI shopping search; use Pinterest (pins rank on Google).
+- TikTok best slot is 10 AM ET daily, then 6 PM and 12 PM (Metricool).
+- Identity hooks ("for the black lab people") beat product pitches on IG/TikTok.
+- Mac stats now Monday and Thursday; first Thursday read Dec 3.

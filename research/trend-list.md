@@ -77,3 +77,10 @@ Unbuilt and available to Bob: T19, T22, T28, T29, T30 (T26 built Nov 30, T27 Nov
 | T28 | ✅ Built Dec 1: Snack Board Society (6b0f0f00d44f481a6a0c9de3) · **Valentine's Galentines (friend group)**: "Snack Board Society" with a monoline cheese-board mark; back "Charcuterie, chisme, no plans after 9" | Comfort Colors tee | Jan–Feb | Friend-group gifting; added by Bob Nov 30 for Reach to vet |
 | T29 | **100th day of school (teachers)**: "100 Days Smarter Staff Room" badge with a pencil monoline; back tally of 100 marks | Comfort Colors tee | Jan–Feb | Teacher season after the holidays; added by Bob Nov 30 |
 | T30 | **Birdwatching**: "Backyard Bird Club" with a monoline chickadee on a branch; back "Coffee first · binoculars second" | Comfort Colors tee | Year-round, spring peak | Hobby identity, Mother's/Father's Day; added by Bob Nov 30 |
+
+## Added by Reach, Dec 1 (unbuilt, IP-safe; phrase-checked by web search Dec 1, no exact-match shirts found)
+| ID | Idea | Product | Season | Why |
+|---|---|---|---|---|
+| T31 | **Room Parent Committee**: "Room Parent Committee" club badge with a monoline paper heart and glue stick; back "Class parties · sign-up sheets · extra napkins" | Comfort Colors tee | Jan–Feb (Valentine's class parties), then May (end of year) | Parent humour + the classroom Valentines printable audience; pairs in pins |
+| T32 | **Soup Season Society**: soup-pot monoline with steam; back "Members bring the bread" style line in our own words | Comfort Colors tee or crewneck | Jan–Feb | January cozy after Christmas items stop; "society" format is our house style. "Soup Season" shirts exist, so keep the full society name and original art |
+
