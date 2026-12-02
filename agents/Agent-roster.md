@@ -113,6 +113,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-14 | Tag refresh (owner asked): 5 stale or weak tags swapped on 18 Printify products; tags pushed to Etsy for the 17 live ones. |
 | 2026-11-18 | Weekly check: all 37 Printify prices match the plan; Big Cousin kids tee AI note fixed; 3 over-long draft tags fixed; captions match prices; card `ap-penny-listings-nov18` (Cyber Specials, Nice List Kit ads, publish bundle + NYE kit). |
 | 2026-11-25 | Audited all 53 Printify products: every price clears the 20% floor, titles ≤140, AI line present; fixed 3 over-length Cookie Exchange tags. Queued the Field Trip and Snow Day worn kits (waiting until live) and the HOLIDAY20 printables-only sale (Dec 15–23) for the Mac agent. Captions match live prices. |
+| Dec 2 | Weekly check: all 62 products ≥20% margin; golf prints + 3 drafts got gift-search/WHO lines; captions match live prices; Thursday CYBER26-ended check queued. |
 
 ## Bob activity log
 

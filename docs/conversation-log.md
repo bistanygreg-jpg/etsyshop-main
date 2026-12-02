@@ -936,3 +936,11 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - **Both Dec 1 Metricool TikTok posts failed: "The post has high spamming risk"** (446426743 and 446736400); FB, IG and the Mega Bundle pin went out. Set the 5 TikTok-only Metricool posts Dec 2–6 to draft (new ids 450897633, 450897694, 450897762, 450897849, 450897927), took TikTok off the Dec 2 couples post (new id 450897576, FB + IG only), and wrote `social/wk-dec2-tiktok-native/TIKTOK_native_pack.md` (7 rows) for the Mac agent to post natively in TikTok Studio, queued in TODAY FIRST step 2b.
 - Metricool Dec 2–6 otherwise clean: 5 Pinterest pins plus the couples FB/IG reel.
 - Bob (1:13 PM run): published No Nog Regrets (4630780243). Redesigned the Reindeer in Training and Cookie Crew kids tees. New draft Room Parent Committee (T31) 6b10606b683ba99dde0cca99 + worn kit, queued Dec 7.
+
+## Dec 2, 2026: Penny weekly listings and price check
+- Margin check: all 62 Printify products clear the 20% floor (enabled variants).
+- Copy: the 4 golf prints and the 3 queued drafts (Brunch, Mile Club, Seed Starting) got the gift-search question and WHO IT'S FOR line (golf also the Dec 8 shipping line; "Not affiliated" kept). Together with Dec 1, every live shirt, print and queued draft now follows the owner's action-plan formula.
+- Captions: upcoming packs (Dec 2–7) show only correct prices ($28.99 Comfort Colors, $38.99 couples) and no stale sale prices.
+- Worn kits: every live Comfort Colors shirt with a worn kit is in the upload queue; the 5 drafts get queued when Bob publishes them.
+- Mac queue: Thursday check that CYBER26 ended and shirts show full price. HOLIDAY20 (printables only, Dec 15–23) stays queued.
+- Printable listing files now point to `listings/seo-pass-2026-12-01.md` for current titles and tags.

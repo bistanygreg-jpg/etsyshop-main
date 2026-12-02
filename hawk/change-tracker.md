@@ -78,6 +78,7 @@
 | Dec 2–13, 9 PM | 12 Big Cousin Pinterest pins, 1 a day, alternating listings (4 via Metricool Dec 2–5, 8 via Mac/Pinterest scheduler Dec 6–13) | 4618717339, 4613415513 | Pinterest (social) visits; Google | |
 | Dec 2 | New listing: No Nog Regrets couples crewneck (pair to I Mulled It Over) | 4630780243 | Etsy search, couples/party social | |
 | Dec 2 | Reindeer in Training and Cookie Crew kids tees redesigned to the retail serif lockup | 4620365641, 4619543740 | Conversion on kids Christmas tee searches | |
+| Dec 2 | Penny: gift-search question + WHO IT'S FOR (+ order-by-Dec-8 line) on the 4 golf prints; same lines on the Brunch, Mile Club and Seed Starting drafts before they publish | 4611643362, 4611626909, 4611644710, 4611630609 | Google + AI shopping search | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
