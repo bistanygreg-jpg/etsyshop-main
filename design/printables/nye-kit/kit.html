@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1F2A44;--gold:#C9A24A;--paper:#FBF6EC;--soft:#EFE6D2;--ink:#1F2A44}
+*{margin:0;box-sizing:border-box}
+html,body{background:var(--paper)}
+.page{position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Fraunces',serif}
+.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:900;color:var(--navy);line-height:.95;letter-spacing:-.01em}
+.f{position:absolute;border-bottom:1.5px dashed rgba(31,42,68,.35)}
+.f.box{border:1.5px dashed rgba(31,42,68,.35);border-radius:10px}
+.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11pt;color:var(--navy);position:absolute}
+.star{fill:var(--gold)}
+.foot{position:absolute;left:0;right:0;bottom:.35in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(31,42,68,.55)}
+</style></head><body><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search);const size=q.get('size')||'letter';const pg=+q.get('page');
+const W=size==='a4'?8.27:8.5, H=size==='a4'?11.69:11;
+const root=document.getElementById('root');
+const P=document.createElement('div');P.className='page';P.style.width=W+'in';P.style.height=H+'in';root.appendChild(P);
+const IN=96;
+function el(tag,css,html,cls){const e=document.createElement(tag);if(cls)e.className=cls;Object.assign(e.style,css||{});if(html!=null)e.innerHTML=html;P.appendChild(e);return e}
+function field(name,x,y,w,h,opt={}){const e=el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in'},null,'f'+(opt.box?' box':''));e.dataset.name=name;e.dataset.fs=opt.fs||12;e.dataset.ml=opt.ml?1:0;e.dataset.val=opt.val||'';e.dataset.align=opt.align||0;return e}
+function label(t,x,y,w){return el('div',{left:x+'in',top:y+'in',width:(w||4)+'in'},t,'lab')}
+const cx=W/2;
+function header(kicker,title,y,size){el('div',{position:'absolute',left:0,width:W+'in',top:y+'in',textAlign:'center',fontSize:'12pt'},kicker,'k');
+ el('h1',{position:'absolute',left:'.5in',width:(W-1)+'in',top:(y+.28)+'in',textAlign:'center',fontSize:(size||40)+'pt'},title)}
+function foot(){el('div',{},'Milestone &amp; Meaning · New Year\'s Eve Kit 2026 → 2027 · personal use only','foot')}
+function stars(n,seed){let s='';let r=seed||7;const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
+ for(let i=0;i<n;i++){const x=rnd()*W*IN,y=rnd()*.9*IN+ (rnd()<.5?0:(H-1.0)*IN),sz=4+rnd()*7;s+=`<path class="star" opacity="${.35+rnd()*.5}" transform="translate(${x} ${y}) scale(${sz/10})" d="M0-10L2.4-3.2 9.5-3.1 3.8 1.2 5.9 8.1 0 4 -5.9 8.1 -3.8 1.2 -9.5-3.1 -2.4-3.2Z"/>`}
+ el('div',{position:'absolute',left:0,top:0,width:W+'in',height:H+'in',pointerEvents:'none'},`<svg width="${W*IN}" height="${H*IN}">${s}</svg>`)}
+function border(){el('div',{position:'absolute',left:'.3in',top:'.3in',right:'.3in',bottom:'.3in',border:'2px solid var(--navy)',borderRadius:'6px'});
+ el('div',{position:'absolute',left:'.38in',top:'.38in',right:'.38in',bottom:'.38in',border:'1px solid var(--gold)',borderRadius:'4px'})}
+
+if(pg===1){ // countdown bag labels
+ header('New Year\'s Eve countdown bags','Open one every hour',.55,34);
+ const times=['7:00','8:00','9:00','10:00','11:00','Midnight'];
+ const acts=['Make your party hats','Glow stick dance party','Fancy mocktail toast','Board game showdown','Snack buffet + movie','Noisemakers & countdown!'];
+ const gx=.6,gy=1.65,cw=(W-1.2-.3)/2,ch=(H-1.65-.85-.4)/3;
+ times.forEach((t,i)=>{const x=gx+(i%2)*(cw+.3),y=gy+Math.floor(i/2)*(ch+.2);
+  el('div',{position:'absolute',left:x+'in',top:y+'in',width:cw+'in',height:ch+'in',border:'2px solid var(--navy)',borderRadius:'14px',background:'#fff'});
+  el('div',{position:'absolute',left:(x+.12)+'in',top:(y+.12)+'in',width:(cw-.24)+'in',height:(ch-.24)+'in',border:'1px dashed var(--gold)',borderRadius:'10px'});
+  el('div',{position:'absolute',left:x+'in',width:cw+'in',top:(y+.28)+'in',textAlign:'center',fontSize:'10pt'},'Open me at','k');
+  el('div',{position:'absolute',left:x+'in',width:cw+'in',top:(y+.5)+'in',textAlign:'center',fontWeight:900,fontSize:t.length>5?'32pt':'44pt',color:'var(--navy)',lineHeight:1}, t);
+  field('bag'+(i+1),x+.3,y+ch-.95,cw-.6,.32,{fs:12,val:acts[i],align:1});
+  field('bagfam'+(i+1),x+.3,y+ch-.55,cw-.6,.26,{fs:9,val:'',align:1});
+ });
+ el('div',{position:'absolute',left:'.6in',top:(H-.78)+'in',width:(W-1.2)+'in',textAlign:'center',fontSize:'9pt',fontStyle:'italic',color:'rgba(31,42,68,.7)'},'Type an activity on each label (or keep ours), print, cut, and tape to a gift bag. The small line is for a note, a name or a clue.');
+}
+if(pg===2){ border(); stars(26,3);
+ header('My year in review','2026 was…',.7,46);
+ label('Name',.75,2.05,1);field('name',1.45,1.98,2.6,.32,{fs:13});label('Age',4.3,2.05,.6);field('age',4.8,1.98,.8,.32,{fs:13,align:1});label('Grade',5.85,2.05,.8);field('grade',6.6,1.98,W-7.35,.32,{fs:13,align:1});
+ const qs=[['My favourite memory','memory',.95],['The best thing I ate','food',.4],['My best friend','friend',.4],['Something new I learned','learned',.65],['A place I went','place',.4],["I'm proud that I",'proud',.65],['My favourite song, show or book','fav',.4]];
+ let y=2.6;qs.forEach(([t,n,h])=>{label(t,.75,y,5);field(n,.75,y+.24,W-1.5,h,{fs:12,ml:h>.5,box:h>.5});y+=h+.42});
+ label('2026 in one word',.75,y,3);field('word',.75,y+.24,W-1.5,.45,{fs:20,align:1,box:1});
+ foot();
+}
+if(pg===3){ border(); stars(26,11);
+ header('Time capsule · open on Dec 31, 2027','Hello, 2027',.7,46);
+ label('Name',.75,2.05,1);field('name',1.45,1.98,3.2,.32,{fs:13});label('Today I am',4.9,2.05,1.2);field('agenow',6.05,1.98,.5,.32,{fs:13,align:1});label('years old',6.62,2.05,1);
+ label('My 3 goals for 2027',.75,2.62,4);[0,1,2].forEach(i=>{el('div',{position:'absolute',left:'.75in',top:(2.92+i*.42)+'in',fontWeight:800,color:'var(--gold)',fontSize:'14pt'},(i+1)+'.');field('goal'+(i+1),1.05,2.9+i*.42,W-1.8,.32,{fs:12})});
+ label('I predict that next year…',.75,4.25,4);field('predict',.75,4.5,W-1.5,.8,{fs:12,ml:1,box:1});
+ label('Something I hope stays the same',.75,5.55,5);field('same',.75,5.8,W-1.5,.4,{fs:12});
+ label('My height today',.75,6.45,2);field('height',2.4,6.38,1.3,.32,{fs:13,align:1});label('Shoe size',4.1,6.45,1.2);field('shoe',5.2,6.38,1,.32,{fs:13,align:1});
+ const bx=.75,by=7.0,bw=(W-1.5-.3)/2,bh=H-7.0-1.0;
+ el('div',{position:'absolute',left:bx+'in',top:by+'in',width:bw+'in',height:bh+'in',border:'1.5px dashed rgba(31,42,68,.35)',borderRadius:'12px'});
+ el('div',{position:'absolute',left:bx+'in',width:bw+'in',top:(by+.15)+'in',textAlign:'center',fontSize:'10pt'},'My handprint','k');
+ const sx=bx+bw+.3;el('div',{position:'absolute',left:sx+'in',top:by+'in',width:bw+'in',height:bh+'in',background:'var(--navy)',borderRadius:'12px'});
+ el('div',{position:'absolute',left:sx+'in',width:bw+'in',top:(by+.3)+'in',textAlign:'center',fontSize:'10pt'},'Sealed on','k');
+ field('sealed',sx+.4,by+.6,bw-.8,.32,{fs:13,align:1,val:'Dec 31, 2026'}).style.borderBottomColor='rgba(201,162,74,.8)';
+ el('div',{position:'absolute',left:sx+'in',width:bw+'in',top:(by+1.15)+'in',textAlign:'center',color:'var(--paper)',fontStyle:'italic',fontWeight:600,fontSize:'15pt',lineHeight:1.2},'Do not open<br>until New Year\'s Eve<br>2027');
+ foot();
+}
+if(pg===4){
+ header('New Year\'s Eve','Bingo night',.5,38);
+ const words=['confetti','countdown','party hat','noisemaker','fireworks','toast','midnight','big hug','the clock','sparkles','a wish','balloons','glitter','snacks','dance','cheers!','streamers','pajamas','board game','photo','high five','stay up late','kazoo','resolution'];
+ function card(y0,ord,title){const cw=(W-1.3)/5,ch=(H-2.0-.7)/2/5-.12;const x0=.65;
+  el('div',{position:'absolute',left:x0+'in',width:(cw*5)+'in',top:(y0)+'in',textAlign:'center',fontSize:'10pt'},title,'k');
+  let k=0;for(let r=0;r<5;r++)for(let c=0;c<5;c++){const x=x0+c*cw,y=y0+.25+r*ch;const free=r===2&&c===2;
+   el('div',{position:'absolute',left:(x+.04)+'in',top:(y+.04)+'in',width:(cw-.08)+'in',height:(ch-.08)+'in',border:'1.5px solid var(--navy)',borderRadius:'8px',background:free?'var(--navy)':'#fff',display:'flex',alignItems:'center',justifyContent:'center',textAlign:'center',fontWeight:free?900:600,fontSize:free?'17pt':'12pt',color:free?'var(--gold)':'var(--navy)',lineHeight:1.05,padding:'4px'},free?'2027':words[ord[k++]])}}
+ const a=[...Array(24).keys()];const b=[5,17,2,21,9,13,0,23,11,7,19,3,15,1,22,8,12,20,4,16,10,6,18,14];
+ card(1.45,a,'Card 1 · mark a square when it happens');card(1.45+(H-2.0-.7)/2+.25,b,'Card 2 · five in a row wins');
+}
+if(pg===5){ border(); stars(40,21);
+ el('div',{position:'absolute',left:0,width:W+'in',top:'1.5in',textAlign:'center',fontSize:'13pt'},'Official certificate','k');
+ el('h1',{position:'absolute',left:'.6in',width:(W-1.2)+'in',top:'1.95in',textAlign:'center',fontSize:'50pt'},'Stayed Up<br>Till Midnight');
+ el('div',{position:'absolute',left:'.8in',width:(W-1.6)+'in',top:'4.4in',textAlign:'center',fontStyle:'italic',fontSize:'15pt'},'This certifies that');
+ field('name',1.2,4.95,W-2.4,.55,{fs:26,align:1});
+ el('div',{position:'absolute',left:'.8in',width:(W-1.6)+'in',top:'5.75in',textAlign:'center',fontStyle:'italic',fontSize:'15pt',lineHeight:1.45},'kept their eyes open, counted down from ten,<br>and personally welcomed 2027.');
+ el('div',{position:'absolute',left:(cx-.85)+'in',top:'7.2in',width:'1.7in',height:'1.7in',borderRadius:'50%',background:'var(--gold)',display:'flex',alignItems:'center',justifyContent:'center',textAlign:'center',color:'var(--navy)',fontFamily:'Barlow Condensed',fontWeight:700,letterSpacing:'.12em',fontSize:'11pt',lineHeight:1.15,boxShadow:'inset 0 0 0 6px var(--paper), inset 0 0 0 8px var(--navy)'},'<div><div style="font-size:10pt">12:00 AM</div><div style="font-family:Fraunces;font-size:24pt;letter-spacing:0;font-weight:900">2027</div><div style="font-size:9pt">VERIFIED</div></div>');
+ field('signed',.9,H-1.75,2.8,.32,{fs:12,align:1,val:''});label('Signed',.9,H-1.38,2.8).style.textAlign='center';
+ field('date',W-3.7,H-1.75,2.8,.32,{fs:12,align:1,val:'Jan 1, 2027'});label('Date',W-3.7,H-1.38,2.8).style.textAlign='center';
+}
+if(pg===6){ border();
+ header('Thank you','How to use your kit',.9,36);
+ const t=[['Type','Open the PDF in free Adobe Acrobat Reader (computer, tablet or phone). Click any dashed line and type. Some labels already have ideas typed in; change them or keep them.'],['Print','Print at home on regular paper or cardstock, at 100% / actual size. Every page comes in US Letter and A4.'],['Cut and fill','Cut out the countdown labels and tape them to gift bags. Fill each bag with that hour\'s activity: hats, glow sticks, snacks, a game.'],['Keep','Fold the time capsule into an envelope with a photo and open it next New Year\'s Eve. Put the certificate on the fridge.']];
+ let y=2.3;t.forEach(([h,b],i)=>{el('div',{position:'absolute',left:'.95in',top:y+'in',width:'.6in',height:'.6in',borderRadius:'50%',background:'var(--navy)',color:'var(--gold)',fontWeight:900,fontSize:'20pt',display:'flex',alignItems:'center',justifyContent:'center'},i+1);
+  el('div',{position:'absolute',left:'1.8in',top:(y-.02)+'in',width:(W-2.7)+'in',fontWeight:800,fontSize:'17pt',color:'var(--navy)'},h);
+  el('div',{position:'absolute',left:'1.8in',top:(y+.38)+'in',width:(W-2.7)+'in',fontSize:'11.5pt',lineHeight:1.45},b);y+=1.55});
+ el('div',{position:'absolute',left:'.9in',width:(W-1.8)+'in',top:(H-2.2)+'in',textAlign:'center',fontSize:'10pt',lineHeight:1.5,color:'rgba(31,42,68,.75)'},'For personal use only. Please don\'t resell or share the files.<br>This is a digital download: nothing will be shipped.<br>Questions? Message us on Etsy: MilestoneAndMeaning.');
+}
+</script></body></html>

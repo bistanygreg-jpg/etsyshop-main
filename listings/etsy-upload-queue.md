@@ -31,6 +31,12 @@ Rows marked "waiting" are skipped until their status says "to do".
 
 Still missing worn kits (Bob builds them; Penny queues them once built): Hot Cocoa Social Club 4622861183, Black Lab Mama 4622869328, Cookie Exchange 4624014062, Trail Snack 4624014260, Lights Tour 4624782705, Chapter Chasers 4625581199.
 
+## NYE kit (list by Dec 5; owner approved Nov 17, $5.99)
+
+| Status | When | Change |
+|---|---|---|
+| **waiting for the owner to save the 2 PDFs** | first run after the owner says they're saved | Shop Manager → Add a listing → **Digital**. Copy title, 13 tags, description and price ($5.99, quantity 999) exactly from `listings/nye-kids-kit.md`. Photos in order: `listings/nye-kit-photos/01.jpg`–`04.jpg` (download them from the repo). Digital files: `New-Years-Eve-Kit-2027-US-Letter.pdf` and `New-Years-Eve-Kit-2027-A4.pdf` from **~/Documents/Milestone-Meaning/sellable/** on the Mac. Category: Paper & Party Supplies → Paper → Templates (or the closest New Year's / party printable category Etsy suggests). Holiday: New Year's. Publish, then post the Etsy link in one HQ feed line. If the files aren't in that folder, leave one HQ to-do and stop. |
+
 ## TODAY FIRST (owner, Dec 1: "We're running out of time." Do these before anything else in this file, in this order)
 
 The Dec 8 shirt cutoff is a week away. Printables sell until Dec 24, and Etsy search sends us 0 visits, so these are the fastest free levers.

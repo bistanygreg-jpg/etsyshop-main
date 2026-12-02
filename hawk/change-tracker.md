@@ -74,6 +74,7 @@
 | Dec 1 | Owner: "do the rest of the shirts now". All 30 other live shirts: added a plain gift-search question ("Looking for a gift for a night shift nurse?") and a WHO IT'S FOR line after the hook; order-by-Dec-8 shipping line added where missing (14). Titles/tags already led with the buyer phrase (13 tags each), so unchanged. No Nog Regrets draft got the same lines before its Dec 2 publish | 30 shirts | Etsy search, Google, AI shopping search | |
 | Dec 1 | Cookie Baker adult tee redesigned to the "Appointed by Santa / Official Cookie Baker" front (matches the Cookie Taster kids, toddler and youth versions) | 4618724776 | Conversion on matching-family Cookie searches | |
 | Dec 1–2 (Mac run) | Big Cousin sweatshirt: child photo moved to first; attributes (occasion, holiday, recipient, colour, material) on both, then the 14 reveal shirts | 4618717339, 4613415513 (+14) | Click-through from search (first photo), AI shopping search | |
+| Dec 2–5 (Mac, once the owner saves the PDFs) | New listing: New Year's Eve Kit for Kids, $5.99, 6 fillable pages (rebuilt Dec 2) | new | Etsy search (NYE peak Dec 20–31), Pinterest | |
 | Dec 2–13, 9 PM | 12 Big Cousin Pinterest pins, 1 a day, alternating listings (4 via Metricool Dec 2–5, 8 via Mac/Pinterest scheduler Dec 6–13) | 4618717339, 4613415513 | Pinterest (social) visits; Google | |
 
 ## Weekly snapshots (last 7 days unless marked)

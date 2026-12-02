@@ -926,3 +926,7 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Owner: "We're running out of time." Mac queue got a TODAY FIRST block (printables SEO, Big Cousin photo/attributes, 8 pins pulled to Dec 2–7, Meta domain verify + catalog, approved by the owner). Then the description formula went onto all 30 other live shirts plus the No Nog Regrets draft (Penny's Wednesday work, done today).
 - Bob (1:13 PM run): no publish (the Mulled crewneck used today's slot). Cookie Baker adult tee redesigned. New draft: Snack Board Society (T28) 6b0f0f00d44f481a6a0c9de3 with worn kit; queued for Dec 6.
 - Reach (1:37 PM run): brief #5 `research/2026-12-01_weekly-brief.md`. $0 sales; $200 checkpoint missed. Google is our best source and Etsy search sends 0. Actions: printable pins (Shout), NYE kit rebuild if no PDF by Dec 2 (Bob), classroom Valentines from Dec 6 (Bob). Added T31 Room Parent Committee and T32 Soup Season Society.
+
+## Dec 2, 2026: owner answers; NYE kit rebuilt
+- Owner: the $19.99 Complete Christmas Printables Bundle **is live**; the NYE kit PDF location is **unknown**.
+- Rebuilt the NYE kit today (Bob's job, pulled forward a day to make the Dec 5 list-by date): 6 fillable pages (countdown bag labels with ideas typed in, 2026 year in review, 2027 time capsule, 2 bingo cards, "Stayed Up Till Midnight" certificate, how-to), US Letter and A4, 300 DPI. Source `design/printables/nye-kit/`; the PDFs were sent to the owner (never committed). Listing copy `listings/nye-kids-kit.md`, photos `listings/nye-kit-photos/`, Mac queue row added.
