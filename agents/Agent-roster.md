@@ -83,6 +83,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-29 | Mac agent silent 3 days. Black Friday reel limited to Nov 29; Cyber Monday re-post of the Cyber Specials reel added for Nov 30. TikToks pre-scheduled earlier went out (79 and 84 views). Plan: Metricool backup from Dec 1. |
 | Nov 30 | Dropbox empty; Metricool Dec 1–6 (9 posts) clean; TikTok handle now @milestonemeaning, updated in CLAUDE.md and the Mac steps; Dec 1 TikTok publish is the connection check; Black Friday TikTok confirmed live |
 | Dec 1 | Dropbox empty; Metricool 10 posts Dec 1–14 clean; Black Lab + Cyber Monday TikToks confirmed; inventory adds couples video, Mixtape AI test, Seed Starting kit |
+| Dec 2 | Dropbox empty. **Dec 1 Metricool TikToks failed ("high spamming risk")**: 5 TikTok-only posts set to draft, TikTok taken off the couples post, 7-row native TikTok pack queued for the Mac (`social/wk-dec2-tiktok-native/`). Pins and FB/IG fine. |
 
 ## Reach activity log
 

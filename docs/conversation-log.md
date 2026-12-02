@@ -930,3 +930,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 2, 2026: owner answers; NYE kit rebuilt
 - Owner: the $19.99 Complete Christmas Printables Bundle **is live**; the NYE kit PDF location is **unknown**.
 - Rebuilt the NYE kit today (Bob's job, pulled forward a day to make the Dec 5 list-by date): 6 fillable pages (countdown bag labels with ideas typed in, 2026 year in review, 2027 time capsule, 2 bingo cards, "Stayed Up Till Midnight" certificate, how-to), US Letter and A4, 300 DPI. Source `design/printables/nye-kit/`; the PDFs were sent to the owner (never committed). Listing copy `listings/nye-kids-kit.md`, photos `listings/nye-kit-photos/`, Mac queue row added.
+
+## Dec 2, 2026: Archie daily check
+- Dropbox shirts-and-posters: still empty.
+- **Both Dec 1 Metricool TikTok posts failed: "The post has high spamming risk"** (446426743 and 446736400); FB, IG and the Mega Bundle pin went out. Set the 5 TikTok-only Metricool posts Dec 2–6 to draft (new ids 450897633, 450897694, 450897762, 450897849, 450897927), took TikTok off the Dec 2 couples post (new id 450897576, FB + IG only), and wrote `social/wk-dec2-tiktok-native/TIKTOK_native_pack.md` (7 rows) for the Mac agent to post natively in TikTok Studio, queued in TODAY FIRST step 2b.
+- Metricool Dec 2–6 otherwise clean: 5 Pinterest pins plus the couples FB/IG reel.
