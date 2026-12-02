@@ -76,6 +76,8 @@
 | Dec 1–2 (Mac run) | Big Cousin sweatshirt: child photo moved to first; attributes (occasion, holiday, recipient, colour, material) on both, then the 14 reveal shirts | 4618717339, 4613415513 (+14) | Click-through from search (first photo), AI shopping search | |
 | Dec 2–5 (Mac, once the owner saves the PDFs) | New listing: New Year's Eve Kit for Kids, $5.99, 6 fillable pages (rebuilt Dec 2) | new | Etsy search (NYE peak Dec 20–31), Pinterest | |
 | Dec 2–13, 9 PM | 12 Big Cousin Pinterest pins, 1 a day, alternating listings (4 via Metricool Dec 2–5, 8 via Mac/Pinterest scheduler Dec 6–13) | 4618717339, 4613415513 | Pinterest (social) visits; Google | |
+| Dec 2 | New listing: No Nog Regrets couples crewneck (pair to I Mulled It Over) | 4630780243 | Etsy search, couples/party social | |
+| Dec 2 | Reindeer in Training and Cookie Crew kids tees redesigned to the retail serif lockup | 4620365641, 4619543740 | Conversion on kids Christmas tee searches | |
 
 ## Weekly snapshots (last 7 days unless marked)
 

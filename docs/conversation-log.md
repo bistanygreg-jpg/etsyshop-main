@@ -935,3 +935,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Dropbox shirts-and-posters: still empty.
 - **Both Dec 1 Metricool TikTok posts failed: "The post has high spamming risk"** (446426743 and 446736400); FB, IG and the Mega Bundle pin went out. Set the 5 TikTok-only Metricool posts Dec 2–6 to draft (new ids 450897633, 450897694, 450897762, 450897849, 450897927), took TikTok off the Dec 2 couples post (new id 450897576, FB + IG only), and wrote `social/wk-dec2-tiktok-native/TIKTOK_native_pack.md` (7 rows) for the Mac agent to post natively in TikTok Studio, queued in TODAY FIRST step 2b.
 - Metricool Dec 2–6 otherwise clean: 5 Pinterest pins plus the couples FB/IG reel.
+- Bob (1:13 PM run): published No Nog Regrets (4630780243). Redesigned the Reindeer in Training and Cookie Crew kids tees. New draft Room Parent Committee (T31) 6b10606b683ba99dde0cca99 + worn kit, queued Dec 7.

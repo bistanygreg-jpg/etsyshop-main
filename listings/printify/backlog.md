@@ -58,5 +58,5 @@ Hold #3 until HQ says otherwise. Mark each item **built** with the product id.
 | 27 | "Santa promoted me to **Big Cousin**" youth sweatshirt | 1256/39 | Completes the cousin line for older kids | to do |
 | 28 | "Official **Cookie Baker**" adult crewneck | 49/29 | Cozy parent match for the Cookie Taster sweatshirt | to do |
 | 29 | "Santa promoted me to **Big Sister**" adult-size tee for teens | 6/29 | Pair for #21 | to do |
-| 30 | "Room Parent Committee" Comfort Colors tee (T31) | 706/29 | Valentine class-party season (Reach, Dec 1) | to do |
+| 30 | "Room Parent Committee" Comfort Colors tee (T31) | 706/29 | Valentine class-party season (Reach, Dec 1) | drafted Dec 2 (6b10606b683ba99dde0cca99) |
 | 31 | "Soup Season Society" Comfort Colors tee (T32) | 706/29 | January cozy (Reach, Dec 1) | to do |

@@ -81,6 +81,6 @@ Unbuilt and available to Bob: T19, T22, T28, T29, T30 (T26 built Nov 30, T27 Nov
 ## Added by Reach, Dec 1 (unbuilt, IP-safe; phrase-checked by web search Dec 1, no exact-match shirts found)
 | ID | Idea | Product | Season | Why |
 |---|---|---|---|---|
-| T31 | **Room Parent Committee**: "Room Parent Committee" club badge with a monoline paper heart and glue stick; back "Class parties · sign-up sheets · extra napkins" | Comfort Colors tee | Jan–Feb (Valentine's class parties), then May (end of year) | Parent humour + the classroom Valentines printable audience; pairs in pins |
+| T31 | ✅ Built Dec 2: Room Parent Committee (6b10606b683ba99dde0cca99) · **Room Parent Committee**: "Room Parent Committee" club badge with a monoline paper heart and glue stick; back "Class parties · sign-up sheets · extra napkins" | Comfort Colors tee | Jan–Feb (Valentine's class parties), then May (end of year) | Parent humour + the classroom Valentines printable audience; pairs in pins |
 | T32 | **Soup Season Society**: soup-pot monoline with steam; back "Members bring the bread" style line in our own words | Comfort Colors tee or crewneck | Jan–Feb | January cozy after Christmas items stop; "society" format is our house style. "Soup Season" shirts exist, so keep the full society name and original art |
 
