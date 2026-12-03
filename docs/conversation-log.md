@@ -956,3 +956,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Fixed: 6 of the Mac's Big Cousin pins moved to Metricool, Dec 3–7 (ids 452462477, 452462533, 452462590, 452462663, 452462716, 452462793). About 15 Metricool posts used in December so far.
 - Owner sign-in to-do `t-mac-signins-dec1` updated to one batched list (Etsy, Pinterest, Meta Business Suite, leonardo.ai, TikTok Seller Center, plus confirm TikTok Studio shows @milestonemeaning).
 - Bob (1:13 PM run): published Bottomless Brunch Society (4631586765). Redesigned Running on Coffee, Professional Dinker and Hibernation Club. New draft Soup Season Society (T32) 6b11b209e81cbe88d202efc3 + worn kit, queued Dec 8. Trend list now has T29, T30 unbuilt plus room for Reach's next adds.
+
+## Dec 3, 2026: varsity style (owner)
+- Owner shared a second varsity-arch reference (a big-brand long-sleeve "World's Best Wrapping Paper Picker Upper" tee). Varsity arch adopted as a second house style with original wording only. Owner said yes to one Christmas varsity tee before Dec 8: **Head of Battery Installation** (6b11bd93a5a781adc6092481), publishing Dec 4 ahead of Mile Club (moved to Dec 9). After Dec 8 the style rolls into Valentine's, teacher and dog-mom lines.
