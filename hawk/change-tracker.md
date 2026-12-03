@@ -79,6 +79,8 @@
 | Dec 2 | New listing: No Nog Regrets couples crewneck (pair to I Mulled It Over) | 4630780243 | Etsy search, couples/party social | |
 | Dec 2 | Reindeer in Training and Cookie Crew kids tees redesigned to the retail serif lockup | 4620365641, 4619543740 | Conversion on kids Christmas tee searches | |
 | Dec 2 | Penny: gift-search question + WHO IT'S FOR (+ order-by-Dec-8 line) on the 4 golf prints; same lines on the Brunch, Mile Club and Seed Starting drafts before they publish | 4611643362, 4611626909, 4611644710, 4611630609 | Google + AI shopping search | |
+| Dec 3 | New listing: Bottomless Brunch Society (Comfort Colors) | 4631586765 | Etsy search, Galentine's/best-friend gift searches | |
+| Dec 3 | Running on Coffee crewneck, Professional Dinker tee and Hibernation Club crewneck redesigned to the retail serif lockup | 4620365797, 4619536629, 4619536525 | Conversion on gift searches | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
