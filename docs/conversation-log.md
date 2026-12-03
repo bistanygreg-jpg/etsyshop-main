@@ -960,3 +960,5 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 3, 2026: varsity style (owner)
 - Owner shared a second varsity-arch reference (a big-brand long-sleeve "World's Best Wrapping Paper Picker Upper" tee). Varsity arch adopted as a second house style with original wording only. Owner said yes to one Christmas varsity tee before Dec 8: **Head of Battery Installation** (6b11bd93a5a781adc6092481), publishing Dec 4 ahead of Mile Club (moved to Dec 9). After Dec 8 the style rolls into Valentine's, teacher and dog-mom lines.
 - Owner: "Do it now": Head of Battery Installation published Dec 3 (4631628449) as an owner-approved 2nd listing. Queue shifts one day earlier (Mile Club Dec 8).
+- Metricool Dec 4 for the Battery tee: Pinterest pin 9 AM (453075401), IG + FB post 10 AM (453075334), grey Printify mockups. About 17 of ~20 December Metricool posts now used.
+
