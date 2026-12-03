@@ -38,7 +38,7 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
    - **TikTok** (TikTok Studio, the account must be @milestonemeaning): schedule at the listed time. Videos upload as MP4; slides use `slide-N.jpg` in photo mode. Turn on "AI-generated content". Add a sound from the app's commercial library at about 20% volume when the pack asks for one.
    - **Instagram and Facebook** (Meta Business Suite, Planner, Create post): use the hidden-file-input upload fix below; put the AI line in the caption.
    - **Pinterest:** Create Pin, "Publish at a later date", with the board, title, description and Etsy link exactly as written.
-   - **Big Cousin pins (added Dec 1, owner's Etsy action plan):** schedule the 8 rows marked "Mac" in `social/wk-dec1-bigcousin-pins/SHOUT_big-cousin-pins_campaign.md` (Dec 2–7, at the times in each row) in Pinterest's own scheduler, using the files in that folder and the exact titles, descriptions and links. Turn on Pinterest's AI-modified label if offered. Rows 1–4 are already in Metricool; don't duplicate them. One feed line when done.
+   - **Big Cousin pins: DONE via Metricool (Dec 3). Skip; do not schedule any in Pinterest.**
    - Use the captions exactly as written. One or two posts per network per day at most.
 
 1b. **Mixtape Mercantile TikTok (daily).**

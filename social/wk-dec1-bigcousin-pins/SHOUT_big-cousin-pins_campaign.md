@@ -30,3 +30,8 @@ The pins after Dec 8 drop the Christmas-delivery line, because orders placed aft
 - Etsy visits from Pinterest (Stats → Traffic sources → Social).
 - Visits and favourites on 4618717339 and 4613415513.
 - Pinterest pin impressions, saves and outbound clicks (Pinterest analytics, Mac step 3).
+
+## Update Dec 3 (Archie): Mac pins moved to Metricool
+The Mac agent's Dec 1 run found Pinterest signed out, so none of the Mac pin rows were scheduled. 6 of them now go through Metricool instead, all before the Dec 8 cutoff:
+03-tsw-both Dec 3 3 PM (452462477) · 08-kt-both Dec 4 12 PM (452462533) · 04-tsw-colours Dec 5 12 PM (452462590) · 10-kt-colours Dec 6 12 PM (452462663) · 05-tsw-detail Dec 7 12 PM (452462716) · 11-kt-detail Dec 7 6 PM (452462793).
+**Mac agent: skip all Big Cousin pin rows; nothing is left for Pinterest's scheduler.** 06-tsw-front and 12-kt-moment are dropped (after the cutoff they add little).

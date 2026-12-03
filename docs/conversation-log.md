@@ -948,3 +948,10 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 3, 2026: lifestyle photos (owner)
 - Owner shared lifeisgoldenco.com's Everyday GOLDEN crew as the photo standard to aim for (warm person-and-dog scenes, minimal text, clean product shot, dog name on the cuff).
 - Canva Pro trial doesn't raise the AI allowance (Canva help), so no trial. Dreamina's terms bar commercial or advertising use, so not used. Leonardo free plan allows commercial use (images public), so it was picked. The owner made a Leonardo account and pasted an API key in chat; it was not used. The owner was asked to regenerate it; a key was saved through the secure form as a network secret for cloud.leonardo.ai (whether it is the regenerated one is not known). The API needs paid API credits ("not enough api tokens"), so no spend; the job runs on the website with free credits via the Mac agent (`social/ai-scenes/LEONARDO_job.md`, WAITING on the owner's Mac login and a Dropbox upload link).
+
+## Dec 3, 2026: Archie daily check
+- Dropbox: shirts-and-posters and ai-scenes both empty.
+- Dec 2 all went out via Metricool: Nice List pin, Big Cousin pin 1, couples reel (FB + IG). The 5 TikTok drafts stay paused.
+- **The Mac agent's last report (Dec 1) found Etsy, Pinterest and Meta Business Suite signed out**, so nothing in TODAY FIRST ran (printables SEO, Big Cousin photo/attributes, pins, Meta catalog, NYE listing) and it skipped TikTok (couldn't confirm the active account). No Mac report since.
+- Fixed: 6 of the Mac's Big Cousin pins moved to Metricool, Dec 3–7 (ids 452462477, 452462533, 452462590, 452462663, 452462716, 452462793). About 15 Metricool posts used in December so far.
+- Owner sign-in to-do `t-mac-signins-dec1` updated to one batched list (Etsy, Pinterest, Meta Business Suite, leonardo.ai, TikTok Seller Center, plus confirm TikTok Studio shows @milestonemeaning).
