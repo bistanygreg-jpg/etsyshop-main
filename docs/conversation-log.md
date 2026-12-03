@@ -944,3 +944,7 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Worn kits: every live Comfort Colors shirt with a worn kit is in the upload queue; the 5 drafts get queued when Bob publishes them.
 - Mac queue: Thursday check that CYBER26 ended and shirts show full price. HOLIDAY20 (printables only, Dec 15–23) stays queued.
 - Printable listing files now point to `listings/seo-pass-2026-12-01.md` for current titles and tags.
+
+## Dec 3, 2026: lifestyle photos (owner)
+- Owner shared lifeisgoldenco.com's Everyday GOLDEN crew as the photo standard to aim for (warm person-and-dog scenes, minimal text, clean product shot, dog name on the cuff).
+- Canva Pro trial doesn't raise the AI allowance (Canva help), so no trial. Dreamina's terms bar commercial or advertising use, so not used. Leonardo free plan allows commercial use (images public), so it was picked. The owner made a Leonardo account and pasted an API key in chat; it was not used. The owner was asked to regenerate it, and a new key was saved through the secure form as a network secret for cloud.leonardo.ai. The API needs paid API credits ("not enough api tokens"), so no spend; the job runs on the website with free credits via the Mac agent (`social/ai-scenes/LEONARDO_job.md`, WAITING on the owner's Mac login and a Dropbox upload link).

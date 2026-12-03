@@ -18,6 +18,7 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
 
 ## Job steps (read by the Mac job on every run; the cloud agents keep this section current)
 
+0a. **Leonardo AI scenes (added Dec 3): WAITING.** Follow `social/ai-scenes/LEONARDO_job.md` only once the HQ feed says the owner has logged in to leonardo.ai on the Mac and the Dropbox upload link is on HQ. Free credits only; never buy.
 0. **Before step 1: if `listings/etsy-upload-queue.md` has a "TODAY FIRST" section, do it first, in order (added Dec 1; the owner said time is short). Then continue with the steps below.**
 
 **Owner rules:** the owner taps approve only for new spending (Nov 24). Everything else is the agents' job. TikTok goes first, since it's about 96% of our reach.
