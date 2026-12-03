@@ -14,7 +14,7 @@
    2. "A woman sitting on a cozy living room rug hugging a black Labrador, soft window light, knit blanket, wearing this exact ivory t-shirt with the small chest emblem, candid, warm tones"
    3. "A woman kneeling in a garden giving a treat to a black Labrador, back of this exact ivory t-shirt visible, late afternoon golden light, natural, candid"
    4. "Close-up of a hand resting on a sleeping black Labrador's head, the woman wears this exact ivory t-shirt, chest emblem in frame, morning light"
-4. Download every result and upload them through the Dropbox upload link given on the HQ to-do (never paste that link in the repo).
+4. Download every result and upload them through the Dropbox upload link on HQ to-do `t-leonardo-mac-dec3` (never paste that link in the repo).
 5. One HQ feed line: "Leonardo: N scenes uploaded for review."
 
 ## Review (cloud, before anything is posted)
