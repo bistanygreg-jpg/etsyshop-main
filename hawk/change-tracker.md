@@ -81,6 +81,7 @@
 | Dec 2 | Penny: gift-search question + WHO IT'S FOR (+ order-by-Dec-8 line) on the 4 golf prints; same lines on the Brunch, Mile Club and Seed Starting drafts before they publish | 4611643362, 4611626909, 4611644710, 4611630609 | Google + AI shopping search | |
 | Dec 3 | New listing: Bottomless Brunch Society (Comfort Colors) | 4631586765 | Etsy search, Galentine's/best-friend gift searches | |
 | Dec 3 | Running on Coffee crewneck, Professional Dinker tee and Hibernation Club crewneck redesigned to the retail serif lockup | 4620365797, 4619536629, 4619536525 | Conversion on gift searches | |
+| Dec 3 | New listing: Head of Battery Installation varsity tee (first varsity-style shirt; owner-approved 2nd listing of the day) | 4631628449 | Etsy search (dad gift / funny Christmas tee), Pinterest | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
