@@ -154,6 +154,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 1 | No publish (Mulled crewneck used the slot). Cookie Baker adult tee redesigned; new draft Snack Board Society (T28) 6b0f0f00d44f481a6a0c9de3 + worn kit; queue No Nog Dec 2 → Snack Board Dec 6 |
 | Dec 2 | Published No Nog Regrets (4630780243); Reindeer in Training + Cookie Crew kids tees redesigned; new draft Room Parent Committee (T31) 6b10606b683ba99dde0cca99 + worn kit, queued Dec 7 |
 | Dec 3 | Published Bottomless Brunch (4631586765); Coffee, Dinker and Hibernation Club redesigned (trend-v3); new draft Soup Season Society (T32) 6b11b209e81cbe88d202efc3 + worn kit, queued Dec 8 |
+| Dec 4 | Published Seed Starting Society (4632390908); Plants, Sideline Parent and 100 Days redesigned (trend-v3, trend shirts done); new draft Backyard Birding Society (T30) 6b1303876089914595015bd2 + worn kit, queued Dec 9; added T33–T34 for Reach |
 
 ## Open items from Hawk's pipeline (Nov 9)
 

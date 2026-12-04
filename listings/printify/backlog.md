@@ -60,3 +60,4 @@ Hold #3 until HQ says otherwise. Mark each item **built** with the product id.
 | 29 | "Santa promoted me to **Big Sister**" adult-size tee for teens | 6/29 | Pair for #21 | to do |
 | 30 | "Room Parent Committee" Comfort Colors tee (T31) | 706/29 | Valentine class-party season (Reach, Dec 1) | drafted Dec 2 (6b10606b683ba99dde0cca99) |
 | 31 | "Soup Season Society" Comfort Colors tee (T32) | 706/29 | January cozy (Reach, Dec 1) | drafted Dec 3 (6b11b209e81cbe88d202efc3) |
+| 32 | "Backyard Birding Society" Comfort Colors tee (T30) | 706/29 | Year-round hobby, spring peak, Mother's Day | drafted Dec 4 (6b1303876089914595015bd2) |

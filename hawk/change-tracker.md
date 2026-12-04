@@ -82,6 +82,8 @@
 | Dec 3 | New listing: Bottomless Brunch Society (Comfort Colors) | 4631586765 | Etsy search, Galentine's/best-friend gift searches | |
 | Dec 3 | Running on Coffee crewneck, Professional Dinker tee and Hibernation Club crewneck redesigned to the retail serif lockup | 4620365797, 4619536629, 4619536525 | Conversion on gift searches | |
 | Dec 3 | New listing: Head of Battery Installation varsity tee (first varsity-style shirt; owner-approved 2nd listing of the day) | 4631628449 | Etsy search (dad gift / funny Christmas tee), Pinterest | |
+| Dec 4 | New listing: Seed Starting Society (Comfort Colors) | 4632390908 | Etsy search (gardening / plant lover gift) | |
+| Dec 4 | Plants tee, Sideline Parent crewneck and 100 Days teacher tee redesigned to the retail serif lockup | 4623258014, 4623257914, 4620372944 | Conversion on gift searches | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
