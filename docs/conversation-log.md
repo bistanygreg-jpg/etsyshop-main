@@ -966,3 +966,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 4, 2026
 - Owner logged in to leonardo.ai on the Mac. The Leonardo scenes job is now READY for the Mac agent's next run.
 - Archie (Dec 4): Dropbox empty. Dec 3 pins went out; today's Battery pin, IG+FB and 2 Big Cousin pins are queued. Mac Dec 3 run: Etsy and Meta signed in again (Brunch photos, Battery grey photo first, CYBER26 ended, HOLIDAY20 set); printables SEO pass, Big Cousin photo/attributes and Meta catalog still not done; TikTok Post blocked by the desktop app's safety check. Owner sign-in to-do trimmed to TikTok Seller Center, the TikTok posting approval and the NYE PDFs.
+
+## Dec 4, 2026: TikTok recovery plan (owner)
+- Owner: TikTok posts look poor; latest (owner-posted) has the product link but no voice, others have the voice but no link; views terrible. Asked for a recovery strategy incl. agent changes.
+- Drafted `social/TIKTOK_RECOVERY_PLAN.md` (awaiting approval): 8-point TikTok standard (hook with motion in 1 s, moment first, voice on every video, keyword triple on screen/spoken/caption, no still frames, 7–12 s loop, one CTA, labels), Mixtape phone kits with voice baked in so the owner's upload carries both voice and product link, posting reliability, kill/scale rules, new agent "Reel" plus upskilled Riff/Hawk/Reach.
+- Correction: the Mac agent's Dec 1 10 AM manual run did the printables SEO pass, the Big Cousin photo/attributes and all 8 Big Cousin pins on Pinterest (feed entries missed in Archie's Dec 3 check). The 5 duplicate Metricool Big Cousin pins (Dec 4–7) were set to draft (new ids 454069507, 454069561, 454069624, 454069707, 454069767); one duplicate already posted Dec 3 3 PM.
