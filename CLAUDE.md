@@ -12,6 +12,15 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - Report progress against the $200 by Nov 30 checkpoint plainly, including when we're behind.
 - **Track what works** in `hawk/change-tracker.md` (added Nov 19). Every agent adds a row the day a change goes live (date, change, listings, which traffic source it should move). Every Monday, Hawk adds a 7-day stats snapshot from the owner's Etsy screens and fills in "Seen afterwards".
 
+## Team Operating Plan (owner approved Dec 4, 2026): read before any task
+
+**`docs/OPERATING_PLAN.md` is the team's rulebook** (owner's visual copy: claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV). Read it every run. In short:
+- **One home:** this team workspace session, branch `claude/focused-dirac-hd5erf`, one HQ. No other sessions, branches or repos for shop work.
+- **One job per device:** cloud builds (never posts to TikTok or clicks in Etsy); the MacBook's Mac Chrome agent posts and edits Etsy (never builds); the owner's phone approves and uploads Mixtape phone kits.
+- **Nothing ships unchecked:** every TikTok/Reel passes the 8-point gate in `social/tiktok-standard.md` (hook with motion in 1 s, moment before product, Kokoro voice + captions, keyword triple from `social/keyword-library.md`, no still frames, 7–12 s loop, one CTA, labels). Recovery plan: `social/TIKTOK_RECOVERY_PLAN.md` (approved Dec 4).
+- **Upskills (Dec 4):** **Reel** (new, daily 9:37 AM) builds every video. **Riff** builds Mixtape to the same standard: 3 shoppable phone kits (voice baked in; the owner uploads and taps the product) + 4 nostalgia posts a week, real motion only. **Hawk** adds TikTok hold rate and watch time, with kill (<150 views at 48 h) and scale (>500 → 3 variations) rules. **Reach** refreshes the keyword library every Tuesday. **Shout** plans and captions; Reel makes the videos.
+- **Owner commands in this workspace:** "status", "catch me up", "Run <agent> now".
+
 ## The business
 
 - **Shop:** Milestone & Meaning on Etsy (shop name `MilestoneAndMeaning`). Owner account email for Metricool: milestonememoriesshop@gmail.com.
@@ -140,6 +149,7 @@ Facts from HQ (as of Nov 8, 2026):
 | Mack | Manager: routes approvals, daily brief. **Already on autopilot**: "Daily brief" scheduled task, 8:52 AM ET | Scheduled-task prompt |
 | Penny | Listings and prices | `.claude/skills/penny-listings-pricing` |
 | Bob | Product design and production | `.claude/skills/bob-design-production` |
+| Reel | Short-form video producer: every TikTok/Reel to the 8-point standard, Mixtape phone kits (added Dec 4) | `.claude/skills/reel-video-producer` |
 
 Subagent definitions are in `.claude/agents/`. Research lives in `research/`, listing copy in `listings/`.
 
@@ -163,6 +173,7 @@ Subagent definitions are in `.claude/agents/`. Research lives in `research/`, li
 | Hawk | Weekly shop check, **in the team workspace since Nov 10** (writes `hawk/Hawk-log.md` and HQ stats; the old claude.ai Hawk task is paused) | Mondays 7:43 PM |
 | Reach | Weekly research brief | Tuesdays 1:37 PM |
 | Penny | Weekly listings and price check | Wednesdays 3:41 PM |
+| Reel | **Daily video build** (added Dec 4): tomorrow's TikToks to the 8-point standard, packs for the Mac, Mixtape phone kits | Daily 9:37 AM |
 | Bob | **Daily Printify drop: publishes 1 listing a day with no tap, builds 1 new design and its worn kit, and rolls out redesigns** (since Nov 24; plus listing images on Thursdays) | Daily 1:13 PM |
 
 - **No new spending** (owner, Nov 8, 2026; the only exception is the approved 7-day Etsy Ads test): no ads, boosts, paid upgrades, trials, samples or purchases. The only allowed cost is the standing Etsy listing fee (1 new listing a day, published by Bob). Shout schedules and posts without a tap (owner, Nov 24). When Metricool's free slots run out, posts become ready-to-post packs for the Mac Chrome job.
