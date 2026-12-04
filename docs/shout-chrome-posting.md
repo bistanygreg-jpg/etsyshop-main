@@ -18,6 +18,7 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
 
 ## Job steps (read by the Mac job on every run; the cloud agents keep this section current)
 
+0b. **TikTok + Reels (from Dec 4): post only from packs named `social/TIKTOK_*_pack.md` with status READY TO POST and a gate log of 8/8** (built by Reel to `social/tiktok-standard.md`). Current: `social/TIKTOK_reels-v2_pack.md` (first post today, Dec 4, 6 PM). The older `wk-dec2-tiktok-native` pack is superseded; don't post it. Follow `docs/OPERATING_PLAN.md`.
 0a. **Leonardo AI scenes: READY (owner logged in Dec 4).** Do `social/ai-scenes/LEONARDO_job.md` this run, after the TODAY FIRST items: 4 Black Lab Mama scenes, free credits only, never buy. Upload them through the link on HQ to-do `t-leonardo-mac-dec3`, then one HQ feed line.
 0. **Before step 1: if `listings/etsy-upload-queue.md` has a "TODAY FIRST" section, do it first, in order (added Dec 1; the owner said time is short). Then continue with the steps below.**
 

@@ -1,0 +1,23 @@
+# TikTok + Reels pack: reels-v2, first videos to the new standard (READY TO POST)
+
+Built Dec 4 under the approved TikTok recovery plan (`social/TIKTOK_RECOVERY_PLAN.md`, `social/tiktok-standard.md`). Each video: 10.5 s, 1080x1920, Kokoro af_nicole voice, synced captions, keyword triple, constant motion, real product images only. **Gate 8/8 on all three** (contact sheets checked Dec 4).
+
+**Mac Chrome agent:** TikTok on **@milestonemeaning** via TikTok Studio (check the active account first). Upload the file, paste the caption exactly, turn on the AI-generated label, schedule at the time given (ET). IG/FB Reels via Meta Business Suite at the times given. One HQ feed line per scheduled post. If TikTok or the desktop app shows a warning or asks for approval you can't give, stop and leave one HQ to-do.
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Fri Dec 4, 6:00 PM** | TikTok | `social/reels-v2/battery/battery-tiktok.mp4` | Funny Christmas gift for dad: every family has one 🔋 Six A.M., forty toys, zero AAs. The Head of Battery Installation tee, $23.99, order by Dec 8 for Christmas. Link in bio. AI design tools were used in creating this design. #giftsfordad #christmasgiftideas #dadlife #funnyshirts #christmasmorning |
+| Sat Dec 5, 10:00 AM | TikTok | `social/reels-v2/nicelist/nicelist-tiktok.mp4` | Letter from Santa printable, with their name on it ✨ Type it, print it, done. The Nice List Kit: Santa's letter, the Nice List certificate and a kindness countdown, $6.99 instant download. Link in bio. AI design tools were used in creating this design. #letterfromsanta #christmasprintables #nicelist #momtok #christmastraditions |
+| Sat Dec 5, 6:00 PM | TikTok | `social/reels-v2/golf/golf-tiktok.mp4` | Gift for the golfer who has everything ⛳ He says he wants nothing. Give him his favorite view, on the wall. Realistic golf course prints from $29.99, free shipping. Link in bio. Art created with AI tools. Not affiliated with any club or tour. #golfgifts #giftsfordad #golftok #christmasgiftideas #golfdecor |
+| Sat Dec 5, 12:00 PM | IG + FB Reel | battery-tiktok.mp4 | same caption as the TikTok row |
+| Sun Dec 6, 12:00 PM | IG + FB Reel | nicelist-tiktok.mp4 | same caption as the TikTok row |
+| Mon Dec 7, 12:00 PM | IG + FB Reel | golf-tiktok.mp4 | same caption as the TikTok row |
+
+Sources: `social/reels-v2/<slug>/video.html` + `vo.json`; voice tool `social/reels-v2/tools/vo.py`; render `social/motion/render.js`.
+
+## Gate log
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| battery | ✓ punch-in + falling AAs | ✓ tee at 1.9 s | ✓ | ✓ "funny christmas gift for dad" | ✓ | ✓ 10.5 s | ✓ link in bio | ✓ | 8/8 |
+| nicelist | ✓ | ✓ kit on frame 1, name typed at 2.2 s | ✓ | ✓ "letter from santa printable" | ✓ snow + drift | ✓ | ✓ | ✓ | 8/8 |
+| golf | ✓ punch-in over pan | ✓ print at 2.0 s | ✓ | ✓ "gift for golfer who has everything" | ✓ pans/push | ✓ | ✓ | ✓ AI art + not affiliated | 8/8 |

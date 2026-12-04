@@ -55,6 +55,12 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 29 | `SHOUT_wk-nov30_campaign.md` (social/wk-nov30-motion-pack): new "Promoted by Santa" reveal reel + 5 worn-kit TikToks, Dec 1–6, all scheduled in Metricool (ids 446736400–446736652); IG/FB copies for the Mac job. Hawk: TikTok views per post, Social/Direct visits, shirt orders before Dec 8 |
 | Dec 1 | `SHOUT_couples-party_campaign.md` (social/wk-dec1-couples): first AI-people video, couples party in the Mulled + No Nog crewnecks, Dec 2 6 PM TikTok/IG/FB (448731562). Hawk: shares, saves, crewneck visits |
 
+## Reel activity log
+
+| Date | What |
+|---|---|
+| Dec 4 | Created (owner-approved operating plan). First 3 videos to the 8-point standard: Battery tee, Nice List typing demo, golf gift; pack `social/TIKTOK_reels-v2_pack.md`. |
+
 ## Archie activity log
 
 | Date | What Archie did |

@@ -1,4 +1,7 @@
-# TikTok native posting pack, Dec 2–6, 2026 (READY TO POST, Mac agent)
+# TikTok native posting pack, Dec 2–6, 2026: SUPERSEDED Dec 4
+
+**Do not post the remaining rows (Dec 4–6).** They fail the new TikTok standard (no voice, still-heavy). The Dec 4 approved plan replaces them with `social/TIKTOK_reels-v2_pack.md`. The 'Promoted by Santa' row was posted by the owner-approved run on Dec 3.
+
 
 **Why:** on Dec 1 both Metricool TikTok posts failed with TikTok's error **"The post has high spamming risk"** (posts 446426743 at 10 AM and 446736400 at 7 PM; Facebook, Instagram and the Pinterest pin went out fine). Metricool's TikTok connection is the problem, probably tied to the handle change to @milestonemeaning. Archie (Dec 2) set the 5 remaining TikTok-only Metricool posts to **draft** (not deleted) and took TikTok off the Dec 2 couples post. These rows go out natively from **TikTok Studio** on the Mac instead.
 

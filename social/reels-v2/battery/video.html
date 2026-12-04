@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Figtree:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:#B9BBBE}
+.v{font-family:Graduate;color:#7E1F24;text-align:center;-webkit-text-stroke:3px #7E1F24}
+.bat{position:absolute;top:0;width:70px;height:150px;border-radius:14px;background:linear-gradient(90deg,#2b2b2b,#555 45%,#2b2b2b);animation:fall linear infinite}
+.bat::before{content:"";position:absolute;top:-14px;left:22px;width:26px;height:16px;border-radius:5px 5px 0 0;background:#c9a24a}
+.bat::after{content:"AA";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#c9a24a;font:800 30px Figtree}
+.img{position:absolute;left:90px;right:90px;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.25);background:#fff}
+.img img{width:100%;display:block}
+</style></head>
+<body data-duration="10500">
+<div id="bats"></div>
+<!-- S1 hook 0-1.8s -->
+<div class="sc" style="animation:show 1800ms both">
+ <div class="v" style="position:absolute;top:520px;left:40px;right:40px;font-size:150px;line-height:1.02;animation:punch 600ms both,shake 300ms 600ms 3"><span>EVERY<br>FAMILY<br>HAS ONE.</span></div>
+</div>
+<div class="chip" style="opacity:0;animation:inLast 300ms 250ms both, show 3400ms 250ms both">funny christmas gift for dad</div>
+<!-- S2 1.7-3.9s -->
+<div class="sc" style="animation:show 2200ms 1700ms both">
+ <div style="position:absolute;top:330px;left:0;right:0;background:#7E1F24;padding:34px 40px;animation:left 450ms 1700ms both"><div style="font:800 92px/1.05 Figtree;color:#fff;text-align:center">Funny Christmas<br>gift for dad</div></div>
+ <div class="img" style="top:700px;left:200px;right:200px;animation:up 500ms 1850ms both"><img src="../assets/battery-chair.jpg"></div>
+</div>
+<!-- S3 3.8-6.2s -->
+<div class="sc" style="animation:show 2400ms 3800ms both">
+ <div style="position:absolute;top:380px;left:0;right:0;text-align:center;font:800 230px/1 Figtree;color:#111;animation:punch 500ms 3800ms both">6:00<span style="font-size:110px"> AM</span></div>
+ <div class="v" style="position:absolute;top:700px;left:0;right:0;font-size:120px;animation:up 450ms 4300ms both">BATTERY DUTY</div>
+ <div style="position:absolute;top:960px;left:0;right:0;text-align:center;font:600 54px Figtree;color:#222;animation:up 450ms 4700ms both">Christmas morning. Tiny screwdriver.<br>Forty toys. Zero AAs.</div>
+</div>
+<!-- S4 6.1-8.2s -->
+<div class="sc" style="animation:show 2100ms 6100ms both">
+ <div class="img" style="top:300px;animation:push 2100ms 6100ms linear both"><img src="../assets/battery-front.jpg"></div>
+</div>
+<!-- S5 8.1-10.5s -->
+<div class="sc" style="animation:inLast 400ms 8100ms both">
+ <div class="img" style="top:260px;left:170px;right:170px;animation:left 450ms 8100ms both, push 2400ms 8100ms linear both"><img src="../assets/battery-back.jpg"></div>
+ <div style="position:absolute;top:1080px;left:0;right:0;text-align:center;font:800 60px Figtree;color:#111;animation:up 400ms 8300ms both">Back: "Batteries included (by me)"</div>
+ <div style="position:absolute;top:1180px;left:0;right:0;text-align:center;font:600 50px Figtree;color:#333;animation:up 400ms 8450ms both">$23.99 · order by Dec 8</div>
+ <div style="position:absolute;top:1330px;left:0;right:0;text-align:center;animation:up 400ms 8600ms both"><span class="cta">Link in bio</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let b='';const xs=[60,240,420,620,800,960,150,520,880];xs.forEach((x,i)=>{b+=`<div class="bat" style="left:${x}px;animation-duration:${3200+(i%4)*500}ms;animation-delay:-${i*650}ms;opacity:.18"></div>`});document.getElementById('bats').innerHTML=b;
+const C=[[100,1690,"Every family has one."],[1690,3820,"Funny Christmas gift for dad"],[3820,6190,"6 AM. Battery duty."],[6190,8140,"Head of Battery Installation"],[8140,10500,"Link in bio"]];
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>
