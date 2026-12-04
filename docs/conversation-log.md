@@ -977,3 +977,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Owner: "Approved, set it up and start the videos."
 - Set up: `docs/OPERATING_PLAN.md` (rulebook), `social/tiktok-standard.md` (8-point gate), `social/keyword-library.md`, Reel skill `.claude/skills/reel-video-producer`, CLAUDE.md section + team/autopilot rows, scheduled task "Reel: daily video build" (9:37 AM ET daily, into this workspace session; trig_016vxAMXxycfQvg9UddxuuDk). Riff/Hawk/Reach/Shout upskills written into CLAUDE.md (they read it every run).
 - First 3 videos to the new standard (`social/reels-v2/`): Battery tee, Nice List Kit typing demo, golf gift. Gate 8/8. Pack `social/TIKTOK_reels-v2_pack.md` (TikTok Dec 4 6 PM, Dec 5 10 AM and 6 PM; IG/FB Reels Dec 5–7 noon). Old wk-dec2 native pack superseded.
+
+## Dec 4, 2026: HQ updated with the operating plan and departments
+- Owner: "Update the make money HQ with all of our updated processes and the overview of our new team working departments focused on our ultimate goal."
+- HQ page (claude.ai/artifact/QGJopFL731DnaQX5DuNHpY, v12): new **How we work** section covering the $1,000 goal and its checkpoints, the 3 rules, 6 departments (Make: Bob · List & price: Penny · Promote: Shout, Reel, Riff · Watch & research: Hawk, Reach · Run the floor: Mack, Archie · Post & edit: the Mac Chrome agent), the daily route with devices, the device roles, the 8-point gate, the wake-up commands and the never-in-parallel rules, with links to the plan artifact and `docs/OPERATING_PLAN.md`.
+- Reel was added to the office floor, team cards and autopilot (daily 9:37 AM). Riff now shows live (Sundays 4:19 PM). Fixed the phone layout so all 9 desks fit.
