@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:#EBE2D1}
+.snow i{position:absolute;top:0;width:14px;height:14px;border-radius:50%;background:#C9A24A;opacity:.35;animation:fall linear infinite}
+.h{font-family:Fraunces;font-weight:800;color:#8D1B1B;text-align:center;line-height:1.02}
+.card{position:absolute;left:70px;width:940px;border-radius:14px;overflow:hidden;box-shadow:0 26px 60px rgba(60,40,20,.28)}
+.card img{width:100%;display:block}
+.tag{position:absolute;width:560px;border-radius:12px;box-shadow:0 20px 45px rgba(60,40,20,.28)}
+.nm{position:absolute;left:205px;width:520px;top:262px;height:84px;text-align:center;font:700 84px/84px Caveat;color:#8D1B1B;overflow:hidden;white-space:nowrap}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pop{0%{transform:scale(.4) rotate(var(--r));opacity:0}60%{transform:scale(1.06) rotate(var(--r));opacity:1}100%{transform:scale(1) rotate(var(--r));opacity:1}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+</style></head>
+<body data-duration="10500">
+<div class="snow" id="snow"></div>
+<div class="chip" style="opacity:0;animation:show 3400ms 100ms both;background:#8D1B1B;color:#fff">christmas eve box ideas</div>
+<!-- S1 0-3.55 hook + name appears -->
+<div class="sc" style="animation:show 3550ms both">
+ <div class="h" style="position:absolute;top:290px;left:40px;right:40px;font-size:112px;animation:punch 600ms both">Christmas Eve<br>box ideas,<br><i style="font-style:italic;color:#204D39;font-size:96px">with their name on it.</i></div>
+ <div class="card" style="top:900px;animation:up 500ms 250ms both, push 3300ms 250ms linear both"><img src="../assets/mb-label.png">
+  <div class="nm" style="animation:type 700ms 1500ms steps(3) both">Leo</div></div>
+</div>
+<!-- S2 3.55-6.7 tags pop -->
+<div class="sc" style="animation:show 3150ms 3550ms both">
+ <div class="h" style="position:absolute;top:200px;left:30px;right:30px;font-size:92px;animation:up 400ms 3550ms both">Pajamas. Cocoa.<br><i style="font-style:italic;color:#204D39">A note from Santa.</i></div>
+ <img class="tag" src="../assets/tag-pajamas.png" style="--r:-5deg;top:520px;left:80px;animation:pop 450ms 3650ms both, bob 2400ms 4100ms ease-in-out infinite">
+ <img class="tag" src="../assets/tag-cocoa.png" style="--r:4deg;top:700px;left:440px;animation:pop 450ms 4350ms both, bob 2600ms 4800ms ease-in-out infinite">
+ <img class="tag" src="../assets/cookie-note.png" style="--r:-2deg;width:860px;top:960px;left:110px;animation:pop 500ms 5100ms both, bob 2800ms 5600ms ease-in-out infinite">
+</div>
+<!-- S3 6.7-10.5 -->
+<div class="sc" style="animation:inLast 400ms 6700ms both">
+ <div class="h" style="position:absolute;top:210px;left:40px;right:40px;font-size:100px;animation:up 450ms 6700ms both">The Mega Bundle</div>
+ <img src="../assets/mega-bundle.png" style="position:absolute;top:420px;left:110px;width:860px;animation:up 500ms 6850ms both, drift 3400ms 6850ms ease-in-out infinite">
+ <div style="position:absolute;top:1230px;left:0;right:0;text-align:center;font:600 46px/1.3 Figtree;color:#3b2a20;animation:up 400ms 7100ms both">Box labels · tags · cookie notes · boarding passes<br><b style="font-weight:800;color:#8D1B1B">13 pages · $12.99 · instant download</b></div>
+ <div style="position:absolute;top:1400px;left:0;right:0;text-align:center;animation:up 400ms 7300ms both"><span class="cta" style="background:#8D1B1B;color:#fff">Link in bio</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<18;i++){s+=`<i style="left:${(i*97)%1060}px;animation-duration:${4200+(i%5)*700}ms;animation-delay:-${i*430}ms;transform:scale(${.5+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=[[100,3550,"Christmas Eve box ideas, with their name on it."],[3590,6700,"Pajamas, cocoa, a note from Santa."],[6720,10500,"13 pages · link in bio"]];
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

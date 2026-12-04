@@ -60,6 +60,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Date | What |
 |---|---|
 | Dec 4 | Created (owner-approved operating plan). First 3 videos to the 8-point standard: Battery tee, Nice List typing demo, golf gift; pack `social/TIKTOK_reels-v2_pack.md`. |
+| Dec 4 (first scheduled run) | Sat Dec 5 posts already built. Friday A/B pair: Mega Bundle "christmas eve box ideas", hook A "no Pinterest guilt" vs B "with their name on it" (`social/reels-v2/megabox-a`, `megabox-b`), gate 8/8, scheduled Wed Dec 9 + Thu Dec 10 at 10 AM. No Mixtape kit (Riff's week starts Sunday). |
 
 ## Archie activity log
 

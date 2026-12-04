@@ -21,3 +21,20 @@ Sources: `social/reels-v2/<slug>/video.html` + `vo.json`; voice tool `social/ree
 | battery | ✓ punch-in + falling AAs | ✓ tee at 1.9 s | ✓ | ✓ "funny christmas gift for dad" | ✓ | ✓ 10.5 s | ✓ link in bio | ✓ | 8/8 |
 | nicelist | ✓ | ✓ kit on frame 1, name typed at 2.2 s | ✓ | ✓ "letter from santa printable" | ✓ snow + drift | ✓ | ✓ | ✓ | 8/8 |
 | golf | ✓ punch-in over pan | ✓ print at 2.0 s | ✓ | ✓ "gift for golfer who has everything" | ✓ pans/push | ✓ | ✓ | ✓ AI art + not affiliated | 8/8 |
+
+## Next week's A/B hook pair: Christmas Eve Mega Bundle (built by Reel, Fri Dec 4)
+Same product, same slot, two hooks, so Hawk can compare them fairly at 48 h (views, 3-second hold, watch time). Kill/scale rules apply: the winner gets 3 variations the week of Dec 14.
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| Wed Dec 9, 10:00 AM | TikTok (A: relatable "no Pinterest guilt") | `social/reels-v2/megabox-a/megabox-a-tiktok.mp4` | Christmas Eve box ideas, no Pinterest guilt 🎁 Type their name, print tonight, done. The Christmas Eve Mega Bundle: box labels, cookie notes, North Pole boarding passes and more, 13 pages, $12.99 instant download. Link in bio. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
+| Thu Dec 10, 10:00 AM | TikTok (B: "with their name on it") | `social/reels-v2/megabox-b/megabox-b-tiktok.mp4` | Christmas Eve box ideas, with their name on it 🎄 Pajamas, cocoa and a thank-you note from Santa for the cookies. The Christmas Eve Mega Bundle, 13 printable pages, $12.99 instant download. Link in bio. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
+| Fri Dec 11, 12:00 PM | IG + FB Reel | megabox-a-tiktok.mp4 | same caption as the A row |
+| Sat Dec 12, 12:00 PM | IG + FB Reel | megabox-b-tiktok.mp4 | same caption as the B row |
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| megabox-a | ✓ punch-in + snow | ✓ bundle at 0.3 s under the hook, name typed at 4.3 s | ✓ | ✓ "christmas eve box ideas" | ✓ | ✓ 10.5 s | ✓ link in bio | ✓ | 8/8 |
+| megabox-b | ✓ punch-in, label rising | ✓ name typed at 1.5 s, tags pop at 3.6 s | ✓ | ✓ "christmas eve box ideas" | ✓ pops + bob | ✓ 10.5 s | ✓ | ✓ | 8/8 |
+
+Product images are crops of our own page renders (`listings/images/src/mega-bundle.png`, `cookie-note.png`).
