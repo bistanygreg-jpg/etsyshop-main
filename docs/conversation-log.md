@@ -965,3 +965,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 4, 2026
 - Owner logged in to leonardo.ai on the Mac. The Leonardo scenes job is now READY for the Mac agent's next run.
+- Archie (Dec 4): Dropbox empty. Dec 3 pins went out; today's Battery pin, IG+FB and 2 Big Cousin pins are queued. Mac Dec 3 run: Etsy and Meta signed in again (Brunch photos, Battery grey photo first, CYBER26 ended, HOLIDAY20 set); printables SEO pass, Big Cousin photo/attributes and Meta catalog still not done; TikTok Post blocked by the desktop app's safety check. Owner sign-in to-do trimmed to TikTok Seller Center, the TikTok posting approval and the NYE PDFs.
