@@ -962,3 +962,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Owner: "Do it now": Head of Battery Installation published Dec 3 (4631628449) as an owner-approved 2nd listing. Queue shifts one day earlier (Mile Club Dec 8).
 - Metricool Dec 4 for the Battery tee: Pinterest pin 9 AM (453075401), IG + FB post 10 AM (453075334), grey Printify mockups. About 17 of ~20 December Metricool posts now used.
 
+
+## Dec 4, 2026
+- Owner logged in to leonardo.ai on the Mac. The Leonardo scenes job is now READY for the Mac agent's next run.

@@ -2,7 +2,7 @@
 
 **Why:** the owner liked the warm "person + their dog" lifestyle photos on lifeisgoldenco.com (Dec 3). Leonardo's free plan allows commercial use of images (its help pages; free images are public and Leonardo owns them, which is fine for social posts). Dreamina was ruled out: its terms bar commercial or advertising use. Leonardo's **API** needs paid API credits ("not enough api tokens", Dec 3), so this runs on the **website** with the free daily credits. **Never buy credits, never add a card, never start a trial.**
 
-**Status: WAITING** until the owner (1) logs in to leonardo.ai in the Mac's Chrome and (2) OKs the Dropbox upload link. Mac agent: skip this job until the HQ feed says both are done.
+**Status: READY (Dec 4).** The owner is logged in to leonardo.ai on the Mac (confirmed in chat Dec 4). The Dropbox upload link is on HQ to-do `t-leonardo-mac-dec3`. If Leonardo shows a login page anyway, stop and leave one HQ feed line.
 
 ## Steps (Mac agent, leonardo.ai in Chrome)
 1. Download the 2 real mockups (Ivory Black Lab Mama tee):
