@@ -93,6 +93,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 2 | Dropbox empty. **Dec 1 Metricool TikToks failed ("high spamming risk")**: 5 TikTok-only posts set to draft, TikTok taken off the couples post, 7-row native TikTok pack queued for the Mac (`social/wk-dec2-tiktok-native/`). Pins and FB/IG fine. |
 | Dec 3 | Dropbox empty. Dec 2 Metricool posts all out. **Mac Chrome signed out of Etsy/Pinterest/Meta since Dec 1**: 6 Big Cousin pins moved to Metricool (Dec 3–7); one batched owner sign-in to-do. |
 | Dec 4 | Dropbox empty; Metricool clean (Dec 3 pins out, 4 posts today). Mac signed in to Etsy/Meta again; TikTok blocked by app safety check; sign-in to-do trimmed. |
+| 2026-12-05 | Dropbox empty (ai-scenes, shirts-and-posters). Mac's Dec 4 catch-up worked: Battery TikTok live 6:20 PM, golf TikTok live 4:07 PM, Nice List TikTok + 3 days of Reels scheduled, NYE kit live (4632604539), Seed Starting photos uploaded. Added alt text to 7 pending pins (new ids). reels-v2 pack statuses updated; Sat 6 PM TikTok slot freed for Reel. |
 
 ## Reach activity log
 
