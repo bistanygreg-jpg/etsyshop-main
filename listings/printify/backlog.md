@@ -61,3 +61,4 @@ Hold #3 until HQ says otherwise. Mark each item **built** with the product id.
 | 30 | "Room Parent Committee" Comfort Colors tee (T31) | 706/29 | Valentine class-party season (Reach, Dec 1) | drafted Dec 2 (6b10606b683ba99dde0cca99) |
 | 31 | "Soup Season Society" Comfort Colors tee (T32) | 706/29 | January cozy (Reach, Dec 1) | drafted Dec 3 (6b11b209e81cbe88d202efc3) |
 | 32 | "Backyard Birding Society" Comfort Colors tee (T30) | 706/29 | Year-round hobby, spring peak, Mother's Day | drafted Dec 4 (6b1303876089914595015bd2) |
+| 33 | "Morning Walk Club" Comfort Colors tee (T33) | 706/29 | New Year resolutions, year-round | drafted Dec 5 (6b14549ecb9da4b10d05def5) |

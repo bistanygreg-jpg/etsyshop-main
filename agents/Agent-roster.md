@@ -157,6 +157,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 2 | Published No Nog Regrets (4630780243); Reindeer in Training + Cookie Crew kids tees redesigned; new draft Room Parent Committee (T31) 6b10606b683ba99dde0cca99 + worn kit, queued Dec 7 |
 | Dec 3 | Published Bottomless Brunch (4631586765); Coffee, Dinker and Hibernation Club redesigned (trend-v3); new draft Soup Season Society (T32) 6b11b209e81cbe88d202efc3 + worn kit, queued Dec 8 |
 | Dec 4 | Published Seed Starting Society (4632390908); Plants, Sideline Parent and 100 Days redesigned (trend-v3, trend shirts done); new draft Backyard Birding Society (T30) 6b1303876089914595015bd2 + worn kit, queued Dec 9; added T33–T34 for Reach |
+| Dec 5 | Published Snack Board Society (4633119849); redesign rollout complete (only the owner-chosen bold couples pair remains); new draft Morning Walk Club (T33) 6b14549ecb9da4b10d05def5 + worn kit, queued Dec 10 |
 
 ## Open items from Hawk's pipeline (Nov 9)
 

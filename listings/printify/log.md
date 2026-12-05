@@ -142,3 +142,9 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Today's design: Backyard Birding Society (T30) 6b1303876089914595015bd2, slate blue + gold, monoline chickadee left-chest front + statement back ("Coffee first · binoculars second … Feeders full by 7 a.m."), Comfort Colors $28.99/$30.99/$33.99, worst margin 21.3%. Phrase check: no "Backyard Birding Society" shirt found (Dec 4 web search). Rubric 5/5/5/4/4/5. Source `design/apparel-kit/retail14.html`; worn kit `listings/worn-kit/backyard-birding-society/`.
 - Trend list: T30 marked built; added T33 Morning Walk Club and T34 Thrift Haul Society for Reach to vet (unbuilt left: T19, T22, T29, T33, T34).
 - Queue: Snack Board Dec 5, Room Parent Dec 6, Soup Season Dec 7, Mile Club Dec 8, Backyard Birding Dec 9.
+
+## 2026-12-05 (Bob, 1:13 PM run)
+- Published 1 listing: Snack Board Society https://www.etsy.com/listing/4633119849 (Printify 6b0f0f00d44f481a6a0c9de3); worn kit queued for upload.
+- Redesign rollout: complete. Every live shirt is on the serif, varsity or retail standard except the couples pair (bold big-chest print by owner choice, Dec 1). No redesigns this run.
+- Today's design: Morning Walk Club (T33) 6b14549ecb9da4b10d05def5, deep teal + gold, sunrise-and-footprints monoline left-chest front + statement back ("Steps before sunrise · podcast optional … Members since January 1"), Comfort Colors $28.99/$30.99/$33.99, worst margin 21.3%. Phrase check: no "Morning Walk Club" shirt found. The first icon (a sneaker) read as a blob, so it was redrawn as footprints under a sunrise. Tag "hot girl walk" was dropped (trademarked phrase). Rubric 5/5/5/4/4/5. Source `design/apparel-kit/retail15.html`; worn kit `listings/worn-kit/morning-walk-club/`.
+- Queue: Room Parent Dec 6, Soup Season Dec 7, Mile Club Dec 8, Backyard Birding Dec 9, Morning Walk Dec 10.

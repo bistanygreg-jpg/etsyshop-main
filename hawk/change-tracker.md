@@ -85,6 +85,7 @@
 | Dec 4 | New listing: Seed Starting Society (Comfort Colors) | 4632390908 | Etsy search (gardening / plant lover gift) | |
 | Dec 4 | Plants tee, Sideline Parent crewneck and 100 Days teacher tee redesigned to the retail serif lockup | 4623258014, 4623257914, 4620372944 | Conversion on gift searches | |
 | Dec 4 | Printables Pinterest push: 6 pins Dec 5–10 at 8:30 PM (Mega Bundle ×3, Nice List Kit ×3); first printables posts since Dec 2 | 4609141967, 4609111971 | Pinterest → Etsy visits | |
+| Dec 5 | New listing: Snack Board Society (Comfort Colors) | 4633119849 | Etsy search (charcuterie / galentines gift) | |
 
 ## Weekly snapshots (last 7 days unless marked)
 
