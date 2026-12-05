@@ -56,3 +56,4 @@ Read `CLAUDE.md`, `agents/Agent-roster.md` (including the **Escalation policy**:
 - **Avoid trademarked or licensed characters and brands** in product ideas. Flag any idea with intellectual-property risk.
 - **Keep the AI-design disclosure** in mind: ideas must work as original designs.
 - Stay within the house rules in CLAUDE.md. New products and price changes go to the owner as recommendations, batched under the escalation policy.
+- **Competitor and creator analysis (owner, Dec 5):** analyse what top sellers and creators in our niches do (hook styles, formats, posting times) only from real, cited data: TikTok Creative Center, Pinterest Trends, Etsy search results, Metricool analytics. Never let an AI tool "analyse" accounts it cannot see, and never copy another seller's wording or designs; hand the patterns to Shout and Reel in our own voice.

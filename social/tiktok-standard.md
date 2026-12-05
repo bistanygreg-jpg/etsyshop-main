@@ -13,6 +13,8 @@ Applies to every TikTok and Reel on both accounts. A video ships only when all 8
 
 **Caption:** `[keyword phrase, natural] + [the joke or benefit, 1 line] + [CTA]`, then 4–5 hashtags: 1 broad, 2 niche, 1 community, 1 product.
 
+**Reply prompt (Instagram + Facebook, owner Dec 5):** about 1 in 3 IG/FB captions ends with one easy, product-related question just before the hashtags, e.g. "Which would your kid open first, the boarding pass or the magic key?" The product, price and link-in-bio line stay in the caption. Never a comment-keyword CTA ("comment WORD"), never a controversy bait. TikTok captions keep the single CTA.
+
 **Weekly mix per account (7):** 4 relatable hooks (product is the punchline) · 2 product in use (printables: a name being typed into the real page; shirts: the print revealed in motion) · 1 trend or participation ("rate this 1–10", "send this to whoever's buying his gift").
 
 **Proof from our own data (Nov 4–Dec 3):** relatable hooks 255–723 views; product in use 165–201; price or sale pitches 15–117.
