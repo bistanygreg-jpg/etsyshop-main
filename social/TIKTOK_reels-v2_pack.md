@@ -38,3 +38,20 @@ Same product, same slot, two hooks, so Hawk can compare them fairly at 48 h (vie
 | megabox-b | ✓ punch-in, label rising | ✓ name typed at 1.5 s, tags pop at 3.6 s | ✓ | ✓ "christmas eve box ideas" | ✓ pops + bob | ✓ 10.5 s | ✓ | ✓ | 8/8 |
 
 Product images are crops of our own page renders (`listings/images/src/mega-bundle.png`, `cookie-note.png`).
+
+## Added by Reel, Sat Dec 5 (READY TO POST, gate 8/8)
+CTA change (Mack, Dec 4: the TikTok bio link isn't confirmed tappable): on-screen and caption CTA is now **"Find MilestoneAndMeaning on Etsy"** instead of "link in bio" on TikTok.
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Sat Dec 5, 6:00 PM** (the free slot) | TikTok | `social/reels-v2/nye/nye-tiktok.mp4` | New Year's Eve with kids, sorted 🎉 A countdown bag to open every hour until midnight: party hats at 7, noisemakers at 12, plus bingo, a time capsule and a "Stayed Up Till Midnight" certificate with their name on it. 6 fillable pages, $5.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #newyearseve #newyearsevewithkids #nyeactivities #momtok #printables |
+| **Sun Dec 6, 10:00 AM** | TikTok | `social/reels-v2/bigcousin/bigcousin-tiktok.mp4` | Christmas pregnancy announcement idea: the gift they open last 🎁 They put it on, and everyone reads the news. "Promoted by Santa: Big Cousin, est. 2027", printed front and back, toddler 2T–7T, $40.99. Order by Dec 8 for Christmas. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #pregnancyannouncement #christmasbabyannouncement #bigcousin #babyreveal #christmasreveal |
+
+Mac: AI-generated label on for both. If the 6 PM slot can't be scheduled before 6 PM, post the NYE video at the next 6 PM (Sun) and move nothing else.
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| nye | ✓ punch-in, clock racing to midnight, confetti | ✓ countdown page at 2.2 s | ✓ | ✓ "new years eve with kids" | ✓ rings, push, drift | ✓ 11 s | ✓ Find on Etsy | ✓ | 8/8 |
+| bigcousin | ✓ punch-in, gift box wiggles | ✓ lid flies, sweatshirt rises at 2.7 s | ✓ | ✓ "christmas pregnancy announcement" | ✓ | ✓ 11 s | ✓ | ✓ | 8/8 |
+
+Images: NYE crops of our own listing photos (`listings/nye-kit-photos/`); Big Cousin crops of real Printify renders (`listings/photo-pack/toddler-sweatshirt-big-cousin/`).
