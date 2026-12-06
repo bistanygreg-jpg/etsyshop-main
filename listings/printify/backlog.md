@@ -62,3 +62,11 @@ Hold #3 until HQ says otherwise. Mark each item **built** with the product id.
 | 31 | "Soup Season Society" Comfort Colors tee (T32) | 706/29 | January cozy (Reach, Dec 1) | drafted Dec 3 (6b11b209e81cbe88d202efc3) |
 | 32 | "Backyard Birding Society" Comfort Colors tee (T30) | 706/29 | Year-round hobby, spring peak, Mother's Day | drafted Dec 4 (6b1303876089914595015bd2) |
 | 33 | "Morning Walk Club" Comfort Colors tee (T33) | 706/29 | New Year resolutions, year-round | drafted Dec 5 (6b14549ecb9da4b10d05def5) |
+
+## OWNER PRIORITY (Dec 6): personalized pilot, Bob's next run builds this instead of a trend design
+| # | Item | Blueprint | Why | Status |
+|---|---|---|---|---|
+| P1 | **Personalized "Promoted by Santa" Big Sister toddler sweatshirt**: same art as the live Big Sister toddler sweatshirt (6af7539aa332cec9310c808c, the one that sold Dec 6), plus a name line ("Ava") and an editable year ("est. 2027") using **Printify Personalization** (free). Title starts "Personalized Big Sister Sweatshirt…"; tags include "personalized big sister", "custom name sweatshirt". Price the 20% floor + about $3 (personalized premium). | 1644/217 (same as the live one) | Our first order was 2 reveal sweatshirts. Printify's Dec 6 email: personalization is free, and 1 in 3 Etsy shoppers buy personalized. Opens the "personalized big sister shirt" search. | to do |
+
+Rules for P1 (owner, Dec 6): **new listing only, never edit the live Big Sister/Big Brother/Big Cousin listings.** Test the name slot with a 3-letter and an 11-letter name ("Mia" / "Alexandria") so both look right on the mockup. Check whether the Printify API can turn on personalization; if it can't, build the draft by API and add a Mac job step (`docs/shout-chrome-posting.md`) to switch on Personalization for that one product in Printify's editor (name + year fields, character limits), then publish it as the day's 1 listing. If it gets views or a sale within 2 weeks, add personalized Big Brother, Big Cousin and Grandma/Grandpa versions.
+

@@ -148,3 +148,6 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Redesign rollout: complete. Every live shirt is on the serif, varsity or retail standard except the couples pair (bold big-chest print by owner choice, Dec 1). No redesigns this run.
 - Today's design: Morning Walk Club (T33) 6b14549ecb9da4b10d05def5, deep teal + gold, sunrise-and-footprints monoline left-chest front + statement back ("Steps before sunrise · podcast optional … Members since January 1"), Comfort Colors $28.99/$30.99/$33.99, worst margin 21.3%. Phrase check: no "Morning Walk Club" shirt found. The first icon (a sneaker) read as a blob, so it was redrawn as footprints under a sunrise. Tag "hot girl walk" was dropped (trademarked phrase). Rubric 5/5/5/4/4/5. Source `design/apparel-kit/retail15.html`; worn kit `listings/worn-kit/morning-walk-club/`.
 - Queue: Room Parent Dec 6, Soup Season Dec 7, Mile Club Dec 8, Backyard Birding Dec 9, Morning Walk Dec 10.
+
+## 2026-12-06 (owner chat)
+- Owner approved a **personalization pilot** (Printify's free Personalization tool, from their Dec 6 "first sale" email): Bob's next run builds a personalized Big Sister toddler sweatshirt (name + editable year) as a new draft instead of a trend design. Brief: backlog item P1. Live reveal listings stay untouched.
