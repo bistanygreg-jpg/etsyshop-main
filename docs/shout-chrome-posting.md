@@ -1,5 +1,8 @@
 # Shout: posting through Chrome (runs on the owner's Mac)
 
+> **TOP PRIORITY (Dec 6): first order.** In Printify (printify.com → Orders), open order **6b14fddf3a463ef3990e5e8d** (from Etsy, Dec 6: Big Cousin + Big Sister toddler sweatshirts, 2T) and click **Send to production**. It's ON HOLD and must ship by Dec 11. The owner approved the $64.18 charge on Dec 6. Skip this if HQ to-do `t-printify-order-dec6` is already ticked or the order already shows "In production". Post one HQ feed line with the new status. Never touch the buyer's details.
+
+
 **Owner decision, Nov 8, 2026:** Shout posts the hand-post packs itself through Claude in Chrome, using the owner's existing logins. The owner doesn't post anything by hand.
 
 **Why it runs on the Mac:** Claude in Chrome drives the Chrome browser on the owner's computer. Cloud sessions, including the team workspace, can't reach it. This one job is therefore a **scheduled task in the Claude desktop app on the Mac**. Every other agent stays in the cloud.
