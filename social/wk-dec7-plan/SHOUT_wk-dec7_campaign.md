@@ -70,6 +70,9 @@ Reply-prompt rule: A and B end with an easy question (2 of 3 this week; C doesn'
 ## 4. Pinterest overflow (Mac, native Pinterest, only if a slot is free)
 Complete Bundle ($19.99) pin, saved natively by the Mac from the listing URL once it finds the link (job TOP PRIORITY, Dec 7). The NYE pin (Dec 11, native) is already in the Mac queue.
 
+## 4b. Compliment campaign (new, owner Dec 6)
+Daily from Dec 7, posted by the Mac: `social/engagement/compliment-campaign.md`. 10 genuine, post-specific compliments a day on Instagram and on TikTok @milestonemeaning (15 from Dec 14 if there are no warnings), aimed at Christmas Eve box and tradition moms, baby-announcement posts and our tee audiences (teachers, nurses, sourdough bakers, dog moms). No links or selling. Stop on the first platform warning. Hawk measures profile visits and follows.
+
 ## 5. Dec 26 pivot (heads-up for next week's plan)
 After Dec 24 the Christmas printables stop selling. From Dec 26: NYE kit (until Dec 31), then year-round shirts (Society/Club line, Black Lab Mama) and Valentine's printables if Bob builds them.
 
