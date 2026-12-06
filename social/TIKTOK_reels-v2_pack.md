@@ -27,8 +27,8 @@ Same product, same slot, two hooks, so Hawk can compare them fairly at 48 h (vie
 
 | When (ET) | Where | File | Caption |
 |---|---|---|---|
-| Wed Dec 9, 10:00 AM | TikTok (A: relatable "no Pinterest guilt") | `social/reels-v2/megabox-a/megabox-a-tiktok.mp4` | Christmas Eve box ideas, no Pinterest guilt 🎁 Type their name, print tonight, done. The Christmas Eve Mega Bundle: box labels, cookie notes, North Pole boarding passes and more, 13 pages, $12.99 instant download. Link in bio. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
-| Thu Dec 10, 10:00 AM | TikTok (B: "with their name on it") | `social/reels-v2/megabox-b/megabox-b-tiktok.mp4` | Christmas Eve box ideas, with their name on it 🎄 Pajamas, cocoa and a thank-you note from Santa for the cookies. The Christmas Eve Mega Bundle, 13 printable pages, $12.99 instant download. Link in bio. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
+| Wed Dec 9, 10:00 AM | TikTok (A: relatable "no Pinterest guilt") | `social/reels-v2/megabox-a/megabox-a-tiktok.mp4` | Christmas Eve box ideas, no Pinterest guilt 🎁 Type their name, print tonight, done. The Christmas Eve Mega Bundle: box labels, cookie notes, North Pole boarding passes and more, 13 pages, $14.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
+| Thu Dec 10, 10:00 AM | TikTok (B: "with their name on it") | `social/reels-v2/megabox-b/megabox-b-tiktok.mp4` | Christmas Eve box ideas, with their name on it 🎄 Pajamas, cocoa and a thank-you note from Santa for the cookies. The Christmas Eve Mega Bundle, 13 printable pages, $14.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
 | Fri Dec 11, 12:00 PM | IG + FB Reel | megabox-a-tiktok.mp4 | same caption as the A row |
 | Sat Dec 12, 12:00 PM | IG + FB Reel | megabox-b-tiktok.mp4 | same caption as the B row |
 
@@ -55,3 +55,17 @@ Mac: AI-generated label on for both. If the 6 PM slot can't be scheduled before 
 | bigcousin | ✓ punch-in, gift box wiggles | ✓ lid flies, sweatshirt rises at 2.7 s | ✓ | ✓ "christmas pregnancy announcement" | ✓ | ✓ 11 s | ✓ | ✓ | 8/8 |
 
 Images: NYE crops of our own listing photos (`listings/nye-kit-photos/`); Big Cousin crops of real Printify renders (`listings/photo-pack/toddler-sweatshirt-big-cousin/`).
+
+## Added by Reel, Sun Dec 6 (READY TO POST, gate 8/8)
+- **Price fix (owner OK'd Dec 5):** the Mega Bundle A/B videos (`megabox-a`, `megabox-b`) were re-rendered with **$14.99** on screen and the CTA "Find MilestoneAndMeaning on Etsy" (voice: "Thirteen pages. Find us on Etsy."). Captions above updated to $14.99. Same files, same Dec 9–12 slots.
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Mon Dec 7, 10:00 AM** | TikTok | `social/reels-v2/siblings/siblings-tiktok.mp4` | Sibling announcement idea: let Santa make the promotion official ⭐ "Promoted by Santa: Big Sister / Big Brother, est. 2027" toddler sweatshirts, printed front and back, 2T–7T, $40.99. Last day tomorrow: order by Dec 8 for Christmas. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #siblingannouncement #pregnancyannouncement #bigsister #bigbrother #christmasreveal |
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| siblings | ✓ punch-in + "PROMOTED" stamp thump | ✓ sweatshirt rises at 2.5 s | ✓ | ✓ "sibling announcement" | ✓ | ✓ 11 s | ✓ | ✓ | 8/8 |
+
+Why this one: the first order (Dec 6) was a Big Cousin + Big Sister toddler sweatshirt pair; Dec 7 is the last full day before the Dec 8 shipping cutoff.
+
