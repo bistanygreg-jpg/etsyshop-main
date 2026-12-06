@@ -44,3 +44,17 @@ Shout follows this for every post, and Bob builds the visuals to it. Static, fla
 - Templates: `social/motion/cyber-specials-reel.html` (printables: fly-in, typing, price slam) and `social/motion/black-lab-mama-reel.html` (shirts: iris reveal, 3D front-to-back flip, colour cycle). Copy one and swap the assets and words.
 - Render: `node social/motion/render.js <file.html> <out.mp4>` (30 fps, H.264, about 30 s per 10 s video).
 - Packs go in `social/wk-<date>-motion-pack/` with an MP4, a cover JPG and captions in `SHOUT_*_campaign.md`. Posting still needs the owner's tap (HQ card).
+
+## 6. Recurring formats in every weekly plan (owner, Dec 6)
+
+Shout puts these in every Sunday plan alongside the motion posts.
+
+**a) "ZOOM IN!" hidden-message post: 1 a week, Instagram + Facebook feed (single image).** The one exception to "single images are for Pinterest only", because its whole job is to make people stop, zoom in and share.
+- Layout: cream paper, a red Yellowtail lead-in ("psst," / "mom," / "okay family,"), "ZOOM IN!" in Fraunces forest green, a gold magnifying glass with **one tiny line (about 11 px at 1080 wide)** in the lens, and the Milestone & Meaning footer. Template and renderer: `social/wk-dec7-zoomin/` (`zoom.html?s=<lead-in>&t=<hidden line>`, `render.js`).
+- The hidden line is the payoff: warm, funny or relatable, written for a parent to send to someone. It is never a price or a hard sell (the caption carries the product, price and "link in bio").
+- The caption opens "Zoom in 🔍" and asks for a send or a tag ("send this to…", "tag the mom who…").
+- Honest: never a line that reads as our own real-life news (e.g. "We're having a baby!"). Original art only: no copyrighted characters (the inspiration post used one).
+- Rotate products: printables Dec 9–23, reveal tees until the shipping cutoff, then year-round shirts and New Year's. Mixtape version: a tiny line on a cassette label.
+- Hawk reads shares and saves at 48 h. A post with more than 10 shares gets a follow-up the next week with the same lead-in.
+
+**b) Compliment campaign: daily, posted by the Mac.** Genuine, post-specific compliments on other accounts' recent posts (Christmas-tradition moms, baby announcements, teachers, nurses, bakers, dog moms, small shops). 10 a day each on Instagram and TikTok @milestonemeaning, 15 from Dec 14 if no warnings; no links or selling; stop for 48 h at the first platform warning. Rules: `social/engagement/compliment-campaign.md` (Mac job step 5b). Hawk tracks profile visits and follows each Monday.
