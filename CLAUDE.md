@@ -29,7 +29,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
   | Product | Price | Etsy listing |
   |---|---|---|
   | Nice List Kit: letter from Santa, Nice List certificate, North Pole toy receipts, reindeer food tags (6/page), 24 Days of Kindness countdown | $6.99 | https://www.etsy.com/listing/4609111971/letter-from-santa-printable-kit-nice |
-  | Christmas Eve Mega Bundle (13 pages): box labels, Santa's magic key tags, North Pole boarding passes, cookie thank-you notes (2/page), Nice List door hangers, round reindeer food tags, cocoa night menu, plus all Nice List Kit pages | $12.99 (live on Etsy since Nov 8, 2026) | https://www.etsy.com/listing/4609141967/christmas-eve-box-printable-bundle-santa |
+  | Christmas Eve Mega Bundle (13 pages): box labels, Santa's magic key tags, North Pole boarding passes, cookie thank-you notes (2/page), Nice List door hangers, round reindeer food tags, cocoa night menu, plus all Nice List Kit pages | **$14.99 on Etsy** (seen Dec 5; owner OK'd keeping it; was $12.99) (live since Nov 8, 2026) | https://www.etsy.com/listing/4609141967/christmas-eve-box-printable-bundle-santa |
   | Kids' Christmas Wish List: wish list, draw-your-wishes page, sibling page, "Received!" cards from Santa's mail room | $3.99 | https://www.etsy.com/listing/4609242348 |
 - **Other items promoted in posts:** big brother/big sister pregnancy announcement shirts, and realistic golf course posters (free shipping). Etsy links, read from each product's Printify Etsy connection on Nov 9, 2026:
   - **Prices in this list are launch prices. Current prices are in the Pricing table below** (Penny checked all 53 Printify products on Nov 25: every variant clears the 20% margin floor).
@@ -92,7 +92,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 |---|---|---|
 | Kids' Christmas Wish List | $3.99, keep | Entry-level impulse buy, in line with single printables (~$2–4). |
 | Nice List Kit | $6.99, keep | 5 pages, mid-range for Santa letter kits. |
-| Christmas Eve Mega Bundle | **$12.99**, set by owner Nov 8 | 13 pages and includes the whole $6.99 kit. Comparable full Christmas Eve bundles sell for about $10–13. It reads as the obvious upgrade: about 2x the price for 2.6x the pages. Don't go below $9.99, or it undercuts the Nice List Kit. |
+| Christmas Eve Mega Bundle | **$14.99** live on Etsy (seen Dec 5, owner OK'd; set at $12.99 on Nov 8) | 13 pages and includes the whole $6.99 kit. Comparable full Christmas Eve bundles sell for about $10–13. It reads as the obvious upgrade: about 2x the price for 2.6x the pages. Don't go below $9.99, or it undercuts the Nice List Kit. |
 | Kids tees (Big Brother/Sister/Cousin, Nice List, Cookie, Reindeer) | **$20.99** with front + back (Nov 22) | Cost $13.92 with the back print; about $4.80 profit (23%). Front-only kids tees would be $19.99 (cost $7.36). |
 | Toddler tees (Big Brother/Sister/Cousin, Nice List) | **$26.99** with front + back (Nov 22) | Cost $18.14 with the back print; 20%+ margin. |
 | Adult tees (all) | **$23.99**, 2XL **$26.99**, 3XL **$28.99** with front + back (Nov 22) | Cost $16.48 / $18.33 / $19.53 with the back print; 20%+ margin. Competitor tees show $13–25, so we're at the top. |

@@ -286,3 +286,6 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Metricool Dec 1–14:** 10 posts, all PENDING and clean (AI flags on, true prices, Dec 8 cutoff). The Dec 1 10 AM "last day" post is accurate: CYBER26 ends at midnight tonight. December count: 10 posts (16 network posts). The Canva AI allowance is used up until Dec 31, so new videos come from our own pipeline.
 - **Went out (TikTok):** Black Lab Mama catch-up (Nov 29, 48 views), Cyber Monday (Nov 30, 5 views so far). Nothing missing.
 - **Watch today:** at 10 AM, the first Metricool TikTok under @milestonemeaning.
+
+## Dec 6 (Archie): AI scenes, Black Lab Mama
+- `social/ai-scenes/black-lab-mama/`: 3 approved Leonardo scenes (01-walk-back, 02-rug-front, 04-hand-front), print-checked against Printify 6b0247b031af62c93600c220. 03-garden-back rejected (lettering cut), kept only in Dropbox `ai-scenes/`. Social use only, AI label + caption line. Shout can now make an IG/FB carousel or Reel for Black Lab Mama (Etsy 4622869328).
