@@ -151,3 +151,10 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 
 ## 2026-12-06 (owner chat)
 - Owner approved a **personalization pilot** (Printify's free Personalization tool, from their Dec 6 "first sale" email): Bob's next run builds a personalized Big Sister toddler sweatshirt (name + editable year) as a new draft instead of a trend design. Brief: backlog item P1. Live reveal listings stay untouched.
+
+## 2026-12-06 (Bob, 1:13 PM run)
+- First order is **in production** (owner sent it this morning).
+- Published 1 listing: Room Parent Committee (Printify 6b10606b683ba99dde0cca99); the Etsy link hadn't synced at run time, so the next run reads it back.
+- Redesign rollout: complete (nothing left to do).
+- Today's design (owner priority P1): **Personalized Big Sister toddler sweatshirt** 6b15a62cd3cf4df8eb0e64e8. Same "Promoted by Santa / Big SISTER" lockup with the year removed from the art, so the buyer's name and year can be Printify Personalization text layers underneath (previews with "Mia" and "Alexandria" both fit: `design/apparel-kit/personal1.html`). Same back print. $43.99 (20% floor + $3), margin 25.7%. The Printify API can't add personalization text layers, so job step 0c in `docs/shout-chrome-posting.md` has the Mac add them and publish it (that day's 1 listing). Rubric 5/5/5/4/4/5. No worn kit yet: Printify's mockups won't show the name until the layers exist.
+- Queue: Soup Season Dec 7, Mile Club Dec 8, Backyard Birding Dec 9, Morning Walk Dec 10; P1 whenever the Mac finishes step 0c.

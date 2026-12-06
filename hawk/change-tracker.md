@@ -87,6 +87,7 @@
 | Dec 4 | Printables Pinterest push: 6 pins Dec 5–10 at 8:30 PM (Mega Bundle ×3, Nice List Kit ×3); first printables posts since Dec 2 | 4609141967, 4609111971 | Pinterest → Etsy visits | |
 | Dec 5 | New listing: Snack Board Society (Comfort Colors) | 4633119849 | Etsy search (charcuterie / galentines gift) | |
 | Dec 6 | **FIRST ORDER**: Big Cousin + Big Sister toddler sweatshirts (2T), $89.56 before tax. Source not yet known (Big Cousin had pins Dec 1–5 and is the top-viewed listing) | 4618717339, 4617297824 | check the order's traffic source in Etsy on Monday | |
+| Dec 6 | New listing: Room Parent Committee (Comfort Colors) | (Etsy link pending) | Etsy search (room mom / teacher-parent gifts) | |
 
 ## Weekly snapshots (last 7 days unless marked)
 

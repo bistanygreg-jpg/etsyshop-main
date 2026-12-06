@@ -21,6 +21,13 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
 
 ## Job steps (read by the Mac job on every run; the cloud agents keep this section current)
 
+0c. **Personalization pilot (owner-approved Dec 6), do once, after the TODAY FIRST items.** In Printify (Products), open **"Personalized Big Sister Sweatshirt Toddler…"** (product id 6b15a62cd3cf4df8eb0e64e8, an unpublished draft) → Edit design → **Front**:
+   1. Add a **text layer** "Mia": an italic serif (Fraunces if listed, else Playfair Display Italic or the closest italic serif), colour **#8D1B1B**, centred under the green line beneath SISTER, about half the height of the SISTER letters. Turn on **Personalization** for it: label "Name", max **12** characters.
+   2. Add a second **text layer** "EST. 2027": a bold condensed sans (Barlow Condensed, Oswald or similar), colour **#204D39**, wide letter-spacing, centred below the name. Personalization on: label "Year line", max **10** characters, default "EST. 2027".
+   3. Type "Alexandria" into the name layer to check it fits inside the print area (shrink-to-fit if offered), then set it back to "Mia". Save.
+   4. **Publish it to Etsy** (this is that day's 1 new listing; Bob skips his own publish on a day this happens). Check the Etsy listing shows the personalization box.
+   5. One HQ feed line with the Etsy link. If Printify doesn't offer Personalization for this product or the editor blocks you, stop, leave it unpublished and report on HQ. Never edit the live Big Sister listing 4617297824.
+
 0b. **TikTok + Reels (from Dec 4): post only from packs named `social/TIKTOK_*_pack.md` with status READY TO POST and a gate log of 8/8** (built by Reel to `social/tiktok-standard.md`). Current: `social/TIKTOK_reels-v2_pack.md` (first post today, Dec 4, 6 PM). The older `wk-dec2-tiktok-native` pack is superseded; don't post it. Follow `docs/OPERATING_PLAN.md`.
 0a. **Leonardo AI scenes: READY (owner logged in Dec 4).** Do `social/ai-scenes/LEONARDO_job.md` this run, after the TODAY FIRST items: 4 Black Lab Mama scenes, free credits only, never buy. Upload them through the link on HQ to-do `t-leonardo-mac-dec3`, then one HQ feed line.
 0. **Before step 1: if `listings/etsy-upload-queue.md` has a "TODAY FIRST" section, do it first, in order (added Dec 1; the owner said time is short). Then continue with the steps below.**
