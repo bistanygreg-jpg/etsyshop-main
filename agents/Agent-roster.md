@@ -54,6 +54,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 22 | `SHOUT_cyber-week-motion_campaign.md` (social/wk-nov25-motion-pack): 3 reels (Nice List Kit, Hot Cocoa, Black Friday) + 2 pins, Nov 25–29; card `ap-shout-motion-nov25` | Hawk: hold rate, watch time, link taps, social and Pinterest visits Nov 23–29 |
 | Nov 29 | `SHOUT_wk-nov30_campaign.md` (social/wk-nov30-motion-pack): new "Promoted by Santa" reveal reel + 5 worn-kit TikToks, Dec 1–6, all scheduled in Metricool (ids 446736400–446736652); IG/FB copies for the Mac job. Hawk: TikTok views per post, Social/Direct visits, shirt orders before Dec 8 |
 | Dec 1 | `SHOUT_couples-party_campaign.md` (social/wk-dec1-couples): first AI-people video, couples party in the Mulled + No Nog crewnecks, Dec 2 6 PM TikTok/IG/FB (448731562). Hawk: shares, saves, crewneck visits |
+| Dec 6 | `SHOUT_wk-dec7_campaign.md` (social/wk-dec7-plan): week Dec 7–13. Last 2 Metricool December slots: Wish List pin Dec 11 (456751023) and reindeer food tags pin Dec 12 (456751052), so December is at 20/20. Reel briefs for Dec 8 (last-day reveal sweatshirt) and Dec 11–13 (Wish List, reindeer food, Mega Bundle A/B winner). Mac IG/FB: Dec 8 reveal cross-post, Dec 9 Black Lab Mama AI carousel (AI label), Dec 13 Wish List. Hawk: Pinterest outbound clicks on the new pins, IG saves on the AI carousel, Dec 8 sweatshirt orders. |
 
 ## Reel activity log
 

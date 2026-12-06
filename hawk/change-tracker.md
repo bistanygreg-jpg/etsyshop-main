@@ -97,3 +97,6 @@
 | Nov 23 | | | | | | | | | | |
 | Nov 27 (owner screenshot, traffic sources only) | 17 (sum of sources) | ? | ? (none reported) | ? | 0 | 6 (app & other pages) | 1 visit (spend ?) | 0 / 0 / 0 / 0 (Etsy counts 0 social) | 7 | ? |
 | Nov 30 (Mac read Nov 29 + owner screenshots) | 23 (7 days, Mac Nov 29) | ? (Nov 29 today: 20; Nov 30 Cyber Monday today: 0) | 0 | $0 | ? (was 0) | ? | 597 views / 11 clicks / $4.10 (30 days, Mac Nov 29) | IG ~138 views on 2 reels / FB ? / Pin ? / TikTok 413 views on 6 posts | ? | ? |
+| Dec 6 (live Dec 11–12) | First Wish List pin + reindeer food tags pin (Metricool, last 2 December slots) | Wish List 4609242348, Nice List Kit 4609111971 | Pinterest | |
+| Dec 6 (live Dec 9) | First IG/FB carousel with AI people (Black Lab Mama, AI-labeled) | Black Lab Mama 4622869328 | Instagram, Facebook | |
+| Dec 6 (live Dec 8) | "Last day to order for Christmas" reveal sweatshirt post (real cutoff) | Toddler/youth reveal sweatshirts | TikTok, Instagram, Facebook | |

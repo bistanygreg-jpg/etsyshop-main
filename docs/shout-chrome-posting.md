@@ -44,6 +44,7 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
 
 1. **Post the packs (daily).**
    - Read the newest `social/wk-*-pack*/SHOUT_*_campaign.md` files on the branch at https://github.com/bistanygreg-jpg/etsyshop-main/tree/claude/focused-dirac-hd5erf/social. Files download from raw.githubusercontent.com.
+   - **Week Dec 7–13 IG/FB:** `social/wk-dec7-plan/SHOUT_wk-dec7_campaign.md` §3 (Dec 8 6 PM reveal cross-post, Dec 9 Black Lab Mama AI carousel with Meta's AI label ON, Dec 13 Wish List cross-post). Its Pinterest rows are Metricool's; don't post them.
    - Post or schedule every item dated today or tomorrow from packs marked READY TO POST or APPROVED; a "WAITING" pack counts as ready unless its HQ card was rejected.
    - Avoid duplicates: check the HQ feed for "scheduled" lines, Meta Business Suite Planner, TikTok Studio's scheduled list and Pinterest's scheduled pins first.
    - **TikTok** (TikTok Studio, the account must be @milestonemeaning): schedule at the listed time. Videos upload as MP4; slides use `slide-N.jpg` in photo mode. Turn on "AI-generated content". Add a sound from the app's commercial library at about 20% volume when the pack asks for one.
