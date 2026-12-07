@@ -16,7 +16,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 **`docs/OPERATING_PLAN.md` is the team's rulebook** (owner's visual copy: claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV). Read it every run. In short:
 - **One home:** this team workspace session, branch `claude/focused-dirac-hd5erf`, one HQ. No other sessions, branches or repos for shop work.
-- **One job per device:** cloud builds (never posts to TikTok or clicks in Etsy); the MacBook's Mac Chrome agent posts and edits Etsy (never builds); the owner's phone approves and uploads Mixtape phone kits.
+- **One job per device:** cloud builds (never posts to TikTok or clicks in Etsy); the MacBook's Mac Chrome agent posts and edits Etsy (never builds); the owner's phone only approves new spending (no operational role, Dec 7).
 - **Nothing ships unchecked:** every TikTok/Reel passes the 8-point gate in `social/tiktok-standard.md` (hook with motion in 1 s, moment before product, Kokoro voice + captions, keyword triple from `social/keyword-library.md`, no still frames, 7–12 s loop, one CTA, labels). Recovery plan: `social/TIKTOK_RECOVERY_PLAN.md` (approved Dec 4).
 - **Upskills (Dec 4):** **Reel** (new, daily 9:37 AM) builds every video. **Riff** builds Mixtape to the same standard: 7 agent-posted posts a week, real motion only (**owner, Dec 7: no accountable role for the owner**, so no phone kits; products sit on the profile's Shop tab, and the Mac tags a product only where TikTok's web tools allow it). **Hawk** adds TikTok hold rate and watch time, with kill (<150 views at 48 h) and scale (>500 → 3 variations) rules. **Reach** refreshes the keyword library every Tuesday. **Shout** plans and captions; Reel makes the videos.
 - **Owner commands in this workspace:** "status", "catch me up", "Run <agent> now".
@@ -66,7 +66,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Nov 28 (owner: "time to release some new products"):** published 4 black Gildan 18000 crewnecks (provider 39, the same art as the tees, front and back) at $34.99, 2XL $37.99. That's about a 22% margin after cost and TikTok's 6% fee; TikTok price rule: price ≥ cost ÷ 0.74. The four: Can't Talk Burning a CD 6b0ad6d020b7c9f84d101750, Totally Analog 6b0ad6d313291a501407a268, Sleepover Season 6b0ad6d5166244c57a05d535, Roller Rink Regular 6b0ad6d813291a501407a269. Mugs were left out because tee art made for black shirts may not read on a white mug.
 - **Weekly TikTok trend check (owner, Nov 30):** on Mondays the Mac agent reads TikTok Creative Center's free top-products and hashtag trends (job step 3c) and posts a "TikTok trends <date>" line on HQ. Riff and Bob use it for Mixtape designs and hooks; Reach folds it into the Tuesday brief. Paid trend tools stay off (no-spend rule).
 - **Product links (Nov 30):** TikTok attaches a Shop product only at posting, and the desktop uploader the Mac agent uses doesn't offer it on this account, so (until Dec 7) Mixtape product videos were posted by the owner from the phone. **From Dec 7 the owner has no posting role:** the Mac posts every Mixtape row, from the Claude desktop app's built-in browser (Mixtape) while Chrome stays on Milestone & Meaning.
-- **TikTok Shop violation (seen Nov 30, dated Nov 25):** **two** Mixtape videos (both about Nov 25–26) were flagged under TikTok Shop's Still Frame Content Policy ("three or more consecutive nearly identical frames", needs real movement and human interaction): −4 points each (−8 total, Creator Health Rating) and reduced visibility. Our animated-still videos (mockup windows, Ken Burns scenes, end cards) are exactly this, so **all Mixtape posting is on hold** until the format changes. Shoppable videos need real filmed footage (a person, real motion).
+- **TikTok Shop violation (seen Nov 30, dated Nov 25):** **two** Mixtape videos (both about Nov 25–26) were flagged under TikTok Shop's Still Frame Content Policy ("three or more consecutive nearly identical frames", needs real movement and human interaction): −4 points each (−8 total, Creator Health Rating) and reduced visibility. Our animated-still videos (mockup windows, Ken Burns scenes, end cards) are exactly this, so Mixtape posting was on hold. **From Dec 7 (wk-dec7 pack) only fully animated videos post** (no photos or slow zooms, every frame moves, checked frame by frame); product videos still need real-motion footage.
 - Don't put Milestone & Meaning products in that store or Mixtape products on Etsy.
 - **From Nov 24 its posting is automated too:** the owner logged the Mixtape TikTok into the Mac's Chrome next to @milestonemeaning. Its packs live in `mixtape/` (committed so the Mac agent can fetch them; the repo is public). The Mac agent posts them, tags each video's TikTok Shop product, and runs the engagement steps, always checking which account is active. The weekly agent "Riff" builds the next week's Mixtape pack. Default voiceover voice: Kokoro af_nicole (soft).
 
@@ -149,7 +149,7 @@ Facts from HQ (as of Nov 8, 2026):
 | Mack | Manager: routes approvals, daily brief. **Already on autopilot**: "Daily brief" scheduled task, 8:52 AM ET | Scheduled-task prompt |
 | Penny | Listings and prices | `.claude/skills/penny-listings-pricing` |
 | Bob | Product design and production | `.claude/skills/bob-design-production` |
-| Reel | Short-form video producer: every TikTok/Reel to the 8-point standard, Mixtape phone kits (added Dec 4) | `.claude/skills/reel-video-producer` |
+| Reel | Short-form video producer: every TikTok/Reel to the 8-point standard (added Dec 4) | `.claude/skills/reel-video-producer` |
 
 Subagent definitions are in `.claude/agents/`. Research lives in `research/`, listing copy in `listings/`.
 
@@ -173,7 +173,7 @@ Subagent definitions are in `.claude/agents/`. Research lives in `research/`, li
 | Hawk | Weekly shop check, **in the team workspace since Nov 10** (writes `hawk/Hawk-log.md` and HQ stats; the old claude.ai Hawk task is paused) | Mondays 7:43 PM |
 | Reach | Weekly research brief | Tuesdays 1:37 PM |
 | Penny | Weekly listings and price check | Wednesdays 3:41 PM |
-| Reel | **Daily video build** (added Dec 4): tomorrow's TikToks to the 8-point standard, packs for the Mac, Mixtape phone kits | Daily 9:37 AM |
+| Reel | **Daily video build** (added Dec 4): tomorrow's TikToks to the 8-point standard, packs for the Mac | Daily 9:37 AM |
 | Bob | **Daily Printify drop: publishes 1 listing a day with no tap, builds 1 new design and its worn kit, and rolls out redesigns** (since Nov 24; plus listing images on Thursdays) | Daily 1:13 PM |
 
 - **No new spending** (owner, Nov 8, 2026; the only exception is the approved 7-day Etsy Ads test): no ads, boosts, paid upgrades, trials, samples or purchases. The only allowed cost is the standing Etsy listing fee (1 new listing a day, published by Bob). Shout schedules and posts without a tap (owner, Nov 24). When Metricool's free slots run out, posts become ready-to-post packs for the Mac Chrome job.
