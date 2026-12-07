@@ -102,3 +102,4 @@
 | Dec 6 (live Dec 8) | "Last day to order for Christmas" reveal sweatshirt post (real cutoff) | Toddler/youth reveal sweatshirts | TikTok, Instagram, Facebook | |
 | Dec 7 | Compliment campaign: 10 genuine comments/day per account (IG, TikTok), 15 from Dec 14 | – (accounts) | Instagram, TikTok profile visits and follows | |
 | Dec 7 | ZOOM IN! hidden-message image posts (3: reveal, Nice List, Mega Bundle) | reveal sweatshirts, 4609111971, 4609141967 | Instagram/Facebook shares and saves | |
+| Dec 7 | Published Soup Season Society tee | 4634613494 | Etsy search | |

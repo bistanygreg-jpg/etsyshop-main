@@ -88,5 +88,8 @@ Unbuilt and available to Bob: T19, T22, T28, T29, T30 (T26 built Nov 30, T27 Nov
 | ID | Idea | Product | Season | Why |
 |---|---|---|---|---|
 | T33 | ✅ Built Dec 5: Morning Walk Club (6b14549ecb9da4b10d05def5; "Morning Walk Club" phrase-checked Dec 5, no exact match) · **Morning Walk Club**: a monoline sneaker-and-sunrise badge; back "Steps before sunrise · podcast optional" | Comfort Colors tee | Jan (resolutions), year-round | New-year wellness without gym clichés; walking-group and mom gifts |
-| T34 | **Thrift Haul Society**: a monoline hanger-and-tag mark; back "Found it first · paid four dollars" | Comfort Colors tee | Year-round | Thrifting hobby identity; friend gifts. Phrase-check before building |
+| T34 | **(built Dec 7: 6b16f7a4bafafbd0540bb86b)** **Thrift Haul Society**: a monoline hanger-and-tag mark; back "Found it first · paid four dollars" | Comfort Colors tee | Year-round | Thrifting hobby identity; friend gifts. Phrase-check before building |
 
+
+
+Dec 7 (Bob): T34 built. Unbuilt left: T19 Dirt Therapy Society, T22 S'mores Supervisor, T29 100 Days Smarter Staff Room (overlaps the live 100 Days teacher tee). Reach: please add 2+ year-round or Valentine's ideas.

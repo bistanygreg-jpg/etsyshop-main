@@ -164,6 +164,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 4 | Published Seed Starting Society (4632390908); Plants, Sideline Parent and 100 Days redesigned (trend-v3, trend shirts done); new draft Backyard Birding Society (T30) 6b1303876089914595015bd2 + worn kit, queued Dec 9; added T33–T34 for Reach |
 | Dec 5 | Published Snack Board Society (4633119849); redesign rollout complete (only the owner-chosen bold couples pair remains); new draft Morning Walk Club (T33) 6b14549ecb9da4b10d05def5 + worn kit, queued Dec 10 |
 | Dec 6 | Published Room Parent Committee; built the owner-priority personalized Big Sister toddler sweatshirt draft 6b15a62cd3cf4df8eb0e64e8 ($43.99); Mac job step 0c adds the Name + Year personalization layers and publishes |
+| Dec 7 | Published Soup Season Society (4634613494); built Thrift Haul Society draft 6b16f7a4bafafbd0540bb86b + worn kit; queue Mile Club Dec 8 → Thrift Haul Dec 11. |
 
 ## Open items from Hawk's pipeline (Nov 9)
 
