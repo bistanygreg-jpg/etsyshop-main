@@ -85,3 +85,10 @@ Real urgency only: Dec 8 is the actual US Christmas shipping cutoff we've used a
 
 
 **Dec 7 (owner picked the new voice):** `lastday`, `megabox-a` and `megabox-b` were re-voiced with the cheerier "mm_cheery" voice (Bella + Nova blend, natural pauses). Same files, same captions and times: post them as listed.
+
+## Added Dec 7: first "Moments" story video (READY TO POST, gate 8/8)
+Posting rows and captions: `social/wk-dec7-moments/SHOUT_moments_campaign.md` (TikTok Fri Dec 11 10 AM; IG/FB Reel Sun Dec 13 12 PM).
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| moments-wishlist | ✓ punch-in, the list writing itself with a moving pencil | ✓ story for 7.6 s, then the Wish List page | ✓ cb-2 voice + captions | ✓ "christmas wish list printable" | ✓ writing, push-in, glow, snow, drift | ✓ 11.5 s | ✓ Find on Etsy | ✓ AI voice line | 8/8 |
