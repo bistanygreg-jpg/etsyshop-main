@@ -11,9 +11,11 @@
 | Instagram @milestoneandmeaning | 15 | 40 | Recent posts (under 48 h) from the target list below |
 | TikTok @milestonemeaning | 15 | 40 | Same |
 | Mixtape TikTok | 5 (its pack's outreach rule) | 20 | 90s nostalgia creators |
+| Facebook Page (Milestone & Meaning), **added Dec 7** | 5 | 20 | Recent public posts on other **Pages** (mom/holiday-craft creators, small shops, teacher pages), commenting **as the Page**. Not in Groups (group rules ban promo-style comments) and never on personal profiles |
+| Pinterest, **added Dec 7** | 0 (comments get little reach there) | – | Instead **save 10 relevant pins a day** from other creators to our boards (Christmas Eve box ideas, sibling announcements, Little Moments Worth Keeping). Fresh, active boards help our own pins get shown |
 
 - **Pace:** spread them through the run, at least 45–60 s apart. Never post 15 in a row.
-- **Week 1 (Dec 7–13): start at 10 comments per account per day.** Go up to 15 from Dec 14 if no warnings appeared.
+- **Week 1 (Dec 7–13): start at 10 comments per account per day on Instagram and TikTok, 5 on Facebook.** Instagram and TikTok go up to 15 from Dec 14 if no warnings appeared; Facebook stays at 5 until Hawk sees results.
 - **Stop at the first warning** ("Try again later", "action blocked", "We restrict certain activity", a comment that won't post, or a captcha). Stop commenting on that account for 48 h and post it on HQ the same run.
 
 ## Who to compliment (search terms and hashtags)
