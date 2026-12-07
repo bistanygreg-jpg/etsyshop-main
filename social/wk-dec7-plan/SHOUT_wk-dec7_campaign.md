@@ -70,6 +70,9 @@ Reply-prompt rule: A and B end with an easy question (2 of 3 this week; C doesn'
 ## 4. Pinterest overflow (Mac, native Pinterest, only if a slot is free)
 Complete Bundle ($19.99) pin, saved natively by the Mac from the listing URL once it finds the link (job TOP PRIORITY, Dec 7). The NYE pin (Dec 11, native) is already in the Mac queue.
 
+## 3b. Moments storytelling (new, owner Dec 7)
+`social/wk-dec7-moments/`: story video "the last year she writes to Santa" replaces the Fri Dec 11 Wish List TikTok brief and the Sun Dec 13 IG/FB Wish List cross-post (Caption C); 2 native Moments pins Dec 9 and Dec 12.
+
 ## 4a. ZOOM IN! hidden-message posts (owner liked the format, Dec 6)
 IG+FB single images Mon Dec 7 8:30 PM (reveal sweatshirts), Wed Dec 9 7 PM (Nice List Kit), Thu Dec 10 7 PM (Mega Bundle): `social/wk-dec7-zoomin/`.
 

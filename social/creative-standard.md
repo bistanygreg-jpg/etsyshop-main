@@ -58,3 +58,9 @@ Shout puts these in every Sunday plan alongside the motion posts.
 - Hawk reads shares and saves at 48 h. A post with more than 10 shares gets a follow-up the next week with the same lead-in.
 
 **b) Compliment campaign: daily, posted by the Mac.** Genuine, post-specific compliments on other accounts' recent posts (Christmas-tradition moms, baby announcements, teachers, nurses, bakers, dog moms, small shops). 10 a day each on Instagram and TikTok @milestonemeaning, 15 from Dec 14 if no warnings; no links or selling; stop for 48 h at the first platform warning. Rules: `social/engagement/compliment-campaign.md` (Mac job step 5b). Hawk tracks profile visits and follows each Monday.
+
+**c) "Moments" storytelling: 1 story post a week (IG + FB + TikTok) and 2 "Moments" pins a week (owner, Dec 7).** Why: posts were almost all product; story gives people a reason to follow before they're ready to buy. Brand belief (our own words): *"Slow days, fast years. We make the small things that help you keep the moments."*
+- **Honest framing only:** never an invented founder or customer story presented as real (house rule: no made-up backstory). Use clearly framed vignettes ("POV:", "Imagine…", "Someday…") or the brand belief. Don't borrow the famous "the days are long but the years are short" line word for word.
+- **Shape (video):** the emotional moment first (no product for the first ~7 s), then a soft product close with the price and "Find MilestoneAndMeaning on Etsy". House voice (Chatterbox cb-2), captions, the 8-point gate.
+- **Pinterest:** board **"Little Moments Worth Keeping"**, search-style titles ("Christmas Eve traditions to start this year", "How to tell a big sister about the new baby"), each linking to the matching listing. Posted natively by the Mac when Metricool's free slots are used up.
+- First set (Dec 7): `social/reels-v2/moments-wishlist/` (the last year she writes to Santa → Wish List) and `social/wk-dec7-moments/` pins.

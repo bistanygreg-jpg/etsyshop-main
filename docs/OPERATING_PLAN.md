@@ -29,7 +29,7 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 - **Wed 3:41 PM:** Penny listings + prices.
 - **Thu:** Mac second stats read; Bob listing images.
 - **Fri:** Reel prepares next week's A/B hook pair.
-- **Sun 2:23 PM:** Shout next week's social plan (always with 1 "ZOOM IN!" post and the daily compliment campaign, `social/creative-standard.md` §6); **4:19 PM** Riff Mixtape week (3 shoppable + 4 nostalgia).
+- **Sun 2:23 PM:** Shout next week's social plan (always with 1 "ZOOM IN!" post, 1 "Moments" story video + 2 Moments pins, and the daily compliment campaign, `social/creative-standard.md` §6); **4:19 PM** Riff Mixtape week (3 shoppable + 4 nostalgia).
 
 ## Owners (one per job; blocked → one HQ to-do, nobody silently redoes it)
 | Job | Owner | Checks it |
