@@ -7,7 +7,7 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 2. **One job per device.**
    - **Cloud (team workspace):** builds every design, video, caption and listing change; commits; schedules Metricool; edits Printify; writes HQ. Never posts to TikTok or clicks in Etsy.
    - **MacBook (Mac Chrome agent, Claude desktop app):** posts TikTok (both accounts) and Meta from ready packs; Etsy edits and uploads; Leonardo; stats Mon + Thu; replies. Reads its steps from this branch. Never builds content or edits the repo.
-   - **Owner's phone:** reads the 8:52 brief and HQ, approves spend, uploads Mixtape phone kits and taps the product. Gives instructions only in the team workspace chat.
+   - **Owner's phone:** reads the 8:52 brief and HQ and approves new spending. **No operational role (owner, Dec 7: "I don't want to have an accountable role in this process")**: no uploads, no product tapping, no to-dos that block the team. Gives instructions only in the team workspace chat.
 3. **Nothing ships unchecked.** Every video passes the 8-point gate in `social/tiktok-standard.md`. A fail goes back to its maker; it is never posted "to keep the cadence".
 
 ## Daily route (ET)
@@ -15,11 +15,10 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 |---|---|---|---|
 | 7:17 AM | Day check: Dropbox, Metricool, yesterday's posts, HQ; fix gaps, re-queue misses | Archie | Cloud |
 | 8:52 AM | Brief to the owner | Mack | Cloud → phone |
-| 9:37 AM | Build tomorrow's videos (2 per account) to the standard; Mixtape phone kits | **Reel** | Cloud |
+| 9:37 AM | Build tomorrow's videos (2 per account) to the standard | **Reel** | Cloud |
 | 10:00 AM | Today's TikToks go live (scheduled the day before) | Mac | MacBook |
 | after Reel | Gate check of Reel's new videos (8 points + contact sheet) | Archie (or Reel self-check logged on HQ) | Cloud |
 | 11:47 AM | Schedule tomorrow's TikToks + IG/FB, Etsy queue, Leonardo, replies | Mac Chrome agent | MacBook |
-| when notified | Mixtape phone kit: upload + tap product | Owner | Phone |
 | 1:13 PM | 1 listing, redesigns, 1 new design + worn kit | Bob | Cloud |
 | 6:00 PM | Second TikTok slot (only when planned) | Mac | MacBook |
 | Evening | One HQ report line | Mac | MacBook |
@@ -37,9 +36,9 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 |---|---|---|
 | Video scripts + edits (TikTok, Reels) | Reel | Archie |
 | Weekly social plan, captions, Metricool pins | Shout | Reach / Archie |
-| Mixtape plan + phone kits | Riff (built to Reel's standard) | Archie |
+| Mixtape plan + videos (all agent-posted) | Riff (built to Reel's standard) | Archie |
 | Posting TikTok + Meta | Mac Chrome agent | Archie |
-| Mixtape product link | Owner (phone) | Riff |
+| Mixtape product link | Mac (only where TikTok's web tools offer it; otherwise the profile's Shop tab carries the products) | Riff |
 | Calendar hygiene, re-queues, memory files | Archie | Mack |
 | Designs + listings | Bob | Penny |
 | Titles, tags, prices | Penny | Hawk |
@@ -52,8 +51,8 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 2. **Script** (Reel): 1-second hook, the moment, spoken keyword, CTA.
 3. **Build** (Reel): real motion from frame 1, Kokoro af_nicole voice, synced captions, 7–12 s, loops.
 4. **Gate**: all 8 points + contact sheet; any miss → back to step 3.
-5. **Package**: Milestone → caption + time row in the week's `TIKTOK_*` pack for the Mac. Mixtape shoppable → phone kit in `mixtape/<week>/phone/` (final mp4 with voice + product name + caption) and an HQ to-do for the owner.
-6. **Post**: the Mac schedules in TikTok Studio; the owner attaches Mixtape products.
+5. **Package**: Milestone → caption + time row in the week's `TIKTOK_*` pack for the Mac. Mixtape → row in the week's `MIXTAPE_*` pack for the Mac (no phone kits, no owner to-dos).
+6. **Post**: the Mac posts both accounts: Milestone from Chrome, Mixtape from the Claude desktop app's built-in browser (its own saved login, so no signing out and in).
 7. **Measure** at 48 h: under 150 views → retire that hook; over 500 → 3 variations that week.
 
 ## Waking the team (owner)
