@@ -69,3 +69,16 @@ Images: NYE crops of our own listing photos (`listings/nye-kit-photos/`); Big Co
 
 Why this one: the first order (Dec 6) was a Big Cousin + Big Sister toddler sweatshirt pair; Dec 7 is the last full day before the Dec 8 shipping cutoff.
 
+
+## Added by Reel, Mon Dec 7 (READY TO POST, gate 8/8)
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Tue Dec 8, 10:00 AM** | TikTok | `social/reels-v2/lastday/lastday-tiktok.mp4` (cover `lastday-cover.jpg`) | Christmas pregnancy announcement, last call 🎁 Today, Dec 8, is the last day to order for US Christmas delivery. Wrap it as the last gift; when they open it, everyone reads "Promoted by Santa." Big sister, big brother or big cousin toddler sweatshirts, printed front and back. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #pregnancyannouncement #christmasbabyreveal #bigsister #siblingannouncement #babyannouncement |
+| **Tue Dec 8, 6:00 PM** | IG + FB Reel (Meta Business Suite) | lastday-tiktok.mp4 | Caption A in `social/wk-dec7-plan/SHOUT_wk-dec7_campaign.md` §3 |
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| lastday | ✓ punch-in + gift box wobbling from 0.3 s | ✓ lid flies at 3.8 s, sweatshirt lifts out, "PROMOTED" stamp at 5.6 s | ✓ af_nicole + synced captions | ✓ "christmas pregnancy announcement" (chip, spoken, caption) | ✓ snow, wobble, drift throughout | ✓ 11.5 s | ✓ Find on Etsy | ✓ AI line + label | 8/8 |
+
+Real urgency only: Dec 8 is the actual US Christmas shipping cutoff we've used all season. After Dec 8, don't post this file.

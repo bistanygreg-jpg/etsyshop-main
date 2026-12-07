@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:#F3ECDD}
+.snow i{position:absolute;top:0;width:14px;height:14px;border-radius:50%;background:#C9A24A;opacity:.35;animation:fall linear infinite}
+.h{font-family:Fraunces;font-weight:800;color:#204D39;text-align:center;line-height:1.02}
+.ph{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(40,30,20,.25);background:#fff}
+.ph img{width:100%;display:block}
+.box{position:absolute;left:290px;top:1020px;width:500px;height:360px;background:#8D1B1B;border-radius:14px;box-shadow:0 30px 60px rgba(60,20,20,.35);z-index:4}
+.box:before{content:"";position:absolute;left:220px;top:0;width:60px;height:100%;background:#C9A24A}
+.lid{position:absolute;left:270px;top:960px;width:540px;height:100px;background:#a52424;border-radius:14px;z-index:5}
+.lid:before{content:"";position:absolute;left:240px;top:0;width:60px;height:100%;background:#d8b45a}
+.bow{position:absolute;left:470px;top:880px;width:140px;height:100px;z-index:6}
+.bow i{position:absolute;top:10px;width:70px;height:70px;border:16px solid #C9A24A;border-radius:50% 50% 50% 0}
+.stamp{position:absolute;left:190px;top:330px;width:700px;padding:30px 0;border:14px solid #8D1B1B;border-radius:24px;text-align:center;font:700 110px/1 'Barlow Condensed';letter-spacing:10px;color:#8D1B1B;rotate:-7deg;z-index:7;background:rgba(243,236,221,.85)}
+.stamp small{display:block;font:700 42px/1.2 'Barlow Condensed';letter-spacing:8px;margin-top:10px}
+.cal{position:absolute;left:50px;top:1060px;width:190px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.15);text-align:center;z-index:8}
+.cal b{display:block;background:#8D1B1B;color:#fff;font:700 40px 'Barlow Condensed';letter-spacing:6px;padding:6px 0}
+.cal span{display:block;font:800 110px/1.1 Fraunces;color:#204D39}
+@keyframes wob{0%,100%{transform:rotate(0)}20%{transform:rotate(-4deg)}40%{transform:rotate(4deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(2deg)}}
+@keyframes lidoff{to{transform:translate(-380px,-520px) rotate(-40deg);opacity:0}}
+@keyframes lift{from{transform:translateY(560px) scale(.55)}to{transform:translateY(0) scale(1)}}
+@keyframes thump{0%{transform:scale(2.4);opacity:0}55%{transform:scale(.92);opacity:1}75%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes boxdown{to{transform:translateY(700px);opacity:0}}
+</style></head>
+<body data-duration="11800">
+<div class="snow" id="snow"></div>
+<div class="chip" style="opacity:0;animation:show 3700ms 100ms both;background:#204D39;color:#fff">christmas pregnancy announcement</div>
+<div class="cal" style="animation:show 3700ms 100ms both"><b>DEC</b><span>8</span></div>
+<!-- S1 0-3.75: box shakes, last day -->
+<div class="sc" style="animation:show 3750ms both">
+ <div class="h" style="position:absolute;top:330px;left:30px;right:30px;font-size:118px;animation:punch 600ms both">Last day<br><i style="font-style:italic;color:#8D1B1B">to order it</i><br>for Christmas.</div>
+ <div style="position:absolute;inset:0;transform-origin:540px 1200px;animation:wob 700ms 300ms ease-in-out infinite">
+  <div class="box"></div><div class="lid"></div><div class="bow"><i style="left:0;rotate:-45deg"></i><i style="right:0;rotate:135deg"></i></div>
+ </div>
+</div>
+<!-- S2 3.75-7.9: lid flies, sweatshirt lifts out, stamp -->
+<div class="sc" style="animation:show 4150ms 3750ms both">
+ <div class="ph" style="left:270px;top:560px;width:540px;z-index:3;animation:lift 900ms 4150ms cubic-bezier(.2,.9,.3,1.1) both, drift 3000ms 5100ms ease-in-out infinite"><img src="../assets/sis-front.jpg"></div>
+ <div class="box" style="animation:boxdown 600ms 5300ms ease-in both"></div>
+ <div class="lid" style="animation:lidoff 600ms 3800ms ease-out both"></div>
+ <div class="stamp" style="animation:thump 450ms 5600ms both">PROMOTED<small>BY SANTA · BIG SISTER</small></div>
+</div>
+<!-- S3 7.9-11.8: who reads it first -->
+<div class="sc" style="animation:inLast 400ms 7900ms both">
+ <div class="h" style="position:absolute;top:180px;left:30px;right:30px;font-size:88px;animation:up 400ms 7900ms both">Sister, brother<br><i style="font-style:italic;color:#8D1B1B">or cousin.</i></div>
+ <div class="ph" style="left:40px;top:460px;width:330px;animation:up 400ms 7950ms both, drift 3000ms 8300ms ease-in-out infinite"><img src="../assets/sis-front.jpg"></div>
+ <div class="ph" style="left:375px;top:500px;width:330px;animation:up 400ms 8150ms both, drift 3300ms 8500ms ease-in-out infinite"><img src="../assets/bro-front.jpg"></div>
+ <div class="ph" style="left:710px;top:460px;width:330px;animation:up 400ms 8350ms both, drift 3100ms 8700ms ease-in-out infinite"><img src="../assets/bc-front.jpg"></div>
+ <div style="position:absolute;top:1080px;left:0;right:0;text-align:center;font:600 46px/1.3 Figtree;color:#3b2a20;animation:up 400ms 8500ms both">Toddler sweatshirts · front &amp; back · $40.99<br><b style="font-weight:800;color:#8D1B1B">Order today (Dec 8) for Christmas</b></div>
+ <div style="position:absolute;top:1240px;left:0;right:0;text-align:center;animation:up 400ms 8700ms both"><span class="cta" style="background:#204D39;color:#fff;font-size:52px">Find MilestoneAndMeaning on Etsy</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<18;i++){s+=`<i style="left:${(i*97)%1060}px;animation-duration:${4200+(i%5)*700}ms;animation-delay:-${i*430}ms;transform:scale(${.5+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=[[100,3750,"Today's the last day to order this for Christmas morning."],[3760,7900,"Wrap it last. They open it, everyone reads the news."],[7920,11800,"Christmas pregnancy announcement. Order today."]];
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

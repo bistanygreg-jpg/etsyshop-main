@@ -64,6 +64,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 4 (first scheduled run) | Sat Dec 5 posts already built. Friday A/B pair: Mega Bundle "christmas eve box ideas", hook A "no Pinterest guilt" vs B "with their name on it" (`social/reels-v2/megabox-a`, `megabox-b`), gate 8/8, scheduled Wed Dec 9 + Thu Dec 10 at 10 AM. No Mixtape kit (Riff's week starts Sunday). |
 | Dec 5 | NYE kids kit TikTok (tonight 6 PM, the free slot) and Big Cousin toddler sweatshirt TikTok (Sun 10 AM), gate 8/8; CTA switched to "Find MilestoneAndMeaning on Etsy" on TikTok. No Mixtape kit (Riff's week starts Sunday). |
 | Dec 6 | Mega Bundle A/B re-rendered at $14.99 with the Etsy CTA (to-do t-reel-megabox-price-dec5 done). Built the sibling-announcement TikTok (Big Sister + Big Brother toddler sweatshirts) for Mon 10 AM, last shirt push before Dec 8, gate 8/8. |
+| Dec 7 | Built Tue Dec 8 10 AM TikTok "last day to order" (toddler reveal sweatshirts, gift-box reveal), gate 8/8; also the Dec 8 6 PM IG/FB Reel. No Mixtape kit (owner has no role). |
 
 ## Archie activity log
 
