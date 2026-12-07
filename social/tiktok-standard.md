@@ -25,3 +25,5 @@ Applies to every TikTok and Reel on both accounts. A video ships only when all 8
 - **Real urgency only:** "order by Dec 8 for Christmas" (shirts), "instant download, print tonight" (printables), real sale end dates (HOLIDAY20, Dec 15–23).
 - **Never:** "only a few left" (print on demand never runs out) or "everyone's grabbing this" (we have no sales yet). Both break our honesty rule and risk the Etsy account.
 
+
+**Product shots in videos (owner, Dec 7):** never a product photo on a white rectangle. Use transparent cutouts of the real Printify render (front camera, full-size `?s=1600`, white background removed by flood fill from the edges; pick a colour that contrasts with the scene, e.g. Heather on cream), with a soft drop shadow, so the product looks like it's really in the scene (rising out of the box, on the table). Examples: `social/reels-v2/assets/*-cut.png`.

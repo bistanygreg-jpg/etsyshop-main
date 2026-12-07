@@ -14,3 +14,6 @@ Read first: `docs/OPERATING_PLAN.md`, `social/tiktok-standard.md`, `social/keywo
 5. Package: add the row (date, 10 AM or 6 PM ET, file path, caption, hashtags, AI label) to the current `social/TIKTOK_*` pack with status READY TO POST; commit + push; one HQ feed line. Mixtape: put the final mp4 + `KIT.md` (product name, caption) in `mixtape/<week>/phone/` and add an HQ to-do for the owner.
 6. Friday: build next week's A/B hook pair for the week's top product.
 Never post, never spend, never use AI people outside the house rule.
+
+
+**Product cutouts (owner, Dec 7):** show products as transparent cutouts with a drop shadow, never as a photo on a white card (see the rule at the end of `social/tiktok-standard.md`).
