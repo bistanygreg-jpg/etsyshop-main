@@ -82,3 +82,6 @@ Why this one: the first order (Dec 6) was a Big Cousin + Big Sister toddler swea
 | lastday | ✓ punch-in + gift box wobbling from 0.3 s | ✓ lid flies at 3.8 s, sweatshirt lifts out, "PROMOTED" stamp at 5.6 s | ✓ af_nicole + synced captions | ✓ "christmas pregnancy announcement" (chip, spoken, caption) | ✓ snow, wobble, drift throughout | ✓ 11.5 s | ✓ Find on Etsy | ✓ AI line + label | 8/8 |
 
 Real urgency only: Dec 8 is the actual US Christmas shipping cutoff we've used all season. After Dec 8, don't post this file.
+
+
+**Dec 7 (owner picked the new voice):** `lastday`, `megabox-a` and `megabox-b` were re-voiced with the cheerier "mm_cheery" voice (Bella + Nova blend, natural pauses). Same files, same captions and times: post them as listed.

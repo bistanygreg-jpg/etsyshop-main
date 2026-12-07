@@ -49,7 +49,7 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 ## Every video, in order
 1. **Pick** (Shout's plan): product, the relatable moment, the search phrase from `social/keyword-library.md`.
 2. **Script** (Reel): 1-second hook, the moment, spoken keyword, CTA.
-3. **Build** (Reel): real motion from frame 1, Kokoro af_nicole voice, synced captions, 7–12 s, loops.
+3. **Build** (Reel): real motion from frame 1, "mm_cheery" voice (Bella + Nova blend, natural pauses; Mixtape: af_nicole), synced captions, 7–12 s, loops.
 4. **Gate**: all 8 points + contact sheet; any miss → back to step 3.
 5. **Package**: Milestone → caption + time row in the week's `TIKTOK_*` pack for the Mac. Mixtape → row in the week's `MIXTAPE_*` pack for the Mac (no phone kits, no owner to-dos).
 6. **Post**: the Mac posts both accounts: Milestone from Chrome, Mixtape from the Claude desktop app's built-in browser (its own saved login, so no signing out and in).

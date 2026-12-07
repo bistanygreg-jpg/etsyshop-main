@@ -54,6 +54,6 @@ body{background:#F3ECDD}
 <div id="caps"></div>
 <script>
 let s='';for(let i=0;i<18;i++){s+=`<i style="left:${(i*97)%1060}px;animation-duration:${4200+(i%5)*700}ms;animation-delay:-${i*430}ms;transform:scale(${.5+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
-const C=[[100,3750,"Today's the last day to order this for Christmas morning."],[3760,7900,"Wrap it last. They open it, everyone reads the news."],[7920,11800,"Christmas pregnancy announcement. Order today."]];
+const C=[[100,3750,"Today's the last day to order this for Christmas morning."],[3760,7900,"Wrap it last. They open it, and everyone reads the news."],[7920,11800,"Christmas pregnancy announcement. Order today."]];
 document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
 </script></body></html>

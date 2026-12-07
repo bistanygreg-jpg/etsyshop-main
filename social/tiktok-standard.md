@@ -4,7 +4,7 @@ Applies to every TikTok and Reel on both accounts. A video ships only when all 8
 
 1. **Hook with motion in the first second:** a relatable line and movement on frame 1 (punch-in text, camera move, hand). Never a static title card. Prefer a bold statement or a POV line over a question (Printify's seller guidance, Dec 4).
 2. **Moment first, product by second 3–4:** the product answers the moment. Never open on a price or a sale.
-3. **Voice on every video:** Kokoro `af_nicole` (soft), speed about 1.0, with burned-in captions synced to the words.
+3. **Voice on every video:** the Milestone & Meaning house voice **"mm_cheery"** (owner, Dec 7: a 60/40 blend of Kokoro af_bella + af_nova; upbeat mom/auntie energy), voiced phrase by phrase with natural pauses by `social/reels-v2/tools/vo.py` (default voice); conversational script with commas and short punchy phrases. Mixtape keeps af_nicole. Speed about 1.15, with burned-in captions synced to the words.
 4. **Keyword triple:** the search phrase from `social/keyword-library.md` is on screen in the first 2 s, spoken in the first sentence, and in the first line of the caption.
 5. **No still frames:** something moves at least every 0.7 s (TikTok Shop still-frame policy; mandatory for Mixtape shoppable posts).
 6. **7–12 s, loopable:** the last frame leads back into the first.
