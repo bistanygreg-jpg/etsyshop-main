@@ -98,6 +98,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 4 | Dropbox empty; Metricool clean (Dec 3 pins out, 4 posts today). Mac signed in to Etsy/Meta again; TikTok blocked by app safety check; sign-in to-do trimmed. |
 | 2026-12-05 | Dropbox empty (ai-scenes, shirts-and-posters). Mac's Dec 4 catch-up worked: Battery TikTok live 6:20 PM, golf TikTok live 4:07 PM, Nice List TikTok + 3 days of Reels scheduled, NYE kit live (4632604539), Seed Starting photos uploaded. Added alt text to 7 pending pins (new ids). reels-v2 pack statuses updated; Sat 6 PM TikTok slot freed for Reel. |
 | 2026-12-06 | 4 Leonardo Black Lab Mama scenes reviewed: 3 approved (social/ai-scenes/black-lab-mama/), 1 rejected (cut lettering). Dec 5 pins out; calendar clean. 16 upload-queue rows marked done. Mega Bundle $14.99 recorded in CLAUDE.md; Reel to fix A/B on-screen price. |
+| Dec 7 | Daily check: Dropbox upload folder empty; Metricool clean (Dec 5–6 pins out, Dec 7–12 queued, Dec cap 20/20); Mac confirmed Dec 6 TikTok live and Dec 7 scheduled; Room Parent Etsy link 4633814277 recorded. |
 
 ## Reach activity log
 
