@@ -4,6 +4,8 @@
 
 **Rules:** Leonardo **website** with free daily credits only (never buy credits, add a card or start a trial). If Leonardo shows a login page, stop and post one HQ feed line; no owner to-do. Social only, AI-labelled. Every image is print-checked in the cloud before use (exact wording and placement, no garbled text, normal hands; any dog is a black lab). **No real store names or logos** (say "thrift store", never a chain's name; no signs with brand names in the scene).
 
+**START WITH ROW 9 (Grandma)** — owner's priority, Dec 7.
+
 ## Steps (Mac agent, leonardo.ai, in the browser that's signed in)
 1. For each row, download the **back** mockup (the statement print) and, if a prompt says "front", the front mockup.
 2. Image generation → upload the mockup as an **image/content reference** at the strongest setting offered, portrait 4:5, 1 image per prompt. Work down the list until the free credits run out; the next run continues where this one stopped (note the last row done on HQ).
@@ -49,7 +51,7 @@
 
 (The couples Mulled / No Nog crewnecks already have an approved AI party video in `social/wk-dec1-couples/`.)
 
-**Order:** 1–8 first, then 9 Grandma, then 17–31 (year-round sellers), then the rest. Christmas family rows (10–16, 27, 32) are mainly for next season and spring baby announcements.
+**Order (owner, Dec 7): row 9 Grandma FIRST** (front-facing and a second take if credits allow), then 1–8, then 17–31 (year-round sellers), then the rest. Christmas family rows (10–16, 27, 32) are mainly for next season and spring baby announcements.
 
 (Row 8 adds a scenario for the dog mom; the 3 earlier approved Black Lab Mama scenes in `social/ai-scenes/black-lab-mama/` can fill in if row 8 fails the print check.)
 
