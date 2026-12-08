@@ -56,4 +56,6 @@
 (Row 8 adds a scenario for the dog mom; the 3 earlier approved Black Lab Mama scenes in `social/ai-scenes/black-lab-mama/` can fill in if row 8 fails the print check.)
 
 ## Then (cloud)
+**Grandma scene (row 9): Archie sends it to the owner in the workspace chat as soon as it arrives and passes the print check (owner, Dec 7).**
+
 Archie print-checks every image (README per folder in `social/ai-scenes/gift-guide/<slug>/`, like `black-lab-mama/`). Bob turns keepers into warm "For the ___ →" gift-guide cards with `design/gift-guide/` (scene photo, serif title, tee name and price). Shout posts them as an Instagram/Facebook carousel and Pinterest pins with the AI label and "AI-generated image." in the caption. Etsy listing photos stay real Printify renders.
