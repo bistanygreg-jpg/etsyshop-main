@@ -28,7 +28,7 @@ Note: the 5 Big Cousin pins dated Dec 4–7 (454069507…767) sit as drafts in M
 | Wed Dec 9 | built | Mega Bundle A ($14.99) | as built | as built | as built |
 | Thu Dec 10 | built | Mega Bundle B ($14.99) | as built | as built | as built |
 | **Fri Dec 11** | **Reel builds Dec 9** | Kids' Christmas Wish List $3.99 | "POV: Santa wrote back to say he got the list." Moment: list slides into envelope → "Received!" card stamps down | christmas wish list printable / letter to santa / kids christmas activity | Find MilestoneAndMeaning on Etsy |
-| **Sat Dec 12** | **Reel builds Dec 10** | Nice List Kit $6.99 (reindeer food tags) | "The reindeer need directions to your house." Moment: tag tied on a bag → oats sprinkle on lawn (animated tag swing, no stills) | reindeer food printable / christmas eve traditions / letter from santa printable | Find MilestoneAndMeaning on Etsy |
+| **Sat Dec 12** | **built Dec 8 (`reindeer`)** | Nice List Kit $6.99 (reindeer food tags) | "The reindeer need directions to your house." Moment: tag tied on a bag → oats sprinkle on lawn (animated tag swing, no stills) | reindeer food printable / christmas eve traditions / letter from santa printable | Find MilestoneAndMeaning on Etsy |
 | **Sun Dec 13** | **Reel builds Dec 11** | Winner of the Mega Bundle A/B (Hawk's 48 h read Dec 11): rebuild the winning hook with a new moment, or if both <150 views, switch to the cookie-note moment ("Santa left a note by the empty plate") | christmas eve box / christmas eve box ideas / santa cookie note | Find MilestoneAndMeaning on Etsy |
 
 Every brief: Kokoro af_nicole voice + synced captions, 7–12 s loop, AI label on, one CTA, no stills. Captions: 4–6 hashtags, end with the AI line.

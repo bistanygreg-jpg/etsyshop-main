@@ -92,3 +92,13 @@ Posting rows and captions: `social/wk-dec7-moments/SHOUT_moments_campaign.md` (T
 | Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
 |---|---|---|---|---|---|---|---|---|---|
 | moments-wishlist | ✓ punch-in, the list writing itself with a moving pencil | ✓ story for 7.6 s, then the Wish List page | ✓ cb-2 voice + captions | ✓ "christmas wish list printable" | ✓ writing, push-in, glow, snow, drift | ✓ 11.5 s | ✓ Find on Etsy | ✓ AI voice line | 8/8 |
+
+## Added by Reel, Tue Dec 8 (READY TO POST, gate 8/8)
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Sat Dec 12, 10:00 AM** | TikTok | `social/reels-v2/reindeer/reindeer-tiktok.mp4` (cover `reindeer-cover.jpg`) | Reindeer food printable for Christmas Eve 🦌✨ Tie a "Magic Reindeer Food" tag on a little bag of oats and sprinkles, then sprinkle it on the lawn so they find your house. The tags come in our Nice List Kit with Santa's letter and the Nice List certificate, $6.99 instant download. Find MilestoneAndMeaning on Etsy. AI voice; AI design tools were used in creating this design. #reindeerfood #christmaseve #christmastraditions #momtok #christmasprintables |
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| reindeer | ✓ punch-in "Wait, wait", tag swings in at 0.9 s, twinkling stars, snow | ✓ tag/bag/lawn moment, kit at 8.2 s | ✓ cb-2 voice + captions | ✓ "reindeer food printable" | ✓ snow, swing, bob, falling sprinkles, drift | ✓ 11.5 s | ✓ Find on Etsy | ✓ AI voice line | 8/8 |
