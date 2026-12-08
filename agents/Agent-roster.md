@@ -186,3 +186,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 1. **Etsy Share & Save links** (Shop Manager → Marketing → Share & Save) for every listing. Sales from these earn a fee credit. Put them in the Instagram and TikTok bio links and the Pinterest pin links. The owner has to generate them, because Claude has no Etsy access.
 2. Listing links for the shirts and golf posters, so Pinterest pins can link straight to them.
 3. Real product photos of the shirts and posters.
+- 2026-12-08 Reach: brief 6, digital downloads deep dive (D19–D21), T36–T37, hand-offs to Penny (Complete Bundle copy), Bob (classroom Valentines), Shout (HOLIDAY20 printables push).
