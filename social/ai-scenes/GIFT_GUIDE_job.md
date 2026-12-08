@@ -4,7 +4,7 @@
 
 **Rules:** Leonardo **website** with free daily credits only (never buy credits, add a card or start a trial). If Leonardo shows a login page, stop and post one HQ feed line; no owner to-do. Social only, AI-labelled. Every image is print-checked in the cloud before use (exact wording and placement, no garbled text, normal hands; any dog is a black lab). **No real store names or logos** (say "thrift store", never a chain's name; no signs with brand names in the scene).
 
-**START WITH ROW 9 (Grandma)** — owner's priority, Dec 7.
+**Row 9 (Grandma) is DONE (Dec 7). NEXT: ROW 8 (dog mom)**, owner's priority.
 
 ## Steps (Mac agent, leonardo.ai, in the browser that's signed in)
 1. For each row, download the **back** mockup (the statement print) and, if a prompt says "front", the front mockup.
