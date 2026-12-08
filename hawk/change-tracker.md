@@ -105,3 +105,5 @@
 | Dec 7 | Published Soup Season Society tee | 4634613494 | Etsy search | |
 | Dec 7 (Hawk snapshot) | Week Nov 30–Dec 7: **first order Dec 6** ($89.56, Big Cousin + Big Sister toddler sweatshirts). TikTok 376 views (7 posts), Instagram 238 (9), Facebook ~29 (11), Pinterest 0 reported (?). Etsy visits this week ? (no Monday read). | – | – | Seen afterwards: the Big Cousin toddler sweatshirt pushes (pins Dec 1–5, TikTok Dec 6, photo pack) line up with the sale; printables still near 0 Etsy views |
 | Dec 8 (planned) | First gift-guide card: For the new grandma (AI scene, labelled) | Grandma crewneck 4623248557 | Instagram, Facebook, Pinterest | |
+| Dec 8 | Complete Christmas Printables Bundle copy written (Penny); Mac to list it as the day's 1 new listing | new listing, $19.99 | Etsy search, order value | to check Dec 15 |
+| Dec 8 | Sound test planned: voiceover only vs voiceover plus a Commercial Music Library sound vs sound with text (`social/SOUND_TEST_dec8.md`) | 3 M&M TikToks | TikTok views, hold rate | read out at 48 h per video |
