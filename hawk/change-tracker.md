@@ -111,3 +111,5 @@
 | Dec 9 | Bob published Backyard Birding Society | Backyard Birding (Etsy link syncing) | Etsy search, Pinterest | |
 | Dec 9 (queued) | "What's included" grid as Mega Bundle photo #2; Complete Bundle first photo (Reach image/design recs) | Mega Bundle 4609141967; Complete Bundle (Dec 10) | Etsy conversion, ads clicks → orders | |
 | Dec 9 (queued) | Photo packs (video + 10 photos) after Etsy's Dec 9 email | Rest Day 4626334094, Big Sister toddler tee 4609447926, 100 Days teacher tee 4620372944 | Etsy conversion (Etsy: video lifts sales per impression up to 12%) | |
+| Dec 8 | Complete Christmas Printables Bundle copy written (Penny); Mac to list it as the day's 1 new listing | new listing, $19.99 | Etsy search, order value | to check Dec 15 |
+| Dec 8 | Sound test planned: voiceover only vs voiceover plus a Commercial Music Library sound vs sound with text (`social/SOUND_TEST_dec8.md`) | 3 M&M TikToks | TikTok views, hold rate | read out at 48 h per video |
