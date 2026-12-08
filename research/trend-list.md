@@ -97,3 +97,5 @@ Dec 7 (Bob): T34 built. Unbuilt left: T19 Dirt Therapy Society, T22 S'mores Supe
 | T35 | **(built Dec 8: 6b184911fd4da741e905ef9b)** **Love Letter Society** (Valentine's, then year-round): envelope-and-heart emblem; back "Written by hand · sealed with a heart … Members since February 14" | Comfort Colors tee | Jan–Feb | Added and built by Bob Dec 8; phrase check clear |
 
 Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100th-day / spring ideas (fewer than 4 unbuilt).
+| T36 | **Book Swap Society** (Jan–Feb reading resolutions): an open-book-and-arrows monoline mark; back "Bring one · take one · tell no spoilers" | Comfort Colors tee | Jan–Mar, year-round | Readers' clubs and gift for friends; complements Chapter Chasers. Phrase-check before building |
+| T37 | **Classroom Card Committee** (Valentine's, kids) kids tee: envelope-and-pencil badge; back "Signed every card · forgot nobody" | Kids tee | late Jan–Feb 14 | Original wording; pairs with the classroom Valentine printable (D19). Phrase-check before building |

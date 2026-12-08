@@ -30,6 +30,9 @@
 | D16 | **Google beats Etsy search for us.** Week to ~Nov 29: Google 8 visits, Etsy app 5, direct 4, ads 2, social 0, Etsy search 0. (Owner's action-plan PDF, Dec 1) | Medium (small numbers) | Listing titles and first description lines are what Google indexes; Pinterest pins also rank on Google. | Penny / Shout |
 | D17 | **Kids NYE packs:** £1.99–$9 for 19–27 pages; free countdown-bag labels are common. (Web search, Dec 1) | Medium–low | A $5.99 kit needs 4+ parts (bag labels, year-in-review, 2027 time capsule, bingo) to beat the free options. | Bob |
 | D18 | **Identity hooks travel further than product pitches** on our social: Black Lab IG reel 92 views vs 0–1 for product reels; TikTok Black Friday "skip the lines" 117. (Metricool, Nov 24–Dec 1) | Medium | Open printable reels with the parent moment ("the 10 PM Christmas Eve scramble"), not the product. | Shout |
+| D19 | **Classroom Valentine cards** on Etsy mostly $2–4, premium $6–8; "editable" is the key filter. Printed 24-packs at Walmart cost $13.89. (Web search, Dec 8) | Medium | An editable 3-design set at $4.99, live by Jan 5. | Bob / Penny |
+| D20 | **100th Day packs** $5.99 (crown + badges + bracelets) to $10.99 bundles; free crowns are common. (Web search, Dec 8) | Medium | A paid kit needs 4+ parts; pair with our 100 Days teacher tee. | Bob |
+| D21 | **Printables get social views but no Etsy views:** NYE kit best TikTok of the week (88) while printables had ~1 Etsy view each. (Hawk / Mac, Dec 3–7) | Medium (small numbers) | Discovery is the gap, not the product: Google-friendly titles, Pinterest pins, and the bundle as a HOLIDAY20 headliner. | Penny / Shout |
 
 Sources:
 - [Printify: sell digital downloads](https://printify.com/blog/how-to-sell-digital-downloads-on-etsy/)
@@ -73,3 +76,4 @@ Sources:
 | Nov 24 | Vendor guides (Insight Agent, HitPaw, Gelato) | Cyber Monday favours digital downloads because buyers are deal-hunting and nothing ships. Guides suggest 10–20% off to protect margin. Etsy Cyber Specials 2026 runs Nov 24 – Dec 2. | Yes: our 25% on printables is fine (no production cost); not on shirts. |
 | Nov 24 | Our own HQ data | The approved $19.99 bundle was still unpublished 6 days later because its PDFs weren't saved anywhere an agent could reach. | Lesson: every built sellable file gets a logged private location the day it's built. |
 | Dec 1 | Owner's Etsy action plan (PDF) | Google, not Etsy search, is where our visits come from; the 2 most-viewed listings were both Big Cousin. | Yes: copy rewritten for Google and AI search on all 46 shirts and 3 printables (Dec 1). |
+| Dec 8 | Our own HQ data | The approved $19.99 Complete Bundle was still not on Etsy 3 weeks after approval (Mac check Dec 7). | Lesson: every approved product gets a named owner for the final listing click and a date. Now the Mac's queue item. |

@@ -34,3 +34,4 @@
 - Kids NYE packs: £1.99 (19 pages), $3.00 (family pack), $9.00 (27 pages).
 - Christmas Eve box bundles (Payhip, Canva-editable): $11–13.
 - 100th day bundles: about $5.99; Etsy SVG sets $1.65–3.00.
+- (Dec 8) Classroom Valentines on Etsy: mostly $2–4, premium $6–8; Walmart printed 24-pack $13.89. 100th Day: Payhip $5.99, WeAreTeachers $7.99–10.99. Last-minute Christmas printables $2.80–8.99. (Web search snippets)

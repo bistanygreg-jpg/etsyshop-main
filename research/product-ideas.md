@@ -38,13 +38,13 @@ Since Nov 10 the owner wants shirts and sweatshirts only. Ranked for the Christm
 ## Added Nov 24 (Reach brief #4)
 | Idea | Price | Why | Confidence | Status |
 |---|---|---|---|---|
-| Editable classroom Valentines, 3 sets in one listing (puns with a pencil or lollipop slot; non-candy cards; tween humour in our own words), 24 per class, Letter and A4 | $4.99 | List by Jan 5; Etsy competitors $2–6; editable plus non-candy is the gap | Medium–low | Bob starts Dec 6 |
-| 100th Day of School crown + certificate + activity pages | $3.99 | Pairs with the live 100 Days teacher tee; January teacher buying | Low–medium | Competitor read next week |
+| Editable classroom Valentines, 3 sets in one listing (puns with a pencil or lollipop slot; non-candy cards; tween humour in our own words), 24 per class, Letter and A4 | $4.99 | List by Jan 5; Etsy competitors $2–6; editable plus non-candy is the gap | Medium–low | **Not started as of Dec 8** (no files in `design/printables/`). Bob: start this week, list by Jan 5 (D19, Dec 8) |
+| 100th Day of School crown + certificate + activity pages | $3.99 | Pairs with the live 100 Days teacher tee; January teacher buying | Low–medium | Dec 8 read (D20): market $5.99–10.99, free crowns common, so **$5.99 with 4+ parts** (crown, checklist, certificate, badge). Build after the Valentines |
 | Snow Day Committee Comfort Colors tee (trend T23) | $28.99 | January cozy-winter and teacher crossover; retail standard | Low–medium | Trend list for Bob |
 | Complete Christmas Bundle / NYE kit | $19.99 / $5.99 | Approved Nov 18 | – | **Still not live** (PDF location unknown); top action this week |
 
 ## Dec 1 (Reach brief #5)
-1. Classroom Valentines printable, $4.99, 3 editable sets: Bob from Dec 6, list by Dec 20 (medium).
+1. Classroom Valentines printable, $4.99, 3 editable sets: not started; Bob this week, list by Jan 5 (medium). (Reach, Dec 8)
 2. Room Parent Committee tee (T31): Jan–Feb (medium–low).
 3. Soup Season Society tee (T32): January cozy (low–medium).
 NYE kids kit: rebuild Dec 3 if the PDF isn't found by Dec 2.

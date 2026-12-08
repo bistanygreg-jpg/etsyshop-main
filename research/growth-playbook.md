@@ -26,3 +26,8 @@ Each action names the agent that owns it. Evidence: [ListingView, Etsy algorithm
 - TikTok best slot is 10 AM ET daily, then 6 PM and 12 PM (Metricool).
 - Identity hooks ("for the black lab people") beat product pitches on IG/TikTok.
 - Mac stats now Monday and Thursday; first Thursday read Dec 3.
+
+## Dec 8 (Reach brief #6)
+- First sale ($89.56). Etsy search still sends 0 visits; printables get TikTok views (NYE 88) but ~1 Etsy view each.
+- Priorities: list the $19.99 Complete Bundle before HOLIDAY20 (Dec 15); Google-friendly titles; printables-only push Dec 15–23; NYE lead Dec 26–31.
+- January: classroom Valentines and 100th Day printables live by Jan 5, pins in early January.
