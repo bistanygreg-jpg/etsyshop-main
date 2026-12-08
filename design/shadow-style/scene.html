@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#EFE5D3}
+.light{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 70% 25%,rgba(255,244,220,.95),rgba(239,229,211,0) 70%)}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/><feColorMatrix values='0 0 0 0 .55 0 0 0 0 .47 0 0 0 0 .36 0 0 0 .35 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.shadows{position:absolute;inset:-200px;filter:blur(14px);opacity:.42;mix-blend-mode:multiply;transform:rotate(-24deg)}
+.pane{position:absolute;background:#6d5a44}
+.prod{position:absolute;filter:drop-shadow(18px 30px 22px rgba(70,50,30,.32)) drop-shadow(4px 6px 4px rgba(70,50,30,.2))}
+.zoom{position:absolute;border-radius:50%;overflow:hidden;border:10px solid #FBF6EC;box-shadow:0 20px 40px rgba(70,50,30,.3)}
+.zoom img{position:absolute}
+.lbl{position:absolute;font-family:'Barlow Condensed';font-weight:700;letter-spacing:6px;color:#8D1B1B}
+.h{position:absolute;font-family:Fraunces;font-weight:800;color:#204D39;line-height:1.02}
+</style></head><body>
+<div class="light"></div>
+<div class="shadows" id="sh"></div>
+<div class="grain"></div>
+<div id="c"></div>
+<script>
+const q=new URLSearchParams(location.search), v=q.get('v');
+// window pane + leaf shadows (blurred, multiplied): soft afternoon light through a window and a plant
+let s='';
+const X=[180,520,860], Y=[120,700];
+for(const x of [140,560]) s+=`<div class="pane" style="left:${x}px;top:-100px;width:60px;height:1900px"></div>`;
+s+=`<div class="pane" style="left:-100px;top:620px;width:1600px;height:56px"></div>`;
+s+=`<svg style="position:absolute;left:980px;top:180px" width="700" height="900" viewBox="0 0 700 900"><g fill="#4d3f30">`;
+for(let i=0;i<9;i++){const a=-60+i*16, r=170+(i%3)*40; s+=`<ellipse cx="${300+Math.cos(a*Math.PI/180)*r}" cy="${420+Math.sin(a*Math.PI/180)*r}" rx="120" ry="34" transform="rotate(${a} ${300+Math.cos(a*Math.PI/180)*r} ${420+Math.sin(a*Math.PI/180)*r})"/>`;}
+s+=`<rect x="290" y="380" width="14" height="560" transform="rotate(-8 297 600)"/></g></svg>`;
+document.getElementById('sh').innerHTML=s;
+const C=document.getElementById('c');
+if(v==='sweat'){
+ C.innerHTML=`<div class="lbl" style="left:80px;top:90px;font-size:30px">PROMOTED BY SANTA · TODDLER SWEATSHIRT</div>
+ <div class="h" style="left:80px;top:140px;font-size:96px">The gift they<br><i style="font-style:italic;color:#8D1B1B">open last.</i></div>
+ <img class="prod" src="../../social/reels-v2/assets/sis-front-cut.png" style="left:150px;top:470px;width:760px;transform:rotate(-4deg)">
+ <div class="zoom" style="left:700px;top:940px;width:320px;height:320px;background:#b9b9b9"><img src="../../social/reels-v2/assets/sis-front-cut.png" style="width:1250px;left:-470px;top:-300px"></div>
+ <div class="lbl" style="left:690px;top:1268px;font-size:26px;letter-spacing:4px;color:#204D39">ZOOM IN: FRONT PRINT</div>`;
+}else{
+ C.innerHTML=`<div class="lbl" style="left:80px;top:90px;font-size:30px">PRINTABLE · INSTANT DOWNLOAD</div>
+ <div class="h" style="left:80px;top:140px;font-size:92px">Santa's letter,<br><i style="font-style:italic;color:#8D1B1B">with their name on it.</i></div>
+ <img class="prod" src="../../listings/images/src/nice-list-kit.png" style="left:90px;top:440px;width:900px;transform:rotate(2deg)">
+ <div class="zoom" style="left:640px;top:980px;width:340px;height:340px;background:#FBF6EC"><img src="../../listings/images/src/nice-list-kit.png" style="width:1500px;left:-210px;top:-640px"></div>
+ <div class="lbl" style="left:650px;top:1318px;font-size:24px;letter-spacing:4px;color:#204D39">ZOOM IN: WHAT'S INSIDE</div>`;
+}
+</script></body></html>
