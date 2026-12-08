@@ -120,6 +120,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-16 | Weekly check: $0, 100% behind the Nov 30 checkpoint; traffic is the gap (1 Etsy search visit in 30 days). Etsy fetch blocked (403), so used owner stats. Flagged Cyber Specials enrollment by Nov 20 and a New Year's printable to launch now. |
 | Nov 23 | Weekly check: Etsy 403; Printify 0 orders, 42 live; TikTok 653 of ~680 impressions (96%); $0 confirmed, 100% behind Nov 30; one change: TikTok first |
 | Nov 30 | Weekly check: $0 (checkpoint $200 missed); Cyber Monday 0 views; TikTok 413 views/week, Mixtape 2 violations; Etsy Search the gap; actions: Mac applies printable SEO, Shout+Bob push reveal + couples before Dec 8, Bob starts classroom Valentines |
+| Dec 7 | Weekly snapshot: $89.56 (first order); 84% behind the Dec 15 checkpoint; Complete Bundle found missing from Etsy; 3 actions to Penny/Mac, Mac, Shout/Reel. |
 
 ## Penny activity log
 

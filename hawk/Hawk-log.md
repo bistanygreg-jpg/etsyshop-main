@@ -251,3 +251,43 @@ No failed Metricool posts (the queue resumes Dec 1). Watch Dec 1 10 AM: the firs
 1. **Mac agent:** apply the printable title and tag changes (`listings/seo-pass-2026-12-01.md`) at the next run, then the remaining photo-pack rows.
 2. **Shout + Bob:** before Dec 8, drive the family-reveal shirts and the couples pair with the AI party photo or video (owner OK'd AI people for social, labeled).
 3. **Bob:** start the classroom Valentines printable (digital, no shipping cutoff, launches into its 6–10-week window).
+
+## Week ending Mon Dec 7, 2026 (Hawk, run Dec 7, 7:43 PM ET)
+
+**Goal progress: $89.56 of $1,000 (first order, Dec 6). Next checkpoint $550 by Dec 15: 16% there, 84% behind.** Printify: 1 order (6b14fddf3a463ef3990e5e8d, Big Cousin + Big Sister toddler sweatshirts, in production, Printify cost $64.18). Reviews: 0. Etsy stats: no Monday read this week (the Mac's built-in browser was signed out of Etsy); latest reads Dec 3 (29 visits in 7 days, 0 orders, Etsy search 0, social 9) and Dec 4 (30 visits, 61 views). Visits this week: **?**
+
+**What changed:**
+- Listings added: Seed Starting (Dec 4), Snack Board (Dec 5), Room Parent (Dec 6), Soup Season (Dec 7); NYE kids kit live Dec 4. Etsy now shows 67 active listings (Mac, Dec 7). Printify: 68 products, 57 on Etsy.
+- **Complete Christmas Printables Bundle ($19.99) is NOT on Etsy** (Mac checked Dec 7: not in active, draft or inactive). CLAUDE.md said "live (owner confirmed Dec 2)"; corrected.
+- Price changes: Mega Bundle shows $14.99 on Etsy (seen Dec 5, owner OK'd).
+
+**Social, Nov 30–Dec 7 (Metricool):**
+
+| Network | Posts | Views/impressions | Notes |
+|---|---|---|---|
+| TikTok @milestonemeaning | 7 | 376 | NYE kit 88, golf 80, POV reveal 69, Battery 57, Nice List 54, Cyber Monday 18, Big Cousin (Dec 6) 10 so far |
+| Instagram | 9 | 238 | Black Lab 94, Snow Day 62, POV reveal 38 (13 interactions, best engagement) |
+| Facebook | 11 | ~29 | Battery reel 21; most reels 0 |
+| Pinterest | 17 pins | 0 reported | Metricool shows 0 impressions for every pin, likely a reporting gap: **?** until the Mac reads Pinterest analytics |
+| Mixtape TikTok | 0 | – | On hold all week; 4 nostalgia posts start Dec 7 from the built-in browser (signed out Dec 7) |
+
+No failed Metricool posts. Stale drafts (Big Cousin pins Dec 4–7, TikTok drafts Dec 2–6) never published; already noted by Archie.
+
+**Diagnosis:** the one sale came from the most-viewed listing (Big Cousin toddler sweatshirt, 22 views in the Dec 3 read). Printables are nearly invisible on Etsy (1 view on the Christmas Eve box that week) but do well on TikTok (NYE 88, Nice List 54). After Dec 8 only printables can sell for Christmas, so they need every channel, and the $19.99 top-of-ladder bundle doesn't exist.
+
+| Listing | Price | Sales signal | Reviews | Photos | Video | Action |
+|---|---|---|---|---|---|---|
+| Big Cousin + Big Sister toddler sweatshirts | $40.99 | **1 order (first sale)** | 0 | photo packs | yes | **Celebrate.** Bob: personalized Big Sister pilot is the follow-up (Mac step 0c pending) |
+| Christmas Eve Mega Bundle 4609141967 | $14.99 | 0 sales, ~4 weeks | 0 | lifestyle first | ? | Keep pushing: A/B TikToks Dec 9–10, pins nightly, ads from Dec 8 |
+| Nice List Kit 4609111971 | $6.99 | 0 sales | 0 | lifestyle first | ? | Same; HOLIDAY20 Dec 15–23 |
+| Wish List 4609242348 | $3.99 | 0 sales | 0 | ? | ? | First pin Dec 11, Moments story video Dec 11 |
+| NYE kids kit 4632604539 | $5.99 | 0 sales, 3 days | 0 | yes | ? | Keep; NYE TikTok was our top video (88) |
+| **Complete Printables Bundle** | $19.99 | **not listed** | – | – | – | **Launch now** (Penny copy + Mac creates it from the 5 existing digital files) |
+| Golf prints (4) | $29.99–44.99 | 0 sales, 28 days | 0 | Printify | no | Review Dec 9 at 30 days: keep through Christmas (TikTok 80 views), retire decision in January |
+| Family-reveal shirts (16) | $20.99–41.99 | 1 order total | 0 | packs | some | Shipping cutoff Dec 8; after that leave live, no new pushes until spring announcements |
+| Comfort Colors trend tees (17) | $28.99 | 0 sales, all < 30 days | 0 | worn kits | yes | Keep; year-round |
+
+**Top 3 actions:**
+1. **Penny + Mac agent:** list the Complete Christmas Printables Bundle ($19.99). Penny writes the copy by her Wed run; the Mac creates the listing in Shop Manager from the 5 existing digital files (Mega Bundle, Elf Letters, Countdown, Scavenger Hunt, Wish List). It counts as that day's 1 new listing, so Bob skips publishing that day.
+2. **Mac agent:** Monday Etsy stats read (missed) at the next run, in Chrome; and outreach comments must carry no links (2 Instagram comments on Dec 7 had links, against the compliment rules).
+3. **Shout + Reel:** printables-only from Dec 9; lean on what TikTok rewards (NYE 88, golf 80): moment-first videos with a clear use (countdown bags, Santa letter typed).
