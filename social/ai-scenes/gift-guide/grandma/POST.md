@@ -1,5 +1,7 @@
 STATUS: READY TO POST (Mac, Tue Dec 8: post at this run, it's the last day to order for US Christmas delivery)
 
+**Before posting, check Meta Business Suite's planner and Pinterest:** the owner may already have scheduled this from a Mac chat for 8:00 AM Dec 8. If it's scheduled or live, don't post it again; just note "Grandma card already scheduled" on HQ.
+
 File: `design/gift-guide/card-grandma.jpg` (1080x1350). Instagram + Facebook feed post (Meta Business Suite) and a Pinterest pin (native) linking to https://www.etsy.com/listing/4623248557. Turn on the AI label where offered.
 
 **IG/FB caption:**
