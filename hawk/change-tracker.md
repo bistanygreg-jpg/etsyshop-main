@@ -104,3 +104,4 @@
 | Dec 7 | ZOOM IN! hidden-message image posts (3: reveal, Nice List, Mega Bundle) | reveal sweatshirts, 4609111971, 4609141967 | Instagram/Facebook shares and saves | |
 | Dec 7 | Published Soup Season Society tee | 4634613494 | Etsy search | |
 | Dec 7 (Hawk snapshot) | Week Nov 30–Dec 7: **first order Dec 6** ($89.56, Big Cousin + Big Sister toddler sweatshirts). TikTok 376 views (7 posts), Instagram 238 (9), Facebook ~29 (11), Pinterest 0 reported (?). Etsy visits this week ? (no Monday read). | – | – | Seen afterwards: the Big Cousin toddler sweatshirt pushes (pins Dec 1–5, TikTok Dec 6, photo pack) line up with the sale; printables still near 0 Etsy views |
+| Dec 8 (planned) | First gift-guide card: For the new grandma (AI scene, labelled) | Grandma crewneck 4623248557 | Instagram, Facebook, Pinterest | |
