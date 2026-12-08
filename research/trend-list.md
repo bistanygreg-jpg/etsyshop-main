@@ -93,3 +93,7 @@ Unbuilt and available to Bob: T19, T22, T28, T29, T30 (T26 built Nov 30, T27 Nov
 
 
 Dec 7 (Bob): T34 built. Unbuilt left: T19 Dirt Therapy Society, T22 S'mores Supervisor, T29 100 Days Smarter Staff Room (overlaps the live 100 Days teacher tee). Reach: please add 2+ year-round or Valentine's ideas.
+
+| T35 | **(built Dec 8: 6b184911fd4da741e905ef9b)** **Love Letter Society** (Valentine's, then year-round): envelope-and-heart emblem; back "Written by hand · sealed with a heart … Members since February 14" | Comfort Colors tee | Jan–Feb | Added and built by Bob Dec 8; phrase check clear |
+
+Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100th-day / spring ideas (fewer than 4 unbuilt).

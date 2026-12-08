@@ -165,3 +165,9 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Redesign rollout: complete (nothing left).
 - Today's design: **Thrift Haul Society** (T34) 6b16f7a4bafafbd0540bb86b, berry + gold, monoline hanger-and-tag left-chest front + statement back ("Found it first · paid four dollars … Secondhand finds · firsthand stories"), Comfort Colors $28.99/$30.99/$33.99 (same variants and prices as Morning Walk Club). Phrase check: no exact "Thrift Haul Society" product found. Rubric: concept 4, hierarchy 5, typography 5, craft 4, thumbnail 4, print-ready 5. Art `design/apparel-kit/retail16.html`; worn kit `listings/worn-kit/thrift-haul-society/`.
 - Queue: Mile Club Dec 8, Backyard Birding Dec 9, Morning Walk Dec 10, Thrift Haul Dec 11; the personalized pilot as soon as the Mac adds its layers.
+
+## 2026-12-08 (Bob, 1:13 PM run)
+- Published 1 listing: **Mile Club 2027** (Printify 6b0c6c2c4d4072425d0c1997); the Etsy link hadn't synced at run time, so the next run reads it back. (The Complete Bundle wasn't created today and the personalized pilot still waits on the Mac's step 0c, so Mile Club was next in line.)
+- Redesign rollout: complete (nothing left).
+- Today's design: **Love Letter Society** (T35, Valentine's) 6b184911fd4da741e905ef9b, cranberry + gold, monoline envelope-with-heart-seal left-chest front + statement back ("Written by hand · sealed with a heart … Members since February 14"), Comfort Colors $28.99/$30.99/$33.99 (same variants as Morning Walk / Thrift Haul). Phrase check: no "Love Letter Society" product found. Title avoids "Galentine" (TV-show term). Rubric: concept 4, hierarchy 5, typography 5, craft 4, thumbnail 4, print-ready 5. Art `design/apparel-kit/retail17.html`; worn kit `listings/worn-kit/love-letter-society/`.
+- Queue: Backyard Birding Dec 9, Morning Walk Dec 10, Thrift Haul Dec 11, Love Letter Dec 12; the personalized pilot or the Complete Bundle take a day's slot when they're ready.
