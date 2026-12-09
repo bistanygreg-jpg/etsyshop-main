@@ -1056,3 +1056,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Wrote `listings/complete-printables-bundle.md` (title 130/140, 13 tags ≤20, description, attributes, price ladder) for the Mac's Dec 10 listing; it joins HOLIDAY20 at $15.99. Contents of Elf Letters, Countdown and Scavenger Hunt aren't in the repo, so the Mac pastes each kit's own "what's included" line rather than us guessing.
 - Queued worn-kit photo uploads for Room Parent Committee (4633814277) and Backyard Birding Society (4636331279, link read back today). Draft shirts' kits get queued when they publish.
 - Price check: no changes; every price clears the 20% floor; wk-dec14 captions match live and sale prices. Fixed the stale $12.99 in the Mega Bundle listing file.
+
+## 2026-12-09 (owner: net profit tracking)
+- Owner asked whether HQ tracks spend vs sales to see net profit. It didn't (sales only). Added HQ `shop/ledger` (money in, money out, basis per line) and two Dashboard rows under Shop numbers: Spent to date $91.48 and Net profit to date −$1.92 (Printify $64.18 confirmed, Etsy Ads $4.34 confirmed, Etsy order fees ~$8.76 and listing fees ~$14.20 estimated). Claude subscription not included until the owner gives the amount. Repo copy and Hawk's weekly method: `hawk/ledger.md`.
