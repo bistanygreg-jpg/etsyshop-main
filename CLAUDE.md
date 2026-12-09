@@ -21,6 +21,13 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Upskills (Dec 4):** **Reel** (new, daily 9:37 AM) builds every video. **Riff** builds Mixtape to the same standard: 7 agent-posted posts a week, real motion only (**owner, Dec 7: no accountable role for the owner**, so no phone kits; products sit on the profile's Shop tab, and the Mac tags a product only where TikTok's web tools allow it). **Hawk** adds TikTok hold rate and watch time, with kill (<150 views at 48 h) and scale (>500 → 3 variations) rules. **Reach** refreshes the keyword library every Tuesday. **Shout** plans and captions; Reel makes the videos.
 - **Owner commands in this workspace:** "status", "catch me up", "Run <agent> now".
 
+## Market research library (owner, Dec 9): every agent draws from it
+
+**`research/market/`** is the team's shared market knowledge, built by **Reach every day** (12:43 PM ET daily market read, from the Mac's 100-product Etsy read in job step 3e, TikTok trends, our stats and free web search). Files: `demand.md` (what's selling), `design-trends.md`, `image-trends.md`, `price-bands.md`, `promo-trends.md`, `keywords.md`, `our-shop-vs-market.md`; index and "who reads what" in `research/market/README.md`.
+- **Before any product, design, photo, listing, price or social work, read the library files for that job** (the README's table says which). Cite what you used on the HQ feed.
+- Reach's daily read (`research/daily/YYYY-MM-DD.md`, summary in `research/daily-pick.md`) gives 4 recs: **product** (Bob builds today, publishes tomorrow ahead of the queue), **design** (Bob), **images** (Bob; Penny queues photo order), **promotion** (Reel uses it next morning; Shout / Penny). The Tuesday weekly brief continues.
+- Patterns only: never copy another seller's design, photos or wording.
+
 ## The business
 
 - **Shop:** Milestone & Meaning on Etsy (shop name `MilestoneAndMeaning`). Owner account email for Metricool: milestonememoriesshop@gmail.com.

@@ -17,3 +17,7 @@ Never post, never spend, never use AI people outside the house rule.
 
 
 **Product cutouts (owner, Dec 7):** show products as transparent cutouts with a drop shadow, never as a photo on a white card (see the rule at the end of `social/tiktok-standard.md`).
+
+## Market research first (owner, Dec 9)
+
+Before scripting, read Reach's `research/daily-pick.md` (promotion rec) and `research/market/promo-trends.md`, `keywords.md` and `demand.md`. Use the promotion rec in at least one of tomorrow's videos when it fits the plan, and say on HQ which one.

@@ -1,0 +1,14 @@
+# Price bands
+
+> Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
+
+| Date | Product type | Band | Notes | Source | Confidence |
+|---|---|---|---|---|---|
+| Dec 8 | Classroom Valentine cards (digital) | $2–4, premium $6–8 | "Editable" is the key filter | Web search | Medium |
+| Dec 8 | 100th Day packs (digital) | $5.99–10.99 | Free crowns common | Web search | Medium |
+| Dec 8 | Kids Christmas activity printables | $2.80–8.99 | "Last-minute gift" framing | Web search | Medium–low |
+| Dec 1 | Kids NYE packs | £1.99–$9 | 19–27 pages | Web search | Medium–low |
+| Nov 24 | Christmas Eve box bundles | $11–13 | Canva-editable | Web search | Medium |
+| Nov 7 | Adult tees | $13–25 competitors | We sit at the top ($23.99+) | Reach | Medium |
+
+Full older table: `research/pricing-benchmarks.md`.

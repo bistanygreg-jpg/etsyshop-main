@@ -1,0 +1,8 @@
+# Image trends
+
+> Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
+
+| Date | Product type | Pattern | Source | Confidence |
+|---|---|---|---|---|
+| Nov 25 | All | Etsy asked us for "a short video and 10+ images from different angles or in use" | Etsy email | High |
+| Dec 1 | Ads | 11 ad clicks, 0 orders: listing page (photos, 0 reviews) is the likely gap | Reach brief 5 | Medium |

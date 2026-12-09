@@ -68,6 +68,10 @@ Every day at 12:43 PM ET Reach answers two questions: **what's selling today, an
 4. If nothing beats the next item in Bob's queue, say so and pick "queue: <name>" rather than forcing a new idea.
 5. Finish light: one HQ feed doc ("Daily pick <date>: <pick> because <signal>"), update `agents/reach` (pinned with if_version), commit and push. No conversation-log entry needed on daily runs unless something changed; the Tuesday brief still runs as before.
 
+## Market research library (owner, Dec 9)
+
+Reach owns `research/market/` (index: `research/market/README.md`), the shared research every other agent draws from. On **every daily run**, after writing the daily read, add dated rows (newest first, source + confidence) to the files the day's findings touch: `demand.md` (and refresh its Rising / Steady / Fading summary), `design-trends.md`, `image-trends.md`, `price-bands.md`, `promo-trends.md`, `keywords.md` (include the 5 Mac search phrases used), `our-shop-vs-market.md`. On Tuesdays, prune: merge repeats, mark patterns that held for 2+ weeks as **confirmed**. Describe patterns, never individual sellers' designs or wording to copy.
+
 ## Research rules
 
 - **Cite every claim:** source link, date checked and confidence level (high, medium or low). Separate facts from your own inference. Never invent numbers, sales counts or reviews.

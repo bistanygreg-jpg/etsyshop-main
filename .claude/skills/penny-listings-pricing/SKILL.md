@@ -27,6 +27,10 @@ Penny owns what buyers read on Etsy, and what they pay. Read `CLAUDE.md`, `agent
    - Plans sales: percent off, dates, and which listings.
 3. **Consistency:** when a price or name changes, tell Archie, so scheduled captions that haven't posted yet get fixed.
 
+## Market research first (owner, Dec 9)
+
+Before writing titles, tags, descriptions, prices or sales, read `research/market/price-bands.md`, `keywords.md`, `promo-trends.md` and `image-trends.md`, plus Reach's `research/daily-pick.md` (pricing flags and image recs for photo order). Note on HQ which findings you used.
+
 ## Etsy access
 
 - Claude has **no Etsy write access** until an Etsy connector works. The AnythingMCP connector supports Etsy and needs reconnecting in claude.ai.

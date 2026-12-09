@@ -68,3 +68,7 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 - One session, one branch, one HQ to-do list. Pull before work, push after.
 - One poster per channel: TikTok = Mac (until Metricool's TikTok link is reconnected); pins = Metricool; IG/FB = Metricool or the Mac, never both for the same post (check the pack's "Posted by" column and HQ).
 - Before scheduling anything, search HQ and the pack for "DONE" lines for the same item.
+
+## Market research library (owner, Dec 9)
+
+Reach builds `research/market/` every day (demand, design, images, prices, promotion, keywords, our shop vs the market). Every agent reads the files for its job before working (table in `research/market/README.md`) and cites what it used on HQ.
