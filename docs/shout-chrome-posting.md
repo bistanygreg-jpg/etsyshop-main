@@ -87,6 +87,7 @@ You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name Mi
    - Also note the views and favourites for each printable listing (Stats, then Listings, sorted by views), so Reach can keep the per-printable scorecard.
    - In Shop Manager, open Stats for the last 7 days and read visits, views, orders, revenue, conversion rate and traffic sources (with the social breakdown), plus the top 5 listings by visits.
    - From Marketing, read Etsy Ads (views, clicks, spend, orders).
+   - **Money out (owner, Dec 9: net profit):** Shop Manager → Finances → Payment account: read the last 7 days of fees (listing, transaction, processing, offsite ads) and Etsy Ads spend as totals; also Pinterest Ads spend in Pinterest Ads Manager if a campaign is on. Put them in the same HQ doc as "Fees <date>: listing $x · transaction $x · processing $x · offsite ads $x · Etsy Ads $x · Pinterest Ads $x". Read only; no buyer details.
    - From Marketing, then Sales and discounts, check which sale is running (CYBER26 ends Dec 2; HOLIDAY20 printables-only Dec 15–23).
    - Write all of it into one HQ feed doc ("Etsy stats <date>: …"). Read only: change nothing.
 
