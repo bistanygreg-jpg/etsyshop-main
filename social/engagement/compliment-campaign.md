@@ -25,6 +25,22 @@
 - Other small shops and printable makers (`#smallbusiness`, `#etsyseller`)
 - Mid-size creators (about 1k–100k followers) on recent posts, where a comment is seen. Skip celebrities, brands, kids' own accounts, sad or sensitive posts (loss, illness), politics, and anything with a giveaway or "comment to win".
 
+## TikTok priority search: "kids achievement" (owner, Dec 9)
+
+On TikTok @milestonemeaning, **the daily comment quota goes to this search first**, working down the results until the quota is used, and continuing from where it left off on the next run, until every video in the week's results has a compliment.
+1. TikTok search → **"kids achievement"** → Videos tab → Filters → **Date posted: This week** (last 7 days) → Apply. Sort by relevance (the default).
+2. Go down the list in order. Before commenting, skip it if we already commented (our comment is visible), and skip the cases below.
+3. Log the last video reached in the HQ feed line ("kids achievement: n done, stopped at @handle"), so the next run picks up there. When the week's list is done, refresh the search and start again.
+
+**Rules for these videos (they feature children):**
+- Comment only on **parent- or family-run accounts** celebrating their child (first steps, honor roll, a medal, a recital, potty training, reading a first book). **Skip any account that looks run by a child or teen**, and skip videos where the comments are turned off or limited.
+- **Praise the achievement and the effort, never the child's looks**, and never ask questions about the child (name, age, school, where they live).
+- Address the parent: "That proud-parent cheer at the end 😭 what a moment" / "Three weeks of practice and she nailed it. That's so earned."
+- Same as always: no links, no shop or product names, no DMs, no follows of these accounts.
+- Pace and warnings as above. If TikTok shows any limit, stop for 48 h; the search resumes after.
+
+**Why not all of them at once:** the search can return hundreds of videos. Posting them in one burst would get the account action-blocked or shadow-limited (the house rule bars spammy tactics that put an account at risk), so we clear the list at the daily cap (15 a day on TikTok from Dec 14). If no warnings appear for a week, Shout may raise TikTok to 20 a day and report it on HQ.
+
 ## How to write them
 - **Specific to the post:** name a real detail you saw ("the cocoa bar with the little name tags is so cute", "that sourdough ear!", "your toddler's face at the reveal 😭"). One or two sentences.
 - **Never generic or copy-pasted** ("Great post!", "Love this ❤️", emoji-only). No two comments in a run share the same wording.
