@@ -1,5 +1,8 @@
 # Reach weekly brief #6, Tue Dec 8, 2026
 
+> **Update Dec 9 (Archie, from Mack's HQ feed Dec 8, 8–8:30 PM):** the classroom Valentines and the 100th Day kit were **dropped from January**. The 2027 printables build order set with Penny is: **tooth fairy add-on (list Jan 11)**, **Easter Egg Hunt Clues (list Jan 18)**, **First Communion card (list Feb 22)**. Bob has started the tooth fairy add-ons. Don't build or re-propose the Valentines or 100th Day printables unless the owner reopens them. (The Love Letter Society tee is a shirt and is unaffected.)
+
+
 **Sources:** Hawk's Dec 7 snapshot (`hawk/Hawk-log.md`), the Mac's Dec 3 Etsy read and Dec 7 Complete Bundle check, Etsy Ads 30-day numbers, Metricool, and web search (snippets only; Etsy pages are bot-protected). Every number is labeled with its source.
 
 ## Headline

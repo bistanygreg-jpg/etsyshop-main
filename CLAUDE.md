@@ -27,6 +27,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Before any product, design, photo, listing, price or social work, read the library files for that job** (the README's table says which). Cite what you used on the HQ feed.
 - Reach's daily read (`research/daily/YYYY-MM-DD.md`, summary in `research/daily-pick.md`) gives 4 recs: **product** (Bob builds today, publishes tomorrow ahead of the queue), **design** (Bob), **images** (Bob; Penny queues photo order), **promotion** (Reel uses it next morning; Shout / Penny). The Tuesday weekly brief continues.
 - Patterns only: never copy another seller's design, photos or wording.
+- **2027 printables build order (Mack HQ feed, Dec 8):** tooth fairy add-on (list Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). Classroom Valentines and the 100th Day kit were dropped from January.
 
 ## The business
 

@@ -1,5 +1,8 @@
 # Product idea backlog (owned by Reach)
 
+> **Update Dec 9 (Archie, from Mack's HQ feed Dec 8, 8–8:30 PM):** the classroom Valentines and the 100th Day kit were **dropped from January**. The 2027 printables build order set with Penny is: **tooth fairy add-on (list Jan 11)**, **Easter Egg Hunt Clues (list Jan 18)**, **First Communion card (list Feb 22)**. Bob has started the tooth fairy add-ons. Don't build or re-propose the Valentines or 100th Day printables unless the owner reopens them. (The Love Letter Society tee is a shirt and is unaffected.)
+
+
 Scores run from 1 (worst) to 5 (best) for our shop. Competition is scored the other way round: 5 means easy to stand out. Total out of 25. Owner approval is needed before Bob builds anything.
 
 | Rank | Idea | Demand | Competition | Fit | Effort (5 = easy) | Price potential | Total | Notes |

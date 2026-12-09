@@ -289,3 +289,8 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 
 ## Dec 6 (Archie): AI scenes, Black Lab Mama
 - `social/ai-scenes/black-lab-mama/`: 3 approved Leonardo scenes (01-walk-back, 02-rug-front, 04-hand-front), print-checked against Printify 6b0247b031af62c93600c220. 03-garden-back rejected (lettering cut), kept only in Dropbox `ai-scenes/`. Social use only, AI label + caption line. Shout can now make an IG/FB carousel or Reel for Black Lab Mama (Etsy 4622869328).
+
+## Dec 9 (Archie)
+- Dropbox `shirts-and-posters/`: still empty; nothing new to file.
+- New since Dec 8: `social/wk-dec14-plan/` (ZOOM IN printer image, 2 Moments pins, 2 HOLIDAY20 sale pins, pin template, week plan), `research/market/` library (7 files + README).
+- Gift-guide cards ready but not yet posted: `design/gift-guide/card-soup.jpg`, `card-thrift.jpg` (scheduled in wk-dec14 plan Dec 16 and Dec 20).

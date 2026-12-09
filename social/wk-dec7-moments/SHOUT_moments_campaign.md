@@ -23,6 +23,8 @@ What's the one thing on your kid's list this year?
 AI voice; AI design tools were used in creating this design.
 #christmaswishlist #lettertosanta #christmastraditions #kidschristmas #christmasmagic #momlife #christmasprintables #instantdownload #keepsake
 
+> **Archie, Dec 9:** the Dec 9 pin (`01-moments-traditions.jpg`) was not posted on Dec 8–9 (the built-in browser can't upload images). **Mac: post it from Chrome at the next run**, then the Dec 12 pin as planned.
+
 ## Pinterest "Moments" pins (Mac, native Pinterest; Metricool's December slots are full)
 Create the board **"Little Moments Worth Keeping"** (public) first if it doesn't exist. Turn on Pinterest's AI label.
 
