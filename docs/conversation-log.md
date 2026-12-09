@@ -1038,3 +1038,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Mac job step 3e added (daily Etsy bestseller read, read only). OPERATING_PLAN day table, CLAUDE.md autopilot table and the Reach skill updated. The Tuesday weekly brief stays.
 - Dec 9: owner asked for a Chrome search of 100 products; Mac step 3e now reads the first 20 organic listings for each of the 5 phrases (100 a day) with demand badges, Top 15 first.
 - Dec 9: owner widened the daily pick into a daily market read: product, design, image and promotion recommendations, each routed to its owner (Bob, Penny, Shout). Mac step 3e now also notes first-photo type, design style, offer cues and title pattern for the 100 products.
+- Dec 9: Bob's prompt now applies Reach's design and image recs daily; Reel's prompt uses Reach's promotion rec in the next morning's videos.

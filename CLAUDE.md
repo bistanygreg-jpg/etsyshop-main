@@ -172,7 +172,7 @@ Subagent definitions are in `.claude/agents/`. Research lives in `research/`, li
 | Riff (Mixtape Mercantile) | **Weekly Mixtape TikTok pack** (created Nov 24): 7 posts a week built from `mixtape/tools/`, learning from last week's results; the Mac Chrome agent posts them on the Mixtape account | Sundays 4:19 PM |
 | Hawk | Weekly shop check, **in the team workspace since Nov 10** (writes `hawk/Hawk-log.md` and HQ stats; the old claude.ai Hawk task is paused) | Mondays 7:43 PM |
 | Reach | Weekly research brief | Tuesdays 1:37 PM |
-| Reach | **Daily pick (owner, Dec 9):** reads what's selling today (the Mac's step 3e read of 100 Etsy products, TikTok, web search) and names the ONE product Bob builds today and publishes tomorrow, in `research/daily-pick.md` (history in `research/daily/`) | Daily 12:43 PM |
+| Reach | **Daily pick (owner, Dec 9):** reads what's selling today (the Mac's step 3e read of 100 Etsy products, TikTok, web search) and writes a daily market read with 4 recs: product (Bob builds today, publishes tomorrow), design (Bob), images (Bob / Penny) and promotion (Reel uses it next morning; Shout / Penny), in `research/daily-pick.md` (history in `research/daily/`) | Daily 12:43 PM |
 | Penny | Weekly listings and price check | Wednesdays 3:41 PM |
 | Reel | **Daily video build** (added Dec 4): tomorrow's TikToks to the 8-point standard, packs for the Mac | Daily 9:37 AM |
 | Bob | **Daily Printify drop: publishes 1 listing a day with no tap, builds 1 new design and its worn kit, and rolls out redesigns** (since Nov 24; plus listing images on Thursdays) | Daily 1:13 PM |
