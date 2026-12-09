@@ -108,3 +108,5 @@
 | Dec 8 | Published Mile Club 2027 tee | (Etsy link pending) | Etsy search | |
 | Dec 9 (live Dec 14–20) | Shout wk-dec14 plan: HOLIDAY20 "too late to ship, print tonight" push (7 TikTok briefs, ZOOM IN, 4 pins incl. 2 sale pins, 2 gift-guide cards) | Mega Bundle, Nice List Kit, Wish List, NYE kit, Soup Season, Thrift Haul | TikTok, Pinterest/Google, Etsy orders during the sale | |
 | Dec 15 (built Dec 9) | Reel: HOLIDAY20 launch TikTok "Shipping's done. Printing isn't." | Mega Bundle 4609141967 | TikTok → Etsy (sale orders) | |
+| Dec 9 | Bob published Backyard Birding Society | Backyard Birding (Etsy link syncing) | Etsy search, Pinterest | |
+| Dec 9 (queued) | "What's included" grid as Mega Bundle photo #2; Complete Bundle first photo (Reach image/design recs) | Mega Bundle 4609141967; Complete Bundle (Dec 10) | Etsy conversion, ads clicks → orders | |

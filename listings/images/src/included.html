@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Barlow+Condensed:wght@600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:2000px;height:1600px;background:#EBE2D1;font-family:Fraunces;position:relative;overflow:hidden}
+.bar{position:absolute;top:0;left:0;right:0;height:22px;background:#204D39}
+h1{position:absolute;top:70px;left:0;right:0;text-align:center;font-weight:800;font-size:96px;color:#8D1B1B;letter-spacing:-1px}
+.sub{position:absolute;top:190px;left:0;right:0;text-align:center;font-style:italic;font-weight:600;font-size:44px;color:#204D39}
+.grid{position:absolute;top:300px;left:90px;right:90px;display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+.t{background:#FBF6EC;border-radius:18px;padding:18px 18px 14px;box-shadow:0 14px 30px rgba(60,40,20,.16);text-align:center}
+.t .im{height:330px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.t img{max-width:100%;max-height:100%;object-fit:contain}
+.t b{display:block;margin-top:12px;font-family:'Barlow Condensed';letter-spacing:2px;font-size:30px;color:#204D39;text-transform:uppercase}
+.pill{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);background:#204D39;color:#fff;font:700 40px Poppins;padding:18px 44px;border-radius:50px;white-space:nowrap}.pill i{font-style:normal;color:#F2C96B}
+/* complete bundle variant */
+.kits{position:absolute;top:310px;left:110px;width:900px;height:1120px}
+.kits img{position:absolute;filter:drop-shadow(0 26px 30px rgba(60,40,20,.28))}
+.list{position:absolute;top:340px;left:1080px;width:820px}
+.list div{display:flex;align-items:center;gap:26px;padding:26px 0;border-bottom:3px solid rgba(32,77,57,.15)}
+.list span{flex:none;width:70px;height:70px;border-radius:50%;background:#8D1B1B;color:#fff;font:700 34px Poppins;display:flex;align-items:center;justify-content:center}
+.list p{font-weight:800;font-size:50px;color:#204D39;line-height:1.05}.list p small{display:block;font:600 30px Poppins;color:#6b5a45;margin-top:6px}
+</style></head><body><div class="bar"></div><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search),A='../../../social/';
+if(q.get('v')==='mega'){
+ document.getElementById('root').innerHTML=`<h1>What's included</h1><div class="sub">Christmas Eve Mega Bundle · 13 fillable pages</div>
+ <div class="grid">${[
+ [A+'reels-v2/assets/mb-label.png','Christmas Eve box labels'],[A+'assets/crops/cookie-note.png','Cookie notes from Santa'],
+ [A+'assets/crops/door-hangers.png','Nice List door hangers'],[A+'assets/crops/cocoa.png','Cocoa night menu'],
+ [A+'assets/crops/reindeer-food.png','Reindeer food tags'],[A+'assets/crops/kindness.png','Kindness countdown'],
+ [A+'assets/crops/nice-list-kit.png','Letter from Santa + Nice List'],[A+'assets/crops/everything.png','Boarding passes, magic key + more']
+ ].map(([s,l])=>`<div class="t"><div class="im"><img src="${s}"></div><b>${l}</b></div>`).join('')}</div>
+ <div class="pill">Type their names · print at home · <i>US Letter + A4</i></div>`;
+}else{
+ document.getElementById('root').innerHTML=`<h1>Complete Christmas Printables</h1><div class="sub">5 kits for the whole Christmas week · one download</div>
+ <div class="kits"><img src="${A}assets/crops/mega-bundle.png" style="left:0;top:40px;width:780px;transform:rotate(-4deg)"><img src="${A}reels-v2/assets/wishlist-page.jpg" style="left:520px;top:560px;width:360px;transform:rotate(6deg);border-radius:6px"></div>
+ <div class="list">${[['Christmas Eve Mega Bundle','box labels, boarding passes, Santa notes'],['Nice List Kit pages','included in the Mega Bundle'],['Elf Letters','printable kit'],['Christmas Countdown','printable kit'],['Scavenger Hunt','printable kit'],['Kids’ Wish List','Santa’s mail room cards']].map(([a,b],i)=>`<div><span>${i<1?'★':i>1?i:'+'}</span><p>${a}<small>${b}</small></p></div>`).join('')}</div>
+ <div class="pill">Fillable PDF · <i>instant download</i> · US Letter + A4</div>`;
+}
+</script></body></html>

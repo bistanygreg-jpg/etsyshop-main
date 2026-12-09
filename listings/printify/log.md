@@ -171,3 +171,10 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Redesign rollout: complete (nothing left).
 - Today's design: **Love Letter Society** (T35, Valentine's) 6b184911fd4da741e905ef9b, cranberry + gold, monoline envelope-with-heart-seal left-chest front + statement back ("Written by hand · sealed with a heart … Members since February 14"), Comfort Colors $28.99/$30.99/$33.99 (same variants as Morning Walk / Thrift Haul). Phrase check: no "Love Letter Society" product found. Title avoids "Galentine" (TV-show term). Rubric: concept 4, hierarchy 5, typography 5, craft 4, thumbnail 4, print-ready 5. Art `design/apparel-kit/retail17.html`; worn kit `listings/worn-kit/love-letter-society/`.
 - Queue: Backyard Birding Dec 9, Morning Walk Dec 10, Thrift Haul Dec 11, Love Letter Dec 12; the personalized pilot or the Complete Bundle take a day's slot when they're ready.
+
+## 2026-12-09 (Bob, 1:13 PM run)
+- Published 1 listing: **Backyard Birding Society** (Printify 6b1303876089914595015bd2); Etsy link syncing, next run reads it back. Mile Club 2027 read back: https://www.etsy.com/listing/4635454442
+- Reach's first daily pick (Dec 9): tomorrow's 1 listing is the **Complete Christmas Printables Bundle** (Mac creates it Dec 10 from the 5 existing files with Penny's copy), so **no Printify publish Dec 10**. Built its first photo `listings/images/complete-printables-bundle_first-photo.jpg` (real Mega Bundle + Wish List pages, all 5 kits listed, no invented page count) and the Mega Bundle "what's included" grid `listings/images/christmas-eve-mega-bundle_whats-included.jpg` (8 labeled tiles from our own page renders; queued as photo #2). Source: `listings/images/src/included.html`.
+- Redesign rollout: complete (nothing left).
+- No new shirt design today: Reach's product rec was the bundle (a printable that's already built).
+- Queue: Complete Bundle Dec 10 (Mac), Morning Walk Dec 11, Thrift Haul Dec 12, Love Letter Dec 13; Reach picks go first.
