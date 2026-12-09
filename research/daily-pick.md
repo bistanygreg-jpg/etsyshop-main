@@ -4,4 +4,4 @@
 
 **Date:** (first run Dec 9)
 **Pick:** waiting for the first daily run
-**Tomorrow's searches (for the Mac, step 3e):** christmas printable kids · valentines classroom cards · funny womens shirt · comfort colors shirt · new year printable
+**Tomorrow's searches (for the Mac, step 3e: 20 listings each = 100 products):** christmas printable kids · valentines classroom cards · funny womens shirt · comfort colors shirt · new year printable

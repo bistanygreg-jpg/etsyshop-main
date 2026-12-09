@@ -18,7 +18,7 @@ Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV 
 | 9:37 AM | Build tomorrow's videos (2 per account) to the standard | **Reel** | Cloud |
 | 10:00 AM | Today's TikToks go live (scheduled the day before) | Mac | MacBook |
 | after Reel | Gate check of Reel's new videos (8 points + contact sheet) | Archie (or Reel self-check logged on HQ) | Cloud |
-| 11:47 AM | Schedule tomorrow's TikToks + IG/FB, Etsy queue, Leonardo, replies, **Etsy bestseller read (step 3e)** | Mac Chrome agent | MacBook |
+| 11:47 AM | Schedule tomorrow's TikToks + IG/FB, Etsy queue, Leonardo, replies, **Etsy bestseller read, 100 products (step 3e)** | Mac Chrome agent | MacBook |
 | 12:43 PM | **Daily pick:** what's selling today (Mac's Etsy bestseller line, TikTok, web) → the one product Bob builds today and releases tomorrow, in `research/daily-pick.md` (owner, Dec 9) | **Reach** | Cloud |
 | 1:13 PM | 1 listing (yesterday's Reach pick first), redesigns, build today's Reach pick + worn kit | Bob | Cloud |
 | 6:00 PM | Second TikTok slot (only when planned) | Mac | MacBook |

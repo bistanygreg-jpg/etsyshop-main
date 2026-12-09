@@ -54,7 +54,7 @@ Read `CLAUDE.md`, `agents/Agent-roster.md` (including the **Escalation policy**:
 Every day at 12:43 PM ET Reach answers two questions: **what's selling today, and what do we build today and release tomorrow?**
 
 1. **Read today's signals** (free sources only; never scrape Etsy yourself):
-   - The Mac's newest "Etsy bestsellers <date>" HQ feed line (step 3e): titles, prices and badges ("Bestseller", "In N carts", "N bought in 24 h").
+   - The Mac's newest "Etsy bestsellers <date> (100)" HQ feed doc (step 3e: 100 products, 20 per search phrase, with a Top 15 by signal): titles, prices and badges ("Bestseller", "In N carts", "N bought in 24 h").
    - The Mac's Monday "TikTok trends" line and the newest TikTok results on HQ (our own best posts).
    - Our own orders and Etsy stats on HQ (anything we sold is the strongest signal).
    - 2–3 web searches on the season ahead (the season calendar in `digital-downloads-playbook.md`).

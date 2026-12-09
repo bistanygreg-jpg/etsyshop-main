@@ -1036,3 +1036,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - New scheduled task "Reach: daily pick", daily 12:43 PM ET into this workspace: reads the Mac's new step 3e Etsy bestseller line (5 searches, badges like Bestseller / In N carts), TikTok trends, our orders and web search; writes `research/daily/<date>.md` and `research/daily-pick.md` with ONE product to build.
 - Bob's daily prompt updated: build Reach's pick today, publish it first tomorrow (older queued drafts are the fallback). Printable picks go to the Mac's upload queue as that day's listing.
 - Mac job step 3e added (daily Etsy bestseller read, read only). OPERATING_PLAN day table, CLAUDE.md autopilot table and the Reach skill updated. The Tuesday weekly brief stays.
+- Dec 9: owner asked for a Chrome search of 100 products; Mac step 3e now reads the first 20 organic listings for each of the 5 phrases (100 a day) with demand badges, Top 15 first.
