@@ -1030,3 +1030,9 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## 2026-12-08 (Reach run)
 - Brief 6 (`research/2026-12-08_weekly-brief.md`): first sale $89.56, ~84% behind the $550 Dec 15 checkpoint. Printables get TikTok views but ~1 Etsy view each. Top action: list the $19.99 Complete Bundle before HOLIDAY20 (Dec 15). Classroom Valentines ($4.99) and 100th Day kit ($5.99) live by Jan 5.
 - Added D19–D21 and a Dec 8 lessons row to the digital downloads playbook; T36 Book Swap Society and T37 Classroom Card Committee to the trend list; updated product ideas, pricing benchmarks and the growth playbook. HQ agents/reach v14 plus a feed note.
+
+## 2026-12-09 (owner: Reach daily run)
+- Owner: "Reach needs a daily run… what's top selling that day and what should we be building and releasing tomorrow."
+- New scheduled task "Reach: daily pick", daily 12:43 PM ET into this workspace: reads the Mac's new step 3e Etsy bestseller line (5 searches, badges like Bestseller / In N carts), TikTok trends, our orders and web search; writes `research/daily/<date>.md` and `research/daily-pick.md` with ONE product to build.
+- Bob's daily prompt updated: build Reach's pick today, publish it first tomorrow (older queued drafts are the fallback). Printable picks go to the Mac's upload queue as that day's listing.
+- Mac job step 3e added (daily Etsy bestseller read, read only). OPERATING_PLAN day table, CLAUDE.md autopilot table and the Reach skill updated. The Tuesday weekly brief stays.

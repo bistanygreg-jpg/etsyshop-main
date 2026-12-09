@@ -49,6 +49,20 @@ Read `CLAUDE.md`, `agents/Agent-roster.md` (including the **Escalation policy**:
 - Living files: `research/product-ideas.md`, `research/pricing-benchmarks.md`, `research/growth-playbook.md`.
 - Add one line per brief to the roster's Reach activity log. Send handoff notes to Penny, Shout, Bob and Archie inside the brief.
 
+## Daily pick (owner, Dec 9)
+
+Every day at 12:43 PM ET Reach answers two questions: **what's selling today, and what do we build today and release tomorrow?**
+
+1. **Read today's signals** (free sources only; never scrape Etsy yourself):
+   - The Mac's newest "Etsy bestsellers <date>" HQ feed line (step 3e): titles, prices and badges ("Bestseller", "In N carts", "N bought in 24 h").
+   - The Mac's Monday "TikTok trends" line and the newest TikTok results on HQ (our own best posts).
+   - Our own orders and Etsy stats on HQ (anything we sold is the strongest signal).
+   - 2–3 web searches on the season ahead (the season calendar in `digital-downloads-playbook.md`).
+2. **Write `research/daily/YYYY-MM-DD.md`**: "Selling today" (max 8 bullets, each with its source and badge), then **one pick** for Bob: product type (printable or Printify item), working title, buyer phrase, price at or above the 20% floor (printables on the price ladder), why now (season + signal), and a one-line brief Bob can design from. Original wording only, phrase-checked, no IP; skip anything the owner rejected; respect the house rules (black labs only, retail standard, at most 1 Christmas item a week after Dec 8).
+3. **Rewrite `research/daily-pick.md`** with today's date, the pick, and the "Tomorrow's searches" line: 5 Etsy search phrases for the Mac's next read (rotate them toward the next season and toward what showed demand).
+4. If nothing beats the next item in Bob's queue, say so and pick "queue: <name>" rather than forcing a new idea.
+5. Finish light: one HQ feed doc ("Daily pick <date>: <pick> because <signal>"), update `agents/reach` (pinned with if_version), commit and push. No conversation-log entry needed on daily runs unless something changed; the Tuesday brief still runs as before.
+
 ## Research rules
 
 - **Cite every claim:** source link, date checked and confidence level (high, medium or low). Separate facts from your own inference. Never invent numbers, sales counts or reviews.
