@@ -1051,3 +1051,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Synced Mack's Dec 8 feed decision into memory: Valentines and 100th Day printables dropped from January; 2027 build order tooth fairy add-on (Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). Notes added to CLAUDE.md, product-ideas, the Dec 8 brief, daily-pick and the market library.
 - 2026-12-09 Reel: built ahead the Dec 15 HOLIDAY20 launch TikTok (salelaunch, cb-2, gate 8/8); Dec 10–12 were already built. No Reach promo rec yet (first daily read 12:43 PM).
 - 2026-12-09 Bob: published Backyard Birding Society; built the Complete Bundle first photo and Mega Bundle what's-included grid (Reach Dec 9 recs); Dec 10 slot goes to the Complete Bundle (Mac).
+
+## 2026-12-09 (Penny weekly run)
+- Wrote `listings/complete-printables-bundle.md` (title 130/140, 13 tags ≤20, description, attributes, price ladder) for the Mac's Dec 10 listing; it joins HOLIDAY20 at $15.99. Contents of Elf Letters, Countdown and Scavenger Hunt aren't in the repo, so the Mac pastes each kit's own "what's included" line rather than us guessing.
+- Queued worn-kit photo uploads for Room Parent Committee (4633814277) and Backyard Birding Society (4636331279, link read back today). Draft shirts' kits get queued when they publish.
+- Price check: no changes; every price clears the 20% floor; wk-dec14 captions match live and sale prices. Fixed the stale $12.99 in the Mega Bundle listing file.

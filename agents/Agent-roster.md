@@ -191,3 +191,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-09 Archie: calendar clean; Moments pin re-routed to Chrome; synced the 2027 printables build order (Valentines/100th Day dropped) into memory and research.
 - 2026-12-09 Reel: built ahead the Dec 15 HOLIDAY20 launch TikTok (salelaunch, cb-2, gate 8/8); Dec 10–12 were already built. No Reach promo rec yet (first daily read 12:43 PM).
 - 2026-12-09 Bob: published Backyard Birding Society; built the Complete Bundle first photo and Mega Bundle what's-included grid (Reach Dec 9 recs); Dec 10 slot goes to the Complete Bundle (Mac).
+- 2026-12-09 Penny: Complete Bundle copy ready for the Mac (Dec 10); 2 worn-kit rows queued; prices unchanged; captions match.

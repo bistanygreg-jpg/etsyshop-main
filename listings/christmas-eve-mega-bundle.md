@@ -1,7 +1,7 @@
 # Christmas Eve Mega Bundle: paste-ready listing (Penny, 2026-11-11)
 > **Current title and 13 tags (Dec 1 search-term pass, applied by the Mac agent):** see `listings/seo-pass-2026-12-01.md`. The title and tag sections below are older; the description and photo notes still apply.
 
-Etsy: https://www.etsy.com/listing/4609141967 · Price **$12.99**. Launch sale ended Nov 18; full price Nov 19–22. **Cyber Specials 25% off Nov 23–Dec 1** (you enroll in Shop Manager by Nov 20), then full price, then 20% off Dec 15–23. Don't go below $9.99, or it undercuts the Nice List Kit.
+Etsy: https://www.etsy.com/listing/4609141967 · Price **$14.99** (live since Dec 5, owner OK'd; $11.99 in HOLIDAY20 Dec 15–23). Launch sale ended Nov 18; full price Nov 19–22. **Cyber Specials 25% off Nov 23–Dec 1** (you enroll in Shop Manager by Nov 20), then full price, then 20% off Dec 15–23. Don't go below $9.99, or it undercuts the Nice List Kit.
 
 **Title** (131/140):
 Christmas Eve Box Printable Bundle, Santa Magic Key, North Pole Boarding Pass, Box Labels, Cookie Note, Editable Kids Christmas Eve
