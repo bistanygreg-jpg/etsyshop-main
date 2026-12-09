@@ -1059,3 +1059,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-12-09 (owner: net profit tracking)
 - Owner asked whether HQ tracks spend vs sales to see net profit. It didn't (sales only). Added HQ `shop/ledger` (money in, money out, basis per line) and two Dashboard rows under Shop numbers: Spent to date $91.48 and Net profit to date −$1.92 (Printify $64.18 confirmed, Etsy Ads $4.34 confirmed, Etsy order fees ~$8.76 and listing fees ~$14.20 estimated). Claude subscription not included until the owner gives the amount. Repo copy and Hawk's weekly method: `hawk/ledger.md`.
+- Dec 9: owner asked for a celebration video of the team taking turns hitting a gong for the first sale. Built social/celebrations/first-sale/first-sale-gong.mp4 (20.6 s, 1280x720, synthesized gong audio; source gong.html + render.js). Internal team celebration, not a social post.
