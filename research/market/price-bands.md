@@ -4,6 +4,8 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 9 | Christmas Eve box printables | Editable Canva sets $11–13; kits $2–17; 50-page bundle $15–17 | Several top sets use licensed characters (we never do) | Web search (Payhip, Stan Store) | Medium–low |
+| Dec 9 | Tooth fairy printables | Singles $1–4; receipt+certificate $2.66–3; full kit ~$7 | Free kits common | Web search (Etsy) | Medium |
 | Dec 8 | Classroom Valentine cards (digital) | $2–4, premium $6–8 | "Editable" is the key filter | Web search | Medium |
 | Dec 8 | 100th Day packs (digital) | $5.99–10.99 | Free crowns common | Web search | Medium |
 | Dec 8 | Kids Christmas activity printables | $2.80–8.99 | "Last-minute gift" framing | Web search | Medium–low |

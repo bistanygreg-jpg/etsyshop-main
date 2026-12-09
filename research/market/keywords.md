@@ -4,6 +4,7 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 9 | Mac searches set for Dec 10: christmas eve box printable · last minute christmas printable · tooth fairy printable · easter egg hunt clues printable · comfort colors graphic tee women | daily-pick.md | Reach | – |
 | Dec 1 | Google sends more visits than Etsy search: write titles and first lines the way parents search | Our stats | Owner PDF (D16) | Medium |
 
 TikTok search keywords: `social/keyword-library.md` (Reach, Tuesdays).

@@ -10,6 +10,7 @@
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 9 | Christmas Eve box printables | Many sellers; editable Canva sets at $11–13; no bestseller signal visible in search snippets | Web search | Low–medium |
 | Dec 7 | Our shop | First order, $89.56 | Hawk | High |
 | Dec 3–7 | Printables | NYE kit best TikTok (88 views); printables ~1 Etsy view each | Hawk / Mac | Medium |
 | Dec 1 | Our shop | Most-viewed: Big Cousin toddler sweatshirt and kids tee | Owner PDF | Medium |
