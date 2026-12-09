@@ -107,3 +107,4 @@
 | Dec 8 (planned) | First gift-guide card: For the new grandma (AI scene, labelled) | Grandma crewneck 4623248557 | Instagram, Facebook, Pinterest | |
 | Dec 8 | Published Mile Club 2027 tee | (Etsy link pending) | Etsy search | |
 | Dec 9 (live Dec 14–20) | Shout wk-dec14 plan: HOLIDAY20 "too late to ship, print tonight" push (7 TikTok briefs, ZOOM IN, 4 pins incl. 2 sale pins, 2 gift-guide cards) | Mega Bundle, Nice List Kit, Wish List, NYE kit, Soup Season, Thrift Haul | TikTok, Pinterest/Google, Etsy orders during the sale | |
+| Dec 15 (built Dec 9) | Reel: HOLIDAY20 launch TikTok "Shipping's done. Printing isn't." | Mega Bundle 4609141967 | TikTok → Etsy (sale orders) | |

@@ -102,3 +102,17 @@ Posting rows and captions: `social/wk-dec7-moments/SHOUT_moments_campaign.md` (T
 | Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
 |---|---|---|---|---|---|---|---|---|---|
 | reindeer | ✓ punch-in "Wait, wait", tag swings in at 0.9 s, twinkling stars, snow | ✓ tag/bag/lawn moment, kit at 8.2 s | ✓ cb-2 voice + captions | ✓ "reindeer food printable" | ✓ snow, swing, bob, falling sprinkles, drift | ✓ 11.5 s | ✓ Find on Etsy | ✓ AI voice line | 8/8 |
+
+## Added by Reel, Wed Dec 9 (READY TO POST, gate 8/8): HOLIDAY20 launch, built ahead
+
+Tomorrow's video (Thu Dec 10, Mega Bundle B) and Dec 11–12 were already built, so this run built the Dec 15 sale-launch brief from `social/wk-dec14-plan/SHOUT_wk-dec14_campaign.md`. **Post only on Tue Dec 15 or later, and only if a printable listing on Etsy shows the 20% HOLIDAY20 price** (it says $11.99 and "through Dec 23"). If the sale isn't showing, don't post; note it on HQ.
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Tue Dec 15, 10:00 AM** | TikTok @milestonemeaning (then IG/FB Reel 12 PM, Caption S in the wk-dec14 plan) | `social/reels-v2/salelaunch/salelaunch-tiktok.mp4` (cover `salelaunch-cover.jpg`) | Shipping's done. Printing isn't. 🎄 The whole Christmas Eve box (box labels, boarding passes, Santa's key tags, cookie notes) is an instant download: type their names, print tonight, cut. $11.99 with 20% off printables through Dec 23. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmasevebox #lastminutechristmas #christmasprintables #christmaseve #momtok |
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| salelaunch | ✓ "Shipping's done." punch-in, truck drives in by 0.5 s, MISSED IT stamp 1.1 s | ✓ missed-deadline moment → printer → typed names, product at 8.1 s | ✓ cb-2 voice + synced captions | ✓ christmas eve box / last minute christmas / christmas printables | ✓ snow, truck, feeding page, printer hum, typing, drift (longest near-still run 8 frames) | ✓ 12.0 s | ✓ Find on Etsy | ✓ AI design + AI voice line | 8/8 |
+
+Reach promotion rec: none yet (first daily market read runs today at 12:43 PM); the brief came from Shout's wk-dec14 plan and the library's "print tonight / last-minute" pattern (`research/market/promo-trends.md`).

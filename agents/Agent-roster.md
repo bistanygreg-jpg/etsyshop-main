@@ -189,3 +189,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-08 Reach: brief 6, digital downloads deep dive (D19–D21), T36–T37, hand-offs to Penny (Complete Bundle copy), Bob (classroom Valentines), Shout (HOLIDAY20 printables push).
 - 2026-12-09 Shout: SHOUT_wk-dec14_campaign.md (HOLIDAY20 printables push, Dec 14–20). Metrics: sale orders, TikTok 48 h views, ZOOM IN shares, pin clicks.
 - 2026-12-09 Archie: calendar clean; Moments pin re-routed to Chrome; synced the 2027 printables build order (Valentines/100th Day dropped) into memory and research.
+- 2026-12-09 Reel: built ahead the Dec 15 HOLIDAY20 launch TikTok (salelaunch, cb-2, gate 8/8); Dec 10–12 were already built. No Reach promo rec yet (first daily read 12:43 PM).
