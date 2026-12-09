@@ -102,7 +102,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 | Nice List Kit | $6.99, keep | 5 pages, mid-range for Santa letter kits. |
 | Christmas Eve Mega Bundle | **$14.99** live on Etsy (seen Dec 5, owner OK'd; set at $12.99 on Nov 8) | 13 pages and includes the whole $6.99 kit. Comparable full Christmas Eve bundles sell for about $10–13. It reads as the obvious upgrade: about 2x the price for 2.6x the pages. Don't go below $9.99, or it undercuts the Nice List Kit. |
 | Kids tees (Big Brother/Sister/Cousin, Nice List, Cookie, Reindeer) | **$20.99** with front + back (Nov 22) | Cost $13.92 with the back print; about $4.80 profit (23%). Front-only kids tees would be $19.99 (cost $7.36). |
-| Toddler tees (Big Brother/Sister/Cousin, Nice List) | **$26.99** with front + back (Nov 22) | Cost $18.14 with the back print; 20%+ margin. |
+| Toddler tees (Big Brother/Sister/Cousin, Nice List) | **$26.99** with front + back (Nov 22); **exception found Dec 9: Big Sister toddler tee 4609447926 is front-print only at $21.99** (empty back placeholder in Printify; still clears the floor) | Cost $18.14 with the back print; 20%+ margin. |
 | Adult tees (all) | **$23.99**, 2XL **$26.99**, 3XL **$28.99** with front + back (Nov 22) | Cost $16.48 / $18.33 / $19.53 with the back print; 20%+ margin. Competitor tees show $13–25, so we're at the top. |
 | Youth sweatshirts (Big Brother/Sister) | **$41.99** with front + back (Nov 22) | Cost $28.82 with the back print; 20%+ margin. |
 | Toddler sweatshirts (Big Brother/Sister) | **$40.99** with front + back (Nov 22) | Cost $28.10 with the back print; 20%+ margin. |

@@ -52,6 +52,11 @@ for i, cam in enumerate(C.get("extra", [])):
     img[f"extra{i}"] = get(first, cam, f"extra{i}.jpg")
 img["colours"] = [(c, get(by_colour[c], C["front"], f"col{i}.jpg")) for i, c in enumerate(colours)]
 img = {k: v for k, v in img.items() if v}
+FRONT_ONLY = bool(cfg.get("front_only"))
+if FRONT_ONLY:  # front-print-only shirts: show a second colour instead of a back, and the plain back honestly
+    alt = [p for c, p in img["colours"][1:] if p]
+    img["back"] = alt[0] if alt else img["front"]
+    if C.get("plain_back"): img["plain"] = get(first, C["plain_back"], "plain.jpg")
 
 
 def A(path):
@@ -81,9 +86,9 @@ slides["02-front"] = f"""<img src="{A(img['front'])}" style="position:absolute;i
 slides["03-back"] = f"""<img src="{A(img['back'])}" style="position:absolute;inset:0;width:2000px;height:2000px;object-fit:cover;background:#fff">
 <div style="position:absolute;left:0;right:0;bottom:70px;text-align:center"><span class="k" style="font-size:52px;background:{P['bg']};padding:14px 40px;border-radius:60px">{cfg['back_line']}</span></div>"""
 # 04 front + back together
-slides["04-both"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:90px;text-align:center;font-size:110px">Printed front <span class="i">&amp;</span> back</div>
+slides["04-both"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:90px;text-align:center;font-size:110px">{'Printed on the <span class="i">front</span>' if FRONT_ONLY else 'Printed front <span class="i">&amp;</span> back'}</div>
 <div class="card" style="left:80px;top:330px;width:900px;height:1500px"><img src="{A(img['front'])}"></div>
-<div class="card" style="left:1020px;top:330px;width:900px;height:1500px"><img src="{A(img['back'])}"></div>"""
+<div class="card" style="left:1020px;top:330px;width:900px;height:1500px"><img src="{A(img.get('plain', img['back']) if FRONT_ONLY else img['back'])}"></div>"""
 # 05 detail close-up
 slides["05-detail"] = f"""<div style="position:absolute;inset:0;overflow:hidden"><img src="{A(img['front'])}" style="width:2000px;height:2000px;object-fit:cover;transform:scale(2.1);transform-origin:50% 38%"></div>
 <div style="position:absolute;left:0;right:0;bottom:70px;text-align:center"><span class="k" style="font-size:52px;background:{P['bg']};padding:14px 40px;border-radius:60px">Up close: crisp, soft-hand print</span></div>"""

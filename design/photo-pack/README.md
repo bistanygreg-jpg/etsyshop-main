@@ -17,6 +17,7 @@ Then add a row to `listings/etsy-upload-queue.md`. The Mac agent uploads the vid
 | Kids tee (bp 157) | 105377 | 105378 | none found | none |
 | Comfort Colors 1717 (bp 706) | 98445 | 98446 | 98448 woman front | 110132 |
 | Gildan 5000 (bp 6) | 102005 | 102006 | 101994 man front, 101990 man back, 101996 two women (best for women's roles) | 101998 |
+| Toddler tee (bp 580 / provider 39) | 99201 | 99202 (plain back) | 99203 is a **boy** model (don't use on Big Sister) | 118963 |
 | Youth sweatshirt (bp 1256) | 101396 | 120166? | not found yet (the camera range is wide and renders time out; retry) | – |
 
 ## Story photos for reveal listings (`story.py`, Nov 27, owner: "get creative")
@@ -26,6 +27,9 @@ The real shirt shown in the reveal moment, with no faked people:
 - 13-family-set: the matching reveal shirts together
 
 Configs are in `story-configs/`. Build them for every family-reveal listing: Grandma, Grandpa, Aunt, Uncle, and Big Brother/Sister/Cousin.
+
+## Front-only shirts
+Set `"front_only": true` and `cams.plain_back` in the config: slide 03 shows a second colour and slide 04 reads "Printed on the front" with the plain back, so the pack never claims a back print the shirt doesn't have (Dec 9).
 
 ## Rules
 - **Models must fit the buyer (owner, Nov 27).** Printify's on-model shots show young adults, so never use them for Grandma or Grandpa listings ("these women are not grandma aged"). Use product-only shots instead: Gildan 102004 chair, 127735 flat lay, 102003 hanger, 102001 folded. Kids' models are fine on kids' sizes.
