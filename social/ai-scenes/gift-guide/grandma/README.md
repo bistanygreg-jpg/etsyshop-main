@@ -1,6 +1,6 @@
 # Gift guide: For the new grandma (Leonardo, free plan, Dec 7)
 
-Social only. Every post needs the platform's AI label plus "AI-generated image. AI design tools were used in creating this design."
+Social, and from Dec 9 Etsy listing photos in slots 2–6 (rules in `design/photo-pack/README.md`). Every post needs the platform's AI label plus "AI-generated image. AI design tools were used in creating this design."
 
 Print check against the real crewneck (Printify 6b008e48d5e992fad203c0b3, Etsy 4623248557: star · PROMOTED BY SANTA · *Official* · GRANDMA · rule · EST.):
 
