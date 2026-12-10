@@ -11,14 +11,14 @@ Pinterest (native, board "Little Moments Worth Keeping" or the main board) **and
 
 | When | Image | Joke | Pin title | Link |
 |---|---|---|---|---|
-| Thu Dec 10, 8 PM ET | `social/humor-pins/01-cookies.jpg` | Cookies left for Santa: 3. Cookies I "tested" first: 9. | Santa's cookie note printable for Christmas Eve | Christmas Eve Mega Bundle: https://www.etsy.com/listing/4609141967 |
-| Fri Dec 11, 8 PM ET | `social/humor-pins/02-elf.jpg` | The elf moved last night. I remembered at 2:13 a.m. | Christmas Eve box printables for tired parents | Christmas Eve Mega Bundle: https://www.etsy.com/listing/4609141967 |
-| Sat Dec 12, 8 PM ET | `social/humor-pins/03-golf.jpg` | Dad asked Santa for a golf course with no water. Santa said he's good, not that good. | Golf gifts for dad: course print | Golf course prints: https://www.etsy.com/listing/4611626909 |
-| Sun Dec 13, 8 PM ET | `social/humor-pins/04-box.jpg` | Spent three weeks picking the perfect gift. They're playing with the box. | Kids Christmas wish list printable | Kids' Christmas Wish List: https://www.etsy.com/listing/4609242348 |
-| Mon Dec 14, 8 PM ET | `social/humor-pins/05-list.jpg` | My kids' list: 47 things. My list: one quiet cup of coffee. | Letter from Santa printable for kids | Nice List Kit: https://www.etsy.com/listing/4609111971 |
-| Tue Dec 15, 8 PM ET | `social/humor-pins/06-reindeer.jpg` | Reindeer food is oats and sprinkles. My kids believe in it completely. Honestly, so do I. | Reindeer food tags printable | Nice List Kit (reindeer food tags): https://www.etsy.com/listing/4609111971 |
-| Wed Dec 16, 8 PM ET | `social/humor-pins/07-midnight.jpg` | New Year's Eve plan: stay up till midnight. New Year's Eve reality: "Happy New Year" at 8 p.m. | New Year's Eve with kids printable | Kids New Year's Eve kit: https://www.etsy.com/listing/4632604539 |
-| Thu Dec 17, 8 PM ET | `social/humor-pins/08-tree.jpg` | Our tree has 14 ornaments at the top and 80 at exactly toddler height. | Christmas traditions with toddlers printable | Christmas Eve Mega Bundle: https://www.etsy.com/listing/4609141967 |
+| **TONIGHT Wed Dec 9**, 8 PM ET | `social/humor-pins/01-cookies.jpg` | Cookies left for Santa: 3. Cookies I "tested" first: 9. | Santa's cookie note printable for Christmas Eve | Christmas Eve Mega Bundle: https://www.etsy.com/listing/4609141967 |
+| Thu Dec 10, 8 PM ET | `social/humor-pins/02-elf.jpg` | The elf moved last night. I remembered at 2:13 a.m. | Christmas Eve box printables for tired parents | Christmas Eve Mega Bundle: https://www.etsy.com/listing/4609141967 |
+| Fri Dec 11, 8 PM ET | `social/humor-pins/03-golf.jpg` | Dad asked Santa for a golf course with no water. Santa said he's good, not that good. | Golf gifts for dad: course print | Golf course prints: https://www.etsy.com/listing/4611626909 |
+| Sat Dec 12, 8 PM ET | `social/humor-pins/04-box.jpg` | Spent three weeks picking the perfect gift. They're playing with the box. | Kids Christmas wish list printable | Kids' Christmas Wish List: https://www.etsy.com/listing/4609242348 |
+| Sun Dec 13, 8 PM ET | `social/humor-pins/05-list.jpg` | My kids' list: 47 things. My list: one quiet cup of coffee. | Letter from Santa printable for kids | Nice List Kit: https://www.etsy.com/listing/4609111971 |
+| Mon Dec 14, 8 PM ET | `social/humor-pins/06-reindeer.jpg` | Reindeer food is oats and sprinkles. My kids believe in it completely. Honestly, so do I. | Reindeer food tags printable | Nice List Kit (reindeer food tags): https://www.etsy.com/listing/4609111971 |
+| Tue Dec 15, 8 PM ET | `social/humor-pins/07-midnight.jpg` | New Year's Eve plan: stay up till midnight. New Year's Eve reality: "Happy New Year" at 8 p.m. | New Year's Eve with kids printable | Kids New Year's Eve kit: https://www.etsy.com/listing/4632604539 |
+| Wed Dec 16, 8 PM ET | `social/humor-pins/08-tree.jpg` | Our tree has 14 ornaments at the top and 80 at exactly toddler height. | Christmas traditions with toddlers printable | Christmas Eve Mega Bundle: https://www.etsy.com/listing/4609141967 |
 
 **Pin description template:** "<one relatable line in our own words>. <Product> from Milestone & Meaning: instant download, print at home. AI design tools were used in creating this design." (golf: "Golf course prints… Not affiliated with any club or tour.")
 **Facebook caption:** the joke as text, then "Tag the parent who needs this. 😅" No link in the caption except "Find MilestoneAndMeaning on Etsy".
