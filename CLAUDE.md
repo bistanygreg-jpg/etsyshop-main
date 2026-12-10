@@ -29,6 +29,10 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - Patterns only: never copy another seller's design, photos or wording.
 - **2027 printables build order (Mack HQ feed, Dec 8):** tooth fairy add-on (list Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). Classroom Valentines and the 100th Day kit were dropped from January.
 
+## Full shop refresh (owner, Dec 9): Mac, from Dec 10
+
+**`listings/shop-refresh-2026-12.md`:** the Mac Chrome agent (job step 1c) rewrites every listing's title, tags, attributes and opening lines in Etsy, 0-view listings first. Each listing pivots to the next season, and the shop's title, announcement, sections and featured listings get refreshed too. **Until Penny has copied the Mac's new text into Printify (the Mac posts it on the HQ feed as "Shop refresh <date>"), no agent republishes a refreshed Printify listing with `title`, `description` or `tags` set to true**, because that would overwrite the refresh. Publish with those set to false, or sync the text first.
+
 ## The business
 
 - **Shop:** Milestone & Meaning on Etsy (shop name `MilestoneAndMeaning`). Owner account email for Metricool: milestonememoriesshop@gmail.com.

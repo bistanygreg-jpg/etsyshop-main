@@ -27,6 +27,7 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Dec 10 (from) | **Full shop refresh** (owner, Dec 9; Mac job step 1c, `listings/shop-refresh-2026-12.md`): natural-language titles, 13 autocomplete-checked tags, attributes, first 2 description lines; seasonal pivot to New Year / winter / Valentine's / 100th day; shop title, announcement, sections, featured. 0-view listings first | All live listings (except the 2 toddler sweatshirts that sold) | Etsy search (from 0), Google | |
 | Nov 4 | 25% launch sale starts (through Nov 18) | 4 printables | Etsy search, sale visits | Nov 16: 34 visits in 30 days; 1 from Etsy search |
 | ~Nov 10 | Etsy Ads test on (15 listings; the Nice List Kit not included) | ads set | Ad clicks | Nov 16: 81 ad views, 3 clicks (all shirts), $0.89 |
 | Nov 11 | Metricool hit its limit; posting stalled until Nov 17 | – | Social (down) | to check Nov 23 |
