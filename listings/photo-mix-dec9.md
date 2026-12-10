@@ -1,6 +1,6 @@
 # Photo mix: Printify model shots + print-checked AI scenes (Bob, Dec 9)
 
-Owner decision `ap-model-photo-mix-dec9` (Dec 9): mix Printify stock-model shots with print-checked AI model scenes. Rules: `design/photo-pack/README.md` → Rules. Status: **queued, not applied** (Mac agent applies it in Shop Manager → Edit listing → Photos; nothing was changed in Etsy or Printify).
+Owner decision `ap-model-photo-mix-dec9` (Dec 9): mix Printify stock-model shots with print-checked AI model scenes. Rules: `design/photo-pack/README.md` → Rules. Status: **APPLIED Dec 9 by Claude in Chrome (owner: "Yes, apply now")**; verified on the live pages (Mac agent applies it in Shop Manager → Edit listing → Photos; nothing was changed in Etsy or Printify).
 
 How to read the slots:
 - **P:** a real Printify render. Open the URL and save the image (these are the product's own mockups; they are also already on the listing from Printify, so you can drag the existing one instead of uploading).
