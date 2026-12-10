@@ -1088,3 +1088,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Fixed: the Fri Dec 11 12 PM Mega Bundle A IG/FB Reel wasn't in the Meta Planner; flagged in the pack for the Mac's next run.
 - Recorded the owner's Dec 9 model-photo-mix decision (the Mac's commit couldn't push): photo-pack README, creative-standard §6f, CLAUDE.md house rule.
 - 2026-12-10 Reel: Fri Dec 11 already built; built ahead the Complete Bundle 'whole Christmas week' TikTok from Reach's promo rec (social/reels-v2/bundleweek/, gate 8/8), for Thu Dec 17 6 PM if the bundle is live and on sale.
+
+## 2026-12-10 (owner: eBay account to-do)
+- The owner noticed the eBay account ask wasn't in Mack's brief. It had never been added to HQ (I asked on Dec 9 but didn't add it). Added owner to-do `todo/t-ebay-account` on HQ and pointed the eBay plan's step 1 at it, so the Mac doesn't add a duplicate.
