@@ -1065,4 +1065,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 8, 2026: Grok question, bundle listing, sound test
 - Owner asked about using Grok for video and audio. Research: xAI has video (Grok Imagine, about $0.02-0.08 per second depending on model) and text-to-speech ($15 per million characters). All paid, so it needs an HQ approval card. Owner chose to sell first; Grok is parked. A capped $5-10 Mixtape test is the option if revenue appears.
 - Owner asked about TikTok templates vs trending sounds. Answer: templates are mostly photo slideshows (the Still Frame risk); sounds are worth a free test limited to the Commercial Music Library.
-- Done: `listings/complete-printables-bundle.md` (Penny copy for the $19.99 bundle, queued for the Mac), `social/SOUND_TEST_dec8.md` (Reel/Hawk test), change-tracker rows. Not done: the Etsy listing itself (Mac only).
+- Done: bundle copy (the HQ branch already had Penny's newer Dec 9 `listings/complete-printables-bundle.md`, so that version was kept), `social/SOUND_TEST_dec8.md` (Reel/Hawk test), change-tracker rows. Not done: the Etsy listing itself (Mac only).
