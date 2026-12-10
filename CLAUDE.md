@@ -28,6 +28,11 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - Etsy Offsite Ads stays on, which also makes listings eligible for ChatGPT Instant Checkout.
 - **Reach's Dec 15 brief** covers the January–March printables lineup (owner: grow digital, but not where AI-made products already crowd the results).
 
+## What's working: owner reads (keep adding, newest first)
+
+- **Dec 10, best day so far (22 views, 8 visits by mid-afternoon):** half the visits came from **social media** the day after the cookie **humor** post went out on TikTok, IG, FB and Pinterest. Etsy search and Etsy Ads sent **0**. Views were spread across the shop (Backyard Birding and Soup Season tees, which got on-model photos and a video that morning, and the Tooth Fairy kit), so social visitors browse rather than buy the linked item. **Lessons:** keep a daily humor post (the Dec 10–17 humor pins plus the 8 humor TikToks); keep upgrading first photos and videos; Etsy search is still the gap the refresh must fix; the Tooth Fairy view is an early sign for the January add-on. Next read: which social network (owner to send the Social media breakdown).
+- **Before changing what we post, read the traffic sources first** (Etsy → Stats → Visits → "How shoppers found you", plus the Social media dropdown by network). Don't add extra posts on a busy night: IG/FB stay at 2 a day.
+
 ## Market research library (owner, Dec 9): every agent draws from it
 
 **`research/market/`** is the team's shared market knowledge, built by **Reach every day** (12:43 PM ET daily market read, from the Mac's 100-product Etsy read in job step 3e, TikTok trends, our stats and free web search). Files: `demand.md` (what's selling), `design-trends.md`, `image-trends.md`, `price-bands.md`, `promo-trends.md`, `keywords.md`, `our-shop-vs-market.md`; index and "who reads what" in `research/market/README.md`.

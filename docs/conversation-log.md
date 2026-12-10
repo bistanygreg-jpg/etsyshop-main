@@ -1092,3 +1092,8 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## 2026-12-10 (owner: eBay account to-do)
 - The owner noticed the eBay account ask wasn't in Mack's brief. It had never been added to HQ (I asked on Dec 9 but didn't add it). Added owner to-do `todo/t-ebay-account` on HQ and pointed the eBay plan's step 1 at it, so the Mac doesn't add a duplicate.
 - 2026-12-10 Bob: no publish (bundle's day); fixed Big Sister toddler tee (front, back, $26.99, pack); Nice List Kit what's-included grid; built Love Letter Keeper (couples partner) + worn kit; queue Love Letter Society Dec 11, Keeper Dec 12.
+
+## 2026-12-10 afternoon (owner: best activity day)
+- Owner screenshots: today 22 views, 8 visits, 0 orders; sources social 4, marketing & SEO 1, direct 1, other 2, Etsy search 0, Ads 0; views 1 each on Backyard Birding, Soup Season and Tooth Fairy kit.
+- Read: humor post (Dec 9 evening, all networks) most likely drove it; new worn photos/video helped clicks; Etsy search still 0. Didn't add posts tonight (elf humor + ZOOM IN already scheduled, IG/FB at 2/day). Waiting on the Social media breakdown by network.
+- Saved to memory: CLAUDE.md "What's working: owner reads", hawk/change-tracker.md row, HQ feed line. eBay explained to the owner simply (account this week, refresh first, ~10 products after, Facebook Marketplace via eBay).
