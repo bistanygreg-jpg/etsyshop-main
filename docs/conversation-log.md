@@ -1074,3 +1074,10 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## 2026-12-09 late (owner: full shop refresh for Mac)
 - Owner asked to add a full refresh of every listing and the shop itself to the Mac's next run (0-view listings first), built on Hawk's and Reach's search research, for the turn from Christmas to the next season.
 - Mac's scheduled task is local to the desktop app, so the change went where it reads its steps: new job step 1c + top note in `docs/shout-chrome-posting.md`, playbook `listings/shop-refresh-2026-12.md` (rules from Etsy's Seller Handbook, Hawk's 0-search-visits finding, Reach D16 and demand summary; season table by listing group; shop title, announcement, sections, featured; logging), and a CLAUDE.md rule so no agent republishes refreshed Printify text over the Mac's edits until Penny syncs it. Change-tracker row added.
+
+## 2026-12-09 late (owner: other sales channels)
+- Owner asked which other channels to list on. Researched: ChatGPT Instant Checkout (comes through Etsy Offsite Ads, which is already on), Printify's channels (Amazon, Walmart, eBay, TikTok), Teachers Pay Teachers, Facebook Marketplace.
+- TPT ruled out: Basic plan pays 55% minus $0.30 per sale (Oct 1, 2026 tiers), the Exclusive plan means leaving Etsy, and the searches are crowded ("christmas class party" 7,600+ results, "100th day of school" 210,000+).
+- Facebook Marketplace directly ruled out (bans digital items, no Printify integration). eBay chosen instead: its partnership shows eligible eBay listings on Facebook Marketplace for free.
+- Written: `listings/ebay-channel-plan.md` + Mac job step 1d (starts only after the refresh), and a one-off item in Reach's weekly-brief section for the Dec 15 brief: the January–March digital lineup. CLAUDE.md "Sales channels" section added.
+- Clarified for the owner: the refresh starts Dec 10; Dec 17 is the comparison check, not the start.

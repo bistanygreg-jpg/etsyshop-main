@@ -46,6 +46,7 @@ Read `CLAUDE.md`, `agents/Agent-roster.md` (including the **Escalation policy**:
   - pricing flags
   - growth actions, each with an owner agent
   - open questions
+  - **One-off, Dec 15 brief (owner, Dec 9): the January–March digital product lineup.** The owner wants to expand the printables, but not where the market is already full of AI-made products. For each candidate (Valentine's, 100th Day, tooth fairy add-on, Easter Egg Hunt Clues, First Communion card, St. Patrick's, spring/birthday, and anything the daily reads surface), give: search demand and when it starts, how crowded the Etsy results are and whether they look mass-produced, price band, and the angle that would stand out (bundle or complete kit, personalisation by name, a specific moment). Recommend the build order with listing dates 6–8 weeks before each date. Check it against Mack's Dec 8 order (tooth fairy add-on Jan 11, Easter clues Jan 18, Communion Feb 22; classroom Valentines and 100th Day dropped) and say whether to keep or change it. Also noted Dec 9: Teachers Pay Teachers was ruled out as a channel (55% payout on Basic, very crowded). Remove this line after the Dec 15 brief.
 - Living files: `research/product-ideas.md`, `research/pricing-benchmarks.md`, `research/growth-playbook.md`.
 - Add one line per brief to the roster's Reach activity log. Send handoff notes to Penny, Shout, Bob and Archie inside the brief.
 

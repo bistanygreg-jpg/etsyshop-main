@@ -21,6 +21,13 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Upskills (Dec 4):** **Reel** (new, daily 9:37 AM) builds every video. **Riff** builds Mixtape to the same standard: 7 agent-posted posts a week, real motion only (**owner, Dec 7: no accountable role for the owner**, so no phone kits; products sit on the profile's Shop tab, and the Mac tags a product only where TikTok's web tools allow it). **Hawk** adds TikTok hold rate and watch time, with kill (<150 views at 48 h) and scale (>500 → 3 variations) rules. **Reach** refreshes the keyword library every Tuesday. **Shout** plans and captions; Reel makes the videos.
 - **Owner commands in this workspace:** "status", "catch me up", "Run <agent> now".
 
+## Sales channels (owner, Dec 9)
+
+- **Next channel: eBay pilot** (`listings/ebay-channel-plan.md`, Mac job step 1d), only after the full shop refresh is done. About 10 year-round physical products through Printify. eBay's partnership also shows eligible listings on Facebook Marketplace at no extra cost. Any up-front fee needs an HQ approval card.
+- **Ruled out for now:** Teachers Pay Teachers (55% payout on Basic, the Exclusive plan would mean leaving Etsy, very crowded), listing on Facebook Marketplace directly (no digital items, no Printify link, shipping deadlines too short), Amazon (monthly fee) until eBay shows results.
+- Etsy Offsite Ads stays on, which also makes listings eligible for ChatGPT Instant Checkout.
+- **Reach's Dec 15 brief** covers the January–March printables lineup (owner: grow digital, but not where AI-made products already crowd the results).
+
 ## Market research library (owner, Dec 9): every agent draws from it
 
 **`research/market/`** is the team's shared market knowledge, built by **Reach every day** (12:43 PM ET daily market read, from the Mac's 100-product Etsy read in job step 3e, TikTok trends, our stats and free web search). Files: `demand.md` (what's selling), `design-trends.md`, `image-trends.md`, `price-bands.md`, `promo-trends.md`, `keywords.md`, `our-shop-vs-market.md`; index and "who reads what" in `research/market/README.md`.
