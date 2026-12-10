@@ -29,6 +29,13 @@ if(q.get('v')==='mega'){
  [A+'assets/crops/nice-list-kit.png','Letter from Santa + Nice List'],[A+'assets/crops/everything.png','Boarding passes, magic key + more']
  ].map(([s,l])=>`<div class="t"><div class="im"><img src="${s}"></div><b>${l}</b></div>`).join('')}</div>
  <div class="pill">Type their names · print at home · <i>US Letter + A4</i></div>`;
+}else if(q.get('v')==='nlk'){
+ document.getElementById('root').innerHTML=`<h1>What's included</h1><div class="sub">The Nice List Kit · 5 fillable pages</div>
+ <div class="grid" style="grid-template-columns:repeat(3,1fr)">${[
+ ['nlk-letter.jpg','Letter from Santa (type their name)'],['nlk-cert.jpg','Official Nice List certificate'],[A+'assets/crops/kindness.png','24 Days of Kindness countdown'],
+ [A+'assets/crops/reindeer-food.png','Reindeer food tags (6 per page)']].map(([s,l])=>`<div class="t"><div class="im"><img src="${s}"></div><b>${l}</b></div>`).join('')}
+ <div class="t" style="display:grid;place-items:center;background:#204D39"><div style="padding:30px;text-align:center"><div style="font:800 56px Fraunces;color:#fff;line-height:1.1">+ North Pole<br>toy receipts</div><div style="font:600 28px Poppins;color:#F2C96B;margin-top:18px">from the elves' workshop</div></div></div></div>
+ <div class="pill">Type their name · print at home · <i>US Letter + A4</i></div>`;
 }else{
  document.getElementById('root').innerHTML=`<h1>Complete Christmas Printables</h1><div class="sub">5 kits for the whole Christmas week · one download</div>
  <div class="kits"><img src="${A}assets/crops/mega-bundle.png" style="left:0;top:40px;width:780px;transform:rotate(-4deg)"><img src="${A}reels-v2/assets/wishlist-page.jpg" style="left:520px;top:560px;width:360px;transform:rotate(6deg);border-radius:6px"></div>

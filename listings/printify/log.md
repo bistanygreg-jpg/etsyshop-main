@@ -178,3 +178,10 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Redesign rollout: complete (nothing left).
 - No new shirt design today: Reach's product rec was the bundle (a printable that's already built).
 - Queue: Complete Bundle Dec 10 (Mac), Morning Walk Dec 11, Thrift Haul Dec 12, Love Letter Dec 13; Reach picks go first.
+
+## 2026-12-10 (Bob, 1:13 PM run)
+- No Printify publish today: Dec 10's 1 listing is the Complete Christmas Printables Bundle (Mac creates it in Etsy; Penny's copy).
+- **Big Sister toddler tee 4609447926 fixed:** it still had the pre-Nov 25 front and an empty back at $21.99. Now rv3 "Promoted by Santa" front + "Official notice" back (the same art as the Big Sister kids tee), $26.99 like the other toddler tees (worst margin 22.0%). Republished with images + variants only (title/description/tags false, so the shop refresh isn't overwritten). Photo pack rebuilt with front + back; its queue row is released.
+- Reach image rec: Nice List Kit "what's included" grid `listings/images/nice-list-kit_whats-included.jpg` (real page crops; toy receipts as a text tile because no render exists), queued as photo 2.
+- **Today's design (Reach pick Dec 10): Love Letter Keeper** 6b1aeca58bc9ba6e370a8b1c, the couples partner to Love Letter Society: same envelope system; back "The other half of the society. KEPT EVERY letter. In a shoebox since the first one". Comfort Colors 1717, $28.99/$30.99/$33.99, worst margin 21.3%, 24 variants. Phrase check: no "Love Letter Keeper" product found. Rubric: concept 4, hierarchy 5, type 5, craft 4, thumbnail 4, print-ready 4. Art `design/apparel-kit/retail18.html`; worn kit `listings/worn-kit/love-letter-keeper/`.
+- **Queue (Reach Dec 10 moved Valentine's up):** Love Letter Society Fri Dec 11 → **Love Letter Keeper Sat Dec 12 (next to publish, Reach pick Dec 10)** → Morning Walk Club → Thrift Haul Society.

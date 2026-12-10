@@ -6,11 +6,11 @@
   "promoted."
  ],
  "moment": "Santa made it official: a new baby is on the way.",
- "back_line": "Also in pink",
+ "back_line": "Back: the official notice",
  "audience": "the newest big sister",
  "details": [
   "Soft cotton toddler tee",
-  "Printed on the front",
+  "Printed front and back",
   "Toddler sizes 2T to 5T",
   "Pairs with our Big Brother and Big Cousin tees"
  ],
@@ -23,10 +23,8 @@
  },
  "cams": {
   "front": 99201,
-  "back": 99201,
-  "plain_back": 99202,
+  "back": 99202,
   "size": 118963,
   "extra": []
- },
- "front_only": true
+ }
 }

@@ -194,3 +194,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-09 Penny: Complete Bundle copy ready for the Mac (Dec 10); 2 worn-kit rows queued; prices unchanged; captions match.
 - 2026-12-10 Archie: calendar clean; Dec 11 IG/FB Reel re-flagged for the Mac; model-photo-mix decision written into memory.
 - 2026-12-10 Reel: Fri Dec 11 already built; built ahead the Complete Bundle 'whole Christmas week' TikTok from Reach's promo rec (social/reels-v2/bundleweek/, gate 8/8), for Thu Dec 17 6 PM if the bundle is live and on sale.
+- 2026-12-10 Bob: no publish (bundle's day); fixed Big Sister toddler tee (front, back, $26.99, pack); Nice List Kit what's-included grid; built Love Letter Keeper (couples partner) + worn kit; queue Love Letter Society Dec 11, Keeper Dec 12.
