@@ -1097,3 +1097,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Owner screenshots: today 22 views, 8 visits, 0 orders; sources social 4, marketing & SEO 1, direct 1, other 2, Etsy search 0, Ads 0; views 1 each on Backyard Birding, Soup Season and Tooth Fairy kit.
 - Read: humor post (Dec 9 evening, all networks) most likely drove it; new worn photos/video helped clicks; Etsy search still 0. Didn't add posts tonight (elf humor + ZOOM IN already scheduled, IG/FB at 2/day). Waiting on the Social media breakdown by network.
 - Saved to memory: CLAUDE.md "What's working: owner reads", hawk/change-tracker.md row, HQ feed line. eBay explained to the owner simply (account this week, refresh first, ~10 products after, Facebook Marketplace via eBay).
+
+## 2026-12-10 3 PM (owner: Marketplace Insights)
+- Owner asked if Reach used Etsy's Marketplace Insights. It hadn't (no mention anywhere; Reach can't see Etsy). Added Mac job step 3f (Insights lookups for refresh titles/tags first, then Reach's phrases, results to `research/market/insights-*.md`) and a section in Reach's skill.

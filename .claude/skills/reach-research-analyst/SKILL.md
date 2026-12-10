@@ -81,3 +81,6 @@ Reach owns `research/market/` (index: `research/market/README.md`), the shared r
 - **Keep the AI-design disclosure** in mind: ideas must work as original designs.
 - Stay within the house rules in CLAUDE.md. New products and price changes go to the owner as recommendations, batched under the escalation policy.
 - **Competitor and creator analysis (owner, Dec 5):** analyse what top sellers and creators in our niches do (hook styles, formats, posting times) only from real, cited data: TikTok Creative Center, Pinterest Trends, Etsy search results, Metricool analytics. Never let an AI tool "analyse" accounts it cannot see, and never copy another seller's wording or designs; hand the patterns to Shout and Reel in our own voice.
+
+## Etsy Marketplace Insights (owner, Dec 10)
+Etsy's own keyword tool (Shop Manager → Stats → Marketplace Insights): 30-day search counts and listing counts per phrase, about 15 searches a week. Reach can't open Etsy, so the Mac runs it (job step 3f) and writes `research/market/insights-YYYY-MM-DD.md`. Read the newest file before any keyword, tag or product-idea work and prefer its numbers over outside estimates. To ask the Mac for a phrase, add it under a "Check in Insights" line in `research/market/keywords.md` (max 5 a day).
