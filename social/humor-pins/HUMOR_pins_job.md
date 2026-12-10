@@ -6,6 +6,26 @@ STATUS: READY TO POST
 
 **The format (keep it):** warm peach card, a big hand-lettered joke about a real parenting moment, one cute illustration with a face, small `@milestoneandmeaning` watermark. **No product, no price, no sell on the image.** The product lives only in the pin link and one line of the description. Source: `social/humor-pins/pin.html` + `jokes.json`; render with `node social/humor-pins/render.js` (1000x1500, Pinterest 2:3).
 
+## TONIGHT, Wed Dec 9 (owner: "post something across each channel tonight"): all 4 channels, cookie joke
+
+Post as soon as possible tonight (by 10 PM ET), on @milestonemeaning / Milestone & Meaning accounts only (check the active account first):
+
+| Channel | File | Caption / title |
+|---|---|---|
+| **TikTok** | `social/humor-pins/tiktok/01-cookies/01-cookies-tiktok.mp4` (cover `01-cookies-cover.jpg`), AI-generated label on | Caption T |
+| **Instagram Reel** (Meta Business Suite) | same mp4 | Caption I |
+| **Facebook Page** (Meta Business Suite) | `social/humor-pins/01-cookies.jpg` | Caption F |
+| **Pinterest** (native, Chrome) | `social/humor-pins/01-cookies.jpg`, link https://www.etsy.com/listing/4609141967 | Title "Santa's cookie note printable for Christmas Eve"; description "Cookies left for Santa: 3. Cookies we tested first: 9. Leave Santa's thank-you note by the empty plate: part of our Christmas Eve box printables, instant download. AI design tools were used in creating this design." |
+
+**Caption T:** Cookies left for Santa: 3. Cookies I "tested" first: 9. 🍪 Santa's cookie note is part of our Christmas Eve box printables. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmasevetraditions #christmaseve #momtok #santacookies #christmasprintables
+
+**Caption I:** Cookies left for Santa: 3. Cookies I "tested" first: 9. 🍪 Who else does quality control on Santa's plate? Santa's thank-you note for the cookies is part of our Christmas Eve box printables. Link in bio. AI design tools were used in creating this design; AI voice.
+#christmaseve #christmasevetraditions #cookiesforsanta #momlife #christmasprintables #santamagic #christmaswithkids #relatablemom #instantdownload
+
+**Caption F:** Cookies left for Santa: 3. Cookies I "tested" first: 9. 🍪 Tag the parent who does quality control on Santa's plate. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design.
+
+Then one HQ feed line: "Humor cookie post live tonight: TikTok / IG / FB / Pinterest (links)". The table below continues from Thu Dec 10 (images; TikTok versions are added by Reel as they're built).
+
 ## Posting (Mac; Metricool's December slots are used up)
 Pinterest (native, board "Little Moments Worth Keeping" or the main board) **and** the Facebook Page, one a day at 8 PM ET. AI label on where offered (the illustrations are drawn by us, but keep the standard AI line in descriptions since the shop's designs use AI tools).
 

@@ -116,3 +116,11 @@ Tomorrow's video (Thu Dec 10, Mega Bundle B) and Dec 11–12 were already built,
 | salelaunch | ✓ "Shipping's done." punch-in, truck drives in by 0.5 s, MISSED IT stamp 1.1 s | ✓ missed-deadline moment → printer → typed names, product at 8.1 s | ✓ cb-2 voice + synced captions | ✓ christmas eve box / last minute christmas / christmas printables | ✓ snow, truck, feeding page, printer hum, typing, drift (longest near-still run 8 frames) | ✓ 12.0 s | ✓ Find on Etsy | ✓ AI design + AI voice line | 8/8 |
 
 Reach promotion rec: none yet (first daily market read runs today at 12:43 PM); the brief came from Shout's wk-dec14 plan and the library's "print tonight / last-minute" pattern (`research/market/promo-trends.md`).
+
+## Added Dec 9 evening (owner): humor TikToks, READY TO POST, gate 8/8
+Posting rows and captions: `social/humor-pins/HUMOR_pins_job.md` (cookie video tonight, Wed Dec 9). Template: `social/humor-pins/tiktok/` (data.json, video.tpl.html, build.js, mux.sh); the other 7 jokes follow.
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| 01-cookies | ✓ line pops at 0.12 s, cookie bouncing | ✓ joke first, Mega Bundle end card at 6.1 s | ✓ cb-2, on-screen lines timed to voice | ✓ christmas eve traditions | ✓ longest near-still run 3 frames | ✓ 9.0 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+
