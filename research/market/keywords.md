@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 10 | Lead titles/pins with the exact item, not the category: "santa cookie note printable", "reindeer food tags printable", "christmas eve box labels" | Saturated generics (Marmalead) | Reach | Medium |
+| Dec 10 | Mac searches set for Dec 11: valentines day gift for her · matching couple shirts · christmas eve box labels printable · new year 2027 shirt · tooth fairy letter printable | daily-pick.md | Reach | – |
 | Dec 9 | Mac searches set for Dec 10: christmas eve box printable · last minute christmas printable · tooth fairy printable · easter egg hunt clues printable · comfort colors graphic tee women | daily-pick.md | Reach | – |
 | Dec 1 | Google sends more visits than Etsy search: write titles and first lines the way parents search | Our stats | Owner PDF (D16) | Medium |
 

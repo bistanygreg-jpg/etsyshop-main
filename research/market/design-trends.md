@@ -4,6 +4,7 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 10 | Valentine's tees | Matching couple tees are a Valentine's staple; pairs read best when the two backs complete one line | Printful guide + owner's couples pair (Dec 1) | Medium–low |
 | Dec 3 | Adult tees | Owner liked two varsity-arch references; varsity arch is our 2nd house style | Owner | High |
 | Nov 22 | Adult tees | Retail buyers pay for Comfort Colors, small left-chest front + statement back, boutique serif | Design system v3 | Medium |
 | Dec 1 | Couples / party | Clever wording travels; puns are overused (owner) | Owner | High |
