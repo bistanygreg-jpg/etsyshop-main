@@ -44,5 +44,18 @@ Pinterest (native, board "Little Moments Worth Keeping" or the main board) **and
 **Facebook caption:** the joke as text, then "Tag the parent who needs this. 😅" No link in the caption except "Find MilestoneAndMeaning on Etsy".
 **From Dec 15–23** add "20% off printables through Dec 23" to the pin descriptions of printables (only if the sale shows on Etsy).
 
+
+## TikTok + Instagram Reel versions (Reel built Dec 9; post the same day as the pin, at 7 PM ET; AI label on)
+
+| When | Video | Caption (TikTok; on Instagram add 4–6 more tags and "Link in bio") |
+|---|---|---|
+| Thu Dec 10, 7 PM ET | `social/humor-pins/tiktok/02-elf/02-elf-tiktok.mp4` | The elf moved last night. I remembered at 2:13 a.m. 😅 Christmas Eve Mega Bundle from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmaseve #christmasevebox #momtok #elfideas #christmasprintables |
+| Fri Dec 11, 7 PM ET | `social/humor-pins/tiktok/03-golf/03-golf-tiktok.mp4` | Dad asked Santa for a golf course with no water. Santa said he's good, not that good. 😅 Golf course art prints from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. Not affiliated with any club or tour. AI design tools were used in creating this design; AI voice. #golfgifts #golfdad #giftsfordad #golfart #christmasgifts |
+| Sat Dec 12, 7 PM ET | `social/humor-pins/tiktok/04-box/04-box-tiktok.mp4` | Spent three weeks picking the perfect gift. They're playing with the box. 😅 Kids' Christmas Wish List from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmaswishlist #kidschristmas #momtok #christmasmorning #lettertosanta |
+| Sun Dec 13, 7 PM ET | `social/humor-pins/tiktok/05-list/05-list-tiktok.mp4` | My kids' list: 47 things. My list: one quiet cup of coffee. 😅 The Nice List Kit from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #lettertosanta #christmaswishlist #momtok #nicelist #christmasprintables |
+| Mon Dec 14, 7 PM ET | `social/humor-pins/tiktok/06-reindeer/06-reindeer-tiktok.mp4` | Reindeer food is oats and sprinkles. My kids believe in it completely. Honestly, so do I. 😅 The Nice List Kit from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #reindeerfood #christmasevetraditions #momtok #christmaseve #christmasprintables |
+| Tue Dec 15, 7 PM ET | `social/humor-pins/tiktok/07-midnight/07-midnight-tiktok.mp4` | New Year's Eve plan: stay up till midnight. New Year's Eve reality: "Happy New Year" at 8 p.m. 😅 Kids' New Year's Eve Kit from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #momtok #newyearseveideas #kidsactivities |
+| Wed Dec 16, 7 PM ET | `social/humor-pins/tiktok/08-tree/08-tree-tiktok.mp4` | Our tree has 14 ornaments at the top and 80 at exactly toddler height. 😅 Christmas Eve Mega Bundle from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmastree #toddlermom #momtok #christmaseve #christmasprintables |
+
 ## Metrics (Hawk)
 Pinterest impressions, saves and outbound clicks at 7 days vs the product pins. If the batch averages >150 impressions, Shout makes this a weekly 3-pin format and Reel tests an animated version (text types in, character bobs).

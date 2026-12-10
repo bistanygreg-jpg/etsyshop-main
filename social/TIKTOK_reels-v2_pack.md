@@ -123,4 +123,10 @@ Posting rows and captions: `social/humor-pins/HUMOR_pins_job.md` (cookie video t
 | Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
 |---|---|---|---|---|---|---|---|---|---|
 | 01-cookies | ✓ line pops at 0.12 s, cookie bouncing | ✓ joke first, Mega Bundle end card at 6.1 s | ✓ cb-2, on-screen lines timed to voice | ✓ christmas eve traditions | ✓ longest near-still run 3 frames | ✓ 9.0 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
-
+| 02-elf | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ christmas eve box ideas | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+| 03-golf | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ golf gifts for dad | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+| 04-box | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ christmas wish list for kids | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+| 05-list | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ letter from santa printable | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+| 06-reindeer | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ christmas eve traditions | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+| 07-midnight | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ new years eve with kids | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+| 08-tree | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ christmas eve box for kids | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
