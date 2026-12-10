@@ -130,3 +130,16 @@ Posting rows and captions: `social/humor-pins/HUMOR_pins_job.md` (cookie video t
 | 06-reindeer | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ christmas eve traditions | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
 | 07-midnight | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ new years eve with kids | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
 | 08-tree | ✓ line pops at 0.1 s, character bouncing | ✓ joke first, product end card | ✓ cb-2 + timed on-screen lines | ✓ christmas eve box for kids | ✓ near-still run ≤5 frames | ✓ 9–10.6 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |
+
+## Added by Reel, Thu Dec 10 (READY TO POST with a condition, gate 8/8): Reach's promo rec "one download, the whole Christmas week"
+
+Tomorrow (Fri Dec 11: Moments 10 AM, golf humor 7 PM) was already built, so this run built ahead from Reach's Dec 9 promotion rec.
+**Post only if the Complete Christmas Printables Bundle is live on Etsy AND shows the HOLIDAY20 price ($15.99).** If not, skip and note it on HQ.
+
+| When (ET) | Where | File | Caption |
+|---|---|---|---|
+| **Thu Dec 17, 6:00 PM** (2nd TikTok slot) | TikTok @milestonemeaning, then IG/FB Reel | `social/reels-v2/bundleweek/bundleweek-tiktok.mp4` (cover `bundleweek-cover.jpg`) | All of Christmas week, one download 🎄 The Complete Christmas Printables Bundle: the Christmas Eve box set, elf letters, a countdown, a scavenger hunt and the kids' wish list. $15.99 with 20% off printables through Dec 23. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmasevebox #christmasprintables #christmaswithkids #lastminutechristmas #momtok |
+
+| Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| bundleweek | ✓ "All of Christmas week." punch-in, calendar tiles flip from 0.4 s | ✓ the week → 5 kits ticked → bundle photo at 8.1 s | ✓ cb-2 (atempo 1.12) + synced captions | ✓ christmas eve box ideas | ✓ longest near-still run 1 frame | ✓ 12.0 s | ✓ Find on Etsy | ✓ AI design + AI voice | 8/8 |

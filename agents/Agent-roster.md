@@ -193,3 +193,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-09 Bob: published Backyard Birding Society; built the Complete Bundle first photo and Mega Bundle what's-included grid (Reach Dec 9 recs); Dec 10 slot goes to the Complete Bundle (Mac).
 - 2026-12-09 Penny: Complete Bundle copy ready for the Mac (Dec 10); 2 worn-kit rows queued; prices unchanged; captions match.
 - 2026-12-10 Archie: calendar clean; Dec 11 IG/FB Reel re-flagged for the Mac; model-photo-mix decision written into memory.
+- 2026-12-10 Reel: Fri Dec 11 already built; built ahead the Complete Bundle 'whole Christmas week' TikTok from Reach's promo rec (social/reels-v2/bundleweek/, gate 8/8), for Thu Dec 17 6 PM if the bundle is live and on sale.

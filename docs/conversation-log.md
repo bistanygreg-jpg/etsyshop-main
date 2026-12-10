@@ -1087,3 +1087,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Dec 9 went out: Mega Bundle A TikTok, Black Lab carousel, ZOOM IN Nice List (per Mac lines), plus the evening cookie humor post on all 4 channels. Dec 10 queued: Mega Bundle B TikTok 10 AM, ZOOM IN Christmas Eve 7 PM.
 - Fixed: the Fri Dec 11 12 PM Mega Bundle A IG/FB Reel wasn't in the Meta Planner; flagged in the pack for the Mac's next run.
 - Recorded the owner's Dec 9 model-photo-mix decision (the Mac's commit couldn't push): photo-pack README, creative-standard §6f, CLAUDE.md house rule.
+- 2026-12-10 Reel: Fri Dec 11 already built; built ahead the Complete Bundle 'whole Christmas week' TikTok from Reach's promo rec (social/reels-v2/bundleweek/, gate 8/8), for Thu Dec 17 6 PM if the bundle is live and on sale.
