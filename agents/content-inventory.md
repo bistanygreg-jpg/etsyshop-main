@@ -294,3 +294,8 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Dropbox `shirts-and-posters/`: still empty; nothing new to file.
 - New since Dec 8: `social/wk-dec14-plan/` (ZOOM IN printer image, 2 Moments pins, 2 HOLIDAY20 sale pins, pin template, week plan), `research/market/` library (7 files + README).
 - Gift-guide cards ready but not yet posted: `design/gift-guide/card-soup.jpg`, `card-thrift.jpg` (scheduled in wk-dec14 plan Dec 16 and Dec 20).
+
+## Dec 10 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- New: `social/humor-pins/` (8 humor pins + 8 humor TikToks, gate 8/8), `listings/photo-pack/` cc-tee-rest-day, adult-tee-100-days, toddler-tee-big-sister (held), `social/celebrations/first-sale/` gong video (internal).
+- Live last night (Dec 9): cookie humor post on TikTok, IG Reel, FB and Pinterest (links on HQ).

@@ -31,6 +31,9 @@ Configs are in `story-configs/`. Build them for every family-reveal listing: Gra
 ## Front-only shirts
 Set `"front_only": true` and `cams.plain_back` in the config: slide 03 shows a second colour and slide 04 reads "Printed on the front" with the plain back, so the pack never claims a back print the shirt doesn't have (Dec 9).
 
+## Model-photo mix (owner, Dec 9)
+**Model-photo mix (owner decision, Dec 9; recorded by Archie Dec 10 from Mack's HQ line because the Mac's commit couldn't push):** Etsy adult listings lead with **Printify's real on-model shot**, then a chest close-up and the back. Print-checked AI lifestyle scenes (e.g. Grandma, Black Lab Mama) may fill photo slots **2–6, never first**, and the description then carries one line saying some lifestyle photos were made with AI tools. Keep at least 3 real Printify renders. Social: rotate Printify model shots and AI scenes weekly, with 1+ worn pin a week. First listings done Dec 9: Room Parent, Black Lab Mama, Grandma crewneck (republish these with images:false).
+
 ## Rules
 - **Models must fit the buyer (owner, Nov 27).** Printify's on-model shots show young adults, so never use them for Grandma or Grandpa listings ("these women are not grandma aged"). Use product-only shots instead: Gildan 102004 chair, 127735 flat lay, 102003 hanger, 102001 folded. Kids' models are fine on kids' sizes.
 - Honest dates only ("Order by Dec 8 for Christmas delivery in the US" until Dec 8, then switch `order_line`).

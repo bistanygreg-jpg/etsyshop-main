@@ -29,7 +29,7 @@ Same product, same slot, two hooks, so Hawk can compare them fairly at 48 h (vie
 |---|---|---|---|
 | Wed Dec 9, 10:00 AM | TikTok (A: relatable "no Pinterest guilt") | `social/reels-v2/megabox-a/megabox-a-tiktok.mp4` | Christmas Eve box ideas, no Pinterest guilt 🎁 Type their name, print tonight, done. The Christmas Eve Mega Bundle: box labels, cookie notes, North Pole boarding passes and more, 13 pages, $14.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
 | Thu Dec 10, 10:00 AM | TikTok (B: "with their name on it") | `social/reels-v2/megabox-b/megabox-b-tiktok.mp4` | Christmas Eve box ideas, with their name on it 🎄 Pajamas, cocoa and a thank-you note from Santa for the cookies. The Christmas Eve Mega Bundle, 13 printable pages, $14.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design. #christmaseveboxideas #christmaseve #christmasprintables #momtok #christmastraditions |
-| Fri Dec 11, 12:00 PM | IG + FB Reel | megabox-a-tiktok.mp4 | same caption as the A row |
+| Fri Dec 11, 12:00 PM | IG + FB Reel | megabox-a-tiktok.mp4 | same caption as the A row. **Archie Dec 10: NOT in the Meta Planner yet (Mac Dec 9 check) — schedule it at the next run.** |
 | Sat Dec 12, 12:00 PM | IG + FB Reel | megabox-b-tiktok.mp4 | same caption as the B row |
 
 | Video | 1 hook+motion | 2 moment→product | 3 voice+captions | 4 keyword triple | 5 no stills | 6 7–12 s | 7 one CTA | 8 labels | Result |
