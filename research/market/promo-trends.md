@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 10 | Pinterest / social | **Relatable humor cards beat product posts by ~100x on our own account**: 329, 312 and 247 impressions vs 3 for a product carousel (owner's screenshot). Humor without a sell earns reach; the link sells | Owner screenshot of our analytics | Medium–high (our own data) |
 | Dec 9 | Printables | Bundle value angle: "one download, the whole Christmas week"; sale prices mid-band ($11.99 / $15.99) | Reach daily read | Medium–low |
 | Dec 1 | IG / TikTok | Identity hooks ("for the black lab people") beat product pitches: Black Lab IG reel 92 vs 0–1 | Metricool (D18) | Medium |
 | Nov 24 | Etsy | Cyber Monday favours digital; guides suggest 10–20% off | Vendor guides | Medium–low |
