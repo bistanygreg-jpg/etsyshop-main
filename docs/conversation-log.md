@@ -1114,3 +1114,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - **Dec 11 (Reel), also:** Sun Dec 13 10 AM slot built as the cookie-note moment (`cookienote`, 8/8), because the Mega Bundle A/B hooks were both under 150 views.
 - **Dec 11 (Reach daily read):** NYE kit is thin (6 pages vs 20–53-page packs at $5–15) → Bob expands it to ~12 pages today; Love Letter Keeper Dec 12; Bay/Ivory first photos for the Valentine's/Galentine's tees; Dec 26 pivot to NYE then Valentine's. `research/daily/2026-12-11.md`.
 - **Dec 11 (Bob):** published Love Letter Society (4637999108); expanded the NYE kids kit to 12 pages + what's-included photo 1 (Reach product + image recs); Mac row queued.
+- **Dec 11 (owner):** added the Classroom Card Committee kids tee (6b1b62489297a323bf0afb10) to the publish queue; slot by Jan 15 for class Valentine's parties.

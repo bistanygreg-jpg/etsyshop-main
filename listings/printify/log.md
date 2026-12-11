@@ -213,3 +213,4 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - **Reach design rec (Bay/Ivory first photos for Group Chat Society + Date Night Committee):** apply at publish time (early January): set the Bay or Ivory variant's front mockup as default before publishing.
 - **Next to publish:** Love Letter Keeper 6b1aeca58bc9ba6e370a8b1c (Sat Dec 12).
 - Redesign rollout: none this run (time went to the NYE expansion, Reach's product rec).
+- **Dec 11, owner:** "Add the Classroom Card tee to the queue." Classroom Card Committee kids tee 6b1b62489297a323bf0afb10 is no longer held. Publish slot: by Thu Jan 15, 2027 (orders need to arrive before Feb 14 class parties), ahead of Hundred Day Club. Photo pack ready: `listings/photo-pack/kids-tee-classroom-card/`.
