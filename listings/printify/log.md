@@ -185,3 +185,15 @@ Nov 22: **retail standard approved** (card `ap-bob-retail-nov22`; the owner conf
 - Reach image rec: Nice List Kit "what's included" grid `listings/images/nice-list-kit_whats-included.jpg` (real page crops; toy receipts as a text tile because no render exists), queued as photo 2.
 - **Today's design (Reach pick Dec 10): Love Letter Keeper** 6b1aeca58bc9ba6e370a8b1c, the couples partner to Love Letter Society: same envelope system; back "The other half of the society. KEPT EVERY letter. In a shoebox since the first one". Comfort Colors 1717, $28.99/$30.99/$33.99, worst margin 21.3%, 24 variants. Phrase check: no "Love Letter Keeper" product found. Rubric: concept 4, hierarchy 5, type 5, craft 4, thumbnail 4, print-ready 4. Art `design/apparel-kit/retail18.html`; worn kit `listings/worn-kit/love-letter-keeper/`.
 - **Queue (Reach Dec 10 moved Valentine's up):** Love Letter Society Fri Dec 11 → **Love Letter Keeper Sat Dec 12 (next to publish, Reach pick Dec 10)** → Morning Walk Club → Thrift Haul Society.
+
+## Dec 11, 2026: Backlog sprint (owner: "a backlog of created products we can continue to refine"), 6 drafts, art `design/apparel-kit/retail19.html`
+All drafts, unpublished, front + back, margins checked (Comfort Colors 21.3% worst case at $28.99/$30.99/$33.99; kids tees 22.7% at $20.99). Phrase-checked Dec 11: no exact matches.
+| Draft | Printify id | Blank | Notes |
+|---|---|---|---|
+| Book Swap Society | 6b1b62297e66e086610d8b18 | Comfort Colors 1717 | navy + gold; book lovers, New Year reading goals |
+| Kitchen Rules Committee | 6b1b6231c72db32beb0fce16 | Comfort Colors 1717 | pickleball, forest; pairs with Professional Dinker |
+| Department of Snack Distribution | 6b1b62389297a323bf0afaf8 | Comfort Colors 1717 | parent humor, cranberry; Mother's/Father's Day |
+| Muddy Paws Society | 6b1b623ed547ab7e5e0b83f8 | Comfort Colors 1717 | black lab master engraving (6b0248bbf854dc9a01932af0) on the back; light colours only |
+| Egg Hunt Committee | 6b1b6243c72db32beb0fce22 | Kids tee bp 157 | Easter 2027; pairs with the Easter Egg Hunt Clues printable (Jan 18) |
+| Classroom Card Committee | 6b1b62489297a323bf0afb10 | Kids tee bp 157 | **Held for owner OK** (a class-Valentine kids tee was in the batch rejected Nov 19) |
+Publish order suggestion (after Love Letter Keeper Dec 12, Reach picks first): Book Swap (New Year reading goals), Muddy Paws, Kitchen Rules, Snack Distribution, Egg Hunt (late Jan).
