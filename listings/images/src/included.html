@@ -29,6 +29,11 @@ if(q.get('v')==='mega'){
  [A+'assets/crops/nice-list-kit.png','Letter from Santa + Nice List'],[A+'assets/crops/everything.png','Boarding passes, magic key + more']
  ].map(([s,l])=>`<div class="t"><div class="im"><img src="${s}"></div><b>${l}</b></div>`).join('')}</div>
  <div class="pill">Type their names · print at home · <i>US Letter + A4</i></div>`;
+}else if(q.get('v')==='nye'){
+ const L=['Countdown bag labels','2026 year in review','2027 time capsule','New Year\'s bingo','Stayed Up certificate','Party hats','Crowns','2027 predictions','Family interview','2027 goals + tracker','Early-midnight sign','How-to page'];
+ document.getElementById('root').innerHTML=`<h1>12 printable pages</h1><div class="sub">Kids' New Year's Eve Kit · fillable · type their names</div>
+ <div class="grid" style="grid-template-columns:repeat(6,1fr);gap:24px;top:290px">${L.map((l,i)=>`<div class="t" style="padding:12px 12px 10px"><div class="im" style="height:400px"><img src="nye/p${i+1}.jpg" style="border-radius:6px;box-shadow:0 4px 10px rgba(0,0,0,.12)"></div><b style="font-size:24px;letter-spacing:1px">${l}</b></div>`).join('')}</div>
+ <div class="pill">Countdown to midnight (or 8 PM) · <i>US Letter + A4</i></div>`;
 }else if(q.get('v')==='nlk'){
  document.getElementById('root').innerHTML=`<h1>What's included</h1><div class="sub">The Nice List Kit · 5 fillable pages</div>
  <div class="grid" style="grid-template-columns:repeat(3,1fr)">${[

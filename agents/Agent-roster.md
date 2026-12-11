@@ -176,6 +176,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 11 (Reel):** built `nicelist-a` (A/B hook A, Wed Dec 16, 8/8); B = `nts-santaletter` (Dec 22). Dec 12 posts were already ready.
 
+- **Dec 11 (Bob run):** published Love Letter Society 4637999108; NYE kit 6 → 12 pages + photo 1 grid (Mac to swap files).
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

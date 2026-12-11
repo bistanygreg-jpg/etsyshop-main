@@ -205,3 +205,11 @@ Publish order suggestion (after Love Letter Keeper Dec 12, Reach picks first): B
 | Date Night Committee | 6b1b6615a0877283a80ed084 | Valentine's couples (cranberry + gold) | `listings/worn-kit/date-night-committee/` |
 | Hundred Day Club | 6b1b661bf39fa301ca05f625 | Teachers, 100th day of school (Feb), T29 (forest + gold; 100 tally marks on the back) | `listings/worn-kit/hundred-day-club/` |
 Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and Date Night in early January (Valentine's/Galentine's is January's #1 search), Hundred Day Club by Jan 20 (100th day falls early–mid Feb).
+
+## Dec 11, 2026 (Bob, daily run)
+- **Published:** Love Letter Society 6b184911fd4da741e905ef9b → https://www.etsy.com/listing/4637999108 (Comfort Colors, $28.99/$30.99/$33.99, front + back; full publish flags, new listing).
+- **Reach product rec (Dec 11):** expanded the live NYE kids kit (4632604539) from 6 to 12 pages (party hats, crowns, 2027 predictions, family interview, 2027 goals + month tracker, early-midnight sign). Source `design/printables/nye-kit/`; PDFs sent to the owner, never committed. Price stays $5.99. Mac queue row "TODAY FIRST (Bob, Dec 11)".
+- **Reach image rec:** `listings/images/nye-kids-kit_whats-included.jpg` ("12 printable pages" grid, our own page renders) → photo 1 on the NYE listing.
+- **Reach design rec (Bay/Ivory first photos for Group Chat Society + Date Night Committee):** apply at publish time (early January): set the Bay or Ivory variant's front mockup as default before publishing.
+- **Next to publish:** Love Letter Keeper 6b1aeca58bc9ba6e370a8b1c (Sat Dec 12).
+- Redesign rollout: none this run (time went to the NYE expansion, Reach's product rec).

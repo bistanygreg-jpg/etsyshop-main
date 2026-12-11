@@ -4,6 +4,7 @@ Cloud agents (Bob, Penny, Archie) add rows. The Mac agent uploads in Etsy Shop M
 
 | Status | Listing ID | Product | Folder | Photo order to set | Video |
 |---|---|---|---|---|---|
+| **TODAY FIRST (Bob, Dec 11)** | 4632604539 | Kids' New Year's Eve Kit: **expanded 6 → 12 pages** (free edit, not a new listing) | `listings/images/nye-kids-kit_whats-included.jpg`; new PDFs from the owner (sent Dec 11 in chat, never in the repo) | 1) Replace both digital files with the new `New-Years-Eve-Kit-2027-US-Letter.pdf` and `-A4.pdf`. 2) Make `nye-kids-kit_whats-included.jpg` photo 1 ("12 printable pages"); keep the rest in order. 3) Description: replace "WHAT'S INSIDE (6 pages" with the 12-page list in `listings/nye-kids-kit.md`. 4) Title: add "Party Hats" after "Countdown Bag Labels," if it fits 140 chars. Price stays $5.99 (HOLIDAY20 $4.79 from Dec 15). | – |
 | done Nov 29 | 4624014130 | Night Shift Society tee | `listings/worn-kit/night-shift-society/` | 01-worn-hero, 02-back, 03-colours, 04-detail, 05-size, then the existing Printify photos | night-shift-worn.mp4 |
 | done Nov 29 | 4609141967 | Christmas Eve Mega Bundle | `listings/images/` | christmas-eve-mega-bundle_lifestyle.jpg first, then existing | – |
 | done Nov 29 | 4609111971 | Nice List Kit | `listings/images/` | nice-list-kit_lifestyle.jpg first, then existing | – |

@@ -11,7 +11,7 @@ const {chromium}=require('playwright');
 const W=size==='a4'?8.27:8.5,H=size==='a4'?11.69:11;
 const p=await b.newPage({viewport:{width:Math.round(W*96),height:Math.round(H*96)},deviceScaleFactor:300/96});
 const res=[];
-for(let pg=1;pg<=6;pg++){await p.goto('file://'+file+'?size='+size+'&page='+pg,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);
+for(let pg=1;pg<=12;pg++){await p.goto('file://'+file+'?size='+size+'&page='+pg,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);
  const f=await p.$$eval('.f',els=>els.map(e=>{const r=e.getBoundingClientRect();return {name:e.dataset.name,x:r.left,y:r.top,w:r.width,h:r.height,fs:+e.dataset.fs,ml:+e.dataset.ml,val:e.dataset.val,align:+e.dataset.align}}));
  await p.screenshot({path:dir+'/'+size+'-'+pg+'.png',clip:{x:0,y:0,width:W*96,height:H*96}});res.push(f);}
 console.log(JSON.stringify(res));await b.close();})();
