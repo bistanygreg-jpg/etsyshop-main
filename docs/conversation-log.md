@@ -1100,3 +1100,9 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-12-10 3 PM (owner: Marketplace Insights)
 - Owner asked if Reach used Etsy's Marketplace Insights. It hadn't (no mention anywhere; Reach can't see Etsy). Added Mac job step 3f (Insights lookups for refresh titles/tags first, then Reach's phrases, results to `research/market/insights-*.md`) and a section in Reach's skill.
+
+## Dec 11, 2026: backlog sprint (owner: "a backlog of created products that we can continue to refine")
+- **9 Printify drafts** (unpublished, front + back, phrase-checked, 21–23% margin): Book Swap Society 6b1b62297e66e086610d8b18, Kitchen Rules Committee 6b1b6231c72db32beb0fce16, Department of Snack Distribution 6b1b62389297a323bf0afaf8, Muddy Paws Society 6b1b623ed547ab7e5e0b83f8 (master black lab engraving), Group Chat Society 6b1b660c9297a323bf0aff81, Date Night Committee 6b1b6615a0877283a80ed084, Hundred Day Club 6b1b661bf39fa301ca05f625, Egg Hunt Committee kids tee 6b1b6243c72db32beb0fce22, Classroom Card Committee kids tee 6b1b62489297a323bf0afb10 (held for owner OK). Art: `retail19.html`, `retail20.html`. Worn kits for the 7 Comfort Colors; photo packs for the 2 kids tees.
+- **3 fillable printables for the 2027 build order**, with copy and first photos (PDFs sent to the owner, never committed): Tooth Fairy Add-On Pack (`listings/tooth-fairy-add-on-pack.md`, Jan 11), Easter Egg Hunt Clues (`listings/easter-egg-hunt-clues.md`, Jan 18), First Communion Printables (`listings/first-communion-printables.md`, Feb 22). Sources in `design/printables/`.
+- **Social:** humor pins batch 2 (8 pins, 09–16) + 7 TikTok/Reels, scheduled Dec 17–28 in `social/humor-pins/HUMOR_pins_job.md`; Valentine's pair + printables launch pins in `social/backlog-2027/`.
+- HQ: bob v53, feed `f-2026-12-11-backlog-sprint`.

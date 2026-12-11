@@ -170,6 +170,8 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 7 | Published Soup Season Society (4634613494); built Thrift Haul Society draft 6b16f7a4bafafbd0540bb86b + worn kit; queue Mile Club Dec 8 → Thrift Haul Dec 11. |
 | Dec 8 | Published Mile Club 2027; built Love Letter Society (Valentine's) draft + worn kit; queued Dec 12. |
 
+- **Dec 11 (backlog sprint, owner ask):** 9 Printify drafts (retail19 + retail20: Book Swap, Kitchen Rules, Snack Distribution, Muddy Paws, Group Chat, Date Night, Hundred Day Club, Egg Hunt kids, Classroom Card kids held for owner OK), worn kits + photo packs; 3 fillable 2027 printables (Tooth Fairy Add-On, Easter Egg Hunt Clues, First Communion); humor pins batch 2 + TikToks; `SHOUT_backlog-2027_campaign.md` (Valentine's + printables launch pins; Hawk metrics: pin impressions, saves, outbound clicks at 7 days).
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
