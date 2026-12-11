@@ -1,12 +1,12 @@
 # Reach daily pick
 
-> Rewritten by Reach every day at 12:43 PM ET. Full read: `research/daily/2026-12-10.md`. Library: `research/market/`.
+> Rewritten by Reach every day at 12:43 PM ET. Full read: `research/daily/2026-12-11.md`. Library: `research/market/`.
 
-> **2027 printables build order (Mack, Dec 8):** tooth fairy add-on (Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). Valentines and 100th Day printables were dropped from January.
+> **2027 printables build order (Mack, Dec 8):** tooth fairy add-on (Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). Valentines and 100th Day printables were dropped from January. (All three were built Dec 11: `design/printables/`.)
 
-**Date:** Thu Dec 10, 2026
-**Product (→ Bob):** queue, moved up: publish **Love Letter Society** Fri Dec 11 (Valentine's = top January search). Build today: a **matching couples Valentine's tee** to pair with it (phrase-checked, Comfort Colors, front + back).
-**Design (→ Bob):** the two backs read as one line side by side; first mockup shows the pair together.
-**Images (→ Bob / Penny):** "what's included" grid as photo 2 on the Nice List Kit (4609111971).
-**Promotion (→ Reel / Shout / Penny):** from Dec 17, "Too late to ship? Nothing to ship." with specific item phrases (cookie note, reindeer food tags, box labels) in captions and pin titles; keep the daily humor post.
-**Tomorrow's searches (for the Mac, step 3e: 20 listings each = 100 products):** valentines day gift for her · matching couple shirts · christmas eve box labels printable · new year 2027 shirt · tooth fairy letter printable
+**Date:** Fri Dec 11, 2026
+**Product (→ Bob):** queue: Love Letter Keeper publishes Sat Dec 12. Build today: expand the live NYE kids kit (4632604539) from 6 to ~12 pages (hats/crowns, 2027 predictions, kid interview, resolutions, early-countdown sign), keep $5.99, Mac re-uploads.
+**Design (→ Bob):** warm neutrals + earthy greens into 2027: Bay or Ivory as first-photo colour for Group Chat Society and Date Night Committee.
+**Images (→ Bob / Penny):** NYE kit photo 1 = "what's included" grid with the page count.
+**Promotion (→ Reel / Shout / Penny):** plan the Dec 26 pivot (NYE Dec 26–31, Valentine's from Jan 1, no Christmas posts after Dec 25); Reel builds an NYE "early midnight" video for Dec 27. Pricing flag: don't cut the NYE kit; add pages.
+**Tomorrow's searches (for the Mac, step 3e: 20 listings each = 100 products):** new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt

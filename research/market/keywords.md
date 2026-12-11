@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 11 | Mac searches for Dec 12: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | daily-pick.md | Reach | – |
+| Dec 11 | "nye countdown for kids", "new years eve kids party pack", "time capsule for kids" | Competing listing titles | Web search | Medium |
 | Dec 10 | Lead titles/pins with the exact item, not the category: "santa cookie note printable", "reindeer food tags printable", "christmas eve box labels" | Saturated generics (Marmalead) | Reach | Medium |
 | Dec 10 | Mac searches set for Dec 11: valentines day gift for her · matching couple shirts · christmas eve box labels printable · new year 2027 shirt · tooth fairy letter printable | daily-pick.md | Reach | – |
 | Dec 9 | Mac searches set for Dec 10: christmas eve box printable · last minute christmas printable · tooth fairy printable · easter egg hunt clues printable · comfort colors graphic tee women | daily-pick.md | Reach | – |

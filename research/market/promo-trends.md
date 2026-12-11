@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 11 | Etsy / all | Switch titles, tags and posts from Christmas to Valentine's right after Dec 25 | eRank Jan 2026 | Medium |
 | Dec 10 | Printables | From the USPS cutoff (~Dec 17), "too late to ship, nothing to ship" for instant downloads; ~half of shoppers buy in the last 2 weeks (vendor claim) | Marmalead / eRank | Medium–low |
 | Dec 10 | Pinterest / social | **Relatable humor cards beat product posts by ~100x on our own account**: 329, 312 and 247 impressions vs 3 for a product carousel (owner's screenshot). Humor without a sell earns reach; the link sells | Owner screenshot of our analytics | Medium–high (our own data) |
 | Dec 9 | Printables | Bundle value angle: "one download, the whole Christmas week"; sale prices mid-band ($11.99 / $15.99) | Reach daily read | Medium–low |

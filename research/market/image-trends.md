@@ -4,6 +4,7 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 11 | Kids printable packs | Competing NYE packs lead with page count and a contents grid ("53 pages", "ages 4–10") | Web search (listing snippets) | Medium |
 | Dec 9 | Printable bundles | Bundles show everything in one first image; a "what's included" grid in the first 3 photos | Reach pattern read (to confirm with the Mac's 100-product read) | Medium–low |
 | Nov 25 | All | Etsy asked us for "a short video and 10+ images from different angles or in use" | Etsy email | High |
 | Dec 1 | Ads | 11 ad clicks, 0 orders: listing page (photos, 0 reviews) is the likely gap | Reach brief 5 | Medium |

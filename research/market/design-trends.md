@@ -4,6 +4,8 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 11 | 2027 colour | Warm neutrals and earthy greens lead into early 2027 (matches our Comfort Colors Ivory / Bay and forest ink) | Printify/Printful trend posts (vendor) | Low–medium |
+| Dec 11 | 2027 | Personalization named the biggest 2027 opportunity | Vendor trend post | Low |
 | Dec 10 | Valentine's tees | Matching couple tees are a Valentine's staple; pairs read best when the two backs complete one line | Printful guide + owner's couples pair (Dec 1) | Medium–low |
 | Dec 3 | Adult tees | Owner liked two varsity-arch references; varsity arch is our 2nd house style | Owner | High |
 | Nov 22 | Adult tees | Retail buyers pay for Comfort Colors, small left-chest front + statement back, boutique serif | Design system v3 | Medium |
