@@ -1,0 +1,104 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2F4A3A;--rose:#C9798A;--butter:#F2D78A;--sage:#A9C2A0;--paper:#FBF6EC;--gold:#C9A24A}
+*{margin:0;box-sizing:border-box}
+html,body{background:var(--paper)}
+.page{position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Fraunces',serif}
+.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+h1{font-weight:900;color:var(--ink);line-height:.95;letter-spacing:-.01em}
+.f{position:absolute;border-bottom:1.5px dashed rgba(47,74,58,.35)}
+.f.box{border:1.5px dashed rgba(47,74,58,.35);border-radius:10px}
+.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11pt;color:var(--ink);position:absolute}
+.foot{position:absolute;left:0;right:0;bottom:.3in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(47,74,58,.55)}
+</style></head><body><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search);const size=q.get('size')||'letter';const pg=+q.get('page')||1;
+const W=size==='a4'?8.27:8.5, H=size==='a4'?11.69:11;
+const root=document.getElementById('root');
+const P=document.createElement('div');P.className='page';P.style.width=W+'in';P.style.height=H+'in';root.appendChild(P);
+const IN=96;
+function el(tag,css,html,cls){const e=document.createElement(tag);if(cls)e.className=cls;Object.assign(e.style,{position:'absolute'},css||{});if(html!=null)e.innerHTML=html;P.appendChild(e);return e}
+function field(name,x,y,w,h,opt={}){const e=el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in'},null,'f'+(opt.box?' box':''));e.dataset.name=name;e.dataset.fs=opt.fs||12;e.dataset.ml=opt.ml?1:0;e.dataset.val=opt.val||'';e.dataset.align=opt.align||0;return e}
+function label(t,x,y,w){return el('div',{left:x+'in',top:y+'in',width:(w||4)+'in'},t,'lab')}
+function header(kicker,title,y,sz){el('div',{left:0,width:W+'in',top:y+'in',textAlign:'center',fontSize:'12pt'},kicker,'k');
+ el('h1',{left:'.5in',width:(W-1)+'in',top:(y+.28)+'in',textAlign:'center',fontSize:(sz||40)+'pt'},title)}
+function foot(){el('div',{position:'absolute'},'Milestone &amp; Meaning · Easter Egg Hunt Clues · personal use only','foot')}
+// monoline egg (optionally striped / dotted)
+function egg(x,y,w,style,fill){const h=w*1.28;const id='e'+Math.random().toString(36).slice(2,7);
+ const deco=style===1?`<path d="M6 46 Q25 38 50 46 T94 46" stroke="${'var(--rose)'}" stroke-width="3" fill="none"/><path d="M6 66 Q25 58 50 66 T94 66" stroke="var(--sage)" stroke-width="3" fill="none"/>`:
+  style===2?[20,40,60,80].map((cx,i)=>`<circle cx="${cx}" cy="${50+(i%2)*16}" r="4" fill="var(--rose)"/>`).join(''):
+  style===3?`<path d="M8 58 L22 48 L36 58 L50 48 L64 58 L78 48 L92 58" stroke="var(--gold)" stroke-width="3" fill="none"/>`:'';
+ el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in'},`<svg viewBox="0 0 100 128" width="100%" height="100%"><defs><clipPath id="${id}"><path d="M50 4C24 4 6 46 6 78c0 26 20 46 44 46s44-20 44-46C94 46 76 4 50 4z"/></clipPath></defs><path d="M50 4C24 4 6 46 6 78c0 26 20 46 44 46s44-20 44-46C94 46 76 4 50 4z" fill="${fill||'#fff'}"/><g clip-path="url(#${id})">${deco}</g><path d="M50 4C24 4 6 46 6 78c0 26 20 46 44 46s44-20 44-46C94 46 76 4 50 4z" fill="none" stroke="var(--ink)" stroke-width="3"/></svg>`)}
+function sprigs(){[[.35,.3],[W-.95,.3]].forEach(([x,y],i)=>el('div',{left:x+'in',top:y+'in',width:'.6in',height:'.6in'},`<svg viewBox="0 0 60 60" width="100%" height="100%"><path d="M30 56 C30 40 30 24 30 6" stroke="var(--sage)" stroke-width="2.5" fill="none"/><path d="M30 40 C20 36 14 28 14 20 C24 22 30 30 30 40Z M30 28 C40 24 46 16 46 8 C36 10 30 18 30 28Z" fill="var(--sage)"/></svg>`))}
+const CLUES=[
+ ['Start here!','Hello, egg hunter! Your hunt starts now. Where does the milk stay nice and cold? Open the door and look inside.','in the fridge'],
+ ['Clue 2','You found me! Next, go to the place where you dream all night. Check under your pillow.','under a pillow'],
+ ['Clue 3','Splish, splash, bubbles everywhere. Look in the place where you get squeaky clean.','in the bathtub'],
+ ['Clue 4','Two by two they wait by the door, ready for walks and puddles. Peek inside one.','inside a shoe'],
+ ['Clue 5','Lots of stories stand in rows, standing tall and side by side. Look between them.','on the bookshelf'],
+ ['Clue 6','The whole family sits here to rest. Lift a cushion and see what\'s hiding.','under a couch cushion'],
+ ['Clue 7','Clothes go round and round in here. Open the door and peek in.','in the washer or dryer'],
+ ['Clue 8','Your toys sleep here all night long. Lift the lid and look inside.','in the toy box'],
+ ['Clue 9','Forks and spoons line up in rows. Open the drawer where they live.','in the spoon drawer'],
+ ['Clue 10','Something green that loves the sun, and you\'re nearly done! Check by its pot.','by a plant'],
+ ['Clue 11','Tick-tock, tick-tock. Look near something that tells the time.','near a clock'],
+];
+function card(x,y,w,h,i,blank){
+ el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in',background:'#fff',border:'2px solid var(--ink)',borderRadius:'16px'});
+ el('div',{left:(x+.1)+'in',top:(y+.1)+'in',width:(w-.2)+'in',height:(h-.2)+'in',border:'1px dashed var(--rose)',borderRadius:'12px'});
+ egg(x+.22,y+.2,.42,(i%3)+1,i%2?'#FBEFD0':'#F7E3E6');
+ if(blank){el('div',{left:(x+.75)+'in',top:(y+.26)+'in',fontSize:'10pt'},'Clue','k');field('num'+i,x+1.2,y+.2,.5,.3,{fs:13,align:1});
+  field('clue'+i,x+.25,y+.85,w-.5,h-1.55,{fs:0,ml:1,box:1});
+  label('Hide in',x+.25,y+h-.55,1);field('hide'+i,x+.95,y+h-.6,w-1.2,.3,{fs:10});return}
+ const [t,c,hide]=CLUES[i];
+ el('div',{left:(x+.75)+'in',top:(y+.24)+'in',fontSize:'10pt'},i===0?'Egg hunt':'Egg hunt · clue','k');
+ el('div',{left:(x+.75)+'in',top:(y+.44)+'in',fontWeight:900,fontSize:'19pt',color:'var(--ink)'},t);
+ el('div',{left:(x+.28)+'in',top:(y+.98)+'in',width:(w-.56)+'in',fontSize:'12.5pt',lineHeight:1.32,fontWeight:600},c);
+ el('div',{left:(x+.28)+'in',top:(y+h-.5)+'in',width:(w-.56)+'in',fontFamily:'Barlow Condensed',fontSize:'9pt',letterSpacing:'.1em',textTransform:'uppercase',color:'rgba(47,74,58,.6)'},i===0?'Grown-up: hand this one to your hunter':'Grown-up: hide this card '+CLUES[i-1][2]);
+}
+function grid(fn){const gx=.55,gy=1.05,gap=.22,cw=(W-1.1-gap)/2,ch=(H-gy-.7-2*gap)/3;for(let k=0;k<6;k++)fn(gx+(k%2)*(cw+gap),gy+Math.floor(k/2)*(ch+gap),cw,ch,k)}
+if(pg===1){sprigs();el('div',{left:0,width:W+'in',top:'.42in',textAlign:'center',fontSize:'12pt'},'Easter egg hunt clues · cards 1 to 6','k');grid((x,y,w,h,k)=>card(x,y,w,h,k));foot()}
+if(pg===2){sprigs();el('div',{left:0,width:W+'in',top:'.42in',textAlign:'center',fontSize:'12pt'},'Easter egg hunt clues · cards 7 to 12','k');
+ grid((x,y,w,h,k)=>{const i=k+6;if(i<11)return card(x,y,w,h,i);
+  el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in',background:'var(--ink)',borderRadius:'16px'});
+  egg(x+.22,y+.2,.42,3,'#F2D78A');
+  el('div',{left:(x+.75)+'in',top:(y+.24)+'in',fontSize:'10pt',color:'var(--butter)'},'The final clue','k');
+  el('div',{left:(x+.75)+'in',top:(y+.44)+'in',fontWeight:900,fontSize:'19pt',color:'var(--paper)'},'Clue 12');
+  el('div',{left:(x+.28)+'in',top:(y+.98)+'in',width:(w-.56)+'in',fontSize:'12.5pt',lineHeight:1.32,fontWeight:600,color:'var(--paper)'},'You searched up high and searched down low. Your basket is waiting in…');
+  const f=field('final',x+.28,y+1.75,w-.56,.36,{fs:14,align:1,val:'the laundry basket'});f.style.borderBottomColor='rgba(242,215,138,.8)';f.dataset.light=1;
+  el('div',{left:(x+.28)+'in',top:(y+h-.5)+'in',width:(w-.56)+'in',fontFamily:'Barlow Condensed',fontSize:'9pt',letterSpacing:'.1em',textTransform:'uppercase',color:'rgba(251,246,236,.7)'},'Grown-up: hide this card near a clock');
+ });foot()}
+if(pg===3){sprigs();el('div',{left:0,width:W+'in',top:'.42in',textAlign:'center',fontSize:'12pt'},'Write your own clues · type or handwrite','k');grid((x,y,w,h,k)=>card(x,y,w,h,k,true));foot()}
+if(pg===4){sprigs();header('Egg hunt tracker','How many did you find?',.55,34);
+ label('Hunter',.8,1.72,1);field('hunter',1.55,1.65,3.2,.32,{fs:13});label('Easter',5.0,1.72,1);field('year',5.6,1.65,W-6.4,.32,{fs:13,align:1,val:'2027'});
+ el('div',{left:'.8in',top:'2.2in',width:(W-1.6)+'in',textAlign:'center',fontStyle:'italic',fontSize:'11.5pt',color:'rgba(47,74,58,.8)'},'Color in an egg each time you find one.');
+ const cols=4,ew=1.05,gx=(W-cols*ew)/(cols+1);for(let i=0;i<12;i++){const c=i%cols,r=Math.floor(i/cols);const x=gx+c*(ew+gx),y=2.75+r*1.85;egg(x,y,ew,0,'#fff');el('div',{left:x+'in',top:(y+ew*1.28+.05)+'in',width:ew+'in',textAlign:'center',fontWeight:900,fontSize:'13pt'},String(i+1))}
+ label('Eggs found',.8,H-2.15,2);field('found',2.0,H-2.22,1.1,.36,{fs:16,align:1});label('Best hiding spot',3.5,H-2.15,2);field('best',5.2,H-2.22,W-6.0,.36,{fs:12});
+ label('Favorite treat',.8,H-1.55,2);field('treat',2.35,H-1.62,W-3.15,.36,{fs:12});foot()}
+if(pg===5){sprigs();
+ el('div',{left:'.6in',top:'.6in',width:(W-1.2)+'in',height:(H-1.3)+'in',border:'2px solid var(--ink)',borderRadius:'18px',background:'#fff'});
+ el('div',{left:'.72in',top:'.72in',width:(W-1.44)+'in',height:(H-1.54)+'in',border:'1px dashed var(--rose)',borderRadius:'14px'});
+ egg(W/2-.35,1.0,.7,1,'#F7E3E6');
+ el('div',{left:0,width:W+'in',top:'2.0in',textAlign:'center',fontSize:'11pt'},'Special delivery from the garden','k');
+ el('h1',{left:'.9in',width:(W-1.8)+'in',top:'2.3in',textAlign:'center',fontSize:'34pt'},'A note from the<br>Easter Bunny');
+ label('Dear',1.2,3.75,.8);field('dear',1.75,3.68,3.5,.34,{fs:14});
+ el('div',{left:'1.2in',top:'4.25in',width:(W-2.4)+'in',fontSize:'13pt',lineHeight:1.55,fontWeight:500},'I hopped by early this morning while you were fast asleep. I hid your eggs in all my favorite places, and I left clues to help you find them.<br><br>Look carefully, take turns, and help each other. The best hunters are kind hunters.<br><br>Happy Easter! I can\'t wait to see how many you find.');
+ label('P.S.',1.2,H-3.15,.6);field('ps',1.65,H-3.22,W-2.85,.7,{fs:0,ml:1,box:1,val:'I noticed how kind you have been this spring.'});
+ el('div',{left:0,width:W+'in',top:(H-2.2)+'in',textAlign:'center',fontStyle:'italic',fontWeight:600,fontSize:'22pt',color:'var(--rose)'},'Hoppy hunting,');
+ el('div',{left:0,width:W+'in',top:(H-1.7)+'in',textAlign:'center',fontWeight:900,fontSize:'18pt'},'The Easter Bunny');foot()}
+if(pg===6){
+ el('div',{left:'.45in',top:'.45in',width:(W-.9)+'in',height:(H-.9)+'in',border:'3px solid var(--ink)',borderRadius:'10px'});
+ el('div',{left:'.6in',top:'.6in',width:(W-1.2)+'in',height:(H-1.2)+'in',border:'1.5px solid var(--gold)',borderRadius:'6px'});
+ [[1.0,1.0],[W-1.6,1.0],[1.0,H-2.0],[W-1.6,H-2.0]].forEach(([x,y],i)=>egg(x,y,.6,(i%3)+1,i%2?'#FBEFD0':'#F7E3E6'));
+ el('div',{left:0,width:W+'in',top:'2.0in',textAlign:'center',fontSize:'13pt'},'Official certificate · Easter','k');
+ el('h1',{left:'.8in',width:(W-1.6)+'in',top:'2.4in',textAlign:'center',fontSize:'48pt'},'Egg Hunt<br>Champion');
+ el('div',{left:0,width:W+'in',top:'4.55in',textAlign:'center',fontStyle:'italic',fontSize:'14pt'},'This certifies that');
+ field('champ',1.4,5.0,W-2.8,.6,{fs:26,align:1});
+ el('div',{left:'1.2in',top:'5.9in',width:(W-2.4)+'in',textAlign:'center',fontSize:'13pt',lineHeight:1.5},'searched high and low, checked every cushion twice,<br>and found');
+ field('eggs',W/2-.6,6.85,1.2,.45,{fs:20,align:1});
+ el('div',{left:0,width:W+'in',top:'7.4in',textAlign:'center',fontSize:'13pt'},'eggs this Easter.');
+ label('Date',1.4,H-2.55,.8);field('date',1.4,H-2.85,2.4,.3,{fs:12,align:1});
+ label('Signed',W-3.8,H-2.55,1);field('signed',W-3.8,H-2.85,2.4,.3,{fs:12,align:1,val:'The Easter Bunny'});
+ el('div',{left:0,width:W+'in',top:(H-1.15)+'in',textAlign:'center',fontFamily:'Barlow Condensed',fontSize:'8.5pt',letterSpacing:'.14em',textTransform:'uppercase',color:'rgba(47,74,58,.55)'},'Milestone &amp; Meaning · Easter Egg Hunt Clues · personal use only')}
+</script></body></html>
