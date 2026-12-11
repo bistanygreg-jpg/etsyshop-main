@@ -1111,3 +1111,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 11, 2026 (Archie, 7:17 AM run)
 - Dropbox empty; Metricool clean (2 pins pending). Dec 9–10 TikTok and IG posts went out; FB Dec 10 shows 1 of 2 planned, flagged for the Mac. Inventory updated with the Dec 11 backlog sprint assets. HQ archie v37, feed `f-archie-dec11`.
 - **Dec 11 (Reel):** Sat Dec 12 already built (reindeer + humor 04-box). Friday A/B pair: Nice List Kit, A = new `nicelist-a` (Wed Dec 16, 8/8) vs B = `nts-santaletter` (Tue Dec 22). Reach promo rec used: the 'too late to ship' line is the B hook; A follows Shout's brief.
+- **Dec 11 (Reel), also:** Sun Dec 13 10 AM slot built as the cookie-note moment (`cookienote`, 8/8), because the Mega Bundle A/B hooks were both under 150 views.

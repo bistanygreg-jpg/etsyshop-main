@@ -164,3 +164,11 @@ Same product, same 10 AM slot, same $5.59 sale price, two hooks. Hawk compares v
 
 **Gate, nicelist-a (Dec 11):** hook with motion in 1 s (headline punch-in, letter rises, name types from 0.5 s) ✓ · moment before product (name → printer → certificate; product at 8.1 s) ✓ · cb-2 voice + captions ✓ · keywords letter from santa printable / nice list / christmas eve traditions ✓ · longest near-still run 5 frames ✓ · 12.0 s ✓ · one CTA ✓ · AI design + AI voice lines ✓ → 8/8. The first render had the typed name over the letter and "Maddie" while the letter shows "Emma"; fixed before packaging.
 **Tomorrow, Sat Dec 12:** already READY (reindeer 10 AM TikTok, row above; humor `04-box` TikTok + IG Reel 7 PM per `social/humor-pins/HUMOR_pins_job.md`). No new build needed.
+
+## Sun Dec 13, 10 AM: cookie-note moment (built by Reel, Fri Dec 11): READY TO POST
+Shout's wk-dec7 plan: the Sun Dec 13 slot goes to the Mega Bundle A/B winner, **or to the cookie-note moment if both hooks are under 150 views**. No Hawk read on HQ, and Metricool shows 76–100 views for all of Dec 9–10's videos, so both are under the kill line → cookie-note moment.
+| When | Video | Caption |
+|---|---|---|
+| **Sun Dec 13, 10:00 AM** | `social/reels-v2/cookienote/cookienote-tiktok.mp4` (cover `cookienote-cover.jpg`, contact sheet `cookienote-contact.jpg`) | Santa left a note by the empty plate. He ate all three. 🍪 The "Thanks for the Cookies!" note is one of 13 pages in the Christmas Eve Mega Bundle (box labels, Santa's key, boarding passes, reindeer food tags). Type their names, print tonight. $14.99, instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmaseveboxideas #christmasevebox #santacookienote #christmasevetraditions #momtok |
+
+**Gate, cookienote:** headline punch-in + note rises + name types by 0.5 s ✓ · moment (empty-plate note) before product at 8.1 s ✓ · cb-2 + captions ✓ · christmas eve box ideas / christmas eve box / santa cookie note ✓ · longest near-still run 4 frames ✓ · 12.0 s ✓ · one CTA ✓ · AI lines ✓ → 8/8. Full price ($14.99): HOLIDAY20 starts Dec 15.
