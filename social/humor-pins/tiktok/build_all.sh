@@ -1,5 +1,5 @@
 set -e; H=/home/user/etsyshop-main/social/humor-pins/tiktok; S=/tmp/claude-0/s/504356383960/scratchpad
-for id in 02-elf 03-golf 04-box 05-list 06-reindeer 07-midnight 08-tree; do
+for id in ${IDS:-02-elf}; do
  cd $H; node build.js $id >/dev/null
  cd /home/user/etsyshop-main/social/motion; node render.js ../../social/humor-pins/tiktok/$id/video.html $S/$id.mp4 >/dev/null
  $H/mux.sh $id; rm -f $H/$id/video.html
