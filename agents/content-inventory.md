@@ -299,3 +299,9 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Dropbox `shirts-and-posters/`: still empty.
 - New: `social/humor-pins/` (8 humor pins + 8 humor TikToks, gate 8/8), `listings/photo-pack/` cc-tee-rest-day, adult-tee-100-days, toddler-tee-big-sister (held), `social/celebrations/first-sale/` gong video (internal).
 - Live last night (Dec 9): cookie humor post on TikTok, IG Reel, FB and Pinterest (links on HQ).
+
+## Dec 11 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- Metricool Dec 11–25: 2 pending pins (Wish List Dec 11 8:30 PM, reindeer food tags Dec 12 8:30 PM), clean.
+- Went out: TikTok Dec 9 (1, cookie humor, 100 views) and Dec 10 (2, 76 views); IG Dec 10: 2. FB Dec 10: 1 of 2 planned (Mac to check the elf humor FB post).
+- New since Dec 10 (backlog sprint): 9 Printify drafts (`retail19.html`, `retail20.html`) with worn kits (`listings/worn-kit/` book-swap-society, kitchen-rules-committee, snack-distribution, muddy-paws-society, group-chat-society, date-night-committee, hundred-day-club) and photo packs (`listings/photo-pack/kids-tee-egg-hunt`, `kids-tee-classroom-card`); 2027 printables sources `design/printables/{egg-hunt,tooth-addon,first-communion}/` + first photos in `listings/images/` (PDFs not committed); `social/humor-pins/` 09–16 + `tiktok/10–16` (Dec 17–28); `social/backlog-2027/` 6 launch pins; `social/reels-v2/nts-*` 4 "Nothing to ship" TikToks (Dec 21–24); `listings/last-minute-seo-2026-12.md`.

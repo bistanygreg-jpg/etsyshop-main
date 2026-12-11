@@ -172,6 +172,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 11 (backlog sprint, owner ask):** 9 Printify drafts (retail19 + retail20: Book Swap, Kitchen Rules, Snack Distribution, Muddy Paws, Group Chat, Date Night, Hundred Day Club, Egg Hunt kids, Classroom Card kids held for owner OK), worn kits + photo packs; 3 fillable 2027 printables (Tooth Fairy Add-On, Easter Egg Hunt Clues, First Communion); humor pins batch 2 + TikToks; `SHOUT_backlog-2027_campaign.md` (Valentine's + printables launch pins; Hawk metrics: pin impressions, saves, outbound clicks at 7 days).
 
+- **Dec 11 (Archie):** Dropbox empty; Metricool clean; Dec 9–10 TikTok/IG out, FB Dec 10 1 of 2 (flagged to the Mac); inventory updated for the backlog sprint.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
