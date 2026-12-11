@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2E4A78;--rose:#9A7FC2;--butter:#F2D78A;--sage:#B9CBE6;--paper:#FBF6EC;--gold:#C9A24A}
+*{margin:0;box-sizing:border-box}
+html,body{background:var(--paper)}
+.page{position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Fraunces',serif}
+.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+h1{font-weight:900;color:var(--ink);line-height:.95;letter-spacing:-.01em}
+.f{position:absolute;border-bottom:1.5px dashed rgba(46,74,120,.35)}
+.f.box{border:1.5px dashed rgba(46,74,120,.35);border-radius:10px}
+.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11pt;color:var(--ink);position:absolute}
+.foot{position:absolute;left:0;right:0;bottom:.3in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(46,74,120,.55)}
+</style></head><body><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search);const size=q.get('size')||'letter';const pg=+q.get('page')||1;
+const W=size==='a4'?8.27:8.5, H=size==='a4'?11.69:11;
+const root=document.getElementById('root');
+const P=document.createElement('div');P.className='page';P.style.width=W+'in';P.style.height=H+'in';root.appendChild(P);
+const IN=96;
+function el(tag,css,html,cls){const e=document.createElement(tag);if(cls)e.className=cls;Object.assign(e.style,{position:'absolute'},css||{});if(html!=null)e.innerHTML=html;P.appendChild(e);return e}
+function field(name,x,y,w,h,opt={}){const e=el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in'},null,'f'+(opt.box?' box':''));e.dataset.name=name;e.dataset.fs=opt.fs||12;e.dataset.ml=opt.ml?1:0;e.dataset.val=opt.val||'';e.dataset.align=opt.align||0;return e}
+function label(t,x,y,w){return el('div',{left:x+'in',top:y+'in',width:(w||4)+'in'},t,'lab')}
+function header(kicker,title,y,sz){el('div',{left:0,width:W+'in',top:y+'in',textAlign:'center',fontSize:'12pt'},kicker,'k');
+ el('h1',{left:'.5in',width:(W-1)+'in',top:(y+.28)+'in',textAlign:'center',fontSize:(sz||40)+'pt'},title)}
+function foot(){el('div',{position:'absolute'},'Milestone &amp; Meaning · Tooth Fairy Add-On Pack · personal use only','foot')}
+// monoline egg (optionally striped / dotted)
+function egg(x,y,w,style,fill){const h=w*1.28;const id='e'+Math.random().toString(36).slice(2,7);
+ const deco=style===1?`<path d="M6 46 Q25 38 50 46 T94 46" stroke="${'var(--rose)'}" stroke-width="3" fill="none"/><path d="M6 66 Q25 58 50 66 T94 66" stroke="var(--sage)" stroke-width="3" fill="none"/>`:
+  style===2?[20,40,60,80].map((cx,i)=>`<circle cx="${cx}" cy="${50+(i%2)*16}" r="4" fill="var(--rose)"/>`).join(''):
+  style===3?`<path d="M8 58 L22 48 L36 58 L50 48 L64 58 L78 48 L92 58" stroke="var(--gold)" stroke-width="3" fill="none"/>`:'';
+ el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in'},`<svg viewBox="0 0 100 128" width="100%" height="100%"><defs><clipPath id="${id}"><path d="M50 4C24 4 6 46 6 78c0 26 20 46 44 46s44-20 44-46C94 46 76 4 50 4z"/></clipPath></defs><path d="M50 4C24 4 6 46 6 78c0 26 20 46 44 46s44-20 44-46C94 46 76 4 50 4z" fill="${fill||'#fff'}"/><g clip-path="url(#${id})">${deco}</g><path d="M50 4C24 4 6 46 6 78c0 26 20 46 44 46s44-20 44-46C94 46 76 4 50 4z" fill="none" stroke="var(--ink)" stroke-width="3"/></svg>`)}
+function sprigs(){[[.35,.3],[W-.95,.3]].forEach(([x,y],i)=>el('div',{left:x+'in',top:y+'in',width:'.6in',height:'.6in'},`<svg viewBox="0 0 60 60" width="100%" height="100%"><path d="M30 56 C30 40 30 24 30 6" stroke="var(--sage)" stroke-width="2.5" fill="none"/><path d="M30 40 C20 36 14 28 14 20 C24 22 30 30 30 40Z M30 28 C40 24 46 16 46 8 C36 10 30 18 30 28Z" fill="var(--sage)"/></svg>`))}
+
+function tooth(x,y,w){el('div',{left:x+'in',top:y+'in',width:w+'in',height:(w*1.1)+'in'},`<svg viewBox="0 0 100 110" width="100%" height="100%"><path d="M20 8C8 8 4 22 6 38c2 14 8 22 10 40 2 16 4 28 12 28 9 0 9-26 22-26s13 26 22 26c8 0 10-12 12-28 2-18 8-26 10-40C96 22 92 8 80 8c-12 0-18 6-30 6S32 8 20 8z" fill="#fff" stroke="var(--ink)" stroke-width="3.5"/><path d="M70 22 l3 7 7 3 -7 3 -3 7 -3-7 -7-3 7-3z" fill="var(--butter)"/></svg>`)}
+function stars(n,seed){let s='';let r=seed||7;const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
+ for(let i=0;i<n;i++){const x=rnd()*W*IN,y=rnd()*.75*IN+(rnd()<.5?0:(H-.85)*IN),sz=3+rnd()*6;s+=`<path fill="#C9A24A" opacity="${.3+rnd()*.5}" transform="translate(${x} ${y}) scale(${sz/10})" d="M0-10L2.4-3.2 9.5-3.1 3.8 1.2 5.9 8.1 0 4 -5.9 8.1 -3.8 1.2 -9.5-3.1 -2.4-3.2Z"/>`}
+ el('div',{left:0,top:0,width:W+'in',height:H+'in',pointerEvents:'none'},`<svg width="${W*IN}" height="${H*IN}">${s}</svg>`)}
+function note(x,y,w,h,n,kick,title,text,ps){
+ el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in',background:'#fff',border:'2px solid var(--ink)',borderRadius:'16px'});
+ el('div',{left:(x+.12)+'in',top:(y+.12)+'in',width:(w-.24)+'in',height:(h-.24)+'in',border:'1px dashed var(--rose)',borderRadius:'12px'});
+ tooth(x+w-1.0,y+.3,.6);
+ el('div',{left:(x+.4)+'in',top:(y+.35)+'in',fontSize:'10pt'},kick,'k');
+ el('div',{left:(x+.4)+'in',top:(y+.58)+'in',fontWeight:900,fontSize:'22pt',width:(w-1.6)+'in',lineHeight:1.05},title);
+ label('Dear',x+.4,y+1.42,.6);field('dear'+n,x+.95,y+1.35,2.6,.3,{fs:13});
+ el('div',{left:(x+.4)+'in',top:(y+1.85)+'in',width:(w-.8)+'in',fontSize:'12pt',lineHeight:1.45,fontWeight:500},text);
+ label('P.S.',x+.4,y+h-.95,.5);field('ps'+n,x+.85,y+h-1.0,w-1.25,.3,{fs:11,val:ps});
+ el('div',{left:(x+.4)+'in',top:(y+h-.58)+'in',width:(w-.8)+'in',textAlign:'right',fontStyle:'italic',fontWeight:600,fontSize:'14pt',color:'var(--rose)'},'With sparkles, the Tooth Fairy');}
+const gx=.55,gw=W-1.1,gh=(H-1.25-.25)/2;
+if(pg===1){stars(30,5);
+ note(gx,.55,gw,gh,1,'An apology from the Tooth Fairy','I\'m so sorry I was late!','Your tooth was so special that I had to take extra care with it, and a windy night slowed my wings down. I\'ve made it now, and I left a little extra for being so patient. Thank you for waiting for me.','Please put your next tooth in the same spot.');
+ note(gx,.55+gh+.25,gw,gh,2,'An apology from the Tooth Fairy','I\'m so sorry I was late!','So many children lost teeth last night that I couldn\'t reach everyone before sunrise. Your tooth waited safe and sound, and I came back for it tonight. Thank you for being so patient with me.','You were very brave about that wiggly tooth.');foot()}
+if(pg===2){stars(30,9);
+ note(gx,.55,gw,gh,3,'A note about your missing tooth','Your tooth went on an adventure!','I know your tooth got lost before you could put it under your pillow. Don\'t worry: I keep a list of every tooth that wiggles out, and yours is on it. Here is your gift, just the same.','Lost teeth still count. Every single one.');
+ note(gx,.55+gh+.25,gw,gh,4,'A note for a brave smile','Thank you for being so brave!','Wiggly teeth can feel funny, and some come out the hard way. You were braver than you knew. I\'m taking your tooth to the castle where I keep the very best ones.','Keep brushing those sparkly teeth.');foot()}
+if(pg===3){el('div',{left:0,width:W+'in',top:'.4in',textAlign:'center',fontSize:'12pt'},'Tiny tooth notes · cut, fold, tuck under the pillow','k');
+ const M=[['Your first tooth!','The very first one. I\'ll keep it extra safe.'],['A front tooth!','Now you have the best gap-toothed grin.'],['A wiggly winner!','You wiggled that one out all by yourself.'],['A sparkly tooth!','Sparkliest tooth I\'ve seen all week.'],['Tooth number two!','Two teeth! You\'re getting good at this.'],['A big molar!','This one is going right in my castle wall.'],['A surprise tooth!','It came out while you were eating? Classic.'],['Your last baby tooth!','This one is extra special. Thank you.']];
+ const cw=(W-1.1-.2)/2,ch=(H-1.0-.6-3*.18)/4;
+ M.forEach(([t,s],i)=>{const x=.55+(i%2)*(cw+.2),y=.85+Math.floor(i/2)*(ch+.18);
+  el('div',{left:x+'in',top:y+'in',width:cw+'in',height:ch+'in',background:'#fff',border:'2px solid var(--ink)',borderRadius:'14px'});
+  tooth(x+.22,y+.25,.48);
+  el('div',{left:(x+.85)+'in',top:(y+.28)+'in',fontWeight:900,fontSize:'16pt',width:(cw-1)+'in'},t);
+  el('div',{left:(x+.85)+'in',top:(y+.66)+'in',fontSize:'11pt',lineHeight:1.35,width:(cw-1.05)+'in'},s);
+  label('For',x+.22,y+ch-.48,.5);field('tiny'+i,x+.6,y+ch-.55,cw-.85,.3,{fs:12});});foot()}
+if(pg===4){stars(24,13);el('div',{left:0,width:W+'in',top:'.55in',textAlign:'center',fontSize:'12pt'},'Every tooth counts','k');
+ el('h1',{left:'.5in',width:(W-1)+'in',top:'.85in',textAlign:'center',fontSize:'36pt'},'My Tooth Chart');
+ label('Name',.75,1.82,1);field('name',1.4,1.75,3.2,.32,{fs:13});label('First tooth lost at age',4.85,1.82,2.2);field('age',6.85,1.75,W-7.6,.32,{fs:13,align:1});
+ const top=2.35,rh=(H-top-.9)/10,cw=(W-1.5-.3)/2;
+ [0,1].forEach(c=>{const x=.75+c*(cw+.3);
+  ['#','Date','Which tooth','Left'].forEach((h,j)=>el('div',{left:(x+[.12,.5,1.5,2.6][j])+'in',top:top+'in',fontSize:'9.5pt'},h,'k'));
+  for(let r=0;r<10;r++){const n=c*10+r+1,y=top+.3+r*rh*.97;
+   el('div',{left:x+'in',top:(y+.02)+'in',fontWeight:900,fontSize:'14pt',width:'.45in',textAlign:'center'},String(n));
+   field('d'+n,x+.5,y,.9,.3,{fs:10});field('w'+n,x+1.5,y,1.0,.3,{fs:10});field('a'+n,x+2.6,y,cw-2.6,.3,{fs:10,align:1})}});foot()}
+if(pg===5){el('div',{left:0,width:W+'in',top:'.45in',textAlign:'center',fontSize:'12pt'},'Tooth envelope · cut on the solid line, fold on the dashed lines, glue the flaps','k');
+ const ex=W/2-1.6,ey=2.2,ew=3.2,eh=2.4;
+ el('div',{left:0,top:0,width:W+'in',height:H+'in'},`<svg width="${W*IN}" height="${H*IN}" viewBox="0 0 ${W*IN} ${H*IN}">
+ <g transform="translate(${ex*IN} ${ey*IN})" stroke="var(--ink)" stroke-width="2.5" fill="#fff">
+ <path d="M0 0 L${ew*IN} 0 L${ew*IN} ${eh*IN} L0 ${eh*IN}Z"/>
+ <path d="M0 0 L${ew*IN/2} ${-1.5*IN} L${ew*IN} 0" />
+ <path d="M0 ${eh*IN} L${ew*IN*.12} ${eh*IN+1.6*IN} L${ew*IN*.88} ${eh*IN+1.6*IN} L${ew*IN} ${eh*IN}"/>
+ <path d="M0 0 L${-.9*IN} ${.25*IN} L${-.9*IN} ${eh*IN-.25*IN} L0 ${eh*IN}"/>
+ <path d="M${ew*IN} 0 L${ew*IN+.9*IN} ${.25*IN} L${ew*IN+.9*IN} ${eh*IN-.25*IN} L${ew*IN} ${eh*IN}"/>
+ <path d="M0 0 L${ew*IN} 0 M0 ${eh*IN} L${ew*IN} ${eh*IN} M0 0 L0 ${eh*IN} M${ew*IN} 0 L${ew*IN} ${eh*IN}" stroke="var(--rose)" stroke-dasharray="8 6" stroke-width="2"/></g></svg>`);
+ tooth(W/2-.35,ey+.25,.7);
+ el('div',{left:ex+'in',width:ew+'in',top:(ey+1.1)+'in',textAlign:'center',fontSize:'9.5pt'},'Special delivery for the Tooth Fairy','k');
+ label('From',ex+.3,ey+1.55,.6);field('from',ex+.85,ey+1.48,ew-1.15,.3,{fs:12});
+ label('Lost on',ex+.3,ey+1.98,.8);field('lost',ex+1.0,ey+1.91,ew-1.3,.3,{fs:12});
+ el('div',{left:'.75in',top:(H-3.0)+'in',width:(W-1.5)+'in',textAlign:'center',fontStyle:'italic',fontSize:'12pt',color:'rgba(46,74,120,.8)'},'Tip: tiny teeth slip out of pillowcases. The envelope keeps the tooth safe and makes it easy to find in the dark.');
+ const cy=H-2.3;[0,1,2].forEach(i=>{const x=.75+i*((W-1.5)/3);el('div',{left:(x+.05)+'in',top:cy+'in',width:((W-1.5)/3-.1)+'in',height:'1.1in',border:'2px solid var(--ink)',borderRadius:'50px',background:'#fff'});
+  el('div',{left:x+'in',width:((W-1.5)/3)+'in',top:(cy+.18)+'in',textAlign:'center',fontSize:'9pt'},'Tooth inside!','k');field('tag'+i,x+.35,cy+.5,(W-1.5)/3-.7,.3,{fs:11,align:1})});foot()}
+if(pg===6){stars(36,21);
+ el('div',{left:'.45in',top:'.45in',width:(W-.9)+'in',height:(H-.9)+'in',border:'3px solid var(--ink)',borderRadius:'10px'});
+ el('div',{left:'.6in',top:'.6in',width:(W-1.2)+'in',height:(H-1.2)+'in',border:'1.5px solid #C9A24A',borderRadius:'6px'});
+ tooth(W/2-.5,1.15,1.0);
+ el('div',{left:0,width:W+'in',top:'2.5in',textAlign:'center',fontSize:'13pt'},'Official notice from the Tooth Fairy','k');
+ el('h1',{left:'.8in',width:(W-1.6)+'in',top:'2.9in',textAlign:'center',fontSize:'44pt'},'Last Baby Tooth<br>Retirement');
+ el('div',{left:0,width:W+'in',top:'4.85in',textAlign:'center',fontStyle:'italic',fontSize:'14pt'},'This certifies that');
+ field('who',1.4,5.3,W-2.8,.6,{fs:26,align:1});
+ el('div',{left:'1.2in',top:'6.15in',width:(W-2.4)+'in',textAlign:'center',fontSize:'13pt',lineHeight:1.55},'has lost every baby tooth and is officially retired<br>from Tooth Fairy visits. Thank you for every wiggle,<br>every gap-toothed grin, and every note you left me.');
+ label('Teeth collected',2.0,7.7,1.8);field('teeth',3.75,7.63,.8,.32,{fs:14,align:1,val:'20'});label('Date',4.85,7.7,.6);field('date',5.35,7.63,1.8,.32,{fs:12,align:1});
+ el('div',{left:0,width:W+'in',top:(H-2.2)+'in',textAlign:'center',fontStyle:'italic',fontWeight:600,fontSize:'20pt',color:'var(--rose)'},'Love always, the Tooth Fairy');
+ el('div',{left:0,width:W+'in',top:(H-1.15)+'in',textAlign:'center',fontFamily:'Barlow Condensed',fontSize:'8.5pt',letterSpacing:'.14em',textTransform:'uppercase',color:'rgba(46,74,120,.55)'},'Milestone &amp; Meaning · Tooth Fairy Add-On Pack · personal use only')}
+</script></body></html>
