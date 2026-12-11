@@ -174,6 +174,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 11 (Archie):** Dropbox empty; Metricool clean; Dec 9–10 TikTok/IG out, FB Dec 10 1 of 2 (flagged to the Mac); inventory updated for the backlog sprint.
 
+- **Dec 11 (Reel):** built `nicelist-a` (A/B hook A, Wed Dec 16, 8/8); B = `nts-santaletter` (Dec 22). Dec 12 posts were already ready.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
