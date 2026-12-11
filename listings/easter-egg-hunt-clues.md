@@ -3,17 +3,17 @@
 **Price:** $4.99 (single printables run ~$2–4, kits $3–9; ours has 6 pages incl. blank clues, tracker, bunny note and certificate). **Type:** digital download, quantity 999. **List:** Mon Jan 18, 2027 (2027 build order, Mack Dec 8). **Files:** `Easter-Egg-Hunt-Clues-US-Letter.pdf` and `Easter-Egg-Hunt-Clues-A4.pdf` (sellable, never in this repo; sent to the owner Dec 11). Source: `design/printables/egg-hunt/` (`python3 build.py <outdir>`). **First photo:** `listings/images/easter-egg-hunt-clues_first-photo.jpg`.
 Cross-sell: Egg Hunt Committee kids tee (Printify draft 6b1b6243c72db32beb0fce22).
 
-## Title (128 chars)
-Easter Egg Hunt Clues Printable, Kids Easter Scavenger Hunt, Fillable Clue Cards, Easter Bunny Letter, Easter Basket Hunt Game
+## Title (126 chars)
+Easter Egg Hunt Clues Printable, Rhyming Easter Scavenger Hunt for Kids, Fillable Clue Cards, Easter Bunny Letter, Basket Hunt
 
 ## Tags (13, each ≤20)
-easter egg hunt · egg hunt clues · easter scavenger hunt · easter printable · kids easter game · easter bunny letter · treasure hunt kids · easter basket hunt · easter activity · printable clues · indoor egg hunt · easter for kids · easter family game
+easter egg hunt · egg hunt clues · easter scavenger hunt · easter printable · kids easter game · easter bunny letter · treasure hunt kids · easter basket hunt · easter activity · rhyming clues · indoor egg hunt · easter for kids · easter family game
 
 ## Description
-Turn the basket search into an adventure. 🥚 Twelve clue cards lead your hunter around the house, from the fridge to the toy box, until the final card reveals where the Easter Bunny left the basket. Type the hiding spot, print, cut, and hide. About ten minutes of setup for a morning they'll remember.
+Turn the basket search into an adventure. 🥚 Twelve rhyming riddle cards lead your hunter around the house, from the fridge to the toy box, until the final card reveals where the Easter Bunny left the basket. Each riddle describes the next hiding spot without naming it, so kids get to work it out. Type the hiding spot, print, cut, and hide. About ten minutes of setup for a morning they'll remember.
 
 WHAT'S INCLUDED (6 pages, US Letter + A4, fillable PDF):
-• Clue cards 1–6 and 7–11: short, read-aloud clues for early readers, each with a tiny "grown-up: hide this card…" line so setup is easy
+• Clue cards 1–11: original rhyming riddles to read aloud together, each with a tiny "grown-up: hide this card…" line so setup is easy (no answer key needed)
 • The final clue (card 12): type where the basket is hiding
 • 6 write-your-own clue cards: type or handwrite your own spots
 • Egg hunt tracker: color in an egg each time one is found

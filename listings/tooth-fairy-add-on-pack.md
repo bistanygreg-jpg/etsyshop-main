@@ -13,7 +13,7 @@ tooth fairy letter · tooth fairy late · tooth fairy forgot · lost tooth note 
 For the nights that don't go to plan. 🦷✨ The Tooth Fairy forgot? The tooth went down the drain? This pack has a kind, believable note ready for each one, so the morning stays magical instead of awkward. Type their name, print, tuck it under the pillow.
 
 WHAT'S INCLUDED (6 pages, US Letter + A4, fillable PDF):
-• 2 "I'm so sorry I was late!" apology notes (two different reasons, so you can use them more than once)
+• 2 "I'm so sorry I was late!" apology notes (two different reasons, so you can use them more than once; neither promises extra money)
 • "Your tooth went on an adventure!" note for a lost or swallowed tooth
 • "Thank you for being so brave" note for a tough wiggly tooth
 • 8 tiny tooth notes: first tooth, front tooth, molar, surprise tooth, last baby tooth and more

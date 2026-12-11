@@ -17,7 +17,7 @@ WHAT'S INCLUDED (5 pages, US Letter + A4, fillable PDF):
 • 2 cards, 7 × 5 (dove design): "With love on the day of your First Holy Communion"
 • "My First Communion" keepsake page: church, who gave Communion, godparents, who came, what they wore, how they felt, a prayer to remember
 • 8 favor tags / place cards: "Thank you for celebrating ___"
-• 8 × 10-style welcome sign for the party table or door
+• Welcome sign: "Welcome to the First Holy Communion of ___" for the party table or door
 
 HOW IT WORKS: open the PDF in free Adobe Acrobat Reader, click any dashed line and type, then print on cardstock at 100%. Write your own message on the back of each card.
 
