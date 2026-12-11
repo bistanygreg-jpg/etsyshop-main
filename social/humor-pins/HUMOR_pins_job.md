@@ -57,5 +57,22 @@ Pinterest (native, board "Little Moments Worth Keeping" or the main board) **and
 | Tue Dec 15, 7 PM ET | `social/humor-pins/tiktok/07-midnight/07-midnight-tiktok.mp4` | New Year's Eve plan: stay up till midnight. New Year's Eve reality: "Happy New Year" at 8 p.m. 😅 Kids' New Year's Eve Kit from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #momtok #newyearseveideas #kidsactivities |
 | Wed Dec 16, 7 PM ET | `social/humor-pins/tiktok/08-tree/08-tree-tiktok.mp4` | Our tree has 14 ornaments at the top and 80 at exactly toddler height. 😅 Christmas Eve Mega Bundle from Milestone & Meaning. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #christmastree #toddlermom #momtok #christmaseve #christmasprintables |
 
+## Batch 2 (Bob/Shout, Dec 11 backlog sprint): 8 more pins + 7 TikTok/Reels, Dec 17 to Dec 28
+
+Same rules as batch 1: pin + FB at 8 PM ET, TikTok + IG Reel at 7 PM ET the same day, AI label on, captions end "Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice." Pins link to the listing; FB/IG/TikTok say "Find MilestoneAndMeaning on Etsy". Dec 17–23 printables pin descriptions add "20% off printables through Dec 23" only if the HOLIDAY20 sale shows on Etsy. **Skip a day rather than go over IG/FB 2 a day** (owner rule).
+
+| When | Pin | TikTok / Reel | Joke | Pin title | Links to |
+|---|---|---|---|---|---|
+| Thu Dec 17 | `10-tape.jpg` | `tiktok/10-tape/10-tape-tiktok.mp4` | Wrapped 30 gifts. Found the tape under gift 31. | Christmas Eve box labels printable | Mega Bundle https://www.etsy.com/listing/4609141967 |
+| Fri Dec 18 | `16-glitter.jpg` | `tiktok/16-glitter/16-glitter-tiktok.mp4` | Reindeer food: oats and glitter. Vacuum, in March: still glitter. | Reindeer food tags printable | Nice List Kit https://www.etsy.com/listing/4609111971 |
+| Sat Dec 19 | `12-matching.jpg` | `tiktok/12-matching/12-matching-tiktok.mp4` | Ordered matching family shirts. Dad has already "lost" his. | Matching family Christmas shirts | Official Nice List adult tee https://www.etsy.com/listing/4615786815 (shirts may not arrive by Dec 25: say "for Christmas photos next week" only if Printify shipping allows, otherwise "for family photos") |
+| Sun Dec 20 | `11-snacks.jpg` | `tiktok/11-snacks/11-snacks-tiktok.mp4` | Day 3 of winter break. Snack requests so far: 41. | Funny mom sweatshirt for winter break | Running on Coffee & Snack Requests https://www.etsy.com/listing/4620365797 |
+| Mon Dec 21 | `15-diet.jpg` | `tiktok/15-diet/15-diet-tiktok.mp4` | My January diet starts right after these cookies. And those ones. | Cookie exchange party shirt | Cookie Exchange Social Club https://www.etsy.com/listing/4624014062 |
+| Tue Dec 22 | `09-tooth.jpg` (pin + FB only) | none yet (TikTok when the Tooth Fairy Add-On Pack goes live Jan 11) | The Tooth Fairy pays $5 a tooth now. I got a quarter and a lecture. | Tooth Fairy letter printable for kids | shop https://www.etsy.com/shop/MilestoneAndMeaning |
+| Wed Dec 23 | `13-bedtime.jpg` | `tiktok/13-bedtime/13-bedtime-tiktok.mp4` | Christmas Eve bedtime: 8 p.m. Kids asleep: 10:45. Santa's shift starts: 10:46. | Christmas Eve box printables for parents | Mega Bundle https://www.etsy.com/listing/4609141967 (caption: "instant download, print tonight") |
+| Mon Dec 28 | `14-golf.jpg` | `tiktok/14-golf/14-golf-tiktok.mp4` | Dad's resolution: lose fewer balls this year. January 1st: down four. | Golf gifts for dad: course print | Golf print https://www.etsy.com/listing/4611626909 (add "Not affiliated with any club or tour.") |
+
+TikTok hashtags (4–6, from `social/keyword-library.md`): tape #christmaseve #christmasevebox #momtok #giftwrapping #christmasprintables · glitter #reindeerfood #christmasevetraditions #momtok #christmasprintables · matching #matchingfamilyshirts #christmaspajamas #dadjokes #familychristmas · snacks #winterbreak #momtok #momlife #funnymom #snacks · diet #christmascookies #cookieexchange #momtok #holidaybaking · bedtime #christmaseve #santashift #momtok #christmasevebox #lastminutegifts · golf #golfgifts #golfdad #newyearsresolution #golfhumor
+
 ## Metrics (Hawk)
 Pinterest impressions, saves and outbound clicks at 7 days vs the product pins. If the batch averages >150 impressions, Shout makes this a weekly 3-pin format and Reel tests an animated version (text types in, character bobs).
