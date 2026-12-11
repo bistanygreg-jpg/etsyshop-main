@@ -1,0 +1,34 @@
+{
+ "name": "Date Night Committee",
+ "kicker": "Takeout counts",
+ "feel": [
+  "Plans at seven.",
+  "Pajamas by eight."
+ ],
+ "back_line": "Plans at seven \u00b7 pajamas by eight",
+ "close": "For the couple whose<br>best date is the couch.",
+ "palette": {
+  "ink": "#8D1B1B",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

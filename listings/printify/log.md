@@ -197,3 +197,11 @@ All drafts, unpublished, front + back, margins checked (Comfort Colors 21.3% wor
 | Egg Hunt Committee | 6b1b6243c72db32beb0fce22 | Kids tee bp 157 | Easter 2027; pairs with the Easter Egg Hunt Clues printable (Jan 18) |
 | Classroom Card Committee | 6b1b62489297a323bf0afb10 | Kids tee bp 157 | **Held for owner OK** (a class-Valentine kids tee was in the batch rejected Nov 19) |
 Publish order suggestion (after Love Letter Keeper Dec 12, Reach picks first): Book Swap (New Year reading goals), Muddy Paws, Kitchen Rules, Snack Distribution, Egg Hunt (late Jan).
+
+### Dec 11 backlog sprint, set 2 (`design/apparel-kit/retail20.html`), 3 more drafts, Comfort Colors 1717, front + back, worst margin 21.3%, worn kits built
+| Draft | Printify id | For | Worn kit |
+|---|---|---|---|
+| Group Chat Society | 6b1b660c9297a323bf0aff81 | Galentine's / best friends (plum + gold) | `listings/worn-kit/group-chat-society/` |
+| Date Night Committee | 6b1b6615a0877283a80ed084 | Valentine's couples (cranberry + gold) | `listings/worn-kit/date-night-committee/` |
+| Hundred Day Club | 6b1b661bf39fa301ca05f625 | Teachers, 100th day of school (Feb), T29 (forest + gold; 100 tally marks on the back) | `listings/worn-kit/hundred-day-club/` |
+Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and Date Night in early January (Valentine's/Galentine's is January's #1 search), Hundred Day Club by Jan 20 (100th day falls early–mid Feb).
