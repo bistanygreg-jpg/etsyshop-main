@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:radial-gradient(circle at 50% 35%,#2a4a3a 0%,#17301f 70%)}
+.h{font-family:Fraunces;font-weight:800;color:#fff;text-align:center;line-height:1.04;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.snow i{position:absolute;top:0;width:10px;height:10px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes drive{from{transform:translateX(-520px)}to{transform:translateX(1180px)}}
+@keyframes stamp{0%{transform:scale(2.4) rotate(-14deg);opacity:0}60%{transform:scale(.92) rotate(-10deg);opacity:1}100%{transform:scale(1) rotate(-10deg);opacity:1}}
+@keyframes feed{0%{transform:translateY(240px)}100%{transform:translateY(-330px)}}
+@keyframes hum{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes type{from{width:0}to{width:var(--w)}}
+@keyframes fan{0%{transform:rotate(0) translateY(60px);opacity:0}100%{transform:rotate(var(--r)) translateY(0);opacity:1}}
+.ph{position:absolute}.ph img{width:100%;display:block;filter:drop-shadow(0 26px 30px rgba(0,0,0,.4))}
+.strike{position:relative;color:#d9cfbd}.strike:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:7px;background:#E8566C;transform:rotate(-6deg)}
+</style></head>
+<body data-duration="12000">
+<div class="snow" id="snow"></div>
+<div class="chip" style="opacity:0;animation:show 8200ms 100ms both;background:#C9A24A;color:#17301f">letter from santa printable</div>
+<!-- S1 0-3.0: shipping's done -->
+<div class="sc" style="animation:show 3000ms both">
+ <div class="h" style="position:absolute;top:290px;left:40px;right:40px;font-size:104px;animation:punch 600ms both">Santa hasn't written back?</div>
+ <svg style="position:absolute;left:0;top:820px;animation:drive 2600ms 100ms linear both" width="420" height="240" viewBox="0 0 420 240"><rect x="10" y="40" width="250" height="140" rx="14" fill="#f3ead8"/><path d="M260 80 h90 l50 50 v50 h-140z" fill="#c9a24a"/><rect x="290" y="92" width="50" height="34" rx="6" fill="#bcd4ea"/><circle cx="80" cy="190" r="32" fill="#222"/><circle cx="330" cy="190" r="32" fill="#222"/><text x="40" y="125" font-family="Figtree" font-weight="800" font-size="36" fill="#8D1B1B">ORDER BY…</text></svg>
+ <div style="position:absolute;left:130px;top:1090px;padding:18px 44px;border:10px solid #E8566C;border-radius:18px;font:800 70px Figtree;color:#E8566C;animation:stamp 500ms 1100ms both">NO STAMP NEEDED</div>
+ <div class="h" style="position:absolute;top:1360px;left:40px;right:40px;font-size:104px;color:#FFD27A;font-style:italic;animation:up 400ms 1900ms both">He prints.</div>
+</div>
+<!-- S2 3.0-5.8: printer -->
+<div class="sc" style="animation:show 2800ms 3000ms both">
+ <div class="h" style="position:absolute;top:240px;left:40px;right:40px;font-size:88px;animation:up 400ms 3000ms both">His letter prints<br><i style="font-style:italic;color:#FFD27A">with their name on it</i></div>
+ <div style="position:absolute;left:190px;top:820px;width:700px;height:620px;animation:hum 300ms linear infinite">
+  <div style="position:absolute;left:110px;top:0;width:480px;height:600px;overflow:hidden">
+   <div style="position:absolute;left:20px;top:200px;width:440px;animation:feed 2600ms 3100ms linear both"><img src="../assets/nlk-letter.jpg" style="width:100%;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.4)"></div>
+  </div>
+  <div style="position:absolute;left:0;top:360px;width:700px;height:260px;border-radius:40px;background:linear-gradient(#e9e4dc,#bdb5a8);box-shadow:0 30px 50px rgba(0,0,0,.45)"></div>
+  <div style="position:absolute;left:90px;top:330px;width:520px;height:40px;border-radius:12px;background:#2b2b2b"></div>
+  <div style="position:absolute;left:560px;top:450px;width:24px;height:24px;border-radius:50%;background:#6fe08a;animation:blink 600ms infinite"></div>
+ </div>
+</div>
+<!-- S3 5.8-8.3: type, print, cut -->
+<div class="sc" style="animation:show 2300ms 5800ms both">
+ <div class="h" style="position:absolute;top:240px;left:40px;right:40px;font-size:92px;animation:punch 500ms 5800ms both">Type. Print. <i style="font-style:italic;color:#FFD27A">By the tree.</i></div>
+ <div class="ph" style="left:120px;top:640px;width:560px;--r:-8deg;animation:fan 500ms 5900ms both"><img src="../assets/nlk-letter.jpg" style="border-radius:10px"></div>
+ <div class="ph" style="left:420px;top:700px;width:560px;--r:7deg;animation:fan 500ms 6200ms both"><img src="../assets/nlk-cert.jpg" style="border-radius:10px"></div>
+ <div style="position:absolute;left:291px;top:1300px;font:800 76px Figtree;color:#fff;white-space:nowrap;overflow:hidden;border-right:8px solid #FFD27A;--w:498px;animation:type 1100ms 6500ms steps(12) both, blink 500ms 7600ms infinite">For: Maddie + Leo</div>
+</div>
+<!-- S4 8.3-11.4: product + sale -->
+<div class="sc" style="animation:inLast 400ms 8100ms both">
+ <div style="position:absolute;inset:0;background:rgba(15,32,22,.5)"></div>
+ <div class="h" style="position:absolute;top:170px;left:40px;right:40px;font-size:78px;animation:up 400ms 8100ms both">The Nice List Kit</div>
+ <div class="ph" style="left:170px;top:340px;width:740px;animation:up 450ms 8200ms both, drift 3200ms 8600ms ease-in-out infinite"><img src="../assets/nice-list-kit.png"></div>
+ <div style="position:absolute;top:1030px;left:0;right:0;text-align:center;font:800 72px Figtree;color:#fff;animation:up 400ms 8400ms both"><span class="strike">$6.99</span> <span style="color:#FFD27A">$5.59</span></div>
+ <div style="position:absolute;top:1130px;left:0;right:0;text-align:center;font:600 44px Figtree;color:#fff;animation:up 400ms 8500ms both">20% off printables · through Dec 23<br>Santa letter + Nice List certificate</div>
+ <div style="position:absolute;top:1300px;left:0;right:0;text-align:center;animation:up 400ms 8700ms both"><span class="cta" style="background:#C9A24A;color:#17301f;font-size:52px">Find MilestoneAndMeaning on Etsy</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<30;i++){s+=`<i style="left:${(i*83)%1060}px;animation-duration:${4200+(i%5)*700}ms;animation-delay:-${i*330}ms;transform:scale(${.4+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=__CAPS__;
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>
