@@ -214,3 +214,10 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - **Next to publish:** Love Letter Keeper 6b1aeca58bc9ba6e370a8b1c (Sat Dec 12).
 - Redesign rollout: none this run (time went to the NYE expansion, Reach's product rec).
 - **Dec 11, owner:** "Add the Classroom Card tee to the queue." Classroom Card Committee kids tee 6b1b62489297a323bf0afb10 is no longer held. Publish slot: by Thu Jan 15, 2027 (orders need to arrive before Feb 14 class parties), ahead of Hundred Day Club. Photo pack ready: `listings/photo-pack/kids-tee-classroom-card/`.
+
+## Dec 12, 2026 (Bob, daily run)
+- **Published:** Love Letter Keeper 6b1aeca58bc9ba6e370a8b1c → https://www.etsy.com/listing/4638742319 (the pair is now complete).
+- **Reach image rec:** `listings/images/love-letter-pair.jpg` (both backs side by side from real Printify back renders, `listings/images/src/pair.html`) → queued as Society photo 1 / Keeper photo 2.
+- **Reach product rec:** built the **Game Night Score Book for Couples** printable (10 fillable pages, $4.99; source `design/printables/game-night/`, PDFs sent to the owner). Mac lists it Sun Dec 13 as that day's 1 listing (TODAY FIRST row), so no Printify publish tomorrow.
+- **Reach design rec (Date Night partner shirt):** noted for when Date Night Committee publishes in early January.
+- Redesigns: none this run.

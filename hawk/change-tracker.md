@@ -27,6 +27,8 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Dec 12 | Published Love Letter Keeper (pairs with Society) | 4638742319 | Etsy search (couples valentine shirt), Pinterest from Dec 29 | |
+| Dec 12 | Pair photo (both backs) queued: Society photo 1, Keeper photo 2 | 4637999108, 4638742319 | conversion on couples searches | |
 | Dec 11 | Published Love Letter Society (Valentine's couples tee) | 4637999108 | Etsy search (valentines day shirt), Pinterest from Dec 29 | |
 | Dec 11 | NYE kids kit expanded 6 → 12 pages + new photo 1 "12 printable pages" (Mac applies) | 4632604539 | Etsy search + social Dec 20–31; conversion | |
 | Dec 10 (from) | **Full shop refresh** (owner, Dec 9; Mac job step 1c, `listings/shop-refresh-2026-12.md`): natural-language titles, 13 autocomplete-checked tags, attributes, first 2 description lines; seasonal pivot to New Year / winter / Valentine's / 100th day; shop title, announcement, sections, featured. 0-view listings first | All live listings (except the 2 toddler sweatshirts that sold) | Etsy search (from 0), Google | |
