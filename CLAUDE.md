@@ -23,6 +23,9 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 ## Sales channels (owner, Dec 9)
 
+- **eBay is live (Dec 11, owner's OK):** 12 products through Printify's eBay store (4 golf prints, Black Lab Mama, 7 family and teacher designs), free US shipping, no returns, 5% promoted-listing ads (fee only on sale). Orders reach Printify automatically and go to production after 24 h. No printables on eBay. Listing links are in `products/ebay/LISTINGS.md` on the Mac.
+- **Ad spend (Dec 11, owner's OK):** the Black Lab Mama Instagram boost was paused ($4.89 spent); a Mega Bundle Reel boost of $8 (2 days) is in Meta review. No more ad spend without the owner's OK. Hawk adds both to `hawk/ledger.md`.
+
 - **Next channel: eBay pilot** (`listings/ebay-channel-plan.md`, Mac job step 1d), only after the full shop refresh is done. About 10 year-round physical products through Printify. eBay's partnership also shows eligible listings on Facebook Marketplace at no extra cost. Any up-front fee needs an HQ approval card.
 - **Ruled out for now:** Teachers Pay Teachers (55% payout on Basic, the Exclusive plan would mean leaving Etsy, very crowded), listing on Facebook Marketplace directly (no digital items, no Printify link, shipping deadlines too short), Amazon (monthly fee) until eBay shows results.
 - Etsy Offsite Ads stays on, which also makes listings eligible for ChatGPT Instant Checkout.
@@ -134,6 +137,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - Full price Nov 19–22
 - **Cyber Specials, 25% off 8 digital listings, Nov 23–Dec 1** (no shirts). **As set up in Etsy, the sale CYBER26 (Nov 23–Dec 2) covers the whole shop, shirts included**, which puts shirts at or below cost (Reach, Nov 24). Mac job step 2b narrows it to the printables, or reports if Etsy has locked it; it never ends the sale.
 - Full price Dec 2–14
+- **EARLY20 (owner OK'd Dec 11): 20% off the 10 active printables Dec 11–14**, no shirts (Mega Bundle $11.99, Complete Bundle $15.99); HOLIDAY20 follows without a gap.
 - **20% off printables Dec 15–23** (owner approved Nov 12 on HQ card `ap-penny-listings-nov11`), aimed at last-minute instant-download buyers. **Printables only** (shirts at 20% off fall below the margin floor). Queued for the Mac agent in `listings/etsy-upload-queue.md` (sale name HOLIDAY20).
 - No discount on shirts: the Dec 8 shipping cutoff makes them time-limited anyway
 

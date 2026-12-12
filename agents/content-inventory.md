@@ -305,3 +305,9 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Metricool Dec 11–25: 2 pending pins (Wish List Dec 11 8:30 PM, reindeer food tags Dec 12 8:30 PM), clean.
 - Went out: TikTok Dec 9 (1, cookie humor, 100 views) and Dec 10 (2, 76 views); IG Dec 10: 2. FB Dec 10: 1 of 2 planned (Mac to check the elf humor FB post).
 - New since Dec 10 (backlog sprint): 9 Printify drafts (`retail19.html`, `retail20.html`) with worn kits (`listings/worn-kit/` book-swap-society, kitchen-rules-committee, snack-distribution, muddy-paws-society, group-chat-society, date-night-committee, hundred-day-club) and photo packs (`listings/photo-pack/kids-tee-egg-hunt`, `kids-tee-classroom-card`); 2027 printables sources `design/printables/{egg-hunt,tooth-addon,first-communion}/` + first photos in `listings/images/` (PDFs not committed); `social/humor-pins/` 09–16 + `tiktok/10–16` (Dec 17–28); `social/backlog-2027/` 6 launch pins; `social/reels-v2/nts-*` 4 "Nothing to ship" TikToks (Dec 21–24); `listings/last-minute-seo-2026-12.md`.
+
+## Dec 12 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- Metricool Dec 12–26: 1 pending pin (reindeer food tags, tonight 8:30 PM), clean. The Wish List pin (Dec 11) published.
+- Went out: IG Dec 11: 3, FB Dec 10: 3 / Dec 11: 2 (the Dec 10 FB gap was reporting lag). TikTok Dec 11 not yet in Metricool: the Mac scheduled the Moments story (2 PM catch-up) and golf joke (7 PM) late on Dec 11; recheck Dec 13 before reposting anything.
+- Fixed: `social/reels-v2/cookienote/` re-rendered for EARLY20 ($11.99), caption updated.
