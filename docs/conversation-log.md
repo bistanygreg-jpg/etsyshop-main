@@ -1118,3 +1118,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 12, 2026 (Archie, 7:17 AM run)
 - Dropbox empty; Metricool clean (1 pin pending). Synced Dec 11 Mac/owner news into CLAUDE.md: EARLY20 sale Dec 11–14, eBay live (12 products), boosts (Black Lab Mama paused $4.89; Mega Bundle Reel $8 in review). Re-rendered the Sun Dec 13 cookie-note TikTok with the true sale price ($11.99). TikTok Dec 11 posts not in Metricool yet (scheduled late); recheck Dec 13.
+- **Dec 12 (Reel):** Sun Dec 13 already ready (cookie-note re-priced by Archie; humor 05-list 7 PM). Built Mon Dec 14 `ninepm` ("Okay, don't tell the kids", Mega Bundle $11.99, 8/8). Reach's Dec 11 promo rec (Dec 26 pivot, NYE early-midnight video Dec 27) is queued for the Dec 26 build.

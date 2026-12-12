@@ -180,6 +180,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 12 (Archie):** calendar clean; CLAUDE.md synced (EARLY20, eBay live, boosts); cookie-note TikTok re-rendered at the $11.99 sale price; TikTok Dec 11 recheck Dec 13.
 
+- **Dec 12 (Reel):** built Mon Dec 14 `ninepm` TikTok (8/8); Dec 13 already ready.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
