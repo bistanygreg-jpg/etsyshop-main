@@ -4,6 +4,7 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 12 | Couples shirts | Two halves of one idea (puzzle pieces, heart halves, split line), line art, Comfort Colors | Mac 100-product read | High |
 | Dec 11 | 2027 colour | Warm neutrals and earthy greens lead into early 2027 (matches our Comfort Colors Ivory / Bay and forest ink) | Printify/Printful trend posts (vendor) | Low–medium |
 | Dec 11 | 2027 | Personalization named the biggest 2027 opportunity | Vendor trend post | Low |
 | Dec 10 | Valentine's tees | Matching couple tees are a Valentine's staple; pairs read best when the two backs complete one line | Printful guide + owner's couples pair (Dec 1) | Medium–low |

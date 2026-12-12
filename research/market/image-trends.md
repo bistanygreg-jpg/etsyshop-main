@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 12 | Couples shirts | Photo 1 shows both shirts together (5+ of 20); video on most top results | Mac 100-product read | High |
+| Dec 12 | NYE kids printables | Mostly b/w page collages; video on ~8 of 20 | Mac 100-product read | High |
 | Dec 11 | Kids printable packs | Competing NYE packs lead with page count and a contents grid ("53 pages", "ages 4–10") | Web search (listing snippets) | Medium |
 | Dec 9 | Printable bundles | Bundles show everything in one first image; a "what's included" grid in the first 3 photos | Reach pattern read (to confirm with the Mac's 100-product read) | Medium–low |
 | Nov 25 | All | Etsy asked us for "a short video and 10+ images from different angles or in use" | Etsy email | High |

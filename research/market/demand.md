@@ -3,13 +3,17 @@
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
 ## Summary (update daily)
-- **Rising:** last-minute Christmas instant downloads (to Dec 24, strongest after the ~Dec 17 shipping cutoff), New Year's kids printables (Dec 20–31; competitors are bigger packs), Valentine's gifts and couples / Galentine's tees (January's top search), 100th-day teacher tees (Jan–Feb).
+- **Rising:** couples Valentine's apparel sold as pairs (Top 5 by signal), personalized Valentine's/Galentine's gifts, last-minute Christmas instant downloads (to Dec 24), NYE kids printables (cheap, $2–3 band), 100th-day teacher tees (Jan–Feb; no badges yet).
 - **Steady:** identity/hobby "club" and "society" tees; family-role reveal tees; black lab / dog-mom.
 - **Fading:** shirts for Christmas delivery after the Dec 8 cutoff.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 12 | Couples Valentine's apparel | 5 of the Top 5 by signal are matching couples tees/hoodies (Bestseller); pairs, often personalized | Mac 100-product read | High |
+| Dec 12 | Valentine's gift for him / Galentine's | 19–20 of 20 'Popular now'; 14–17 of 20 personalized (photo, name, face) | Mac 100-product read | High |
+| Dec 12 | Game night score book | Appears in both 'for him' and 'galentines gift' results (Popular now, $13.99) | Mac 100-product read | Medium |
+| Dec 12 | NYE kids printables / 100th-day shirts | 0 demand badges in 20 each (too early or low demand) | Mac 100-product read | Medium |
 | Dec 11 | New Year's Eve kids printables | Kids' NYE countdown/party packs actively listed for NYE 2026 ($5–15 digital bundles: bingo, escape rooms, countdown cards, time capsules) | Web search (Etsy listing + Getly/HP printables) | Medium |
 | Dec 11 | January / Valentine's | Last January "valentines day gift" jumped from #73 to #1; sellers advised to switch SEO from Christmas to Valentine's fast after Dec 25 | eRank Jan 2026 report | Medium |
 | Dec 11 | Our shop | Complete Christmas Printables Bundle listed Dec 10 with HOLIDAY20; Etsy search 7d still 0 (Mack Dec 11) | HQ feed | High |

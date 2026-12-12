@@ -4,6 +4,9 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 12 | NYE kids printables | $1.49–4.99 (most $1.75–3.14) | ~half on 25–50% sale; ours $5.99 is top of band and the only fillable one | Mac 100-product read | High |
+| Dec 12 | Couples Valentine shirts | Card prices $4.99–38 after 20–50% 'sale' | All 20 on sale; ours $28.99 Comfort Colors, no markdown | Mac 100-product read | High |
+| Dec 12 | 100th-day shirts | $4.44–43.80 (Comfort Colors $11.97–26.39) | 18/20 on sale | Mac 100-product read | High |
 | Dec 11 | NYE kids printable packs | $4.99–$15 (one 53-page pack $4.99; Etsy party pack $6.09) | Ours: $5.99 for 6 pages ($4.79 in HOLIDAY20). Thin on page count | Web search | Medium |
 | Dec 9 | Christmas Eve box printables | Editable Canva sets $11–13; kits $2–17; 50-page bundle $15–17 | Several top sets use licensed characters (we never do) | Web search (Payhip, Stan Store) | Medium–low |
 | Dec 9 | Tooth fairy printables | Singles $1–4; receipt+certificate $2.66–3; full kit ~$7 | Free kits common | Web search (Etsy) | Medium |

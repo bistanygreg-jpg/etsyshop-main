@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 12 | Mac searches for Dec 13: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | daily-pick.md | Reach | – |
+| Dec 12 | Read phrases used: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | Mac 100-product read | Mac | High |
 | Dec 11 | Mac searches for Dec 12: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | daily-pick.md | Reach | – |
 | Dec 11 | "nye countdown for kids", "new years eve kids party pack", "time capsule for kids" | Competing listing titles | Web search | Medium |
 | Dec 10 | Lead titles/pins with the exact item, not the category: "santa cookie note printable", "reindeer food tags printable", "christmas eve box labels" | Saturated generics (Marmalead) | Reach | Medium |
