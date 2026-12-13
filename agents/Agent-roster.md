@@ -184,6 +184,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 12 (Bob run):** published Love Letter Keeper 4638742319; Game Night Score Book printable built (Mac lists Dec 13); Love Letter pair photo queued.
 
+- **Dec 13 (Archie):** Dropbox/Metricool empty; TikTok Dec 11 confirmed; Dec 12 evening posts recheck Dec 14; inventory updated.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

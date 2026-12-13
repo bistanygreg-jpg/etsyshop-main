@@ -311,3 +311,9 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Metricool Dec 12–26: 1 pending pin (reindeer food tags, tonight 8:30 PM), clean. The Wish List pin (Dec 11) published.
 - Went out: IG Dec 11: 3, FB Dec 10: 3 / Dec 11: 2 (the Dec 10 FB gap was reporting lag). TikTok Dec 11 not yet in Metricool: the Mac scheduled the Moments story (2 PM catch-up) and golf joke (7 PM) late on Dec 11; recheck Dec 13 before reposting anything.
 - Fixed: `social/reels-v2/cookienote/` re-rendered for EARLY20 ($11.99), caption updated.
+
+## Dec 13 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- Metricool Dec 13–27: nothing scheduled (Pinterest runs through Pinterest's own scheduler: 12 Santa/NYE pins Dec 12–23).
+- Went out: TikTok Dec 11 = 2 (Moments + golf joke; yesterday's gap was lag), Dec 12 = 1 of 2 so far (reindeer; box joke 7 PM not in Metricool yet); IG Dec 12 = 1 of 2, FB Dec 12 = 1 of 2 (evening posts usually show up a day late). Recheck Dec 14.
+- New since Dec 12: `listings/images/love-letter-pair.jpg` (+ `src/pair.html`, back renders), `design/printables/game-night/` (score book source; PDFs not committed), `listings/game-night-score-book.md`, first photo, `social/reels-v2/ninepm/` (Mon Dec 14 TikTok).

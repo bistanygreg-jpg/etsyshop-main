@@ -1121,3 +1121,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - **Dec 12 (Reel):** Sun Dec 13 already ready (cookie-note re-priced by Archie; humor 05-list 7 PM). Built Mon Dec 14 `ninepm` ("Okay, don't tell the kids", Mega Bundle $11.99, 8/8). Reach's Dec 11 promo rec (Dec 26 pivot, NYE early-midnight video Dec 27) is queued for the Dec 26 build.
 - **Dec 12 (Reach daily read, first with the Mac's 100-product read):** couples shirts sell as pairs (Top 5), Valentine's/Galentine's gifts are personalized, NYE printables are a $2–3 band. Recs: Keeper today + couples Game Night Score Book printable ($4.99) for tomorrow; pair photo for the Love Letter listings; partner shirt for Date Night.
 - **Dec 12 (Bob):** published Love Letter Keeper (4638742319); built the couples Game Night Score Book printable (Mac lists it Dec 13); pair photo queued for both Love Letter listings.
+
+## Dec 13, 2026 (Archie, 7:17 AM run)
+- Dropbox empty; Metricool empty (Pinterest now via its own scheduler). TikTok Dec 11 confirmed (2). Dec 12 evening posts (box joke TikTok/IG/FB) not in Metricool yet; recheck Dec 14. Sunday's posts depend on the owner's Chrome OK (Mack's Dec 12 to-do). Inventory updated.
