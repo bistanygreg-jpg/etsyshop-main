@@ -221,3 +221,10 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - **Reach product rec:** built the **Game Night Score Book for Couples** printable (10 fillable pages, $4.99; source `design/printables/game-night/`, PDFs sent to the owner). Mac lists it Sun Dec 13 as that day's 1 listing (TODAY FIRST row), so no Printify publish tomorrow.
 - **Reach design rec (Date Night partner shirt):** noted for when Date Night Committee publishes in early January.
 - Redesigns: none this run.
+
+## Dec 13, 2026 (Bob, daily run)
+- **No Printify publish:** today's 1 listing is the Game Night Score Book printable (Mac, TODAY FIRST row; waiting on a Mac sign-in).
+- **Reach image rec:** `listings/images/game-night-score-book_photo2.jpg` ("Print a fresh page every game night", our own page renders) added to the score book's queue row as photo 2.
+- **Reach design rec (Ivory default for Group Chat):** Printify's API keeps Butter as the default mockup even after setting an Ivory default variant on Group Chat Society and Date Night; at publish, the Mac sets the worn kit's Ivory on-model `01-worn-hero.jpg` as photo 1.
+- **Built (Reach Dec 12 design rec: couples sets are two halves):** Date Night Committee is now a pair. **Chair** 6b1b6615a0877283a80ed084 (back updated: "PLANS AT SEVEN … Chair · takeout counts") + new **Co-Chair** 6b1ee0b3277d86d2dc0d5f15 ("PAJAMAS BY EIGHT … Co-chair · takeout counts"), Comfort Colors, $28.99/$30.99/$33.99 (21.3%), descriptions point at each other. Worn kits: `listings/worn-kit/date-night-committee/` (rebuilt) and `listings/worn-kit/date-night-cochair/`. Art `retail20.html` ids `d_date_back_a` / `d_date_back_b`.
+- **Queue:** Group Chat Society next Printify publish (moved up by Reach Dec 13), then Morning Walk, Thrift Haul, Book Swap, Muddy Paws, Date Night Chair + Co-Chair (consecutive days, early Jan), Kitchen Rules, Snack Distribution, Classroom Card (by Jan 15), Hundred Day Club (by Jan 20), Egg Hunt (late Jan).

@@ -27,6 +27,7 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Dec 13 | Score book photo 2 'print a fresh page every game night' queued with the new listing | (new) | conversion vs printed score books | |
 | Dec 12 | Published Love Letter Keeper (pairs with Society) | 4638742319 | Etsy search (couples valentine shirt), Pinterest from Dec 29 | |
 | Dec 12 | Pair photo (both backs) queued: Society photo 1, Keeper photo 2 | 4637999108, 4638742319 | conversion on couples searches | |
 | Dec 11 | Published Love Letter Society (Valentine's couples tee) | 4637999108 | Etsy search (valentines day shirt), Pinterest from Dec 29 | |

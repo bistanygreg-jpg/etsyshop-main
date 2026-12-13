@@ -188,6 +188,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 13 (Reel):** built `cocoamenu` (Dec 17) and `nyefill` (Dec 20), both 8/8.
 
+- **Dec 13 (Bob run):** score book photo 2; Date Night Chair/Co-Chair pair (new 6b1ee0b3277d86d2dc0d5f15) + worn kits.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
