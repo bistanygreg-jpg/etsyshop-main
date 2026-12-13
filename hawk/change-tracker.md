@@ -27,6 +27,7 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Dec 13 | Shout plan wk Dec 21–27: 'Nothing to ship' TikToks Dec 21–24, Christmas Day no-sell post, Dec 26 pivot to NYE (ZOOM IN NYE, NYE Reel), eBay line in FB/IG captions | printables, NYE kit 4632604539 | social (TikTok/IG/FB), Pinterest | |
 | Dec 13 | Score book photo 2 'print a fresh page every game night' queued with the new listing | (new) | conversion vs printed score books | |
 | Dec 12 | Published Love Letter Keeper (pairs with Society) | 4638742319 | Etsy search (couples valentine shirt), Pinterest from Dec 29 | |
 | Dec 12 | Pair photo (both backs) queued: Society photo 1, Keeper photo 2 | 4637999108, 4638742319 | conversion on couples searches | |

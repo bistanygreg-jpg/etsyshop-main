@@ -190,6 +190,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 13 (Bob run):** score book photo 2; Date Night Chair/Co-Chair pair (new 6b1ee0b3277d86d2dc0d5f15) + worn kits.
 
+- **Dec 13 (Shout weekly):** `SHOUT_wk-dec21_campaign.md` (Dec 21–27: Nothing-to-ship TikToks, Christmas Day thank-you, Dec 26 NYE pivot, ZOOM IN NYE); wk-dec14 plan updated (EARLY20 prices, built videos, eBay caption line, Love Letter pair replaces the thrift card). Hawk metrics: printable orders Dec 21–24, TikTok 48 h views, nicelist A/B, NYE views Dec 26–31.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

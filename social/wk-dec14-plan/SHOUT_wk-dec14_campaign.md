@@ -13,6 +13,21 @@ STATUS: READY TO POST
 - `keywords.md`: Google beats Etsy search → pins with search-style titles ("Too late to ship? Print the Christmas Eve box tonight").
 - Reach's first daily market read runs today at 12:43 PM; from next week Reel folds each day's promotion rec into the next morning's video.
 
+> **Update Sun Dec 13 (Shout weekly run), read this first:**
+> - **Prices:** EARLY20 (owner OK'd Dec 11) already has printables at 20% off Dec 11–14, and HOLIDAY20 continues Dec 15–23, so the sale prices above apply **all week** (Mon Dec 14 included).
+> - **TikTok 10 AM is built for most days** (rows in `social/TIKTOK_reels-v2_pack.md`): Mon `ninepm` (Okay, don't tell the kids), Tue `salelaunch`, Wed `nicelist-a` (A/B hook A), Thu `cocoamenu` + 6 PM `bundleweek` (Complete Bundle went live Dec 10), Sat Moments (Reel builds Fri), Sun `nyefill` (**only once the 12-page NYE files are on Etsy**). Fri Wish List: Reel builds Thu.
+> - **Humor batch 2** starts Thu Dec 17 (7 PM TikTok + IG Reel, 8 PM pin + FB): `social/humor-pins/HUMOR_pins_job.md`. Batch 1 runs through Wed Dec 16.
+> - **eBay line (owner, Dec 12):** add "Also on eBay: ebay.com/usr/milestoneandmeaning" to every Facebook caption, and "Also on eBay: milestoneandmeaning" to Instagram captions. Not on TikTok or pins.
+> - **Sun Dec 20 gift guide G2 swapped:** Thrift Haul Society isn't live (queue changed), so post **the Love Letter pair** instead: image `social/backlog-2027/01-pin-love-letter-pair.jpg` (4:5 crop is fine), Caption G3 below.
+> - **Pinterest:** the Mac already scheduled 12 Santa/NYE pins at 8:30 PM Dec 12–23 in Pinterest's own scheduler, so add at most 1 more pin a day (the humor pin), keeping 2 a day.
+
+**Caption G3 (Love Letter pair, replaces G2 on Sun Dec 20):**
+One wrote the letters. One kept every single one. 💌
+Love Letter Society and Love Letter Keeper: two Comfort Colors tees whose backs finish each other's sentence. $28.99 each. They won't arrive by Christmas, so call it a Valentine's head start. Link in bio. Also on eBay: milestoneandmeaning
+Tag the one who keeps the shoebox.
+AI design tools were used in creating this design.
+#valentinesgift #couplesshirts #matchingshirts #giftforher #giftforhim #comfortcolors #loveletters #valentinesday
+
 Channels: Metricool December cap is used (20/20), so **everything below is posted by the Mac** (TikTok Studio, Meta Business Suite, native Pinterest). TikTok first.
 
 ## 1. TikTok briefs for Reel (10 AM ET; 8-point gate; cb-2 voice, "friend with a secret" hooks)
