@@ -186,6 +186,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 13 (Archie):** Dropbox/Metricool empty; TikTok Dec 11 confirmed; Dec 12 evening posts recheck Dec 14; inventory updated.
 
+- **Dec 13 (Reel):** built `cocoamenu` (Dec 17) and `nyefill` (Dec 20), both 8/8.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
