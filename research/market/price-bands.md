@@ -4,6 +4,8 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 13 | Score books (printed) | $10.98–28.44 | 17/20 personalized; ours is a $4.99 printable | Mac 100-product read | High |
+| Dec 13 | Kindergarten Valentine card printables | $0.99–4.79 | No badges | Mac 100-product read | High |
 | Dec 12 | NYE kids printables | $1.49–4.99 (most $1.75–3.14) | ~half on 25–50% sale; ours $5.99 is top of band and the only fillable one | Mac 100-product read | High |
 | Dec 12 | Couples Valentine shirts | Card prices $4.99–38 after 20–50% 'sale' | All 20 on sale; ours $28.99 Comfort Colors, no markdown | Mac 100-product read | High |
 | Dec 12 | 100th-day shirts | $4.44–43.80 (Comfort Colors $11.97–26.39) | 18/20 on sale | Mac 100-product read | High |

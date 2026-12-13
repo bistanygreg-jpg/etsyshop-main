@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 13 | Etsy | Score books lead with personalization (names, 'Mr and Mrs', 'In This House'); 'winners and whiners' style wit | Mac 100-product read | Medium |
 | Dec 12 | Etsy | Near-universal struck-through 'sale' prices (20–70% off) on Valentine's and couples listings | Mac 100-product read | High (pattern); we don't copy it: real dated sales only |
 | Dec 11 | Etsy / all | Switch titles, tags and posts from Christmas to Valentine's right after Dec 25 | eRank Jan 2026 | Medium |
 | Dec 10 | Printables | From the USPS cutoff (~Dec 17), "too late to ship, nothing to ship" for instant downloads; ~half of shoppers buy in the last 2 weeks (vendor claim) | Marmalead / eRank | Medium–low |

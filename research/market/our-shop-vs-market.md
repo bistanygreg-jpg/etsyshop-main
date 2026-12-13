@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 13 | Score book | $4.99 printable, not listed yet (login) | 13 printed books $11–28, 0 printables | List it; photo 2 'print a fresh page every game night' | Mac / Bob |
+| Dec 13 | Galentine's | Group Chat Society draft | 2 Etsy's Picks, no bestsellers yet | Publish Mon Dec 14, Ivory default | Bob |
 | Dec 12 | Couples shirts | Love Letter pair, $28.99, no markdown, photo 1 = one shirt | Pairs photographed together, 20–50% sale, personalized | Pair photo as Society photo 1 / Keeper photo 2; partner shirt for Date Night | Bob / Penny |
 | Dec 12 | Valentine's printables | None | Game night score book in 2 gift searches | Build the couples score book printable ($4.99) | Bob / Mac |
 | Dec 11 | NYE kit value | 6 pages, $5.99 | Packs of 20–53 pages at $4.99–6.09 | Expand to ~12 pages (hats, crowns, resolutions, kid interview, 2027 predictions); keep $5.99; update the live listing (free) | Bob / Penny / Mac |

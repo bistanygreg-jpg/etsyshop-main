@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 13 | Mac searches for Dec 14: game night printable · galentines day gift box · valentines day shirt women · new years eve party games printable · anniversary gift for him | daily-pick.md | Reach | – |
+| Dec 13 | Read phrases used: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | Mac 100-product read | Mac | High |
 | Dec 12 | Mac searches for Dec 13: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | daily-pick.md | Reach | – |
 | Dec 12 | Read phrases used: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | Mac 100-product read | Mac | High |
 | Dec 11 | Mac searches for Dec 12: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | daily-pick.md | Reach | – |

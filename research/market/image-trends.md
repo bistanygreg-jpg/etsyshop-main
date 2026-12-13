@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 13 | Score books | Photo 1 = the closed book (hardcover/spiral), video on most | Mac 100-product read | High |
+| Dec 13 | New Year crew shirts | Group photo of 4–6 matching tees | Mac 100-product read | High |
 | Dec 12 | Couples shirts | Photo 1 shows both shirts together (5+ of 20); video on most top results | Mac 100-product read | High |
 | Dec 12 | NYE kids printables | Mostly b/w page collages; video on ~8 of 20 | Mac 100-product read | High |
 | Dec 11 | Kids printable packs | Competing NYE packs lead with page count and a contents grid ("53 pages", "ages 4–10") | Web search (listing snippets) | Medium |

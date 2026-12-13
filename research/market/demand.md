@@ -3,13 +3,17 @@
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
 ## Summary (update daily)
-- **Rising:** couples Valentine's apparel sold as pairs (Top 5 by signal), personalized Valentine's/Galentine's gifts, last-minute Christmas instant downloads (to Dec 24), NYE kids printables (cheap, $2–3 band), 100th-day teacher tees (Jan–Feb; no badges yet).
+- **Rising:** couples gifts (score books ×13 of 20, matching couples shirts), personalized Valentine's/Galentine's gifts, last-minute Christmas instant downloads (to Dec 24), NYE kids printables ($2–3 band), Galentine's apparel (Etsy's Picks only, demand not started).
 - **Steady:** identity/hobby "club" and "society" tees; family-role reveal tees; black lab / dog-mom.
 - **Fading:** shirts for Christmas delivery after the Dec 8 cutoff.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 13 | Couples game night | 13 of 20 results are score books, 9 badged (BS/PN); all printed, 0 printables | Mac 100-product read | High |
+| Dec 13 | Galentine's shirts | No BS/PN yet; 2 Etsy's Picks (cream/pink Comfort Colors or sweatshirt, cocktail icon, 'club') | Mac 100-product read | High |
+| Dec 13 | New Year 2027 shirts | 2 BS + 4 PN, all family 'crew' sets, $5–24 | Mac 100-product read | High |
+| Dec 13 | Kindergarten Valentine cards | Printables $0.99–4.79, no badges; editable 'type once, fills all' exists | Mac 100-product read | High |
 | Dec 12 | Couples Valentine's apparel | 5 of the Top 5 by signal are matching couples tees/hoodies (Bestseller); pairs, often personalized | Mac 100-product read | High |
 | Dec 12 | Valentine's gift for him / Galentine's | 19–20 of 20 'Popular now'; 14–17 of 20 personalized (photo, name, face) | Mac 100-product read | High |
 | Dec 12 | Game night score book | Appears in both 'for him' and 'galentines gift' results (Popular now, $13.99) | Mac 100-product read | Medium |
