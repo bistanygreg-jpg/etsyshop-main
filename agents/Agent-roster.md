@@ -200,6 +200,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - Dec 14, Reach (daily market read, 12:43 PM): `research/daily/2026-12-14.md`. No new Mac 100-product read today, so market rows carry over from Dec 13. Facts used: Etsy Search sent 0 of 70 visits in 7 days; family-role and lab items are what sells; the Big Sister keepsake went live. Recs: publish Group Chat Society from the queue; build a Big Brother keepsake draft to pair it (owner OK before publishing); keep the pair matched; Big Sister photo 1 = girl render; promo 'her name on the shirt'; HOLIDAY20 check. Library rows added to all 7 market files. Tomorrow's searches lean toward siblings, labs, golf and Galentine's.
 
+- Dec 14, Bob (1:13 PM run): published Group Chat Society https://www.etsy.com/listing/4640218575 (Reach pick). Built the Personalized Big Brother keepsake sweatshirt 6b203251ed8b2e259806b7ba, a draft that waits for the Mac's personalization check and the owner's OK (oak leaf + acorn, His name + Year text layers, $43.99, art `design/apparel-kit/keepsake-brother.html`; API text layers needed scale 0.275 / 0.16). Queued the girl on-model render as Big Sister keepsake photo 1 and the Group Chat Ivory hero as photo 1. CLAUDE.md updated (keepsake live, Group Chat link, Big Brother draft). No redesigns due.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

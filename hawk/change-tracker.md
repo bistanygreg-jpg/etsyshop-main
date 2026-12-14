@@ -27,6 +27,9 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Dec 14 | Group Chat Society tee published (Galentine's, Comfort Colors; Reach pick Dec 13); Ivory worn hero queued as photo 1 | 4640218575 | Etsy search (galentines gift, best friend shirt), Pinterest | |
+| Dec 14 (queued) | Big Sister keepsake: girl on-model render as photo 1 (Reach image rec + owner's girl-only rule) | 4639971342 | Etsy conversion, social click-through | |
+| Dec 14 (draft) | Personalized Big Brother keepsake sweatshirt built (pair to the Big Sister keepsake; oak leaf + acorn; His name + Year layers); waits for the owner's OK | 6b203251ed8b2e259806b7ba | Etsy search (big brother announcement), sibling pairs | |
 | Dec 13 | Shout plan wk Dec 21–27: 'Nothing to ship' TikToks Dec 21–24, Christmas Day no-sell post, Dec 26 pivot to NYE (ZOOM IN NYE, NYE Reel), eBay line in FB/IG captions | printables, NYE kit 4632604539 | social (TikTok/IG/FB), Pinterest | |
 | Dec 13 | Score book photo 2 'print a fresh page every game night' queued with the new listing | (new) | conversion vs printed score books | |
 | Dec 12 | Published Love Letter Keeper (pairs with Society) | 4638742319 | Etsy search (couples valentine shirt), Pinterest from Dec 29 | |
