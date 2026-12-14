@@ -12,6 +12,16 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - Report progress against the $200 by Nov 30 checkpoint plainly, including when we're behind.
 - **Track what works** in `hawk/change-tracker.md` (added Nov 19). Every agent adds a row the day a change goes live (date, change, listings, which traffic source it should move). Every Monday, Hawk adds a 7-day stats snapshot from the owner's Etsy screens and fills in "Seen afterwards".
 
+## Board of Advisors and 90-day plan (owner, Dec 13): read with the Operating Plan
+
+- **The owner set up a Board of Advisors** (minutes and the final 90-day plan: `docs/board/2026-12-13-first-meeting.md` on the Mac, section 10 for the plan). The board reviews how the new listings are doing on **Dec 20**.
+- **Loss limit:** lose at most **$60 in total until mid-March**, tools included. So no new ads, boosts, samples or subscriptions unless profit covers them and the owner approves. Hawk tracks profit from Dec 13 and flags it if the loss reaches $60.
+- **Keep listing** (no pause). Bob keeps the current queue order. After the queue, he designs for **new siblings and cousins, labs and golf** (follow what sells). **No new printables until one sells**, but Easter clues (Jan 18) and First Communion (Feb 22) still get listed.
+- **Prices stay.** Etsy Search check (Dec 13): the listings are indexed but rank too low for broad phrases. Penny aims her daily edits at narrower phrases that can reach page 1 (check the real search page first), and re-checks the 6 searches in section 11 of the minutes for Dec 20.
+- **Targets through Dec 31 (owner, Dec 13):** Etsy $800 and 50 visits and views a day; eBay $200 and 50 views a day.
+- **First eBay sale, Dec 13:** Black Lab Mama tee, $38.99. Sales to date are $128.55.
+- **Personalized Big Sister keepsake sweatshirt** draft 6b1fdac25b4473afa3021587 (Dec 14). Its name and year boxes are set up and tested, and the owner chose to keep the sleeve message. **Don't publish it until the owner approves, and don't edit its print areas through the API**, because that could wipe the name and year boxes.
+
 ## Team Operating Plan (owner approved Dec 4, 2026): read before any task
 
 **`docs/OPERATING_PLAN.md` is the team's rulebook** (owner's visual copy: claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV). Read it every run. In short:

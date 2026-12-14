@@ -194,6 +194,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - Dec 14, Riff (weekly, fired Dec 13 4:19 PM, done Dec 14): built `mixtape/wk-dec14-pack/` with 4 nostalgia TikToks: toy catalog 1993 (Mon), game cartridge 1996 (Wed), VCR timer 1995 (Fri) and dial-up interrupted by the phone 1999 (Sun). All are fully animated, with af_nicole voice (Kokoro reinstalled), question endings, 10–11 s and about 3 MB each. Frame check: at most 1 near-identical frame in a row. No products. None of last week's 4 videos shows as posted on HQ (the Mac's browser was signed out), so Tue, Thu and Sat carry them, oldest first. Generator: `mixtape/tools/gen_dec14.py`. The Mac's job step for Mixtape is updated.
 
+- Dec 14, Archie (7:17 AM run, done at 12:55 PM): Dropbox `shirts-and-posters/` is empty. Nothing is in Metricool for Dec 14–21. Posting checks: Dec 12 shows TikTok 2 (132 views), Instagram 2 and Facebook 1; Dec 13 shows TikTok 2 (40 views), Instagram 1 and Facebook 0 so far (recheck Tuesday). Synced CLAUDE.md with the Dec 13–14 HQ decisions: a new section for the Board of Advisors and the 90-day plan ($60 loss limit to mid-March, keep listing, no new printables until one sells, prices kept, narrower search phrases), the Dec 31 targets, the first eBay sale and the Big Sister keepsake draft (don't publish it or edit it through the API).
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
