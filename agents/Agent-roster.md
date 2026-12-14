@@ -196,6 +196,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - Dec 14, Archie (7:17 AM run, done at 12:55 PM): Dropbox `shirts-and-posters/` is empty. Nothing is in Metricool for Dec 14–21. Posting checks: Dec 12 shows TikTok 2 (132 views), Instagram 2 and Facebook 1; Dec 13 shows TikTok 2 (40 views), Instagram 1 and Facebook 0 so far (recheck Tuesday). Synced CLAUDE.md with the Dec 13–14 HQ decisions: a new section for the Board of Advisors and the 90-day plan ($60 loss limit to mid-March, keep listing, no new printables until one sells, prices kept, narrower search phrases), the Dec 31 targets, the first eBay sale and the Big Sister keepsake draft (don't publish it or edit it through the API).
 
+- Dec 14, Reel (9:37 AM run): Tuesday's 10 AM TikTok (salelaunch) was already built and gated 8/8, with no 6 PM slot. Built Reach's Dec 13 promo rec ahead: `social/reels-v2/scorebook/` (Game Night Score Book: score argument, then the printer, then the wager cards, $4.99), 12 s, cb-2 voice, still run 4, gate 8/8. It's ON HOLD in `social/TIKTOK_reels-v2_pack.md` until the listing is live. Low-resolution page previews are in `social/reels-v2/assets/gn-*.jpg`.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

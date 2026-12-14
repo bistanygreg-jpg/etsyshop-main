@@ -188,3 +188,23 @@ Shout's wk-dec14 brief: the A/B winner's variation, or if both hooks stayed unde
 | **Sun Dec 20, 10:00 AM** (Shout: NYE kit; Reach Dec 12 promo rec: "the only fillable one, type their names, 12 pages") | `social/reels-v2/nyefill/nyefill-tiktok.mp4` | Midnight is at 8 PM this year. Nobody can tell. 🎉 Our kids' New Year's Eve kit is 12 fillable pages: type their names, print countdown bags, party hats, crowns and a Stayed Up Till Midnight certificate. $4.79 with 20% off printables through Dec 23. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #newyearsevekids #kidsactivities #momtok |
 
 **Gates (Dec 13):** cocoamenu: headline punch-in + menu rises + "Extra marshmallows" types by 0.5 s; moment (cocoa night) before product at 8.1 s; cb-2 + captions; christmas eve traditions / hot cocoa bar / christmas eve box; near-still 5 frames; 12.0 s; one CTA; AI lines → 8/8. nyefill: same structure, countdown page + "Our midnight: 8:00"; new years eve kids / nye with kids / new years eve printable; near-still 5 frames; 12.0 s → 8/8. **nyefill shows the 12-page kit:** post it only after the Mac has swapped the NYE files to the 12-page version (queue row "TODAY FIRST (Bob, Dec 11)"); otherwise hold it and tell Reel on HQ.
+
+## Game Night Score Book video (Reel, Dec 14, Reach's Dec 13 promotion rec), ON HOLD until the listing is live
+
+**Post only once the Game Night Score Book ($4.99) is live on Etsy.** The Mac lists it first (upload queue, waiting on login). Then post at the first free 10 AM or 6 PM TikTok slot, but not on a day that already has 2 TikToks. Good fits are Sat Dec 19, 6 PM, or any day from Dec 26 (Valentine's run-up). Then cross-post as an IG/FB Reel at 12 PM, keeping IG/FB at 2 a day. If the listing price isn't $4.99, don't post; say so on HQ.
+
+| When | Where | File | Caption |
+|---|---|---|---|
+| **HOLD → first free slot after the listing is live** | TikTok @milestonemeaning (AI label on), then IG/FB Reel | `social/reels-v2/scorebook/scorebook-tiktok.mp4` (cover `scorebook-cover.jpg`) | Somebody in this house is "winning" game night, and now there's paperwork 🎲 A fillable score book: card night scorecards (print a fresh one every game night), a board game log, mini golf, season standings and wager cards. Loser does the dishes. $4.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #gamenight #gamenightideas #couplesgift #valentinesgiftforhim #datenightideas |
+
+**Gate, scorebook (Dec 14):**
+1. Hook with motion in 1 s: the headline punches in and the score starts typing at 0.4 s. ✓
+2. Moment before product: the score argument, then the printer, then the wager cards; the product card arrives at 8.1 s. ✓
+3. Voice and captions: cb-2 voice plus captions. ✓
+4. Keyword triple: game night ideas / couples gift / valentines for him (the listing's tags). ✓
+5. No still frames: the longest near-still run is 4 frames. ✓
+6. Length: 12.0 s. ✓
+7. One CTA. ✓
+8. Labels: the AI lines are in. ✓
+
+Result: **8/8**. Contact sheet: `scorebook/scorebook-contact.jpg`. The pages shown are low-resolution previews of the real printable, not the sellable file.
