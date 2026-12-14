@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Monoton&family=Space+Mono:wght@700&family=Figtree:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0b0714;font-family:Figtree}
+:root{--pink:#FF3C8E;--cyan:#2EE6D6;--yel:#FFC93C}
+.cam{position:absolute;inset:-40px;animation:cam 6000ms ease-in-out infinite alternate}
+@keyframes cam{from{transform:scale(1) rotate(-.6deg) translate(0,0)}to{transform:scale(1.05) rotate(.6deg) translate(-14px,10px)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes spinr{from{transform:rotate(360deg)}to{transform:rotate(0)}}
+@keyframes show{0%{opacity:0}6%{opacity:1}94%{opacity:1}100%{opacity:0}}
+@keyframes inl{from{opacity:0}to{opacity:1}}
+@keyframes outl{from{opacity:1}to{opacity:0}}
+@keyframes dim{from{opacity:0}to{opacity:.72}}
+@keyframes punch{0%{transform:scale(1.5);opacity:0}35%{transform:scale(.96);opacity:1}55%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes up{from{transform:translateY(120px);opacity:0}to{transform:none;opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-30px,20px)}50%{transform:translate(20px,-30px)}75%{transform:translate(-10px,-20px)}100%{transform:translate(0,0)}}
+@keyframes scan{from{background-position:0 0}to{background-position:0 120px}}
+.hook{position:absolute;left:60px;right:60px;top:210px;text-align:center;font-family:Bungee;font-size:84px;line-height:1.05;color:#fff;text-shadow:5px 5px 0 var(--pink),10px 10px 0 rgba(46,230,214,.7);z-index:6}
+.chip{position:absolute;top:110px;left:50%;transform:translateX(-50%);font-family:'Space Mono';font-size:36px;color:var(--yel);z-index:6;white-space:nowrap}
+.cap{position:absolute;left:60px;right:60px;bottom:240px;text-align:center;opacity:0;z-index:8}
+.cap span{display:inline-block;background:rgba(11,7,20,.88);color:#fff;font:800 54px/1.15 Figtree;padding:14px 26px;border-radius:16px;border:3px solid var(--cyan)}
+.endq{position:absolute;left:50px;right:50px;top:520px;text-align:center;z-index:7;opacity:0}
+.endq .q{font-family:Bungee;font-size:78px;line-height:1.05;color:var(--yel);text-shadow:5px 5px 0 var(--pink)}
+.endq .n1{font-family:Monoton;font-size:96px;color:#ff74b4;text-shadow:0 0 12px #ff3c8e,0 0 40px #ff3c8e;margin-top:40px}
+.endq .n2{font-family:Monoton;font-size:70px;color:#7ffcf0;text-shadow:0 0 12px #2ee6d6,0 0 40px #2ee6d6}
+.grain{position:absolute;inset:-60px;z-index:20;pointer-events:none;opacity:.14;animation:gr 900ms steps(4) infinite;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.scan{position:absolute;inset:0;z-index:19;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);animation:scan 1500ms linear infinite}
+.vig{position:absolute;inset:0;z-index:18;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+.ai{position:absolute;left:40px;bottom:40px;z-index:21;font-family:'Space Mono';font-size:24px;color:rgba(255,255,255,.75)}
+</style></head><body data-duration="10000">
+<div class="cam"><style>@keyframes puff{0%{transform:translate(0,0) scale(.4);opacity:0}20%{opacity:.9}100%{transform:translate(0px,-260px) scale(1.6);opacity:0}}
+@keyframes shake{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-18px) rotate(-3deg)}75%{transform:translateX(18px) rotate(3deg)}}
+@keyframes stat{0%{background-position:0 0}100%{background-position:240px 180px}}
+@keyframes roll2{from{top:-40px}to{top:470px}}</style>
+<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,#20304a,#0b0714 70%)"></div>
+<div style="position:absolute;left:150px;top:560px;width:780px;height:540px;border-radius:60px;background:#2a2238;border:14px solid #4a3f5e;overflow:hidden">
+ <div style="position:absolute;inset:26px;border-radius:40px;overflow:hidden;background:#777;animation:stat 300ms steps(6) infinite;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='180'><filter id='s'><feTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='1'/></filter><rect width='100%' height='100%' filter='url(%23s)'/></svg>&quot;)">
+  <div style="position:absolute;left:0;right:0;height:70px;background:rgba(255,255,255,.35);animation:roll2 900ms linear infinite"></div>
+  <div style="position:absolute;left:0;right:0;top:190px;text-align:center;font-family:'Space Mono';font-size:60px;color:#fff;text-shadow:3px 3px 0 #000;animation:blink 600ms steps(1) infinite">PRESS START</div></div>
+</div>
+<div style="position:absolute;left:360px;top:1180px;width:360px;height:300px;animation:shake 500ms ease-in-out infinite">
+ <div style="position:absolute;inset:0;background:#8e8a96;border-radius:18px 18px 8px 8px;border:6px solid #5e5a68"></div>
+ <div style="position:absolute;left:40px;right:40px;top:40px;height:150px;background:#FF3C8E;border-radius:8px"><div style="font-family:Bungee;font-size:40px;color:#fff;text-align:center;margin-top:44px">LEVEL 1</div></div>
+ <div style="position:absolute;left:40px;right:40px;bottom:0;height:40px;background:repeating-linear-gradient(90deg,#c9a24a 0 14px,#5e5a68 14px 24px)"></div>
+</div><i style="position:absolute;left:470px;top:1240px;width:30px;height:30px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 0ms ease-out infinite"></i><i style="position:absolute;left:500px;top:1240px;width:46px;height:46px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 160ms ease-out infinite"></i><i style="position:absolute;left:530px;top:1240px;width:62px;height:62px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 320ms ease-out infinite"></i><i style="position:absolute;left:560px;top:1240px;width:30px;height:30px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 480ms ease-out infinite"></i><i style="position:absolute;left:590px;top:1240px;width:46px;height:46px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 640ms ease-out infinite"></i><i style="position:absolute;left:470px;top:1240px;width:62px;height:62px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 800ms ease-out infinite"></i><i style="position:absolute;left:500px;top:1240px;width:30px;height:30px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 960ms ease-out infinite"></i><i style="position:absolute;left:530px;top:1240px;width:46px;height:46px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 1120ms ease-out infinite"></i><i style="position:absolute;left:560px;top:1240px;width:62px;height:62px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 1280ms ease-out infinite"></i><i style="position:absolute;left:590px;top:1240px;width:30px;height:30px;border-radius:50%;background:rgba(200,235,255,.55);animation:puff 1300ms 1440ms ease-out infinite"></i></div>
+<div class="chip">90s nostalgia</div>
+<div class="hook" style="animation:punch 600ms both, outl 250ms 5720ms forwards">1996.<br>THE GAME<br>WON'T LOAD</div>
+<div class="cap" style="animation:show 3580ms 100ms both"><span>1996. The game won't load.</span></div>
+<div class="cap" style="animation:show 2040ms 3680ms both"><span>Blow on it. Try again.</span></div>
+<div class="cap" style="animation:show 4280ms 5720ms both"><span>Did that ever actually work?</span></div>
+<div style="position:absolute;inset:0;background:#0b0714;opacity:0;z-index:5;animation:dim 400ms 5720ms both"></div>
+<div class="endq" style="animation:inl 300ms 5720ms both"><div class="q" style="animation:pulse 900ms 5720ms ease-in-out infinite">DID BLOWING ON IT<br>EVER WORK? 👇</div><div class="n1">MIXTAPE</div><div class="n2">MERCANTILE</div></div>
+<div class="vig"></div><div class="scan"></div><div class="grain"></div>
+<div class="ai">AI voice</div>
+</body></html>

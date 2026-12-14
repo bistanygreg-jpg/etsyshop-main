@@ -192,6 +192,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - **Dec 13 (Shout weekly):** `SHOUT_wk-dec21_campaign.md` (Dec 21–27: Nothing-to-ship TikToks, Christmas Day thank-you, Dec 26 NYE pivot, ZOOM IN NYE); wk-dec14 plan updated (EARLY20 prices, built videos, eBay caption line, Love Letter pair replaces the thrift card). Hawk metrics: printable orders Dec 21–24, TikTok 48 h views, nicelist A/B, NYE views Dec 26–31.
 
+- Dec 14, Riff (weekly, fired Dec 13 4:19 PM, done Dec 14): built `mixtape/wk-dec14-pack/` with 4 nostalgia TikToks: toy catalog 1993 (Mon), game cartridge 1996 (Wed), VCR timer 1995 (Fri) and dial-up interrupted by the phone 1999 (Sun). All are fully animated, with af_nicole voice (Kokoro reinstalled), question endings, 10–11 s and about 3 MB each. Frame check: at most 1 near-identical frame in a row. No products. None of last week's 4 videos shows as posted on HQ (the Mac's browser was signed out), so Tue, Thu and Sat carry them, oldest first. Generator: `mixtape/tools/gen_dec14.py`. The Mac's job step for Mixtape is updated.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:
