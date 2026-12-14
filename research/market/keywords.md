@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 14 | Mac searches for Dec 15: personalized big sister sweatshirt · big brother announcement shirt · black lab mom gift · golf gift for dad · galentines day gift | daily-pick.md | Reach | – |
+| Dec 14 | Read phrases used: none (no Mac 100-product read on Dec 14) | – | HQ | High |
 | Dec 13 | Mac searches for Dec 14: game night printable · galentines day gift box · valentines day shirt women · new years eve party games printable · anniversary gift for him | daily-pick.md | Reach | – |
 | Dec 13 | Read phrases used: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | Mac 100-product read | Mac | High |
 | Dec 12 | Mac searches for Dec 13: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | daily-pick.md | Reach | – |

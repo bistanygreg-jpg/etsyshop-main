@@ -4,12 +4,14 @@
 
 ## Summary (update daily)
 - **Rising:** couples gifts (score books ×13 of 20, matching couples shirts), personalized Valentine's/Galentine's gifts, last-minute Christmas instant downloads (to Dec 24), NYE kids printables ($2–3 band), Galentine's apparel (Etsy's Picks only, demand not started).
-- **Steady:** identity/hobby "club" and "society" tees; family-role reveal tees; black lab / dog-mom.
+- **Steady:** identity/hobby "club" and "society" tees; family-role reveal tees (our best seller and most-viewed, Dec 14); black lab / dog-mom (first eBay sale Dec 13); personalized sibling keepsakes (Big Sister live Dec 14).
 - **Fading:** shirts for Christmas delivery after the Dec 8 cutoff.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 14 | Our shop | Etsy Search visits 0 in 7 days, all visits 70: demand reaches us only via social, Google, direct and eBay | HQ feed (Mac, 9:45 AM) | High |
+| Dec 14 | Our shop: what sells | Family-role and dog items: first order Dec 7, Big Cousin most-viewed (Dec 1), Black Lab Mama on eBay (Dec 13); Big Sister keepsake live today | HQ feed | High (small numbers) |
 | Dec 13 | Couples game night | 13 of 20 results are score books, 9 badged (BS/PN); all printed, 0 printables | Mac 100-product read | High |
 | Dec 13 | Galentine's shirts | No BS/PN yet; 2 Etsy's Picks (cream/pink Comfort Colors or sweatshirt, cocktail icon, 'club') | Mac 100-product read | High |
 | Dec 13 | New Year 2027 shirts | 2 BS + 4 PN, all family 'crew' sets, $5–24 | Mac 100-product read | High |

@@ -198,6 +198,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - Dec 14, Reel (9:37 AM run): Tuesday's 10 AM TikTok (salelaunch) was already built and gated 8/8, with no 6 PM slot. Built Reach's Dec 13 promo rec ahead: `social/reels-v2/scorebook/` (Game Night Score Book: score argument, then the printer, then the wager cards, $4.99), 12 s, cb-2 voice, still run 4, gate 8/8. It's ON HOLD in `social/TIKTOK_reels-v2_pack.md` until the listing is live. Low-resolution page previews are in `social/reels-v2/assets/gn-*.jpg`.
 
+- Dec 14, Reach (daily market read, 12:43 PM): `research/daily/2026-12-14.md`. No new Mac 100-product read today, so market rows carry over from Dec 13. Facts used: Etsy Search sent 0 of 70 visits in 7 days; family-role and lab items are what sells; the Big Sister keepsake went live. Recs: publish Group Chat Society from the queue; build a Big Brother keepsake draft to pair it (owner OK before publishing); keep the pair matched; Big Sister photo 1 = girl render; promo 'her name on the shirt'; HOLIDAY20 check. Library rows added to all 7 market files. Tomorrow's searches lean toward siblings, labs, golf and Galentine's.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

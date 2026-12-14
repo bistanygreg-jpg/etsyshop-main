@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 14 | Social / Pinterest | With 0 Etsy-search visits, every sale-driving view comes from posts: promote the personalized keepsake on social and Pinterest (girl only, no Christmas-delivery promise) | HQ stats + Reach | Medium |
 | Dec 13 | Etsy | Score books lead with personalization (names, 'Mr and Mrs', 'In This House'); 'winners and whiners' style wit | Mac 100-product read | Medium |
 | Dec 12 | Etsy | Near-universal struck-through 'sale' prices (20–70% off) on Valentine's and couples listings | Mac 100-product read | High (pattern); we don't copy it: real dated sales only |
 | Dec 11 | Etsy / all | Switch titles, tags and posts from Christmas to Valentine's right after Dec 25 | eRank Jan 2026 | Medium |

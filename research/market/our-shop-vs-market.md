@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 14 | Personalization | 1 personalized listing (Big Sister keepsake, live today) | 15–17 of 20 gift results personalized | Build the Big Brother keepsake to make a pair; photo 1 = girl render on Big Sister | Bob / Mac |
+| Dec 14 | Discovery | Etsy Search 0 visits in 7 days; 70 visits from elsewhere | Page-1 sellers get search traffic | Narrow-phrase edits (Penny, board plan); keep posting daily | Penny / Shout |
 | Dec 13 | Score book | $4.99 printable, not listed yet (login) | 13 printed books $11–28, 0 printables | List it; photo 2 'print a fresh page every game night' | Mac / Bob |
 | Dec 13 | Galentine's | Group Chat Society draft | 2 Etsy's Picks, no bestsellers yet | Publish Mon Dec 14, Ivory default | Bob |
 | Dec 12 | Couples shirts | Love Letter pair, $28.99, no markdown, photo 1 = one shirt | Pairs photographed together, 20–50% sale, personalized | Pair photo as Society photo 1 / Keeper photo 2; partner shirt for Date Night | Bob / Penny |

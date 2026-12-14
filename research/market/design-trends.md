@@ -4,6 +4,7 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 14 | Sibling keepsakes | Personalized (name + year) role sweatshirt; make the brother and sister versions a matched set (same type and layout) | Reach (from Dec 12–13 pair and personalization patterns) | Medium |
 | Dec 13 | Galentine's shirts | Cream / pale pink garment-dyed, one small cocktail or heart icon, 'club' naming | Mac 100-product read (Etsy's Picks) | Medium |
 | Dec 12 | Couples shirts | Two halves of one idea (puzzle pieces, heart halves, split line), line art, Comfort Colors | Mac 100-product read | High |
 | Dec 11 | 2027 colour | Warm neutrals and earthy greens lead into early 2027 (matches our Comfort Colors Ivory / Bay and forest ink) | Printify/Printful trend posts (vendor) | Low–medium |
