@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 15 | Discovery | Etsy Search 0 visits (Dec 1 → Dec 14), **confirmed** over 2 weeks | Page-1 sellers get search traffic | Narrow-phrase titles (Penny); posts drive all visits (Shout/Reel) | Penny / Shout |
+| Dec 15 | New Year window | Morning Walk Club queued ('Members since January 1') | No Jan 2027 data yet; Valentine's dominates January | Publish Dec 16 so it indexes before Jan 1; on-model photo 1 | Bob / Mac |
+| Dec 15 | Sibling price | Big Sister keepsake $43.99 (sweatshirt, 2 name layers) | Sibling tees ~$4–27 | Hold the price (board: keep prices); sell it on the name and the matched pair | Penny |
 | Dec 14 | Personalization | 1 personalized listing (Big Sister keepsake, live today) | 15–17 of 20 gift results personalized | Build the Big Brother keepsake to make a pair; photo 1 = girl render on Big Sister | Bob / Mac |
 | Dec 14 | Discovery | Etsy Search 0 visits in 7 days; 70 visits from elsewhere | Page-1 sellers get search traffic | Narrow-phrase edits (Penny, board plan); keep posting daily | Penny / Shout |
 | Dec 13 | Score book | $4.99 printable, not listed yet (login) | 13 printed books $11–28, 0 printables | List it; photo 2 'print a fresh page every game night' | Mac / Bob |

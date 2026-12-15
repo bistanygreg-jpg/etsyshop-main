@@ -4,12 +4,13 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 15 | Social | Fresh-start + lab humor card for Morning Walk Club (no sell in card, link in caption, no shipping promise); January buyers also search Valentine's first | Reach (from Dec 1 + Dec 10 own data) + eRank Jan 2026 | Medium |
 | Dec 14 | Social / Pinterest | With 0 Etsy-search visits, every sale-driving view comes from posts: promote the personalized keepsake on social and Pinterest (girl only, no Christmas-delivery promise) | HQ stats + Reach | Medium |
 | Dec 13 | Etsy | Score books lead with personalization (names, 'Mr and Mrs', 'In This House'); 'winners and whiners' style wit | Mac 100-product read | Medium |
 | Dec 12 | Etsy | Near-universal struck-through 'sale' prices (20–70% off) on Valentine's and couples listings | Mac 100-product read | High (pattern); we don't copy it: real dated sales only |
 | Dec 11 | Etsy / all | Switch titles, tags and posts from Christmas to Valentine's right after Dec 25 | eRank Jan 2026 | Medium |
 | Dec 10 | Printables | From the USPS cutoff (~Dec 17), "too late to ship, nothing to ship" for instant downloads; ~half of shoppers buy in the last 2 weeks (vendor claim) | Marmalead / eRank | Medium–low |
-| Dec 10 | Pinterest / social | **Relatable humor cards beat product posts by ~100x on our own account**: 329, 312 and 247 impressions vs 3 for a product carousel (owner's screenshot). Humor without a sell earns reach; the link sells | Owner screenshot of our analytics | Medium–high (our own data) |
+| Dec 10 (**confirmed** Dec 15 with Dec 1 row: humor/identity beats product posts, 2+ weeks) | Pinterest / social | **Relatable humor cards beat product posts by ~100x on our own account**: 329, 312 and 247 impressions vs 3 for a product carousel (owner's screenshot). Humor without a sell earns reach; the link sells | Owner screenshot of our analytics | Medium–high (our own data) |
 | Dec 9 | Printables | Bundle value angle: "one download, the whole Christmas week"; sale prices mid-band ($11.99 / $15.99) | Reach daily read | Medium–low |
 | Dec 1 | IG / TikTok | Identity hooks ("for the black lab people") beat product pitches: Black Lab IG reel 92 vs 0–1 | Metricool (D18) | Medium |
 | Nov 24 | Etsy | Cyber Monday favours digital; guides suggest 10–20% off | Vendor guides | Medium–low |

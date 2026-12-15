@@ -4,6 +4,7 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 15 | Sibling announcement tees | ~$4–27 (cards), personalized ~$14 | Our Big Sister keepsake sweatshirt $43.99 sits above; it's a sweatshirt with 2 name layers | Web search (snippets) | Low–medium |
 | Dec 14 | Personalized toddler/kids sweatshirt (ours) | $43.99 | Big Sister keepsake live; personalized gift results run $9–88, so we're mid-to-upper, with no markdown | HQ + Dec 13 read | Medium |
 | Dec 13 | Score books (printed) | $10.98–28.44 | 17/20 personalized; ours is a $4.99 printable | Mac 100-product read | High |
 | Dec 13 | Kindergarten Valentine card printables | $0.99–4.79 | No badges | Mac 100-product read | High |
