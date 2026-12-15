@@ -202,6 +202,8 @@ Batch several asks into one message. Don't send a drip of questions.
 
 - Dec 14, Bob (1:13 PM run): published Group Chat Society https://www.etsy.com/listing/4640218575 (Reach pick). Built the Personalized Big Brother keepsake sweatshirt 6b203251ed8b2e259806b7ba, a draft that waits for the Mac's personalization check and the owner's OK (oak leaf + acorn, His name + Year text layers, $43.99, art `design/apparel-kit/keepsake-brother.html`; API text layers needed scale 0.275 / 0.16). Queued the girl on-model render as Big Sister keepsake photo 1 and the Group Chat Ivory hero as photo 1. CLAUDE.md updated (keepsake live, Group Chat link, Big Brother draft). No redesigns due.
 
+- Dec 14, Hawk (weekly, 7:43 PM): $128.55 from 2 orders (Etsy + eBay, checked in Printify), 23% of the $550 Dec 15 checkpoint. Net about -$13.79 (Etsy Ads Dec 8–14 and the Mega Bundle boost estimated at their caps; boosts and eBay costs added to the ledger). 70 Etsy visits, 0 from search. TikTok 807 views (was 376). Mixtape 0 posts. Top 3: Mac confirms HOLIDAY20 + clears the TODAY FIRST rows; Penny narrow-phrase edits; Mixtape posting. Updated Hawk-log, ledger, change-tracker 'Seen afterwards' (6 rows), HQ shop/ledger + goal.
+
 ## Open items from Hawk's pipeline (Nov 9)
 
 These printables are overdue or due soon in Hawk's goal plan. They need the owner's go-ahead before Bob builds them in full, and Reach should rank them in the next brief:

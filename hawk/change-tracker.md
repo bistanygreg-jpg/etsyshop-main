@@ -32,11 +32,11 @@
 | Dec 14 (draft) | Personalized Big Brother keepsake sweatshirt built (pair to the Big Sister keepsake; oak leaf + acorn; His name + Year layers); waits for the owner's OK | 6b203251ed8b2e259806b7ba | Etsy search (big brother announcement), sibling pairs | |
 | Dec 13 | Shout plan wk Dec 21–27: 'Nothing to ship' TikToks Dec 21–24, Christmas Day no-sell post, Dec 26 pivot to NYE (ZOOM IN NYE, NYE Reel), eBay line in FB/IG captions | printables, NYE kit 4632604539 | social (TikTok/IG/FB), Pinterest | |
 | Dec 13 | Score book photo 2 'print a fresh page every game night' queued with the new listing | (new) | conversion vs printed score books | |
-| Dec 12 | Published Love Letter Keeper (pairs with Society) | 4638742319 | Etsy search (couples valentine shirt), Pinterest from Dec 29 | |
+| Dec 12 | Published Love Letter Keeper (pairs with Society) | 4638742319 | Etsy search (couples valentine shirt), Pinterest from Dec 29 | Dec 14 (Hawk): 0 sales so far |
 | Dec 12 | Pair photo (both backs) queued: Society photo 1, Keeper photo 2 | 4637999108, 4638742319 | conversion on couples searches | |
-| Dec 11 | Published Love Letter Society (Valentine's couples tee) | 4637999108 | Etsy search (valentines day shirt), Pinterest from Dec 29 | |
+| Dec 11 | Published Love Letter Society (Valentine's couples tee) | 4637999108 | Etsy search (valentines day shirt), Pinterest from Dec 29 | Dec 14 (Hawk): 0 sales so far; Valentine's demand starts after Dec 25 |
 | Dec 11 | NYE kids kit expanded 6 → 12 pages + new photo 1 "12 printable pages" (Mac applies) | 4632604539 | Etsy search + social Dec 20–31; conversion | |
-| Dec 10 (from) | **Full shop refresh** (owner, Dec 9; Mac job step 1c, `listings/shop-refresh-2026-12.md`): natural-language titles, 13 autocomplete-checked tags, attributes, first 2 description lines; seasonal pivot to New Year / winter / Valentine's / 100th day; shop title, announcement, sections, featured. 0-view listings first | All live listings (except the 2 toddler sweatshirts that sold) | Etsy search (from 0), Google | |
+| Dec 10 (from) | **Full shop refresh** (owner, Dec 9; Mac job step 1c, `listings/shop-refresh-2026-12.md`): natural-language titles, 13 autocomplete-checked tags, attributes, first 2 description lines; seasonal pivot to New Year / winter / Valentine's / 100th day; shop title, announcement, sections, featured. 0-view listings first | All live listings (except the 2 toddler sweatshirts that sold) | Etsy search (from 0), Google | Dec 14 (Hawk): Etsy search still 0 of 70 visits in 7 days (Mack's Dec 14 read). No change visible yet |
 | Nov 4 | 25% launch sale starts (through Nov 18) | 4 printables | Etsy search, sale visits | Nov 16: 34 visits in 30 days; 1 from Etsy search |
 | ~Nov 10 | Etsy Ads test on (15 listings; the Nice List Kit not included) | ads set | Ad clicks | Nov 16: 81 ad views, 3 clicks (all shirts), $0.89 |
 | Nov 11 | Metricool hit its limit; posting stalled until Nov 17 | – | Social (down) | to check Nov 23 |
@@ -49,7 +49,7 @@
 | Nov 19 | Lifestyle photos made for the Nice List Kit and Mega Bundle (live once the owner uploads them as photo 1) | 2 printables | Views to visits (click rate), Etsy search | |
 | ~Nov 20 | Owner approved the pre-Cyber Specials checklist: Nice List Kit added to Etsy Ads; new first photos uploaded; bundle and NYE kit published (reported by approval, not yet seen) | Nice List Kit, Mega Bundle, new listings | Ad clicks, views to visits | confirm Nov 23 |
 | Nov 22 | Front + back prints on 18 live shirts and 6 drafts (descriptions updated; back photo not yet in the Etsy images) | 18 shirts | Click rate, favorites, orders on shirts | |
-| Nov 22 | First retail-standard shirts live: Comfort Colors, left-chest front + statement back, engraved black lab (Hot Cocoa Social Club, Black Lab Mama) | 2 new listings | Click rate and favorites vs the older Gildan shirts | |
+| Nov 22 | First retail-standard shirts live: Comfort Colors, left-chest front + statement back, engraved black lab (Hot Cocoa Social Club, Black Lab Mama) | 2 new listings | Click rate and favorites vs the older Gildan shirts | Dec 13 (Hawk): **Black Lab Mama sold on eBay** ($38.99), the first eBay sale; 0 Etsy sales |
 | Nov 22 | Back prints + 20% prices on 12 toddler tees and youth/toddler sweatshirts (toddler tees $21.99 → $26.99; sweatshirts to $40.99–41.99) | 12 shirts | Click rate, orders (watch for a drop from the price rise) | |
 | Nov 22 | Batch 10 live: Grandma crewneck, Sideline Parent crewneck (+ plant tee) | 3 new listings | Etsy search | |
 | Nov 23–24 (if approved) | First motion reels: Cyber Specials Mega Bundle reel, Black Lab Mama reveal reel (IG, FB, TikTok) | Mega Bundle, Black Lab Mama | Social visits, IG/TikTok link taps, watch time vs the static carousels | |
@@ -60,8 +60,8 @@
 | Nov 24 | Redesigned fronts ("Promoted by Santa / Big ___ / Est. 2027" serif) on the 3 live kids reveal tees; backs unchanged | 4609448036, 4615009470, 4613415513 | Etsy search click-through and visits on those 3 listings | |
 | Nov 25 | New listing: Chapter Chasers Book Club Comfort Colors tee | 4625581199 | Etsy search ("book club shirt", "bookish") | |
 | Nov 25 | Redesigned fronts on the 3 live toddler reveal tees; backs unchanged | 4609447862, 4609447926, 4614211984 | Etsy search click-through and visits on those 3 | |
-| Nov 25 | Redesigned fronts on the 3 toddler reveal sweatshirts | 4617297514, 4617297824, 4618717339 | Visits and click-through on those 3 | |
-| Nov 25 (queued; live when the Mac agent uploads) | Photo packs: 10 extra photos + listing video (Etsy asked for them by email) | 4617297514, 4617297824, 4618717339, 4609448036, 4615009470, 4613415513 | Etsy search ranking and conversion on those listings | |
+| Nov 25 | Redesigned fronts on the 3 toddler reveal sweatshirts | 4617297514, 4617297824, 4618717339 | Visits and click-through on those 3 | Dec 6 (Hawk): **first order** was 2 of these (Big Cousin + Big Sister toddler sweatshirts, $89.56) |
+| Nov 25 (queued; live when the Mac agent uploads) | Photo packs: 10 extra photos + listing video (Etsy asked for them by email) | 4617297514, 4617297824, 4618717339, 4609448036, 4615009470, 4613415513 | Etsy search ranking and conversion on those listings | Dec 6 (Hawk): the first order came from these toddler sweatshirts after their photo packs |
 | Nov 26 | New listing: Rest Day Enthusiast Society tee | 4626334094 | Etsy search (gym humor, rest day) | |
 | Nov 26 | Redesigned fronts: Big Brother and Big Sister youth sweatshirts, Grandma tee | 4615009290, 4615800114, 4614995197 | Visits and click-through on those 3 | |
 | Nov 27 | New listing: Field Trip Survivors Club teacher tee | 4627001872 | Etsy search (teacher gifts) | |
