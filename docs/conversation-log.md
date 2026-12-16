@@ -1138,3 +1138,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 ## Dec 16, 2026 (Mack)
 - Owner (Dec 15): new stitched (embroidered) golf line, cap + polo, one original 2–3 color design, January-and-later launch toward Father's Day. Wrote the brief with owners and dates (`products/embroidery/brief-2026-12-15.md`) and a CLAUDE.md section. No samples or listings until the owner approves.
 - Dec 16 (owner): no samples for the stitched line. Brief updated: quality judged from provider reviews and Printify's embroidery preview; photos from Printify renders.
+- Dec 16 (owner): stitched line design direction: invented club crests that pair an animal with nature, some complementary, some contradictory. Added to the brief for Bob.
