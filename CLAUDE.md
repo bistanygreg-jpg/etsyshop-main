@@ -22,6 +22,10 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **First eBay sale, Dec 13:** Black Lab Mama tee, $38.99. Sales to date are $128.55.
 - **Personalized Big Sister keepsake sweatshirt** 6b1fdac25b4473afa3021587 is **live (owner's OK, Dec 14): https://www.etsy.com/listing/4639971342** ($43.99). Approved products go on both Etsy and eBay (its eBay publish hit a Printify error and needs Printify support). Its photos and posts show **a girl only** (camera 110554). **Don't edit its print areas through the API**, because that could wipe the name and year boxes. **Pair draft: Personalized Big Brother keepsake** 6b203251ed8b2e259806b7ba (Bob, Dec 14: oak leaf + acorn, His name + Year layers, $43.99). It waits for the Mac to confirm the personalization fields in Printify's editor and for the owner's OK. Its photos show a boy.
 
+## Stitched golf line (owner, Dec 15): side project, January launch
+
+Embroidered golf cap + golf polo through Printify, one original 2–3 thread-color design (no gradients, no real club names or logos), aimed at Father's Day. Brief and owners: `products/embroidery/brief-2026-12-15.md` (Reach: products/providers by Dec 20; Bob: 3 designs, Penny: prices, Hawk: sample cost, Mack: one HQ card, all by Dec 23). **No sample order and no listing until the owner approves.** Never delays the refresh or the daily queue.
+
 ## Team Operating Plan (owner approved Dec 4, 2026): read before any task
 
 **`docs/OPERATING_PLAN.md` is the team's rulebook** (owner's visual copy: claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV). Read it every run. In short:
