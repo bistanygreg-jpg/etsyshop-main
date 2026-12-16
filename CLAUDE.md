@@ -24,7 +24,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 ## Stitched golf line (owner, Dec 15): side project, January launch
 
-Embroidered golf cap + golf polo through Printify, one original 2–3 thread-color design (no gradients, no real club names or logos), aimed at Father's Day. Brief and owners: `products/embroidery/brief-2026-12-15.md` (Reach: products/providers by Dec 20; Bob: 3 designs, Penny: prices, Hawk: sample cost, Mack: one HQ card, all by Dec 23). **No sample order and no listing until the owner approves.** Never delays the refresh or the daily queue.
+Embroidered golf cap + golf polo through Printify, one original 2–3 thread-color design (no gradients, no real club names or logos), aimed at Father's Day. Brief and owners: `products/embroidery/brief-2026-12-15.md` (Reach: products/providers by Dec 20; Bob: 3 designs, Penny: prices, Mack: one HQ card, all by Dec 23). **No samples (owner, Dec 16). No listing until the owner approves.** Never delays the refresh or the daily queue.
 
 ## Team Operating Plan (owner approved Dec 4, 2026): read before any task
 
