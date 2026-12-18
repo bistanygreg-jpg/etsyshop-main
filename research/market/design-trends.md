@@ -4,6 +4,7 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 18 | Couples pairs | Both halves share one default colourway so the pair photo reads as a set (Date Night Chair/Co-Chair); no football/league art for the Feb 14 Super Bowl overlap | Reach (Dec 12 pairs pattern) + web | Medium |
 | Dec 15 | Sibling / family-role shirts | Year-dated lines ('Est./Since 2026–2027') and matching sibling sets are the norm; keep our keepsake Year sample at 2027 and '2027' in the title | Web search (snippets) + Dec 12–13 set pattern | Low–medium |
 | Dec 14 | Sibling keepsakes | Personalized (name + year) role sweatshirt; make the brother and sister versions a matched set (same type and layout) | Reach (from Dec 12–13 pair and personalization patterns) | Medium |
 | Dec 13 | Galentine's shirts | Cream / pale pink garment-dyed, one small cocktail or heart icon, 'club' naming | Mac 100-product read (Etsy's Picks) | Medium |

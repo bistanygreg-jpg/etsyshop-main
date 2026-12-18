@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 18 | Social | Owner rule: no joke-only days, 1 product + 1 joke per network per day; Valentine's pair post and black-lab valentine post from Dec 26 | HQ (Shout, owner) + Reach | High (rule) / Medium |
+| Dec 18 | Etsy | HOLIDAY20 confirmed live Dec 15 and 18; ends Dec 23 | HQ (Shout) | High |
 | Dec 15 | Social | Fresh-start + lab humor card for Morning Walk Club (no sell in card, link in caption, no shipping promise); January buyers also search Valentine's first | Reach (from Dec 1 + Dec 10 own data) + eRank Jan 2026 | Medium |
 | Dec 14 | Social / Pinterest | With 0 Etsy-search visits, every sale-driving view comes from posts: promote the personalized keepsake on social and Pinterest (girl only, no Christmas-delivery promise) | HQ stats + Reach | Medium |
 | Dec 13 | Etsy | Score books lead with personalization (names, 'Mr and Mrs', 'In This House'); 'winners and whiners' style wit | Mac 100-product read | Medium |

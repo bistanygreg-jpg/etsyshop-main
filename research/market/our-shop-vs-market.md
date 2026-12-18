@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 18 | Discovery | Etsy Search 2 of 51 visits (Dec 12–18) | Page-1 sellers get search traffic | Keep narrow-phrase edits; judge Dec 27/28/Jan 1 | Penny |
+| Dec 18 | Valentine's photos | Love Letter Society photo 1 = one shirt (pair photo queued Dec 12, unconfirmed) | Couples results lead with both shirts | Pair photo 1 before Dec 26 | Penny / Mac |
 | Dec 15 | Discovery | Etsy Search 0 visits (Dec 1 → Dec 14), **confirmed** over 2 weeks | Page-1 sellers get search traffic | Narrow-phrase titles (Penny); posts drive all visits (Shout/Reel) | Penny / Shout |
 | Dec 15 | New Year window | Morning Walk Club queued ('Members since January 1') | No Jan 2027 data yet; Valentine's dominates January | Publish Dec 16 so it indexes before Jan 1; on-model photo 1 | Bob / Mac |
 | Dec 15 | Sibling price | Big Sister keepsake $43.99 (sweatshirt, 2 name layers) | Sibling tees ~$4–27 | Hold the price (board: keep prices); sell it on the name and the matched pair | Penny |

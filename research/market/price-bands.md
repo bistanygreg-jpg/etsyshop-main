@@ -4,6 +4,7 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 18 | eBay crest line (ours) | $44.99–54.99 (S–XL) at the 20% floor | Comparables still to check before Dec 23 card | HQ (Penny) | High (our price) |
 | Dec 15 | Sibling announcement tees | ~$4–27 (cards), personalized ~$14 | Our Big Sister keepsake sweatshirt $43.99 sits above; it's a sweatshirt with 2 name layers | Web search (snippets) | Low–medium |
 | Dec 14 | Personalized toddler/kids sweatshirt (ours) | $43.99 | Big Sister keepsake live; personalized gift results run $9–88, so we're mid-to-upper, with no markdown | HQ + Dec 13 read | Medium |
 | Dec 13 | Score books (printed) | $10.98–28.44 | 17/20 personalized; ours is a $4.99 printable | Mac 100-product read | High |

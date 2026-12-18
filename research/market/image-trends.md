@@ -4,6 +4,7 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 18 | Couples shirts | Pair photo as photo 1 before the Dec 26 Valentine's pivot (Love Letter Society, Keeper photo 2) | Dec 12 Mac read pattern | Medium–high |
 | Dec 15 | Adult tees at publish | Photo 1 = on-model worn hero, not Printify's default flat (API keeps the Butter default; set at publish). Applies to Morning Walk Club Dec 16 | Reach (Dec 12–13 on-person pattern; Bob Dec 13 note) | Medium |
 | Dec 14 | Personalized kids apparel | Photo 1 shows the child it's for (on-model, sample name); sets shown together | Reach (Dec 12–13 patterns + owner's girl-only rule for Big Sister) | Medium |
 | Dec 13 | Score books | Photo 1 = the closed book (hardcover/spiral), video on most | Mac 100-product read | High |

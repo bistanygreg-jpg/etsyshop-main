@@ -4,6 +4,9 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 18 | Mac searches for Dec 19: valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
+| Dec 18 | Read phrases used: none (no Mac read Dec 14–18) | – | HQ | High |
+| Dec 18 | Narrow phrases work first: Etsy Search 2 visits after Penny's narrow-phrase title edits | Our stats | HQ (Penny) | Medium (small numbers) |
 | Dec 15 | Mac searches for Dec 16: personalized big sister sweatshirt · big brother announcement shirt · black lab mom gift · golf gift for dad · walking club shirt (Dec 15 set carried over; 'galentines day gift' swapped for 'walking club shirt') | daily-pick.md | Reach | – |
 | Dec 15 | Read phrases used: none (no Mac 100-product read Dec 14 or 15; Dec 15 searches not run) | – | HQ | High |
 | Dec 15 | Year in title for sibling items ('Big Brother 2027', 'Est. 2027') | Sibling listing titles | Web search (snippets) | Low–medium |

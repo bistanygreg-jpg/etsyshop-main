@@ -2,15 +2,18 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 15; Tuesday prune)
-- **Rising:** Valentine's/Galentine's gifts (January's #1 search; couples score books and matching pairs, 75–85% personalized); NYE kids printables (peak Dec 20–31); New Year "fresh start" themes from Dec 26 (unverified for walking/club shirts; Mac checks "walking club shirt" Dec 16).
-- **Steady:** family-role and sibling items (**confirmed**: what sells and gets viewed for us, Dec 1–15; year-dated sibling sets are a crowded, steady category); black lab / dog-mom (first eBay sale Dec 13); identity "club"/"society" tees.
-- **Fading:** shirts for Christmas delivery (past the Dec 8 cutoff); Christmas printables after Dec 24 (HOLIDAY20 Dec 15–23 is the last push).
-- **Confirmed (held 2+ weeks):** Etsy Search sends us 0 visits (Dec 1, Dec 11, Dec 14): our demand arrives via social, Google, direct and eBay.
+## Summary (updated Dec 18)
+- **Rising:** Valentine's/Galentine's (pivot Dec 26; Feb 14, 2027 is a Sunday; couples pairs, score books, 75–85% personalized; pet parents and Galentine's are separate buyer groups); NYE kids printables (peak Dec 20–31).
+- **Steady:** family-role and sibling items (**confirmed**: what sells and gets viewed for us); black lab / dog-mom; identity "club"/"society" tees.
+- **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23.
+- **Confirmed (2+ weeks):** discovery comes from social, Google, direct and eBay, but Etsy Search sent its first 2 visits since Dec 10 (Dec 12–18) after narrow-phrase edits.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 18 | Our shop | Etsy Search 2 of 51 visits (Dec 12–18), first since Dec 10; no new orders | HQ (Penny, Mack) | High |
+| Dec 18 | Valentine's 2027 | Feb 14 is a Sunday (one guide says the Super Bowl is too); matching apparel + personalization staples; pet parents a named buyer group | Web search (vendor guides) | Low–medium |
+| Dec 18 | Market read | No Mac 100-product read Dec 14–18; rows from Dec 13 | HQ | High |
 | Dec 15 | Market read | No Mac 100-product read Dec 14 or Dec 15; market rows still from Dec 13 (2 days old) | HQ feed | High |
 | Dec 15 | Sibling announcement shirts | Crowded category; an Etsy sibling listing shows 'in 20+ carts'; year-dated ('Est. 2026') and matching-set designs common | Web search (snippets) | Low–medium |
 | Dec 15 | Our shop | $128.55 from 2 orders (23% of $550 checkpoint); 70 visits, 0 from search; TikTok 807 views (12 videos) vs 376 the week before | Hawk weekly Dec 14 | High |
