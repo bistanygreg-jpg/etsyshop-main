@@ -1140,3 +1140,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Dec 16 (owner): no samples for the stitched line. Brief updated: quality judged from provider reviews and Printify's embroidery preview; photos from Printify renders.
 - Dec 16 (owner): stitched line design direction: invented club crests that pair an animal with nature, some complementary, some contradictory. Added to the brief for Bob.
 - Dec 16 (owner): stitched line moves to eBay first, 16 products (polo, crewneck sweatshirt, 1/4 zip, cap x 4 crests). Brief updated: Bob drafts 6 crests, owner picks 4; Penny prices for eBay fees; Reach checks eBay-publishable blanks and free listing allowance.
+- Dec 18 (owner): approved the stitched-line plan (16 eBay products: polo, crewneck sweatshirt, 1/4 zip, cap x 4 crests). Next: Reach Dec 20, Bob/Penny Dec 23, then the owner's card.
