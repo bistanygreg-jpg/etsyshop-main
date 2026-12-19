@@ -4,6 +4,8 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 19 | eBay printed tees (ours) | ~15.6% margin with 5% ad at current price; $41.99 holds 20% | Below the floor: owner card, board said keep prices | HQ (Shout eBay plan) | Medium–high |
+| Dec 19 | eBay stitched line (ours) | Polo $47.99; crewneck $53.99–70.99; quarter-zip $63.99–77.99; cap $44.99 (20% floor) | Comparables not yet checked | HQ (Mack) | High (our prices) |
 | Dec 18 | eBay crest line (ours) | $44.99–54.99 (S–XL) at the 20% floor | Comparables still to check before Dec 23 card | HQ (Penny) | High (our price) |
 | Dec 15 | Sibling announcement tees | ~$4–27 (cards), personalized ~$14 | Our Big Sister keepsake sweatshirt $43.99 sits above; it's a sweatshirt with 2 name layers | Web search (snippets) | Low–medium |
 | Dec 14 | Personalized toddler/kids sweatshirt (ours) | $43.99 | Big Sister keepsake live; personalized gift results run $9–88, so we're mid-to-upper, with no markdown | HQ + Dec 13 read | Medium |

@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 19 | Valentine's couples | Love Letter pair live; Date Night pair still drafts | Couples pairs led the Dec 12 read | Publish Date Night Chair Dec 20, Co-Chair Dec 21 | Bob |
+| Dec 19 | Photos | Morning Walk Club 4643554285 photo 1 = Printify default | On-person first | On-model hero first | Mac / Penny |
 | Dec 18 | Discovery | Etsy Search 2 of 51 visits (Dec 12–18) | Page-1 sellers get search traffic | Keep narrow-phrase edits; judge Dec 27/28/Jan 1 | Penny |
 | Dec 18 | Valentine's photos | Love Letter Society photo 1 = one shirt (pair photo queued Dec 12, unconfirmed) | Couples results lead with both shirts | Pair photo 1 before Dec 26 | Penny / Mac |
 | Dec 15 | Discovery | Etsy Search 0 visits (Dec 1 → Dec 14), **confirmed** over 2 weeks | Page-1 sellers get search traffic | Narrow-phrase titles (Penny); posts drive all visits (Shout/Reel) | Penny / Shout |

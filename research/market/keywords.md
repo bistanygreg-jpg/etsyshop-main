@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 19 | Mac searches for Dec 20 (carried over, not run Dec 19): valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
+| Dec 19 | Read phrases used: none | – | HQ | High |
 | Dec 18 | Mac searches for Dec 19: valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
 | Dec 18 | Read phrases used: none (no Mac read Dec 14–18) | – | HQ | High |
 | Dec 18 | Narrow phrases work first: Etsy Search 2 visits after Penny's narrow-phrase title edits | Our stats | HQ (Penny) | Medium (small numbers) |

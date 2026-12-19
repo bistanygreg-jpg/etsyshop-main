@@ -2,8 +2,9 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 18)
+## Summary (updated Dec 19)
 - **Rising:** Valentine's/Galentine's (pivot Dec 26; Feb 14, 2027 is a Sunday; couples pairs, score books, 75–85% personalized; pet parents and Galentine's are separate buyer groups); NYE kids printables (peak Dec 20–31).
+- **Testing:** embroidered crest gifts on eBay (Heron golf polo live Dec 18; 15 drafts wait for the Jan 1 limit reset).
 - **Steady:** family-role and sibling items (**confirmed**: what sells and gets viewed for us); black lab / dog-mom; identity "club"/"society" tees.
 - **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23.
 - **Confirmed (2+ weeks):** discovery comes from social, Google, direct and eBay, but Etsy Search sent its first 2 visits since Dec 10 (Dec 12–18) after narrow-phrase edits.
@@ -11,6 +12,8 @@
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 19 | eBay | 30 days: 4,093 impressions, 50 views, 1 sale; embroidered Heron polo live Dec 18 ($47.99) | HQ (Shout plan, Mack) | High |
+| Dec 19 | Market read | No Mac 100-product read Dec 14–19; rows from Dec 13 | HQ | High |
 | Dec 18 | Our shop | Etsy Search 2 of 51 visits (Dec 12–18), first since Dec 10; no new orders | HQ (Penny, Mack) | High |
 | Dec 18 | Valentine's 2027 | Feb 14 is a Sunday (one guide says the Super Bowl is too); matching apparel + personalization staples; pet parents a named buyer group | Web search (vendor guides) | Low–medium |
 | Dec 18 | Market read | No Mac 100-product read Dec 14–18; rows from Dec 13 | HQ | High |
