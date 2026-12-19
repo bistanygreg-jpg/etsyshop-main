@@ -1141,3 +1141,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Dec 16 (owner): stitched line design direction: invented club crests that pair an animal with nature, some complementary, some contradictory. Added to the brief for Bob.
 - Dec 16 (owner): stitched line moves to eBay first, 16 products (polo, crewneck sweatshirt, 1/4 zip, cap x 4 crests). Brief updated: Bob drafts 6 crests, owner picks 4; Penny prices for eBay fees; Reach checks eBay-publishable blanks and free listing allowance.
 - Dec 18 (owner): approved the stitched-line plan (16 eBay products: polo, crewneck sweatshirt, 1/4 zip, cap x 4 crests). Next: Reach Dec 20, Bob/Penny Dec 23, then the owner's card.
+
+## Dec 19, 2026 (Archie, 7:17 AM run, done evening)
+- Setup worked this time (repo, Metricool, Dropbox). Dropbox shirts-and-posters empty; Metricool calendar empty for 14 days; Dec 17–19 posts went out (TikTok 3, FB 3, IG 3). Synced CLAUDE.md: stitched-line status (Heron polo live, 15 drafts wait for Jan 1) and Thrift Haul / Morning Walk / Date Night timing. Flagged: nyefill TikTok held until the 12-page NYE files are live.

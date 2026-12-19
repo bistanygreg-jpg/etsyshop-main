@@ -317,3 +317,10 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Metricool Dec 13–27: nothing scheduled (Pinterest runs through Pinterest's own scheduler: 12 Santa/NYE pins Dec 12–23).
 - Went out: TikTok Dec 11 = 2 (Moments + golf joke; yesterday's gap was lag), Dec 12 = 1 of 2 so far (reindeer; box joke 7 PM not in Metricool yet); IG Dec 12 = 1 of 2, FB Dec 12 = 1 of 2 (evening posts usually show up a day late). Recheck Dec 14.
 - New since Dec 12: `listings/images/love-letter-pair.jpg` (+ `src/pair.html`, back renders), `design/printables/game-night/` (score book source; PDFs not committed), `listings/game-night-score-book.md`, first photo, `social/reels-v2/ninepm/` (Mon Dec 14 TikTok).
+
+## Dec 19 (Archie)
+- Dropbox `shirts-and-posters/`: still empty. `ai-scenes/` holds the 4 Black Lab Mama scenes from Dec 5 (already filed). Nothing new.
+- Metricool Dec 19–Jan 2: nothing scheduled (Mac posts natively in Meta Business Suite / TikTok Studio; Pinterest uses its own scheduler).
+- Went out Dec 17–19 per Metricool analytics: TikTok 3, Facebook 3, Instagram 3 posts. No gaps found.
+- Open: Sun Dec 20 TikTok `nyefill` held by Shout because the NYE listing 4632604539 is still the 6-page kit (12-page files not swapped yet; Mac job). Reel and Bob runs report no repo access since Dec 15 (this Archie run worked).
+- New listings: Thrift Haul Society 4644253946 (Dec 19), Morning Walk Club 4643554285. eBay: Marsh Heron polo live; 15 stitched drafts waiting for Jan 1.
