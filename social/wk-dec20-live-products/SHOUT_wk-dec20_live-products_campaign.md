@@ -77,7 +77,7 @@ The lab mama uniform: jeans, a leash and a tee with the dog on the back. 🐾 Bl
 - On-screen text, slide 1: "Black Lab Mama tee" (the images carry the print; add the text in TikTok's editor only if it fits, otherwise none).
 
 ### 6. Mon Dec 28, 12:00 PM, Instagram + Facebook
-Three days to New Year's Eve. 🎉 Our kids' kit is an instant download: countdown bag labels, a 2026 year in review, bingo, a 2027 time capsule and a "Stayed Up Till Midnight" certificate. 6 fillable pages, type their names, print, done. $5.99.
+Three days to New Year's Eve. 🎉 Our kids' kit is an instant download: countdown bag labels, a 2026 year in review, bingo, a 2027 time capsule and a "Stayed Up Till Midnight" certificate. 6 fillable pages, type their names, print, done.
 Facebook ending: https://www.etsy.com/listing/4632604539
 Instagram ending: Link in bio.
 AI design tools were used in creating this design.
@@ -122,10 +122,10 @@ AI design tools were used in creating this design.
 - *Square image; if Pinterest crops badly, skip and note it.*
 
 ### 14. Thu Dec 31, 9:00 AM, TikTok photo mode (2 slides)
-It's New Year's Eve and you have a printer. 🎉 Our kids' kit prints this afternoon: countdown bags, a year in review, bingo, a time capsule and a Stayed Up Till Midnight certificate. 6 fillable pages, $5.99, instant download. Etsy: MilestoneAndMeaning. AI design tools were used in creating this design. #newyearseve #nyewithkids #newyearsevekids #momtok #printables
+It's New Year's Eve and you have a printer. 🎉 Our kids' kit prints this afternoon: countdown bags, a year in review, bingo, a time capsule and a Stayed Up Till Midnight certificate. 6 fillable pages, instant download. Etsy: MilestoneAndMeaning. AI design tools were used in creating this design. #newyearseve #nyewithkids #newyearsevekids #momtok #printables
 
 ### 15. Thu Dec 31, 9:30 AM, Instagram + Facebook
-Midnight is tonight. 🎉 The kids' New Year's Eve kit is an instant download: print it this afternoon, type their names, cut the bingo cards, fill the countdown bags. 6 pages, $5.99.
+Midnight is tonight. 🎉 The kids' New Year's Eve kit is an instant download: print it this afternoon, type their names, cut the bingo cards, fill the countdown bags. 6 pages.
 Facebook ending: https://www.etsy.com/listing/4632604539
 Instagram ending: Link in bio.
 AI design tools were used in creating this design.
