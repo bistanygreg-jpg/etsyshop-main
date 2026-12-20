@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Monoton&family=Space+Mono:wght@700&family=Figtree:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0b0714;font-family:Figtree}
+:root{--pink:#FF3C8E;--cyan:#2EE6D6;--yel:#FFC93C}
+.cam{position:absolute;inset:-40px;animation:cam 6000ms ease-in-out infinite alternate}
+@keyframes cam{from{transform:scale(1) rotate(-.6deg) translate(0,0)}to{transform:scale(1.05) rotate(.6deg) translate(-14px,10px)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes spinr{from{transform:rotate(360deg)}to{transform:rotate(0)}}
+@keyframes show{0%{opacity:0}6%{opacity:1}94%{opacity:1}100%{opacity:0}}
+@keyframes inl{from{opacity:0}to{opacity:1}}
+@keyframes outl{from{opacity:1}to{opacity:0}}
+@keyframes dim{from{opacity:0}to{opacity:.72}}
+@keyframes punch{0%{transform:scale(1.5);opacity:0}35%{transform:scale(.96);opacity:1}55%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes up{from{transform:translateY(120px);opacity:0}to{transform:none;opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-30px,20px)}50%{transform:translate(20px,-30px)}75%{transform:translate(-10px,-20px)}100%{transform:translate(0,0)}}
+@keyframes scan{from{background-position:0 0}to{background-position:0 120px}}
+.hook{position:absolute;left:60px;right:60px;top:210px;text-align:center;font-family:Bungee;font-size:84px;line-height:1.05;color:#fff;text-shadow:5px 5px 0 var(--pink),10px 10px 0 rgba(46,230,214,.7);z-index:6}
+.chip{position:absolute;top:110px;left:50%;transform:translateX(-50%);font-family:'Space Mono';font-size:36px;color:var(--yel);z-index:6;white-space:nowrap}
+.cap{position:absolute;left:60px;right:60px;bottom:240px;text-align:center;opacity:0;z-index:8}
+.cap span{display:inline-block;background:rgba(11,7,20,.88);color:#fff;font:800 54px/1.15 Figtree;padding:14px 26px;border-radius:16px;border:3px solid var(--cyan)}
+.endq{position:absolute;left:50px;right:50px;top:520px;text-align:center;z-index:7;opacity:0}
+.endq .q{font-family:Bungee;font-size:78px;line-height:1.05;color:var(--yel);text-shadow:5px 5px 0 var(--pink)}
+.endq .n1{font-family:Monoton;font-size:96px;color:#ff74b4;text-shadow:0 0 12px #ff3c8e,0 0 40px #ff3c8e;margin-top:40px}
+.endq .n2{font-family:Monoton;font-size:70px;color:#7ffcf0;text-shadow:0 0 12px #2ee6d6,0 0 40px #2ee6d6}
+.grain{position:absolute;inset:-60px;z-index:20;pointer-events:none;opacity:.14;animation:gr 900ms steps(4) infinite;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.scan{position:absolute;inset:0;z-index:19;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);animation:scan 1500ms linear infinite}
+.vig{position:absolute;inset:0;z-index:18;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+.ai{position:absolute;left:40px;bottom:40px;z-index:21;font-family:'Space Mono';font-size:24px;color:rgba(255,255,255,.75)}
+</style></head><body data-duration="11364">
+<div class="cam"><style>@keyframes eq{from{height:30px}to{height:210px}}
+@keyframes bump{0%,100%{transform:translateY(0)}20%{transform:translateY(-26px) rotate(-1deg)}45%{transform:translateY(12px) rotate(1deg)}70%{transform:translateY(-14px)}}
+@keyframes skp{0%,38%{opacity:1}39%,45%{opacity:0}46%,100%{opacity:1}}</style>
+<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#2b2a52,#0b0714 70%)"></div>
+<div style="position:absolute;left:190px;top:560px;width:700px;height:700px;animation:bump 700ms ease-in-out infinite">
+ <div style="position:absolute;inset:0;border-radius:50%;background:conic-gradient(#d9d9e8,#9aa0c8,#f4f0ff,#8cc6e0,#d9d9e8,#c8a0d8,#f4f0ff,#d9d9e8);animation:spin 900ms linear infinite;border:10px solid #aab"></div>
+ <div style="position:absolute;left:290px;top:290px;width:120px;height:120px;border-radius:50%;background:#0b0714;border:8px solid #cfd"></div></div>
+<div style="position:absolute;left:150px;top:1330px;width:780px;height:230px;display:flex;align-items:flex-end;gap:14px"><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 260ms 0ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 307ms 30ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 354ms 60ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 401ms 90ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 448ms 120ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 495ms 150ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 542ms 180ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 589ms 210ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 636ms 240ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 683ms 270ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 730ms 300ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 777ms 330ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 824ms 360ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 871ms 390ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 918ms 420ms ease-in-out infinite alternate"></div><div style="width:30px;background:#2EE6D6;border-radius:6px;animation:eq 965ms 450ms ease-in-out infinite alternate"></div></div>
+<div style="position:absolute;left:150px;top:1590px;font-family:'Space Mono';font-size:48px;color:#FFC93C;animation:skp 1200ms steps(1) infinite">TRACK 07 ▶ ▶ ▶ SKIP</div></div>
+<div class="chip">90s nostalgia</div>
+<div class="hook" style="animation:punch 600ms both, outl 250ms 8800ms forwards">1998.<br>DON'T<br>BUMP IT</div>
+<div class="cap" style="animation:show 5140ms 300ms both"><span>1998. Every step, your Discman skips.</span></div>
+<div class="cap" style="animation:show 3360ms 5440ms both"><span>You carry it flat. Like a tray of soup.</span></div>
+<div class="cap" style="animation:show 2564ms 8800ms both"><span>How did you carry yours?</span></div>
+<div style="position:absolute;inset:0;background:#0b0714;opacity:0;z-index:5;animation:dim 400ms 8800ms both"></div>
+<div class="endq" style="animation:inl 300ms 8800ms both"><div class="q" style="animation:pulse 900ms 8800ms ease-in-out infinite">HOW DID YOU<br>CARRY YOURS? 👇</div><div class="n1">MIXTAPE</div><div class="n2">MERCANTILE</div></div>
+<div class="vig"></div><div class="scan"></div><div class="grain"></div>
+<div class="ai">AI voice</div>
+</body></html>
