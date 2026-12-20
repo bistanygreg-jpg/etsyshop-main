@@ -233,3 +233,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-19 Reel: built Sun Dec 20 10 AM Morning Walk Club TikTok (social/reels-v2/morningwalk/, Reach Dec 19 promo rec, cb-2, gate 8/8), READY TO POST; nyefill held until the 12-page NYE files are live.
 - 2026-12-20 Archie: Dropbox empty, calendar empty, Dec 18–20 posts confirmed (TikTok 2, IG 4, FB 4, Pinterest 5); nothing to fix.
 - Dec 20, Reel: no new build needed (Dec 21–24 nts videos ready); Dec 26 NYE story + Valentine's pair post due on the Dec 25 build.
+- Dec 20, Bob: published Date Night Chair (4644907845); photo-1 rows queued; Co-Chair next (Dec 21).

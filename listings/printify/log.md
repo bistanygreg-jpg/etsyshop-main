@@ -238,3 +238,9 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - **Reach design rec (keep the pair matched):** applied. Same layout, colors, type and year line; only the motif, role word and name change.
 - Redesigns: none this run (the priority family-reveal, Nice List, Cookie and trend shirts were all done Nov 24–Dec 4).
 - **Queue:** Morning Walk Club next, then Thrift Haul, Book Swap, Muddy Paws, Date Night Chair + Co-Chair (early Jan), Kitchen Rules, Snack Distribution, Classroom Card (by Jan 15), Hundred Day Club (by Jan 20), Egg Hunt (late Jan).
+
+## Dec 20, 2026 (Bob, daily run)
+- **Published:** Date Night Committee Chair 6b1b6615a0877283a80ed084 → https://www.etsy.com/listing/4644907845 (Reach pick, full flags, today's 1 no-tap listing). Co-Chair 6b1ee0b3277d86d2dc0d5f15 is **next to publish (Mon Dec 21)**.
+- **Reach image rec:** queued Morning Walk Club 4643554285 photo 1 = worn hero, and Ivory worn hero as photo 1 on the Chair (upload-queue rows). Love Letter pair photo before Dec 26 still open for Penny/Mac.
+- **Reach design rec:** Co-Chair description already names the Chair and both backs share type and color (built Dec 13). No football or league art.
+- **No new build today:** Reach's next build (Personalized Big Cousin keepsake) waits for the owner's decision on the Big Brother keepsake, and the draft queue is deep (Co-Chair, Book Swap, Muddy Paws, Kitchen Rules, Snack Distribution, Classroom Card, Hundred Day, Egg Hunt). Redesigns: none.
