@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 20 | 'Two shirts, one date night' pair post once both Date Night shirts are live; a scheduled post must not be shared early (IG Reel went out at 12:09 PM, no caption) | Dec 13 read + HQ (Shout) | HQ | Medium |
 | Dec 19 | Social | Use the lab fresh-start card as a product post (Morning Walk now live) to meet the no-joke-only-days rule | Reach | Medium |
 | Dec 18 | Social | Owner rule: no joke-only days, 1 product + 1 joke per network per day; Valentine's pair post and black-lab valentine post from Dec 26 | HQ (Shout, owner) + Reach | High (rule) / Medium |
 | Dec 18 | Etsy | HOLIDAY20 confirmed live Dec 15 and 18; ends Dec 23 | HQ (Shout) | High |

@@ -4,6 +4,7 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 20 | Couples pairs: both halves share type, color and cross-link descriptions | Dec 13 read (unchanged) | Mac read, Dec 13 | Medium–low |
 | Dec 19 | eBay stitched line | One-thread embroidered crests (heron, black lab, pheasant, stag) on polos/crewnecks/quarter-zips/caps; owner-picked, first one live | HQ (owner picks Dec 18) | High (our line) / untested demand |
 | Dec 18 | Couples pairs | Both halves share one default colourway so the pair photo reads as a set (Date Night Chair/Co-Chair); no football/league art for the Feb 14 Super Bowl overlap | Reach (Dec 12 pairs pattern) + web | Medium |
 | Dec 15 | Sibling / family-role shirts | Year-dated lines ('Est./Since 2026–2027') and matching sibling sets are the norm; keep our keepsake Year sample at 2027 and '2027' in the title | Web search (snippets) + Dec 12–13 set pattern | Low–medium |

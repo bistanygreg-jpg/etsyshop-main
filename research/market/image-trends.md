@@ -4,6 +4,7 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 20 | Apparel/couples: person or both shirts together first; Morning Walk Club still on Printify flat default (worn hero pending) | Dec 13 read + HQ | Mac read, HQ | Medium |
 | Dec 19 | eBay Printify listings | eBay won't reorder Printify variation photos; changing Printify's primary mockup hadn't synced after 3 h; lifestyle shots can go in slots 2–3 | HQ (Mack, Dec 18) | High |
 | Dec 18 | Couples shirts | Pair photo as photo 1 before the Dec 26 Valentine's pivot (Love Letter Society, Keeper photo 2) | Dec 12 Mac read pattern | Medium–high |
 | Dec 15 | Adult tees at publish | Photo 1 = on-model worn hero, not Printify's default flat (API keeps the Butter default; set at publish). Applies to Morning Walk Club Dec 16 | Reach (Dec 12–13 on-person pattern; Bob Dec 13 note) | Medium |

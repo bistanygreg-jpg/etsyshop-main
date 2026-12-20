@@ -4,6 +4,8 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 20 | Mac searches for Dec 21: matching couples valentine shirts · galentines social club sweatshirt · black lab dog mom valentine · personalized big sister sweatshirt · 100th day of school teacher shirt | daily-pick.md | Reach | – |
+| Dec 20 | Read phrases used: none (no Mac read since Dec 13) | – | HQ | High |
 | Dec 19 | Mac searches for Dec 20 (carried over, not run Dec 19): valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
 | Dec 19 | Read phrases used: none | – | HQ | High |
 | Dec 18 | Mac searches for Dec 19: valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |

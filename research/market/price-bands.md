@@ -4,6 +4,7 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 20 | eBay printed tees (ours) | Owner keeps $38.99 (Dec 18/19); the Dec 19 margin flag is closed | Do not re-raise | HQ (Mack) | High |
 | Dec 19 | eBay printed tees (ours) | ~15.6% margin with 5% ad at current price; $41.99 holds 20% | Below the floor: owner card, board said keep prices | HQ (Shout eBay plan) | Medium–high |
 | Dec 19 | eBay stitched line (ours) | Polo $47.99; crewneck $53.99–70.99; quarter-zip $63.99–77.99; cap $44.99 (20% floor) | Comparables not yet checked | HQ (Mack) | High (our prices) |
 | Dec 18 | eBay crest line (ours) | $44.99–54.99 (S–XL) at the 20% floor | Comparables still to check before Dec 23 card | HQ (Penny) | High (our price) |

@@ -12,6 +12,8 @@
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 20 | Our shop | Etsy Search 2 visits (7d), no new orders (2 total); Date Night pair publishing Dec 20–21 ahead of the Dec 26 Valentine's turn | HQ (Mack, Cora) | High |
+| Dec 20 | Market read | Still no Mac 100-product read since Dec 13 (7 days old) | HQ | High |
 | Dec 19 | eBay | 30 days: 4,093 impressions, 50 views, 1 sale; embroidered Heron polo live Dec 18 ($47.99) | HQ (Shout plan, Mack) | High |
 | Dec 19 | Market read | No Mac 100-product read Dec 14–19; rows from Dec 13 | HQ | High |
 | Dec 18 | Our shop | Etsy Search 2 of 51 visits (Dec 12–18), first since Dec 10; no new orders | HQ (Penny, Mack) | High |
