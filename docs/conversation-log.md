@@ -1155,3 +1155,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 20, 2026 (Bob, daily run)
 - Published Date Night Committee Chair (https://www.etsy.com/listing/4644907845). Queued worn-hero photo 1 for it and Morning Walk Club. No new build (Big Cousin keepsake waits on the owner's Big Brother decision; draft queue deep). Co-Chair publishes Dec 21.
+
+## Dec 20, 2026 (Shout, weekly plan run)
+- Dec 21–27 was already planned (`wk-dec21-plan`, Dec 13) and Dec 26–Jan 3 (`wk-dec20-live-products`, Dec 19). Metricool is capped (December posts hit "account limit"), so everything is a Mac pack. Built `social/wk-dec21-addendum/` for the gaps: Reach's Dec 20 "Two shirts, one date night" pair post (IG Tue Dec 22, FB Thu Dec 24, both after the Co-Chair is live), the black-lab valentine (IG Sat Dec 26), and the missed Morning Walk TikTok re-slotted to Sun Dec 27 7 PM. Added Mac rules: last composer step is Schedule, never Share (Dec 20 IG early-post mistake); confirm HOLIDAY20 on Etsy before $11.99 captions. Library cited: promo-trends Dec 1/10/18/20, demand (couples pairs, Jan pivot). No spend.
