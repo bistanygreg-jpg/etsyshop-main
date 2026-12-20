@@ -1151,3 +1151,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 20, 2026 (Archie, 7:17 AM run)
 - Dropbox shirts-and-posters empty, nothing new anywhere. Metricool calendar empty (Mac posts natively). Dec 18–20 posts went out on TikTok, IG, FB and Pinterest; nothing failed. CLAUDE.md already matches HQ (no changes). nyefill TikTok stays held until the 12-page NYE files are live.
+- Dec 20, Reel (9:37 AM run): nothing new to build. Mon Dec 21 10 AM (`nts-megabox`, gate 8/8) is already READY TO POST, and Dec 22–24 are built. Reach's daily pick was last updated Dec 18, so no newer promotion rec; the Dec 18 rec (Dec 26 Valentine's pair post) is queued for the Dec 25 build, with the Dec 26 NYE story. nyefill stays held (NYE listing is the 6-page kit). Not Friday, so no A/B pair.
