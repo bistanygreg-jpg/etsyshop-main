@@ -1148,3 +1148,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## 2026-12-19 (owner: eBay lead photos)
 - Owner asked to make eBay's main photos the realistic people wearing the product. Checked eBay's picture policy (photos must show the item accurately; no added text, borders or watermarks; nothing bans lifestyle or AI-assisted photos). Queued a TODAY FIRST row for the Mac in `listings/etsy-upload-queue.md` (Seller Hub photo reorder, free), added the eBay photo-1 rule to CLAUDE.md, and a rule against republishing eBay-store Printify products with `images: true`. Etsy keeps AI scenes out of photo 1.
+
+## Dec 20, 2026 (Archie, 7:17 AM run)
+- Dropbox shirts-and-posters empty, nothing new anywhere. Metricool calendar empty (Mac posts natively). Dec 18–20 posts went out on TikTok, IG, FB and Pinterest; nothing failed. CLAUDE.md already matches HQ (no changes). nyefill TikTok stays held until the 12-page NYE files are live.

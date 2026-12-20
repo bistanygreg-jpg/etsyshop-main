@@ -231,3 +231,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-10 Bob: no publish (bundle's day); fixed Big Sister toddler tee (front, back, $26.99, pack); Nice List Kit what's-included grid; built Love Letter Keeper (couples partner) + worn kit; queue Love Letter Society Dec 11, Keeper Dec 12.
 - 2026-12-19 Archie: first working run since Dec 14; calendar empty, Dec 17–19 posts confirmed; CLAUDE.md and inventory synced.
 - 2026-12-19 Reel: built Sun Dec 20 10 AM Morning Walk Club TikTok (social/reels-v2/morningwalk/, Reach Dec 19 promo rec, cb-2, gate 8/8), READY TO POST; nyefill held until the 12-page NYE files are live.
+- 2026-12-20 Archie: Dropbox empty, calendar empty, Dec 18–20 posts confirmed (TikTok 2, IG 4, FB 4, Pinterest 5); nothing to fix.
