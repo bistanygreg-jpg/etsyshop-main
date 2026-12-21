@@ -28,7 +28,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 ## Growth plan (owner, Dec 21): Koerner and Priestley frameworks
 
-**`docs/growth-plan-2026-12-21.md`** is the new plan: one lead audience, a test card with pass and kill lines for every new idea (max 2 open), Hawk's Monday digest, a teardown of the 10 best sellers, and gates on Jan 18, Feb 15 and Mar 22. **Owner decisions Dec 21:** test parent vs teacher with the already-queued Hundred Day Club (two title versions), no new printable and no new spend; use Etsy-native signals (followers, favorites, Pinterest follows and saves), no email tool; buyer contact only through order messages and Etsy's review prompt, outreach is read-only plus genuine replies; the 48-hour default applies only to free, reversible items. **Nothing pauses TikTok, golf, eBay or the queue.**
+**`docs/growth-plan-2026-12-21.md`** is the new plan: one lead audience, a test card with pass and kill lines for every new idea (max 2 open), Hawk's Monday digest, a teardown of the 10 best sellers, and gates on Jan 18, Feb 15 and Mar 22. **Owner decisions Dec 21:** test parent vs teacher with the already-queued Hundred Day Club (two title versions), published sooner than Jan 20 (next daily listing, target Dec 22–23), no new printable; a free email tool for sign-ups (free tier only, never linked from Etsy, no ID or bank details); broader buyer and community outreach inside Etsy's and each group's rules, honest, no repeats; the 48-hour default applies only to free, reversible items. **Nothing pauses TikTok, golf, eBay or the queue.**
 
 ## Team Operating Plan (owner approved Dec 4, 2026): read before any task
 

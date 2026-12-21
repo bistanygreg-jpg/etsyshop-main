@@ -33,17 +33,17 @@ We launched on many fronts at once (printables, shirts, golf, eBay, Mixtape) and
 | 9 | Hawk | Gate 1 review (below) | Recommendation posted | GO, Jan 18 |
 | 10 | Mack | (closed Dec 21: owner answered the 4 conflicts, see DECIDED) | n/a | Done |
 
-## DECIDED by the owner, Dec 21 (the old HOLD items are now rules)
+## DECIDED by the owner, Dec 21 (the old HOLD items are now rules; corrected later Dec 21)
 | Question | Owner's answer | What the team does |
 |---|---|---|
-| Free 100th-day sample | **Use the queued pack.** No new printable, no new spend | Penny writes two title and opening-line versions ("busy parents" / "your classroom") of the already-queued Hundred Day Club, listed on its normal date (by Jan 20). No separate free sample until a printable sells. Hawk reads views, favorites and orders per version |
-| Email waitlist | **Etsy-native signals** | Count shop followers, favorites, Pinterest follows and saves weekly. No email tool. The four situation and three price questions are asked in genuine replies and read from the group research, not a sign-up form |
-| Buyer messages and outreach | **Conservative** | Order messages and Etsy's own review prompt only; no mass or marketing messages. Outreach is read-only research plus genuine replies, no links unless a group's rules allow it, never to force a sale |
-| 48-hour "proceed if no reply" | **Free and reversible items only** | Never for spend, new accounts, ID or bank details, deleting or unpublishing |
-| TikTok, golf, eBay | Not paused (my default; owner kept eBay on) | Unchanged |
+| Parent-vs-teacher test | **Use the queued Hundred Day Club, published sooner than Jan 20.** No new printable, no new spend beyond its normal $0.20 listing fee | Penny writes two versions of its title and opening lines ("busy parents" / "your classroom") by Dec 22. Bob publishes it as the next daily listing (target Dec 22 or 23, ahead of the queue; Reach's daily pick may still go first). Hawk reads views, favorites and orders per version and reports at Gate 1 |
+| Email list | **Free email tool** | Reach picks a free-tier tool (no card, no paid plan) and builds a simple sign-up with the parent-or-teacher question, four situation questions and three price questions. **Account creation uses the owner's existing email and needs no ID or bank details; if any of that is asked for, stop and ask the owner.** Never steer Etsy buyers off Etsy or put the link in Etsy listings, messages or shop pages (Etsy rule). Use it only from Pinterest, social bios and the owner's other channels. Hawk logs sign-ups weekly |
+| Buyer messages and outreach | **Broader** | Thank-you, review request and early-access messages to past buyers, sent inside Etsy (order messages, Etsy's own offers); daily 30-minute outreach in parent and teacher communities. Higher account risk, so these limits stay: only to real buyers and real community members, one message each, no repeats, no links unless a group's rules allow, honest wording, no pressure, no fake scarcity. Stop and report if Etsy or a group warns the account |
+| 48-hour "proceed if no reply" | **Free and reversible items only** | Never for spend, new accounts needing ID or bank details, deleting or unpublishing |
+| TikTok, golf, eBay | Not paused (eBay kept on by the owner) | Unchanged |
 | Lead audience: families with young children | Default for new work; teachers tested, not dropped | Gate 1 decides |
 
-Task changes that follow: task 6 and the sample parts of the older plan use the Hundred Day Club test above; Hawk's Gate 1 reads followers/favorites/orders per version instead of sign-ups. Task 10 (Mack asks the owner) is closed.
+Task changes that follow: task 6 and the older sample/sign-up tasks use the Hundred Day Club test and the free email tool above; Hawk's Gate 1 counts sign-ups as well as followers, favorites and orders per version. Task 10 (Mack asks the owner) is closed. Loss limit unchanged: a free tool costs $0; any paid tier needs the owner's approval card.
 
 Not changed by this plan: eBay stays live (Dec 11, capped; owner Dec 21: "eBay gives a broader audience, fewer selling restrictions"); the loss limit; prices; the stitched golf line; the Mon-Thu Mac routine.
 
