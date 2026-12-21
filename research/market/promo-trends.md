@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 21 | Parent-vs-teacher Hundred Day Club test: two honest title and opening-line versions, tracked per version in `hawk/change-tracker.md`; no scarcity claims | Growth plan Dec 21 | docs | High |
 | Dec 20 | 'Two shirts, one date night' pair post once both Date Night shirts are live; a scheduled post must not be shared early (IG Reel went out at 12:09 PM, no caption) | Dec 13 read + HQ (Shout) | HQ | Medium |
 | Dec 19 | Social | Use the lab fresh-start card as a product post (Morning Walk now live) to meet the no-joke-only-days rule | Reach | Medium |
 | Dec 18 | Social | Owner rule: no joke-only days, 1 product + 1 joke per network per day; Valentine's pair post and black-lab valentine post from Dec 26 | HQ (Shout, owner) + Reach | High (rule) / Medium |

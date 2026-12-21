@@ -2,7 +2,7 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 19)
+## Summary (updated Dec 21)
 - **Rising:** Valentine's/Galentine's (pivot Dec 26; Feb 14, 2027 is a Sunday; couples pairs, score books, 75–85% personalized; pet parents and Galentine's are separate buyer groups); NYE kids printables (peak Dec 20–31).
 - **Testing:** embroidered crest gifts on eBay (Heron golf polo live Dec 18; 15 drafts wait for the Jan 1 limit reset).
 - **Steady:** family-role and sibling items (**confirmed**: what sells and gets viewed for us); black lab / dog-mom; identity "club"/"society" tees.
@@ -12,6 +12,8 @@
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 21 | Our shop | Etsy Search still about 2 visits per 7 days, 2 orders in total; Co-Chair publishes today, completing the Date Night pair | HQ (Mack, Cora) | High |
+| Dec 21 | Market read | Still no new Mac 100-product read (none since Dec 13, 8 days old). Owner growth plan (Dec 21) makes the queued Hundred Day Club the parent-vs-teacher test, published Dec 22–23 | HQ + growth plan | High |
 | Dec 20 | Our shop | Etsy Search 2 visits (7d), no new orders (2 total); Date Night pair publishing Dec 20–21 ahead of the Dec 26 Valentine's turn | HQ (Mack, Cora) | High |
 | Dec 20 | Market read | Still no Mac 100-product read since Dec 13 (7 days old) | HQ | High |
 | Dec 19 | eBay | 30 days: 4,093 impressions, 50 views, 1 sale; embroidered Heron polo live Dec 18 ($47.99) | HQ (Shout plan, Mack) | High |

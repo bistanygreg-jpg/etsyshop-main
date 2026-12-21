@@ -4,6 +4,7 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 21 | Teacher "club" tees: forest + gold, 100 tally marks on the back, role line on the front; a parent-facing title variant tests the same art on a second buyer | Dec 13 read + growth plan | Mac read, docs | Medium–low |
 | Dec 20 | Couples pairs: both halves share type, color and cross-link descriptions | Dec 13 read (unchanged) | Mac read, Dec 13 | Medium–low |
 | Dec 19 | eBay stitched line | One-thread embroidered crests (heron, black lab, pheasant, stag) on polos/crewnecks/quarter-zips/caps; owner-picked, first one live | HQ (owner picks Dec 18) | High (our line) / untested demand |
 | Dec 18 | Couples pairs | Both halves share one default colourway so the pair photo reads as a set (Date Night Chair/Co-Chair); no football/league art for the Feb 14 Super Bowl overlap | Reach (Dec 12 pairs pattern) + web | Medium |

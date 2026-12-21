@@ -4,6 +4,7 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 21 | Hundred Day Club | Queued draft 6b1b661bf39fa301ca05f625, planned Jan 20 | 100th day is early to mid Feb; teacher shirts are searched from January (Dec 13 read, medium–low) | Publish Dec 22 as the growth-plan test; Penny supplies both title versions | Bob / Penny |
 | Dec 20 | Valentine's pair | Love Letter pair live; Date Night Chair due Dec 20, Co-Chair Dec 21 | Couples results lead with pairs and both shirts | Publish pair on schedule, Ivory hero photo 1 | Bob / Penny |
 | Dec 19 | Valentine's couples | Love Letter pair live; Date Night pair still drafts | Couples pairs led the Dec 12 read | Publish Date Night Chair Dec 20, Co-Chair Dec 21 | Bob |
 | Dec 19 | Photos | Morning Walk Club 4643554285 photo 1 = Printify default | On-person first | On-model hero first | Mac / Penny |
