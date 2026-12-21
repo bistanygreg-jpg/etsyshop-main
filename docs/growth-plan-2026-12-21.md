@@ -4,9 +4,8 @@ Source: the owner's request after listening to two Diary of a CEO episodes (Chri
 
 **Aim (owner):** the team should run the shop itself, with the Mac Chrome agent running day to day. The owner decides only the items in the "Owner decides" column, reads one Monday digest, and is never a bottleneck for products or posting.
 
-## Status of each part (read first)
-- **GO today** = fits the existing rules, costs $0, nothing public changes beyond what the team already does.
-- **HOLD** = conflicts with a standing owner rule in CLAUDE.md. Do NOT act on it. Hawk posts one HQ to-do with the recommended default; the owner answers once (one tap). Until answered, the old rule stands.
+## Status
+All tasks below are GO ($0, fit the existing rules). The owner settled the four rule conflicts on Dec 21 (section DECIDED).
 
 ## The diagnosis in one line
 We launched on many fronts at once (printables, shirts, golf, eBay, Mixtape) and have not concentrated, and no test has a pass line. Fix: one lead audience, copy what already sells, collect demand signals before launches, and give every test a pass and kill line.
@@ -32,19 +31,19 @@ We launched on many fronts at once (printables, shirts, golf, eBay, Mixtape) and
 | 7 | Reach | Propose the shop's "unfair advantage" and face/voice of the brand | Posted | GO, Jan 11 |
 | 8 | Reach | Product ladder with prices inside the current range | Posted | GO, Jan 11 |
 | 9 | Hawk | Gate 1 review (below) | Recommendation posted | GO, Jan 18 |
-| 10 | Mack | Put the HOLD decisions below to the owner in the Dec 22 brief, one message, default stated | Owner replied or default logged | GO, Dec 22 |
+| 10 | Mack | (closed Dec 21: owner answered the 4 conflicts, see DECIDED) | n/a | Done |
 
-## HOLD: conflicts to settle with the owner (one batched ask)
-| Idea in the plan | Conflicts with | Recommended default |
+## DECIDED by the owner, Dec 21 (the old HOLD items are now rules)
+| Question | Owner's answer | What the team does |
 |---|---|---|
-| Free 100th-Day sample in two versions ("busy parents" / "your classroom"), published Jan 4 | Board: no new printables until one sells; $60 loss limit (listing fee $0.20 each); Hundred Day Club is already queued for Jan 20 | Use the already-queued Hundred Day Club / existing printables as the test: list it as two titles only if Penny can do it with no new product. A free sample needs the owner's OK |
-| Collect email sign-ups or a waitlist with 7 questions | Etsy rules restrict steering buyers off Etsy and marketing to buyers; also a new account/tool | Use Etsy-native signals instead: shop followers, favorites, Pinterest follows and saves. Ask the owner before any email tool |
-| Pause TikTok and golf (Plan Jan 18 restart) | Owner rule: TikTok is about 96% of reach; Plan "keep listing"; golf prints and the stitched eBay line are owner-approved | **Do not pause.** Keep TikTok. Reduce nothing without the owner |
-| Messaging the two existing buyers (thank-you, review ask, early access) | Etsy rules on marketing messages | Reply only inside order messages; ask for a review only through Etsy's own review prompt; no mass messaging |
-| Daily 30 minutes outreach in parent and teacher communities | Honesty rule: no spammy tactics; account risk | Read-only research and genuine replies only, no links unless the group's rules allow, never to force a sale |
-| Rebuild the 5 weakest listings from the teardown (Jan 11) | Shop refresh and Printify sync rule; prices stay | OK when Penny syncs text to Printify first; original designs and wording only |
-| Lead audience = parents of toddlers/young children | Current lines include golf, labs, teacher shirts | Treat as the default lead for new work; teacher is tested, not dropped |
-| "Default to proceed after 48 hours" for owner-only items | Owner rules require approval for new spend and new accounts | Applies only to $0, reversible items. Never to spend, new accounts, ID/bank details, deleting or unpublishing |
+| Free 100th-day sample | **Use the queued pack.** No new printable, no new spend | Penny writes two title and opening-line versions ("busy parents" / "your classroom") of the already-queued Hundred Day Club, listed on its normal date (by Jan 20). No separate free sample until a printable sells. Hawk reads views, favorites and orders per version |
+| Email waitlist | **Etsy-native signals** | Count shop followers, favorites, Pinterest follows and saves weekly. No email tool. The four situation and three price questions are asked in genuine replies and read from the group research, not a sign-up form |
+| Buyer messages and outreach | **Conservative** | Order messages and Etsy's own review prompt only; no mass or marketing messages. Outreach is read-only research plus genuine replies, no links unless a group's rules allow it, never to force a sale |
+| 48-hour "proceed if no reply" | **Free and reversible items only** | Never for spend, new accounts, ID or bank details, deleting or unpublishing |
+| TikTok, golf, eBay | Not paused (my default; owner kept eBay on) | Unchanged |
+| Lead audience: families with young children | Default for new work; teachers tested, not dropped | Gate 1 decides |
+
+Task changes that follow: task 6 and the sample parts of the older plan use the Hundred Day Club test above; Hawk's Gate 1 reads followers/favorites/orders per version instead of sign-ups. Task 10 (Mack asks the owner) is closed.
 
 Not changed by this plan: eBay stays live (Dec 11, capped; owner Dec 21: "eBay gives a broader audience, fewer selling restrictions"); the loss limit; prices; the stitched golf line; the Mon-Thu Mac routine.
 

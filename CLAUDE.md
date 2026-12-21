@@ -28,7 +28,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 ## Growth plan (owner, Dec 21): Koerner and Priestley frameworks
 
-**`docs/growth-plan-2026-12-21.md`** is the new plan: one lead audience, a test card with pass and kill lines for every new idea (max 2 open), Hawk's Monday digest, a teardown of the 10 best sellers, and gates on Jan 18, Feb 15 and Mar 22. Items marked GO start now. Items marked HOLD conflict with owner rules above (no new printables until one sells, $60 loss limit, TikTok stays, Etsy off-platform rules, honesty) and wait for the owner's one answer via Mack's Dec 22 brief. **Nothing in it pauses TikTok, golf, eBay or the queue.**
+**`docs/growth-plan-2026-12-21.md`** is the new plan: one lead audience, a test card with pass and kill lines for every new idea (max 2 open), Hawk's Monday digest, a teardown of the 10 best sellers, and gates on Jan 18, Feb 15 and Mar 22. **Owner decisions Dec 21:** test parent vs teacher with the already-queued Hundred Day Club (two title versions), no new printable and no new spend; use Etsy-native signals (followers, favorites, Pinterest follows and saves), no email tool; buyer contact only through order messages and Etsy's review prompt, outreach is read-only plus genuine replies; the 48-hour default applies only to free, reversible items. **Nothing pauses TikTok, golf, eBay or the queue.**
 
 ## Team Operating Plan (owner approved Dec 4, 2026): read before any task
 

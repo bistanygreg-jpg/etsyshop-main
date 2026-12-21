@@ -1167,3 +1167,4 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 21, 2026 (owner, growth plan session)
 - Owner listened to two Diary of a CEO episodes (Koerner, Priestley) and asked for a team plan applying them, run autonomously by the Mac and agents. Wrote `docs/growth-plan-2026-12-21.md` (GO items start today; HOLD items conflict with Board rules and go to the owner once via Mack's Dec 22 brief). Added a pointer in CLAUDE.md. Did not change Mac job steps, listings, prices or posting. Owner's copy: claude.ai/artifact/XGUfo3nFTiq6oSHWqGP2Jf.
+- Dec 21 (owner, later): answered the four conflicts in the growth plan (queued Hundred Day Club test, Etsy-native signals, conservative outreach, 48-hour default for free reversible items only). Plan and CLAUDE.md updated; Mack's Dec 22 ask is no longer needed.
