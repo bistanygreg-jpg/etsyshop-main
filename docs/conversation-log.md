@@ -1161,3 +1161,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 20, 2026 (Riff, weekly Mixtape pack)
 - Built `mixtape/wk-dec21-pack/` (Dec 21–27): 5 new fully animated nostalgia videos (Discman skip, video store, answering machine, Christmas Eve awake, Polaroid shake; frame check 0 near-identical runs) plus 2 catch-up slots for unposted wk-dec14/wk-dec7 videos. No Mixtape result lines on HQ for Dec 14–20, so nothing to rank (best still Burning a CD, 262 views). No product videos: they need real-motion footage and Leonardo's API refused (no API tokens); Mac could run a free Leonardo web clip. All 12 Mixtape products are live, none stuck publishing. Generator: `mixtape/tools/gen_dec21.py`.
+
+## Dec 21, 2026 (Archie, 7:17 AM run)
+- Dropbox shirts-and-posters empty; Metricool calendar empty. Dec 19–20 posts went out on TikTok, IG, FB and Pinterest. The Dec 20 Morning Walk TikTok never posted; it is already re-slotted to Dec 27 (Shout). CLAUDE.md already in step with HQ; no changes.

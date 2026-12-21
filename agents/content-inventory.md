@@ -329,3 +329,9 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Dropbox: shirts-and-posters/ empty; ai-scenes/ unchanged (4 black lab scenes, Dec 5). No new uploads.
 - Metricool Dec 20–Jan 3: nothing scheduled (Mac posts natively; Pinterest has its own scheduler).
 - Posts Dec 18–20: TikTok 2 (reindeer food Dec 19 13 views, bundle week Dec 18 42 views), IG 4 reels, FB 3 + 1 image, Pinterest 5 pins. Dec 20 10 AM Morning Walk TikTok is due later today (Mac, READY TO POST). nyefill still held for the 12-page NYE swap.
+
+## Dec 21 (Archie)
+- Dropbox: shirts-and-posters/ empty; nothing new anywhere.
+- Metricool Dec 21–Jan 4: nothing scheduled (Mac posts natively; Pinterest has its own scheduler).
+- Posts Dec 19–20 went out: TikTok 3 (reindeer food 41, cocoa menu 66, matching-shirts 91 views), IG 5 (reels + Love Letter image), FB 4, Pinterest 4 pins (all Dec 19; none seen Dec 20). **Gap:** the Sun Dec 20 10 AM Morning Walk Club TikTok never posted; Shout already re-slotted it to Sun Dec 27 7 PM (`wk-dec21-addendum`), so no change needed. nyefill stays dropped (NYE kit stays 6 pages, owner Dec 20).
+- Mon Dec 21 10 AM `nts-megabox` is READY TO POST for the Mac; recheck Dec 22.

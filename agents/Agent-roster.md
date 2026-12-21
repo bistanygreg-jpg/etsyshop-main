@@ -235,3 +235,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - Dec 20, Reel: no new build needed (Dec 21–24 nts videos ready); Dec 26 NYE story + Valentine's pair post due on the Dec 25 build.
 - Dec 20, Bob: published Date Night Chair (4644907845); photo-1 rows queued; Co-Chair next (Dec 21).
 - 2026-12-20 Shout (weekly): built `social/wk-dec21-addendum/` (READY TO POST): Date Night pair IG Dec 22 + FB Dec 24, black lab valentine IG Dec 26, Morning Walk TikTok re-slotted Dec 27; Schedule-not-Share rule and HOLIDAY20 check added. Metricool still capped (Mac posts natively). Campaign file: `social/wk-dec21-addendum/SHOUT_wk-dec21-addendum_campaign.md`.
+- 2026-12-21 Archie: Dropbox empty, calendar empty; Dec 19–20 posts out (TikTok 3, IG 5, FB 4, Pinterest 4). Only miss: Dec 20 Morning Walk TikTok, already re-slotted Dec 27 by Shout. CLAUDE.md matches HQ.
