@@ -26,6 +26,10 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 **eBay first (owner, Dec 16): 16 embroidered products (polo, crewneck sweatshirt, 1/4 zip, cap x 4 crests)** through Printify, original made-up club crests pairing an animal with nature, complementary or deliberately contradictory (owner, Dec 16), 2–3 thread colors (no gradients, no real club names or logos), aimed at Father's Day. Brief and owners: `products/embroidery/brief-2026-12-15.md` (Reach: products/providers by Dec 20; Bob: 6 crests for the owner to pick 4, Penny: eBay prices, Mack: one HQ card, all by Dec 23). **Plan approved by the owner Dec 18. No samples (owner, Dec 16). Update Dec 18–19: the owner picked 4 crests (Marsh Heron, Black Lab, Ring-neck Pheasant, Stag & Moon) and OK'd one test polo: the Marsh Heron K500 polo went live on eBay Dec 18 (860245303057, $47.99–$59.99). The other 15 products exist as unpublished eBay drafts (ids in `products/ebay/crest-line/v3/gear-drafts.json`; crewneck $53.99–$70.99, quarter-zip $63.99–$77.99, cap $44.99) and publish after eBay's monthly selling-limit reset on Jan 1; lifestyle photos OK'd by the owner (photos 2–6 only); **changed Dec 19 (owner): on eBay a realistic person wearing the product is photo 1** (see Sales channels).** Never delays the refresh or the daily queue.
 
+## Growth plan (owner, Dec 21): Koerner and Priestley frameworks
+
+**`docs/growth-plan-2026-12-21.md`** is the new plan: one lead audience, a test card with pass and kill lines for every new idea (max 2 open), Hawk's Monday digest, a teardown of the 10 best sellers, and gates on Jan 18, Feb 15 and Mar 22. Items marked GO start now. Items marked HOLD conflict with owner rules above (no new printables until one sells, $60 loss limit, TikTok stays, Etsy off-platform rules, honesty) and wait for the owner's one answer via Mack's Dec 22 brief. **Nothing in it pauses TikTok, golf, eBay or the queue.**
+
 ## Team Operating Plan (owner approved Dec 4, 2026): read before any task
 
 **`docs/OPERATING_PLAN.md` is the team's rulebook** (owner's visual copy: claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV). Read it every run. In short:

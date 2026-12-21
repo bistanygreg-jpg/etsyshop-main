@@ -1164,3 +1164,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 21, 2026 (Archie, 7:17 AM run)
 - Dropbox shirts-and-posters empty; Metricool calendar empty. Dec 19–20 posts went out on TikTok, IG, FB and Pinterest. The Dec 20 Morning Walk TikTok never posted; it is already re-slotted to Dec 27 (Shout). CLAUDE.md already in step with HQ; no changes.
+
+## Dec 21, 2026 (owner, growth plan session)
+- Owner listened to two Diary of a CEO episodes (Koerner, Priestley) and asked for a team plan applying them, run autonomously by the Mac and agents. Wrote `docs/growth-plan-2026-12-21.md` (GO items start today; HOLD items conflict with Board rules and go to the owner once via Mack's Dec 22 brief). Added a pointer in CLAUDE.md. Did not change Mac job steps, listings, prices or posting. Owner's copy: claude.ai/artifact/XGUfo3nFTiq6oSHWqGP2Jf.
