@@ -1170,3 +1170,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 - Dec 21 (owner, later): answered the four conflicts in the growth plan (queued Hundred Day Club test, Etsy-native signals, conservative outreach, 48-hour default for free reversible items only). Plan and CLAUDE.md updated; Mack's Dec 22 ask is no longer needed.
 - Dec 21 (owner, correction): the owner's actual answers were the Hundred Day Club published sooner than Jan 20, a free email tool, broader outreach, and the 48-hour rule for free reversible items only. Plan and CLAUDE.md corrected to match (an earlier entry had assumed the first option on all four).
 - Dec 21, Reel (9:37 AM run): nothing new to build. Tue Dec 22 10 AM `nts-santaletter` is already READY TO POST (gate 8/8); Dec 23–24 built. Reach's Dec 20 promo rec not used for a TikTok today (date-night pair post is Shout's IG/FB addendum; black-lab valentine goes in the Dec 25 build). Not Friday, no Mixtape day.
+
+## Dec 21, 2026 (Bob, daily run)
+Published Date Night Co-Chair (https://www.etsy.com/listing/4645616401), queued its photo-1 row, logged in log.md and change-tracker. Hundred Day Club is next (Dec 22, growth-plan test). No new build or redesign.
