@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Validation batch 1, Dec 22 2026 (owner: "generate new products, even if they're unpublished", from the Milo/Muse research).
+     Team line (assistant coach, team manager, sideline parents), golf, sibling acorn crests, two sign-the-jersey posters.
+     Fraunces runs at a lower optical size than retail20.html so the thin strokes hold up in print. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600..900;1,9..144,500..700&family=Barlow+Condensed:wght@600;700&family=Graduate&display=swap" rel="stylesheet">
+<style>body{margin:0;background:transparent}.wrap{padding:30px}
+.h{font-family:Fraunces;font-weight:900;font-variation-settings:'opsz' 48}
+.i{font-family:Fraunces;font-style:italic;font-weight:650;font-variation-settings:'opsz' 48}
+.b{font-family:'Barlow Condensed';font-weight:700}.g{font-family:Graduate}
+.ln{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <g id="whistle" class="ln" stroke-width="6"><circle cx="-14" cy="12" r="36"/><circle cx="-14" cy="12" r="13"/><path d="M-14 -24 H62 V2 H21"/><path d="M4 -24 V-38 H26 V-24"/><path d="M-50 8 C-76 -4 -78 -34 -58 -52"/></g>
+ <g id="clip" class="ln" stroke-width="6"><rect x="-40" y="-44" width="80" height="102" rx="8"/><path d="M-18 -44 V-56 H18 V-44 Z" fill="currentColor"/><path d="M-24 -14 l7 8 12 -14 M8 -10 H24 M-24 14 l7 8 12 -14 M8 18 H24 M-24 42 H24"/></g>
+ <!-- folding camp chair: seat, back, crossed legs, cup holder -->
+ <g id="chair" class="ln" stroke-width="6"><path d="M-46 -66 H46 L40 0 H-40 Z"/><path d="M-40 0 L-48 18 H48 L40 0"/><path d="M-62 -18 H-44 M44 -18 H62"/><path d="M-46 18 L40 66 M46 18 L-40 66"/><path d="M-62 -18 V66 M62 -18 V66"/><path d="M62 -18 h22 l-3 24 h-16 l-3 -24"/></g>
+ <g id="flag" class="ln" stroke-width="6"><path d="M-6 52 V-62"/><path d="M-6 -62 L46 -43 L-6 -24 Z" fill="currentColor"/><path d="M-46 54 C-30 44 22 44 38 54 C22 64 -30 64 -46 54 Z"/><circle cx="58" cy="42" r="12"/></g>
+ <g id="acorn" class="ln"><path d="M-94 56 C -90 135 -48 201 0 230 C 48 201 90 135 94 56" stroke-width="20"/><path d="M-58 52 C -60 110 -38 158 -6 186" stroke-width="10" stroke-dasharray="22 20"/><path d="M-120 30 C -130 -60 -60 -100 0 -100 C 60 -100 130 -60 120 30 C 60 52 -60 52 -120 30 Z" stroke-width="20"/><path d="M-92 -36 L-8 38 M-52 -78 L76 36 M6 -82 L104 6 M92 -36 L8 38 M52 -78 L-76 36 M-6 -82 L-104 6" stroke-width="7"/><path d="M0 -100 C 0 -140 20 -170 52 -182" stroke-width="20"/></g>
+ <!-- dogwood-style bloom for the sister crest; two-leaf oak twig for the cousin crest -->
+ <g id="petal" class="ln"><path d="M0 -34 C -84 -96 -92 -196 -22 -214 L0 -192 L22 -214 C 92 -196 84 -96 0 -34 Z" stroke-width="20"/><path d="M0 -70 V-150" stroke-width="10" stroke-dasharray="22 20"/></g>
+ <g id="bloom"><use href="#petal"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(270)"/><g fill="currentColor"><circle r="13"/><circle cx="24" r="9"/><circle cx="-24" r="9"/><circle cy="24" r="9"/><circle cy="-24" r="9"/></g></g>
+ <!-- an open playing jersey, 1000 x 1000 -->
+ <path id="jersey" d="M330 60 C 390 130 610 130 670 60 L 850 128 L 985 372 L 822 452 L 772 372 V 962 H 228 V 372 L 178 452 L 15 372 L 150 128 Z"/>
+</defs></svg><div id="root"></div>
+<script>
+const NAVY='#1F3A5F',GOLD='#B0782A',FOREST='#204D39',RUST='#8F3F26',COURT='#1F5E4A';
+const T=(x,y,c,s,f,t,ls=0,extra='')=>`<text x="${x}" y="${y}" text-anchor="middle" class="${c}" font-size="${s}" fill="${f}" letter-spacing="${ls}" ${extra}>${t}</text>`;
+const add=(id,w,h,vw,vh,body)=>root.insertAdjacentHTML('beforeend',`<div class="wrap" id="${id}"><svg width="${w}" height="${h}" viewBox="0 0 ${vw} ${vh}">${body}</svg></div>`);
+const root=document.getElementById('root');
+const L=(y,c)=>`<line x1="80" y1="${y}" x2="920" y2="${y}" stroke="${c}" stroke-width="6"/>`;
+const front=(id,ic,it,w,c,s=70)=>add(id,1800,1100,600,366,`<use href="#${ic}" transform="translate(300 ${ic=="chair"?76:82}) scale(${ic=="chair"?.86:1})" style="color:${GOLD}"/>`+T(300,218,'i',s,c,it)+T(300,300,'b',44,GOLD,w,13));
+// data-w = fit the line to that width by font size (never stretched)
+const fit=(y,c,max,f,t,w,ls=-3)=>T(500,y,c,max,f,t,ls,`data-w="${w}"`);
+
+// 1. ASSISTANT COACH (varsity arch, navy + gold)
+front('ac_front','whistle','Assistant Coach','COMMITTEE',NAVY,66);
+add('ac_back',3000,3000,1000,1000,`<path id="acarc" d="M 60 300 Q 500 70 940 300" fill="none"/>
+ <text class="g" font-size="112" text-anchor="middle" fill="${NAVY}" stroke="${NAVY}" stroke-width="4"><textPath href="#acarc" startOffset="50%">ASSISTANT</textPath></text>`
+ +fit(500,'g',260,NAVY,'COACH',800,4).replace('<text','<text stroke="#1F3A5F" stroke-width="13" stroke-linejoin="round"')+`<use href="#whistle" transform="translate(500 612) scale(1.25)" style="color:${GOLD}"/>`+L(720,NAVY)
+ +fit(805,'b',74,GOLD,'KNEW EVERY NAME BY WEEK TWO',820,5)+fit(890,'b',54,NAVY,'ALSO CARRIED THE CONES',620,8));
+
+// 2. TEAM MANAGER (checklist, forest + gold)
+front('tm_front','clip','Team Manager','COMMITTEE',FOREST);
+const item=(y,t,on)=>`<rect x="270" y="${y-46}" width="50" height="50" rx="7" fill="none" stroke="${FOREST}" stroke-width="6"/>`+(on?`<path d="M280 ${y-22} l13 16 32 -46" class="ln" stroke-width="9" style="color:${GOLD}"/>`:'')+`<text x="355" y="${y}" class="b" font-size="60" letter-spacing="4" fill="${FOREST}">${t}</text>`;
+add('tm_back',3000,3100,1000,1034,fit(90,'b',60,GOLD,'YES, I SENT THE SCHEDULE',780,6)+L(132,FOREST)+fit(320,'h',240,FOREST,'TEAM',640)+fit(478,'h',200,FOREST,'MANAGER',840)+T(500,602,'i',130,GOLD,'committee')+L(655,FOREST)
+ +item(745,'ROSTER',1)+item(825,'SNACK SIGN-UP',1)+item(905,'RAIN PLAN',1)+item(985,'MY OWN LUNCH',0));
+
+// 3. FOLDING CHAIR SOCIETY (rust + gold)
+front('fc_front','chair','Folding Chair','SOCIETY',RUST);
+add('fc_back',3000,3200,1000,1066,fit(90,'b',60,GOLD,'BOTH GAMES · ANY WEATHER',780,6)+L(132,RUST)+fit(320,'h',230,RUST,'FOLDING',840)+fit(520,'h',250,RUST,'CHAIR',780)+T(500,660,'i',140,GOLD,'society')+L(718,RUST)
+ +`<use href="#chair" transform="translate(500 860) scale(1.45)" style="color:${RUST}"/>`+fit(1040,'b',54,RUST,'SIDELINE CHAPTER · EVERY SATURDAY',840,5));
+
+// 4. GIMME COMMITTEE (court green + gold)
+front('gc_front','flag','Gimme','COMMITTEE',COURT,84);
+add('gc_back',3000,3200,1000,1066,fit(90,'b',60,GOLD,'INSIDE THE LEATHER · MORE OR LESS',820,5)+L(132,COURT)+fit(390,'h',290,COURT,'GIMME',840)+T(500,545,'i',140,GOLD,'committee')+L(606,COURT)
+ +`<use href="#flag" transform="translate(490 768) scale(1.9)" style="color:${COURT}"/>`+fit(960,'b',74,COURT,'THAT’S GOOD. PICK IT UP.',780,5)+fit(1040,'b',50,GOLD,'RULINGS FINAL UNTIL THE NEXT TEE',760,5));
+
+// 5-7. sibling crests, same system as bigbrother-oak.html
+function crest(id,word,ic,sc,fs){add(id,1800,1800,600,600,`<g style="color:${FOREST}" fill="${FOREST}"><circle cx="300" cy="300" r="284" fill="none" stroke="currentColor" stroke-width="18"/><path id="${id}p" d="M 106 300 A 194 194 0 0 1 494 300" fill="none"/>
+ <text class="g" font-size="${fs}" text-anchor="middle" stroke="${FOREST}" stroke-width="3"><textPath href="#${id}p" startOffset="50%">${word}</textPath></text><use href="#${ic}" transform="translate(300 ${ic=='acorn'?302:318}) scale(${sc*.93}) translate(0 -14)"/>
+ <text x="300" y="522" text-anchor="middle" class="b" font-size="60" letter-spacing="4">EST. 2027</text></g>`)}
+crest('bs_front','BIG SISTER','bloom',.6,78);crest('bc_front','BIG COUSIN','acorn',.72,76);
+function sib(id,word,art,a,b){add(id,3000,3200,1000,1066,`<g style="color:${FOREST}" fill="${FOREST}"><path id="${id}p" d="M 70 330 Q 500 40 930 330" fill="none"/><text class="g" font-size="112" text-anchor="middle" stroke="${FOREST}" stroke-width="2"><textPath href="#${id}p" startOffset="50%">${word}</textPath></text>${art}
+ <line x1="120" y1="870" x2="880" y2="870" stroke="currentColor" stroke-width="6" stroke-dasharray="22 16" stroke-linecap="round"/>`+T(500,950,'b',62,FOREST,a,9)+T(500,1032,'b',46,FOREST,b,12)+'</g>')}
+sib('bs_back','BIG SISTER',`<g transform="translate(420 545)"><path class="ln" d="M-41 192 C -36 230 -20 262 6 292" stroke-width="13"/><path class="ln" d="M-24 254 C 26 200 82 206 112 230 C 80 270 26 280 -24 254 Z" stroke-width="12"/><use href="#bloom" transform="rotate(12) scale(.98)"/></g><use href="#acorn" transform="translate(735 660) rotate(14) scale(.62)"/>`,'SHOWING SOMEONE SMALL','HOW IT’S DONE');
+sib('bc_back','BIG COUSIN',`<use href="#acorn" transform="translate(345 520) rotate(-10) scale(1.02)"/><use href="#acorn" transform="translate(590 590) rotate(8) scale(.8)"/><use href="#acorn" transform="translate(775 690) rotate(18) scale(.5)"/>`,'SAVING A SEAT','AT THE KIDS’ TABLE');
+// front-only sweatshirt art: larger, one print
+add('bsw_front',3000,2900,1000,966,`<g style="color:${FOREST}" fill="${FOREST}"><path id="bswp" d="M 70 330 Q 500 40 930 330" fill="none"/><text class="g" font-size="118" text-anchor="middle" stroke="${FOREST}" stroke-width="3"><textPath href="#bswp" startOffset="50%">BIG SISTER</textPath></text>
+ <g transform="translate(420 545)"><path class="ln" d="M-41 192 C -36 230 -20 262 6 292" stroke-width="13"/><path class="ln" d="M-24 254 C 26 200 82 206 112 230 C 80 270 26 280 -24 254 Z" stroke-width="12"/><use href="#bloom" transform="rotate(12) scale(.98)"/></g><use href="#acorn" transform="translate(735 660) rotate(14) scale(.62)"/>`+T(500,945,'b',74,FOREST,'EST. 2027',12)+'</g>');
+
+// 8-9. sign-the-jersey posters, 3:4 (18x24) and 2:3 (24x36), 150 dpi here; render at 2x for print
+function poster(id,r,bg,ink,acc,top,big,foot,chest){const W=1800,H=Math.round(W*r);const js=1500,jx=150,jy=(H-js)/2+(r>1.4?60:70);
+ add(id,W,H,W,H,`<rect width="${W}" height="${H}" fill="${bg}"/><rect x="60" y="60" width="${W-120}" height="${H-120}" fill="none" stroke="${ink}" stroke-width="7"/><rect x="82" y="82" width="${W-164}" height="${H-164}" fill="none" stroke="${acc}" stroke-width="3"/>`
+ +T(900,jy-45,'h',200,ink,big,-3,'data-w="1360"')+T(900,jy-262,'b',58,acc,top,16)
+ +`<g transform="translate(${jx} ${jy}) scale(1.5)"><use href="#jersey" fill="#FFFDF8" stroke="${ink}" stroke-width="9" stroke-linejoin="round"/><path d="M308 74 C 372 168 628 168 692 74" fill="none" stroke="${acc}" stroke-width="7"/><path d="M252 928 H748" stroke="${acc}" stroke-width="7"/><path d="M36 366 L176 434 M964 366 L824 434" stroke="${acc}" stroke-width="7" stroke-linecap="round"/>`
+ +`<text x="500" y="250" text-anchor="middle" class="g" font-size="84" letter-spacing="8" fill="${ink}" stroke="${ink}" stroke-width="2">${chest}</text></g>`
+ +T(900,jy+js+78,'i',76,ink,foot))}
+for(const [s,r] of [['18x24',4/3],['24x36',1.5]]){
+ poster('coach_'+s,r,'#F3EBDB',NAVY,GOLD,'SIGNED BY THE WHOLE TEAM','Thank you, Coach','We were listening the whole time.','COACH');
+ poster('team_'+s,r,'#EDE6D6',FOREST,GOLD,'SIGNED BY THE WHOLE TEAM','Always on our team','Wherever you play next.','TEAMMATE');}
+document.fonts.ready.then(()=>{document.querySelectorAll('[data-w]').forEach(t=>{const w=+t.dataset.w,s=+t.getAttribute('font-size');const b=t.getBBox().width;const k=Math.min(1,w/b);t.setAttribute('font-size',s*k);t.setAttribute('letter-spacing',(+t.getAttribute('letter-spacing'))*k)})});
+</script></body></html>

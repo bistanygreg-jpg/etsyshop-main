@@ -1192,3 +1192,6 @@ Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's ti
 - Wrote `research/2026-12-22_weekly-brief.md`: $128.55 of $1,000; no printable order on HOLIDAY20; Etsy Ads shows 1 order on $7.40; TikTok 369 views, all videos under 150.
 - Wrote the January–March lineup owed since Dec 15 (keep Easter Jan 18 and Communion Feb 22; tooth fairy pages go into the live kit, not a new listing, per the Dec 13 board rule). Removed the one-off line from Reach's skill.
 - Milo check first pass; picked Kit (free) for sign-ups; drafted 3 pitches. No spending, no approval card.
+
+## Dec 22, 2026 (project thread: validation batch)
+The owner asked for new products, even unpublished, to test demand from the Muse and Milo research. Designed 9 Printify products (assistant coach, team manager, folding chair and gimme tees; Big Sister and Big Cousin crest tees; front-only Big Sister sweatshirt; two sign-the-jersey posters) and built 3 fillable printables (soccer awards, basketball awards, Team Manager Starter Kit). Nothing is listed. The printables stay on hold under the Dec 13 rule. See `products/validation/2026-12-22/README.md`.
