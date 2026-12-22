@@ -43,6 +43,20 @@ Hawk updates this every Monday and mirrors it to HQ (`shop/ledger`, plus the "Sp
 
 **Read:** both orders made money on their own (about +$16 Etsy, about +$9 eBay). Ads and boosts (about $24 in total, some estimated) and listing fees put the shop slightly negative. If the two capped estimates come in lower, the net improves by up to $15.
 
+## As of Mon Dec 21, 2026 (Hawk)
+
+No new orders since Dec 13. Lines up to Dec 14 are unchanged (table below); added this week:
+
+| | Item | Amount | Basis |
+|---|---|---|---|
+| Out | Etsy Ads Dec 15-21 ($1/day budget) | ~$7.00 | **Estimate = the cap**; real spend is likely lower |
+| Out | Etsy listing fees, 5 new listings Dec 18-21 | ~$1.00 | Estimate (5 x $0.20) |
+| | **Total in** | **$128.55** | |
+| | **Total out** | **~$150.34** | |
+| | **Net** | **~-$21.79** | About $38 of room under the $60 loss limit |
+
+Etsy Ads end Dec 23 (about $2 more at most).
+
 ## Weekly update (Hawk, Mondays)
 1. Add each new order to Money in (Etsy amount excl. tax) and its Printify cost (`GET /v1/shops/29591075/orders.json`, `total_price` + `total_shipping`, in cents).
 2. Etsy fees: use the Mac's read of Shop Manager → Finances → Payment account (fees and taxes) when available; otherwise the estimate formula above.

@@ -1173,3 +1173,6 @@ Mac agent silent since Nov 25 (3 runs missed). Pre-scheduled TikToks went out (H
 
 ## Dec 21, 2026 (Bob, daily run)
 Published Date Night Co-Chair (https://www.etsy.com/listing/4645616401), queued its photo-1 row, logged in log.md and change-tracker. Hundred Day Club is next (Dec 22, growth-plan test). No new build or redesign.
+
+## Dec 21, 2026 (Hawk, weekly check)
+- $128.55 from 2 orders (no new ones), 14% of the $900 Dec 24 checkpoint. Net about -$21.79 (ads and listing fees estimated). 19 Etsy visits and 0 orders Dec 15-21 (Mac-side read quoted on HQ); TikTok 369 views (807 the week before). Mac job is skipping the upload queue and stats. Wrote `hawk/test-cards.md` and the first Monday digest (growth plan); queued the announcement fix and stats read.
