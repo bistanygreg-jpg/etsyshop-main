@@ -35,3 +35,11 @@
 - Christmas Eve box bundles (Payhip, Canva-editable): $11–13.
 - 100th day bundles: about $5.99; Etsy SVG sets $1.65–3.00.
 - (Dec 8) Classroom Valentines on Etsy: mostly $2–4, premium $6–8; Walmart printed 24-pack $13.89. 100th Day: Payhip $5.99, WeAreTeachers $7.99–10.99. Last-minute Christmas printables $2.80–8.99. (Web search snippets)
+
+## Dec 22 (web search snippets, low–medium)
+- NYE kids kits: $6.09 (bags + bingo), $9 and $15 packs, about $2 at the low end; free bag labels.
+- Christmas Eve box: $5 (7 pages) to $15 (three-kit bundle); Payhip Canva sets $10.99–12.99.
+- Santa letter + Nice List: $2.99–5.99. Kids' wish list/letter: about $3.74–4.84.
+- Tooth fairy files $1–7. Easter clue sets $2–6, one at $10. Communion thank-you $6–8, invitations $7.50.
+- Leprechaun letters $2.46–4.99. Birthday interview $1–3.
+- Team planner $4.63; coach kit $4.99; award sets $4.40–10; assistant coach shirts $19.99–29.79.

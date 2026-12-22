@@ -51,3 +51,12 @@ Since Nov 10 the owner wants shirts and sweatshirts only. Ranked for the Christm
 2. Room Parent Committee tee (T31): Jan–Feb (medium–low).
 3. Soup Season Society tee (T32): January cozy (low–medium).
 NYE kids kit: rebuild Dec 3 if the PDF isn't found by Dec 2.
+
+## Dec 22 (Reach brief #7)
+| Idea | Price | Why | Confidence |
+|---|---|---|---|
+| Big Sister acorn crest toddler tee (T39) | $26.99 | Pairs with the Big Brother draft; siblings are what sells | Medium |
+| Front-only Big Sister toddler sweatshirt | $29.99 | Pairs with front-only Big Brother; above the $28.99 floor | Medium–low |
+| One-thread embroidered sibling sweatshirt (T43) | cost check first | Embroidery leads the big-brother search (Mac, Dec 22) | Medium demand, margin unknown |
+
+Printables: no new ones until one sells (board, Dec 13); Easter (Jan 18) and Communion (Feb 22) excepted. Coach and team ideas are scored in the Dec 22 brief, full check by Jan 11. Correction: Easter 2027 is Mar 28, not Apr 4.

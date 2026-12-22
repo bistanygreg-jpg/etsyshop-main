@@ -1187,3 +1187,8 @@ Published Date Night Co-Chair (https://www.etsy.com/listing/4645616401), queued 
 
 ## Dec 22, 2026 (Bob, 1:13 PM run)
 Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's titles weren't in, so it has the current teacher-worded one. Built the Big Brother acorn crest toddler tee draft (6b2abec41902acb66406b9e2, $26.99) and its worn kit; made the worn-kit scripts take per-blank settings. Queued the Hundred Day photo row and marked the Love Letter pair photo TODAY FIRST. eBay front-only sweatshirt still not on eBay (Dec 23 Chrome step). No redesigns.
+
+## Dec 22, 2026: Reach weekly brief 7 (scheduled run)
+- Wrote `research/2026-12-22_weekly-brief.md`: $128.55 of $1,000; no printable order on HOLIDAY20; Etsy Ads shows 1 order on $7.40; TikTok 369 views, all videos under 150.
+- Wrote the January–March lineup owed since Dec 15 (keep Easter Jan 18 and Communion Feb 22; tooth fairy pages go into the live kit, not a new listing, per the Dec 13 board rule). Removed the one-off line from Reach's skill.
+- Milo check first pass; picked Kit (free) for sign-ups; drafted 3 pitches. No spending, no approval card.

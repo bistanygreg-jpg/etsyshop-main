@@ -242,3 +242,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - Dec 21, Reel: no new build needed (Dec 22–24 already READY TO POST, 8/8); Reach Dec 20 promo rec queued for the Dec 25 build.
 - 2026-12-22 Archie: Dropbox and calendar empty; fixed NYE 12-page leftovers before the Dec 26-27 posts; synced CLAUDE.md; closed 2 setup to-dos. TikTok Dec 20-21 unconfirmed, recheck Dec 23.
 - Dec 22, Bob: published Hundred Day Club (4646399068); built the Big Brother acorn crest toddler tee draft + worn kit; Muddy Paws next (Dec 23).
+- 2026-12-22 Reach: brief 7 (deep dive D22–D24, owed Jan–Mar lineup, Milo first pass, Kit picked for email, 3 pitches). Hand-offs: Penny (Hundred Day title A; tooth fairy as update, not new listing), Shout (ads off Christmas items Dec 24), Bob (T39, front-only Big Sister, T43 cost check), Hawk (Ads figure), Mac (email form, Insights).

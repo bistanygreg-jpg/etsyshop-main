@@ -28,3 +28,5 @@
 | Dec 8 | Bundle ladder | $19.99 Complete Bundle not listed | Full Christmas bundles $10–13+ | List before Dec 15 | Penny / Mac |
 | Dec 8 | Reviews | 1 order, 0 reviews | Top sellers show hundreds | Ask nothing fake; deliver well; follow-up message is Etsy's own | – |
 | Dec 1 | Etsy search | 0 visits from Etsy search | – | Titles, photos, attributes | Penny |
+
+- Dec 22 weekly: **confirmed** for 3 weeks, the gap is being found, not price on printables: HOLIDAY20 brought no Etsy order; the only Etsy order is attributed to Etsy Ads (HQ, medium).

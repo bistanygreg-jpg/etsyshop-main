@@ -31,3 +31,5 @@
 | Nov 7 | Adult tees | $13–25 competitors | We sit at the top ($23.99+) | Reach | Medium |
 
 Full older table: `research/pricing-benchmarks.md`.
+
+- Dec 22 (web snippets, low–medium): Easter clues $2–6; Communion thank-you $6–8; tooth fairy files $1–7; team planner/coach kit $4.63–4.99; assistant coach shirts $19.99–29.79.

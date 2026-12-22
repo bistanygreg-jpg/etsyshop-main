@@ -107,3 +107,10 @@ Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100t
 - T40 **Big Cousin acorn crest**, year-round.
 - T41 **Black lab dad** golf or porch tee using the master engraving, for Father's Day.
 - T42 **Golf grandpa** tee with an original flag-and-acorn crest, Father's Day.
+
+## Dec 22 (Reach rank of unbuilt ideas)
+1. T39 Big Sister acorn crest · 2. T43 (below) · 3. T42 golf grandpa (build by April) · 4. T19 Dirt Therapy Society (spring) · 5. T40 Big Cousin acorn crest · 6. T41 black lab dad (hold to May; it would compete with Muddy Paws) · 7. T22 S'mores Supervisor (summer) · 8. T29 (overlaps the live 100 Days teacher tee)
+
+| ID | Idea | Product | Season | Why |
+|---|---|---|---|---|
+| T43 | **One-thread embroidered sibling sweatshirt**: original crest, "Big Brother" / "Big Sister", no Santa | Toddler/youth sweatshirt (cost check first) | Year-round | Embroidery leads the big-brother search (Mac read Dec 22) |

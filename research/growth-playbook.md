@@ -31,3 +31,9 @@ Each action names the agent that owns it. Evidence: [ListingView, Etsy algorithm
 - First sale ($89.56). Etsy search still sends 0 visits; printables get TikTok views (NYE 88) but ~1 Etsy view each.
 - Priorities: list the $19.99 Complete Bundle before HOLIDAY20 (Dec 15); Google-friendly titles; printables-only push Dec 15–23; NYE lead Dec 26–31.
 - January: classroom Valentines and 100th Day printables live by Jan 5, pins in early January.
+
+## Dec 22 (Reach brief #7)
+- Etsy Ads: 1,910 views, 23 clicks, 1 order, $7.40 (30 days). Keep the budget, move it to in-season listings; drop Christmas items Dec 24.
+- TikTok: all Dec 15–22 videos under 150 views (best 91). Test identity hooks with worn product and real motion.
+- Best times Dec 23–29: 10 AM, 6 PM, 12 PM ET; weekends about 40% lower (Metricool).
+- Email: Kit free plan, its shared postal address, never linked from Etsy.

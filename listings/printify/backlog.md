@@ -71,3 +71,10 @@ Hold #3 until HQ says otherwise. Mark each item **built** with the product id.
 Rules for P1 (owner, Dec 6): **new listing only, never edit the live Big Sister/Big Brother/Big Cousin listings.** Test the name slot with a 3-letter and an 11-letter name ("Mia" / "Alexandria") so both look right on the mockup. Check whether the Printify API can turn on personalization; if it can't, build the draft by API and add a Mac job step (`docs/shout-chrome-posting.md`) to switch on Personalization for that one product in Printify's editor (name + year fields, character limits), then publish it as the day's 1 listing. If it gets views or a sale within 2 weeks, add personalized Big Brother, Big Cousin and Grandma/Grandpa versions.
 
 - Dec 22 (Bob): built the Big Brother acorn crest toddler tee (6b2abec41902acb66406b9e2, draft). Sibling next: Big Sister and Big Cousin in the same style (trend list T39, T40).
+
+## Reach, Dec 22 (after the current draft queue)
+| Order | Item | Price | Note |
+|---|---|---|---|
+| 1 | Big Sister acorn crest toddler tee (T39) | $26.99 | pairs with 6b2abec41902acb66406b9e2 |
+| 2 | Front-only Big Sister toddler sweatshirt | $29.99 | pairs with 4645778550 |
+| 3 | Embroidered one-thread sibling sweatshirt (T43) | TBD | check cost and 20% floor first; no sample |

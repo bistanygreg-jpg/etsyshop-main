@@ -33,6 +33,9 @@
 | D19 | **Classroom Valentine cards** on Etsy mostly $2–4, premium $6–8; "editable" is the key filter. Printed 24-packs at Walmart cost $13.89. (Web search, Dec 8) | Medium | An editable 3-design set at $4.99, live by Jan 5. | Bob / Penny |
 | D20 | **100th Day packs** $5.99 (crown + badges + bracelets) to $10.99 bundles; free crowns are common. (Web search, Dec 8) | Medium | A paid kit needs 4+ parts; pair with our 100 Days teacher tee. | Bob |
 | D21 | **Printables get social views but no Etsy views:** NYE kit best TikTok of the week (88) while printables had ~1 Etsy view each. (Hawk / Mac, Dec 3–7) | Medium (small numbers) | Discovery is the gap, not the product: Google-friendly titles, Pinterest pins, and the bundle as a HOLIDAY20 headliner. | Penny / Shout |
+| D22 | **HOLIDAY20 and 10 live printables brought no Etsy order** (Dec 15–22), on about 15–19 visits a week. The limit is traffic, not price. (HQ, Dec 22) | High for the fact, medium for the cause | Don't add sales; get found. | Penny / Shout |
+| D23 | **Etsy Ads shows 1 order, $81.98, on $7.40** (Nov 22–Dec 22), matching our only Etsy order. (Ads screen, Dec 22) | Medium (one order) | Keep the small existing budget on in-season items; no increase. | Shout / Hawk |
+| D24 | **Easter clues $2–6, Communion thank-you sets $6–8, tooth fairy files $1–7, leprechaun letters $2.46–4.99**; free versions are common for all. (Web search, Dec 22) | Low–medium | Keep $4.99 Easter and Communion; skip St. Patrick's. | Penny |
 
 Sources:
 - [Printify: sell digital downloads](https://printify.com/blog/how-to-sell-digital-downloads-on-etsy/)
@@ -53,7 +56,7 @@ Sources:
    - New Year's Eve for kids: peak Dec 20–31; list by Dec 5
    - Valentine's classroom cards: peak late Jan–Feb 13; list by Jan 5
    - 100th day of school: peak mid–late Jan to Feb; list by Jan 5
-   - Easter hunt clues: list by Feb 20
+   - Easter hunt clues: list by Jan 18 (Easter is Sun Mar 28, 2027)
    - Tooth Fairy: evergreen
 3. **Competitor read, top 5 per product, from web search results only.** Etsy pages are bot-protected, so never scrape them. Record:
    - price
@@ -77,3 +80,4 @@ Sources:
 | Nov 24 | Our own HQ data | The approved $19.99 bundle was still unpublished 6 days later because its PDFs weren't saved anywhere an agent could reach. | Lesson: every built sellable file gets a logged private location the day it's built. |
 | Dec 1 | Owner's Etsy action plan (PDF) | Google, not Etsy search, is where our visits come from; the 2 most-viewed listings were both Big Cousin. | Yes: copy rewritten for Google and AI search on all 46 shirts and 3 printables (Dec 1). |
 | Dec 8 | Our own HQ data | The approved $19.99 Complete Bundle was still not on Etsy 3 weeks after approval (Mac check Dec 7). | Lesson: every approved product gets a named owner for the final listing click and a date. Now the Mac's queue item. |
+| Dec 22 | Our own repo | The Dec 15 one-off (January–March lineup) was never written, and nothing flagged it. | Lesson: check one-off items at each weekly brief. |
