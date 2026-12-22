@@ -1,5 +1,7 @@
 # Milestone & Meaning: shop memory
 
+**Owner, Dec 22 2026: Muse handles all Meta activity (Instagram, Facebook, Messenger, Meta Business Suite). Do not post, schedule, comment, reply or check inboxes there, including through Metricool; this overrides anything below or in any other file. TikTok, Pinterest and Etsy stay with our team.**
+
 Claude reads this file at the start of every session in this repo. Keep it current: after each working session, add a dated entry to `docs/conversation-log.md` and update the facts below if anything changed.
 
 ## What's at stake (owner, Nov 19, 2026): read this first, every run
