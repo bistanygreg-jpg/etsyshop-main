@@ -25,7 +25,7 @@ STATUS: READY TO POST
 | Wed Dec 23, 7 PM | humor `13-bedtime` | humor job |
 | Thu Dec 24, 9 AM | `reels-v2/nts-christmaseve` (full price $14.99) | pack |
 | Fri Dec 25 | none | – |
-| Sat Dec 26, 10 AM | **Reel builds Dec 25:** NYE "early midnight" story (Reach rec), NYE kit $5.99 | Reel adds the row |
+| Sat Dec 26, 10 AM | `reels-v2/nye-early` (built Dec 22; NYE kit $5.99, 6 pages) | pack ("Dec 22 build-ahead") |
 | Sun Dec 27, 10 AM | ~~`reels-v2/nyefill`~~ **dropped (says 12 pages)** | – |
 
 ## 2. Instagram + Facebook (Meta Business Suite; add the eBay line to FB and IG captions)

@@ -1,5 +1,5 @@
 # Voice (cb-2), captions, render, mux and gate-check each "Nothing to ship" video.
-set -e; R=/home/user/etsyshop-main/social/reels-v2; S=/tmp/claude-0/s/504356383960/scratchpad
+set -e; R=/home/user/etsyshop-main/social/reels-v2; S=${S:-/tmp/claude-0/s/504356383960/scratchpad}
 for id in ${IDS:-nts-megabox nts-santaletter nts-lastday nts-christmaseve}; do
  cd $R/$id
  [ -f vo.wav.json ] || $S/cbx/bin/python ../tools/vo_cb.py vo.json vo.wav >/dev/null 2>&1

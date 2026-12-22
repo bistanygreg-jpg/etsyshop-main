@@ -1181,3 +1181,6 @@ Published Date Night Co-Chair (https://www.etsy.com/listing/4645616401), queued 
 - Dropbox empty; Metricool calendar empty. IG, FB and Pinterest posts through Dec 21 are out. TikTok Dec 20–21 posts not in Metricool yet (unconfirmed, not reposted; recheck Dec 23).
 - Fixed a wrong claim waiting to post: the Dec 26–27 NYE rows in `wk-dec21-plan` said 12 pages with hats and crowns; the live kit is 6 pages. Also cancelled the old Mac "6 → 12 pages" upload row and noted the NYE listing copy.
 - CLAUDE.md: NYE kit stays 6 pages; front-only Big Brother toddler sweatshirt live (4645778550). HQ: closed the resolved Reel and Archie setup to-dos.
+
+## Dec 22, 2026 (Reel, 9:37 AM run)
+- Tomorrow (Wed Dec 23) was already built and scheduled. Built ahead: `nye-early` for Sat Dec 26 10 AM (replaces the dropped 12-page `nyefill`; says 6 pages, $5.99; 8/8, READY TO POST) and `hundredday` for Sun Jan 3 10 AM (8/8, ON HOLD until the Etsy listing is live; Reach Dec 21 promo rec 'honest Hundred Day Club post once live'). No Mixtape build (Riff's week is built). Not Friday.

@@ -66,6 +66,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Dec 6 | Mega Bundle A/B re-rendered at $14.99 with the Etsy CTA (to-do t-reel-megabox-price-dec5 done). Built the sibling-announcement TikTok (Big Sister + Big Brother toddler sweatshirts) for Mon 10 AM, last shirt push before Dec 8, gate 8/8. |
 | Dec 7 | Built Tue Dec 8 10 AM TikTok "last day to order" (toddler reveal sweatshirts, gift-box reveal), gate 8/8; also the Dec 8 6 PM IG/FB Reel. No Mixtape kit (owner has no role). |
 | Dec 8 | Built Sat Dec 12 reindeer-food TikTok ahead (cb-2 voice, real tag crop), gate 8/8; Dec 9 Mega Bundle A already built. |
+- Dec 22, Reel: built ahead `nye-early` (Sat Dec 26, READY TO POST) and `hundredday` (Sun Jan 3, ON HOLD until the Etsy listing is live), both 8/8; Dec 23 was already scheduled.
 
 ## Archie activity log
 
