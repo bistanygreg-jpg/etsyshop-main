@@ -4,6 +4,8 @@
 
 Claude reads this file at the start of every session in this repo. Keep it current: after each working session, add a dated entry to `docs/conversation-log.md` and update the facts below if anything changed.
 
+**Owner, Dec 22 2026: one scheduled run.** Mack's daily run in the Milestone and Meaning project (1:12 PM ET) starts every other agent. Order, days and job files: `docs/mack-daily-run.md`. No agent has its own schedule any more, in the cloud or on the Mac, and no one creates another one. Any older time, "workspace session" or separate run named below is history.
+
 ## What's at stake (owner, Nov 19, 2026): read this first, every run
 
 **If the shop doesn't sell and hit the goal, the owner can't keep paying for the Claude subscription that runs this team.** The team only exists while the shop earns. So:
@@ -211,6 +213,8 @@ Subagent definitions are in `.claude/agents/`. Research lives in `research/`, li
 - **From Nov 16 (owner): less Christmas, more trend-led items.** Each daily batch has at most 1 Christmas or family-reveal item (only until Dec 8) and at least 2 trend-led or year-round items from `research/trend-list.md` (Christmas cookie crew, funny Christmas animals, cozy winter, pickleball, parent humor, teacher team shirts, New Year, Valentine's). Original wording only, no IP.
 
 ## Autopilot (scheduled tasks, all ET) and the no-cost rule
+
+**Replaced Dec 22:** the table below shows the old separate schedules. The live order is in `docs/mack-daily-run.md`.
 
 | Agent | Run | Schedule |
 |---|---|---|

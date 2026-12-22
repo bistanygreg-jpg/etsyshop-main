@@ -12,6 +12,8 @@
 
 All seven agents run on autopilot as scheduled tasks; the times are in CLAUDE.md. Each agent also has a subagent file in `.claude/agents/<name>.md`, so it can run unattended (for example as a scheduled task).
 
+**Owner, Dec 22 2026: one scheduled run.** Mack's daily run in the Milestone and Meaning project (1:12 PM ET) starts every other agent. Order, days and job files: `docs/mack-daily-run.md`. No agent has its own schedule any more, in the cloud or on the Mac, and no one creates another one. Any older time, "workspace session" or separate run named below is history.
+
 ## Escalation policy (all agents)
 
 Every agent tries to solve a problem on its own before bringing it to the owner.
