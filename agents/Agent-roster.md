@@ -241,3 +241,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-21 Archie: Dropbox empty, calendar empty; Dec 19–20 posts out (TikTok 3, IG 5, FB 4, Pinterest 4). Only miss: Dec 20 Morning Walk TikTok, already re-slotted Dec 27 by Shout. CLAUDE.md matches HQ.
 - Dec 21, Reel: no new build needed (Dec 22–24 already READY TO POST, 8/8); Reach Dec 20 promo rec queued for the Dec 25 build.
 - 2026-12-22 Archie: Dropbox and calendar empty; fixed NYE 12-page leftovers before the Dec 26-27 posts; synced CLAUDE.md; closed 2 setup to-dos. TikTok Dec 20-21 unconfirmed, recheck Dec 23.
+- Dec 22, Bob: published Hundred Day Club (4646399068); built the Big Brother acorn crest toddler tee draft + worn kit; Muddy Paws next (Dec 23).

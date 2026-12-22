@@ -1,0 +1,43 @@
+{
+ "name": "Big Brother, Est. 2027",
+ "kicker": "Lookout duty",
+ "feel": [
+  "He's the big one now.",
+  "On lookout duty."
+ ],
+ "back_line": "Oak leaf and acorn \u00b7 printed on the back",
+ "close": "For the boy<br>who got promoted.",
+ "blankLine": "Toddler tee \u00b7 front + back",
+ "coloursTitle": "White or Athletic Heather",
+ "fitLine": "Toddler sizes 2T to 5T",
+ "bullets": [
+  "Small chest crest, big back print",
+  "Bella+Canvas 3001T toddler tee",
+  "Toddler sizes 2T to 5T",
+  "Stitched-look art, printed",
+  "Made to order for you"
+ ],
+ "cameras": {
+  "model": 99203,
+  "back": 99202,
+  "front": 99201,
+  "size": 118963
+ },
+ "palette": {
+  "ink": "#204D39",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "white",
+   "label": "White"
+  },
+  {
+   "key": "athletic heather",
+   "label": "Athletic Heather"
+  }
+ ],
+ "colour_index": 0
+}

@@ -13,7 +13,7 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Pass (proposed):** 1 order, or 15 views and 2 favourites in a version's 7 days.
 - **Kill (proposed):** under 5 views across the 14 days.
 - **Clock:** starts the day it publishes (planned Tue Dec 22).
-- **Result:** not started. Waiting on Penny's two titles.
+- **Result:** not started. Published Dec 22 (https://www.etsy.com/listing/4646399068) with the teacher-worded title; start the clock when Penny sets version A.
 
 ## Open 2: eBay as a wider audience
 - **Who:** eBay gift shoppers.

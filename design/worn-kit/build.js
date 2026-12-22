@@ -24,7 +24,7 @@ const photos = {
    <div class="txt"><div class="i" style="font-size:118px;line-height:1.05">${cfg.feel[0]}</div><div class="h" style="font-size:132px;margin-top:24px">${cfg.feel[1]}</div>
     <div style="width:160px;height:8px;background:${P.accent};margin:70px 0"></div>
     <div class="k" style="font-size:54px;color:${P.ink};letter-spacing:.12em;line-height:1.3">${cfg.name}</div>
-    <div class="k" style="font-size:40px;color:${P.accent};margin-top:16px;letter-spacing:.12em">Comfort Colors tee · front + back</div></div>`,
+    <div class="k" style="font-size:40px;color:${P.accent};margin-top:16px;letter-spacing:.12em">${cfg.blankLine || 'Comfort Colors tee · front + back'}</div></div>`,
   // 2. Back statement
   '02-back': `<style>${base}.img{position:absolute;inset:0;width:2000px;height:2000px;object-fit:cover;transform:scale(1.35);transform-origin:50% 36%}</style>
    <img class="img" src="${A('back_' + first + '.jpg')}">
@@ -33,14 +33,14 @@ const photos = {
   '03-colours': `<style>${base}.g{position:absolute;left:40px;right:40px;top:200px;display:grid;grid-template-columns:repeat(${cfg.colours.length},1fr);gap:20px}
    .g div{height:1600px;overflow:hidden;border-radius:24px;background:#fff;position:relative}.g img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.6);transform-origin:50% 30%}
    .g span{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-weight:700;font-size:52px;letter-spacing:.15em;color:${P.ink};text-transform:uppercase}</style>
-   <div style="position:absolute;left:0;right:0;top:70px;text-align:center" class="h"><span style="font-size:90px">${cfg.colours.length} soft, garment-dyed colours</span></div>
+   <div style="position:absolute;left:0;right:0;top:70px;text-align:center" class="h"><span style="font-size:90px">${cfg.coloursTitle || cfg.colours.length + ' soft, garment-dyed colours'}</span></div>
    <div class="g">${cfg.colours.map(c => `<div><img src="${A('model_' + c.key + '.jpg')}"><span>${c.label}</span></div>`).join('')}</div>`,
   // 4. Detail + fit
   '04-detail': `<style>${base}.img{position:absolute;left:0;top:0;width:1250px;height:2000px;object-fit:cover;object-position:60% 40%;transform:scale(1.55);transform-origin:62% 45%}
    .side{position:absolute;left:1300px;right:70px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:56px}</style>
    <div style="position:absolute;left:0;top:0;width:1250px;height:2000px;overflow:hidden"><img class="img" src="${A('model_' + first + '.jpg')}"></div>
    <div class="side"><div class="h" style="font-size:96px">Made to<br><span class="i">live in</span></div>
-    ${['Small chest emblem, statement back', 'Garment-dyed Comfort Colors cotton', 'Relaxed unisex fit', 'Size down for a fitted look', 'Made to order for you'].map(t => `<div class="k" style="font-size:50px;color:${P.ink};letter-spacing:.08em">— ${t}</div>`).join('')}</div>`,
+    ${(cfg.bullets || ['Small chest emblem, statement back', 'Garment-dyed Comfort Colors cotton', 'Relaxed unisex fit', 'Size down for a fitted look', 'Made to order for you']).map(t => `<div class="k" style="font-size:50px;color:${P.ink};letter-spacing:.08em">— ${t}</div>`).join('')}</div>`,
   // 5. Size chart (Printify's own)
   '05-size': `<style>${base}img{position:absolute;inset:0;width:2000px;height:2000px;object-fit:contain;background:#fff}</style><img src="${A('size.jpg')}">`,
 };
@@ -73,7 +73,7 @@ const photos = {
 <div class="s" style="animation:on 1900ms 4700ms forwards;background:#fff"><img src="${A('back_' + first + '.jpg')}" style="position:absolute;left:-460px;top:160px;width:2000px;height:2000px;object-fit:cover;animation:push 1900ms 4700ms both">
  <div style="position:absolute;left:0;right:0;top:90px;text-align:center" class="k"><span style="font-size:54px;color:${P.accent};animation:in 400ms 4900ms both;display:inline-block">${cfg.back_line}</span></div></div>
 <div class="s" style="animation:in 1ms 6600ms forwards">${cuts}
- <div style="position:absolute;left:0;right:0;top:90px;text-align:center" class="k"><span style="font-size:52px;color:${P.ink}">${cfg.colours.length} colours · relaxed fit</span></div></div>
+ <div style="position:absolute;left:0;right:0;top:90px;text-align:center" class="k"><span style="font-size:52px;color:${P.ink}">${cfg.fitLine || cfg.colours.length + ' colours · relaxed fit'}</span></div></div>
 <div class="s" style="animation:in 400ms 9000ms both;background:${P.ink}">
  <div style="position:absolute;left:80px;right:80px;top:720px;text-align:center"><div class="i" style="font-size:96px;color:#fff;line-height:1.15">${cfg.close}</div>
  <div class="k" style="font-size:48px;color:${P.accentLight || '#FFD27A'};margin-top:70px;display:inline-block;animation:pulse 800ms 9400ms infinite">Shop on Etsy · link in bio</div></div></div>

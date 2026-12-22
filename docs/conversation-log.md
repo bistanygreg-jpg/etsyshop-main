@@ -1184,3 +1184,6 @@ Published Date Night Co-Chair (https://www.etsy.com/listing/4645616401), queued 
 
 ## Dec 22, 2026 (Reel, 9:37 AM run)
 - Tomorrow (Wed Dec 23) was already built and scheduled. Built ahead: `nye-early` for Sat Dec 26 10 AM (replaces the dropped 12-page `nyefill`; says 6 pages, $5.99; 8/8, READY TO POST) and `hundredday` for Sun Jan 3 10 AM (8/8, ON HOLD until the Etsy listing is live; Reach Dec 21 promo rec 'honest Hundred Day Club post once live'). No Mixtape build (Riff's week is built). Not Friday.
+
+## Dec 22, 2026 (Bob, 1:13 PM run)
+Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's titles weren't in, so it has the current teacher-worded one. Built the Big Brother acorn crest toddler tee draft (6b2abec41902acb66406b9e2, $26.99) and its worn kit; made the worn-kit scripts take per-blank settings. Queued the Hundred Day photo row and marked the Love Letter pair photo TODAY FIRST. eBay front-only sweatshirt still not on eBay (Dec 23 Chrome step). No redesigns.

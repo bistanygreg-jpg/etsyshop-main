@@ -100,3 +100,10 @@ Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100t
 | T36 | **Book Swap Society** (Jan–Feb reading resolutions): an open-book-and-arrows monoline mark; back "Bring one · take one · tell no spoilers" | Comfort Colors tee | Jan–Mar, year-round | Readers' clubs and gift for friends; complements Chapter Chasers. Phrase-check before building |
 | T37 | **Classroom Card Committee** (Valentine's, kids) kids tee: envelope-and-pencil badge; back "Signed every card · forgot nobody" | Kids tee | late Jan–Feb 14 | Original wording; pairs with the classroom Valentine printable (D19). Phrase-check before building |
 | T38 | **(built Dec 10: 6b1aeca58bc9ba6e370a8b1c)** **Love Letter Keeper** (couples partner to T35): envelope emblem; back "The other half of the society · KEPT EVERY letter · In a shoebox since the first one" | Comfort Colors tee | Jan–Feb | Reach daily pick Dec 10 (Valentine's = top January search; couples sets); phrase check clear |
+
+## Dec 22 (Bob)
+- T7 (big sibling, no holiday): **built Dec 22 for Big Brother** as the acorn crest toddler tee (6b2abec41902acb66406b9e2, unpublished). Unbuilt ideas, all to phrase-check before building (Reach: please rank):
+- T39 **Big Sister acorn crest** (matching pair to T7, same one-ink style), year-round.
+- T40 **Big Cousin acorn crest**, year-round.
+- T41 **Black lab dad** golf or porch tee using the master engraving, for Father's Day.
+- T42 **Golf grandpa** tee with an original flag-and-acorn crest, Father's Day.

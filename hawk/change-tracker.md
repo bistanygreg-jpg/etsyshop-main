@@ -132,5 +132,7 @@
 | Dec 21–27 (planned, Shout) | Date Night pair carousel (IG Dec 22, FB Dec 24) and black lab valentine IG (Dec 26) from `social/wk-dec21-addendum/` | 4644907845, 4622869328 | Social (IG/FB) visits; saves and shares at 48 h | |
 | Dec 21 | Date Night Committee Co-Chair published (full flags); worn hero queued as photo 1 | 4645616401 | Etsy search (Valentine's), conversion | |
 | Dec 21 | Front-only Big Brother toddler sweatshirt at $29.99 (price test vs $40.99 front + back) | 4645778550 | Etsy search clicks, orders | |
+| Dec 22 | Hundred Day Club published (teacher-worded title; parent-vs-teacher test waits on Penny's version A); worn hero queued as photo 1 | 4646399068 | Etsy search (100th day), views, favorites | |
+| Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |
