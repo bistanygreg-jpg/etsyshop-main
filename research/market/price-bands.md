@@ -4,6 +4,10 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 22 | Personalized big-brother sweatshirts | $8–31 (leaders about $26–30) | Ours: $29.99 front-only is in band, $40.99 front+back above | Mac read Dec 22 | Medium |
+| Dec 22 | Valentine husband tees | about $7–18 | Ours $28.99 Comfort Colors | Mac read Dec 22 | Medium |
+| Dec 22 | Galentine's sweatshirts | $14–30 | | Mac read Dec 22 | Medium |
+| Dec 22 | Teacher 100th day shirts | $4–26, 30–50% off common | Ours $28.99 is above; no fake sale | Mac read Dec 22 | Medium |
 | Dec 21 | Hundred Day Club tee (ours) | Retail standard $28.99 / $30.99 / $33.99; Penny confirms the floor for the T29 blank before publish | Floor = (cost + $0.20) ÷ 0.70 | CLAUDE.md pricing rules | Medium |
 | Dec 20 | eBay printed tees (ours) | Owner keeps $38.99 (Dec 18/19); the Dec 19 margin flag is closed | Do not re-raise | HQ (Mack) | High |
 | Dec 19 | eBay printed tees (ours) | ~15.6% margin with 5% ad at current price; $41.99 holds 20% | Below the floor: owner card, board said keep prices | HQ (Shout eBay plan) | Medium–high |

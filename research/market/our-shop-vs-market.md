@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 22 | Sibling sweatshirts | $29.99 front-only printed; $40.99 front+back | Embroidery leads, leaders about $26–30 | Point buyers to $29.99; embroidered sibling design after the queue | Penny / Bob |
+| Dec 22 | Dog parents | Black Lab Mama sold on eBay; Muddy Paws still a draft | Dog-Valentine demand weak so far | Publish Muddy Paws Dec 23 | Bob / Penny |
+| Dec 22 | Ads | 30 days: 1 order, $81.98 revenue, $7.40 spend; Christmas sweatshirt ads turned off today | – | Hawk reads by listing | Hawk |
 | Dec 21 | Hundred Day Club | Queued draft 6b1b661bf39fa301ca05f625, planned Jan 20 | 100th day is early to mid Feb; teacher shirts are searched from January (Dec 13 read, medium–low) | Publish Dec 22 as the growth-plan test; Penny supplies both title versions | Bob / Penny |
 | Dec 20 | Valentine's pair | Love Letter pair live; Date Night Chair due Dec 20, Co-Chair Dec 21 | Couples results lead with pairs and both shirts | Publish pair on schedule, Ivory hero photo 1 | Bob / Penny |
 | Dec 19 | Valentine's couples | Love Letter pair live; Date Night pair still drafts | Couples pairs led the Dec 12 read | Publish Date Night Chair Dec 20, Co-Chair Dec 21 | Bob |

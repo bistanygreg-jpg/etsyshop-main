@@ -2,26 +2,28 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 21)
-- **Rising:** Valentine's/Galentine's (pivot Dec 26; Feb 14, 2027 is a Sunday; couples pairs, score books, 75–85% personalized; pet parents and Galentine's are separate buyer groups); NYE kids printables (peak Dec 20–31).
-- **Testing:** embroidered crest gifts on eBay (Heron golf polo live Dec 18; 15 drafts wait for the Jan 1 limit reset).
-- **Steady:** family-role and sibling items (**confirmed**: what sells and gets viewed for us); black lab / dog-mom; identity "club"/"society" tees.
-- **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23.
-- **Confirmed (2+ weeks):** discovery comes from social, Google, direct and eBay, but Etsy Search sent its first 2 visits since Dec 10 (Dec 12–18) after narrow-phrase edits.
+## Summary (updated Dec 22)
+- **Rising:** embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
+- **Testing:** Hundred Day Club parent vs teacher; embroidered crest gifts on eBay (Heron polo live Dec 18; 15 drafts wait for Jan 1).
+- **Steady:** family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
+- **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23. 100th day shows no badges yet (early).
+- **Confirmed (2+ weeks):** Etsy Search brings us almost nothing (Dec 1–22); visits come from social, Google, direct and eBay.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 22 | Sibling sweatshirts | About 13 of 20 Bestseller or Popular now; embroidery dominates (personalizable filter on) | Mac read Dec 22 | Medium |
+| Dec 22 | Valentine husband tees | Wife-joke, "I love my wife" and custom photo tees carry Bestseller / Popular now | Mac read Dec 22 | Medium |
+| Dec 22 | Galentine's sweatshirts | "Social club" / "gang" wording; only 2 Etsy's Picks | Mac read Dec 22 | Medium |
+| Dec 22 | Dog mom Valentine; teacher 100th day | Weak: 2 signals (dog), no badges (100th day) | Mac read Dec 22 | Medium |
+| Dec 22 | Our shop | 15 visits, 0 orders Dec 16–22; top views Nice List poster (9) | HQ (Shout) | High |
+| Dec 18–20 (pruned) | Market read | No Mac 100-product read Dec 14–21 (repeat rows merged) | HQ | High |
 | Dec 21 | Our shop | Etsy Search still about 2 visits per 7 days, 2 orders in total; Co-Chair publishes today, completing the Date Night pair | HQ (Mack, Cora) | High |
 | Dec 21 | Market read | Still no new Mac 100-product read (none since Dec 13, 8 days old). Owner growth plan (Dec 21) makes the queued Hundred Day Club the parent-vs-teacher test, published Dec 22–23 | HQ + growth plan | High |
 | Dec 20 | Our shop | Etsy Search 2 visits (7d), no new orders (2 total); Date Night pair publishing Dec 20–21 ahead of the Dec 26 Valentine's turn | HQ (Mack, Cora) | High |
-| Dec 20 | Market read | Still no Mac 100-product read since Dec 13 (7 days old) | HQ | High |
 | Dec 19 | eBay | 30 days: 4,093 impressions, 50 views, 1 sale; embroidered Heron polo live Dec 18 ($47.99) | HQ (Shout plan, Mack) | High |
-| Dec 19 | Market read | No Mac 100-product read Dec 14–19; rows from Dec 13 | HQ | High |
 | Dec 18 | Our shop | Etsy Search 2 of 51 visits (Dec 12–18), first since Dec 10; no new orders | HQ (Penny, Mack) | High |
 | Dec 18 | Valentine's 2027 | Feb 14 is a Sunday (one guide says the Super Bowl is too); matching apparel + personalization staples; pet parents a named buyer group | Web search (vendor guides) | Low–medium |
-| Dec 18 | Market read | No Mac 100-product read Dec 14–18; rows from Dec 13 | HQ | High |
-| Dec 15 | Market read | No Mac 100-product read Dec 14 or Dec 15; market rows still from Dec 13 (2 days old) | HQ feed | High |
 | Dec 15 | Sibling announcement shirts | Crowded category; an Etsy sibling listing shows 'in 20+ carts'; year-dated ('Est. 2026') and matching-set designs common | Web search (snippets) | Low–medium |
 | Dec 15 | Our shop | $128.55 from 2 orders (23% of $550 checkpoint); 70 visits, 0 from search; TikTok 807 views (12 videos) vs 376 the week before | Hawk weekly Dec 14 | High |
 | Dec 14 | Our shop | Etsy Search visits 0 in 7 days, all visits 70: demand reaches us only via social, Google, direct and eBay | HQ feed (Mac, 9:45 AM) | High |

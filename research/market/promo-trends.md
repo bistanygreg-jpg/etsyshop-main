@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 22 | Etsy / social | Super Bowl shares Feb 14, 2027; "galentine's day" searches peaked in January 2026, so post Galentine's through January | eRank blog (web search) | Low–medium |
+| Dec 22 | Etsy | 100th-day listings lean on 30–50% "sales"; we don't copy that | Mac read Dec 22 | Medium |
 | Dec 21 | Parent-vs-teacher Hundred Day Club test: two honest title and opening-line versions, tracked per version in `hawk/change-tracker.md`; no scarcity claims | Growth plan Dec 21 | docs | High |
 | Dec 20 | 'Two shirts, one date night' pair post once both Date Night shirts are live; a scheduled post must not be shared early (IG Reel went out at 12:09 PM, no caption) | Dec 13 read + HQ (Shout) | HQ | Medium |
 | Dec 19 | Social | Use the lab fresh-start card as a product post (Morning Walk now live) to meet the no-joke-only-days rule | Reach | Medium |

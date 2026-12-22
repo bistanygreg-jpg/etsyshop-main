@@ -4,21 +4,18 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
-| Dec 21 | Read phrases used: none (no Mac read since Dec 13) | – | HQ | High |
+| Dec 22 | Read phrases used (per the Dec 21 list; the summary names 5 searches): valentines gift for husband shirt · teacher 100th day of school shirt · galentines day sweatshirt · funny dog mom valentines shirt · big brother sweatshirt personalized | Mac read | HQ (Shout) | Medium |
+| Dec 22 | Mac searches for Dec 23: black lab dad shirt · classroom valentine kids shirt · book club sweatshirt · matching valentine sweatshirts couples · embroidered big brother sweatshirt | daily-pick.md | Reach | – |
+| Dec 22 | "Social club" wording in Galentine sweatshirt titles; "embroidered" in big-brother titles | Mac read | Mac read Dec 22 | Medium |
 | Dec 21 | Mac searches for Dec 22: valentines gift for husband shirt · teacher 100th day of school shirt · galentines day sweatshirt · funny dog mom valentines shirt · big brother sweatshirt personalized | daily-pick.md | Reach | – |
 | Dec 20 | Mac searches for Dec 21: matching couples valentine shirts · galentines social club sweatshirt · black lab dog mom valentine · personalized big sister sweatshirt · 100th day of school teacher shirt | daily-pick.md | Reach | – |
-| Dec 20 | Read phrases used: none (no Mac read since Dec 13) | – | HQ | High |
 | Dec 19 | Mac searches for Dec 20 (carried over, not run Dec 19): valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
-| Dec 19 | Read phrases used: none | – | HQ | High |
 | Dec 18 | Mac searches for Dec 19: valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
-| Dec 18 | Read phrases used: none (no Mac read Dec 14–18) | – | HQ | High |
 | Dec 18 | Narrow phrases work first: Etsy Search 2 visits after Penny's narrow-phrase title edits | Our stats | HQ (Penny) | Medium (small numbers) |
 | Dec 15 | Mac searches for Dec 16: personalized big sister sweatshirt · big brother announcement shirt · black lab mom gift · golf gift for dad · walking club shirt (Dec 15 set carried over; 'galentines day gift' swapped for 'walking club shirt') | daily-pick.md | Reach | – |
-| Dec 15 | Read phrases used: none (no Mac 100-product read Dec 14 or 15; Dec 15 searches not run) | – | HQ | High |
 | Dec 15 | Year in title for sibling items ('Big Brother 2027', 'Est. 2027') | Sibling listing titles | Web search (snippets) | Low–medium |
 | Dec 15 (pruned) | Removed the Dec 11/12 'Mac searches for' rows: identical to the Dec 12/13 'Read phrases used' rows | – | Reach | – |
 | Dec 14 | Mac searches for Dec 15: personalized big sister sweatshirt · big brother announcement shirt · black lab mom gift · golf gift for dad · galentines day gift | daily-pick.md | Reach | – |
-| Dec 14 | Read phrases used: none (no Mac 100-product read on Dec 14) | – | HQ | High |
 | Dec 13 | Mac searches for Dec 14: game night printable · galentines day gift box · valentines day shirt women · new years eve party games printable · anniversary gift for him | daily-pick.md | Reach | – |
 | Dec 13 | Read phrases used: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | Mac 100-product read | Mac | High |
 | Dec 12 | Read phrases used: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | Mac 100-product read | Mac | High |

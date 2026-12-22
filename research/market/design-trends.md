@@ -4,6 +4,8 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 22 | Sibling sweatshirts: embroidery and name personalization dominate; try a one-thread year-round crest, no Santa wording | Mac read Dec 22 | Medium |
+| Dec 22 | Valentine husband tees: a short joke line about the partner carries the badges | Mac read Dec 22 | Medium |
 | Dec 21 | Teacher "club" tees: forest + gold, 100 tally marks on the back, role line on the front; a parent-facing title variant tests the same art on a second buyer | Dec 13 read + growth plan | Mac read, docs | Medium–low |
 | Dec 20 | Couples pairs: both halves share type, color and cross-link descriptions | Dec 13 read (unchanged) | Mac read, Dec 13 | Medium–low |
 | Dec 19 | eBay stitched line | One-thread embroidered crests (heron, black lab, pheasant, stag) on polos/crewnecks/quarter-zips/caps; owner-picked, first one live | HQ (owner picks Dec 18) | High (our line) / untested demand |

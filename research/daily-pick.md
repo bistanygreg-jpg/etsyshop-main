@@ -4,9 +4,9 @@
 
 > **2027 printables build order (Mack, Dec 8):** tooth fairy add-on (Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). **Board, Dec 13:** no new printables until one sells.
 
-**Date:** Mon Dec 21, 2026 (market rows from the Mac's Dec 13 read; no Mac read since)
-**Product (→ Bob):** queue: **Hundred Day Club** (6b1b661bf39fa301ca05f625) publishes Tue Dec 22 as the growth-plan parent-vs-teacher test; Co-Chair goes today. Worn hero photo 1.
-**Design (→ Bob):** keep forest + gold two inks; make the 100 tally back readable at thumbnail size. No school logos or character art.
-**Images (→ Bob / Penny):** Morning Walk Club 4643554285 photo 1 = on-model worn hero; then Love Letter Society 4637999108 photo 1 = pair photo before Dec 26.
-**Promotion (→ Reel / Shout):** honest Hundred Day Club post once live ("Day 100 is February. The shirt takes a week."); Date Night pair post Dec 22; black-lab valentine Dec 26. HOLIDAY20 ends Dec 23; no fake Valentine's markdowns.
-**Tomorrow's searches (for the Mac, step 3e: 20 listings each = 100 products):** valentines gift for husband shirt · teacher 100th day of school shirt · galentines day sweatshirt · funny dog mom valentines shirt · big brother sweatshirt personalized
+**Date:** Tue Dec 22, 2026 (Mac 100-product read of Dec 22)
+**Product (→ Bob):** today **Hundred Day Club** (use current title if Penny's two versions aren't posted); tomorrow **queue: Muddy Paws Society** (6b1b623ed547ab7e5e0b83f8), $28.99 / $30.99 / $33.99, ahead of Book Swap.
+**Design (→ Bob):** next sibling design: year-round, one-thread embroidered look, optional name, no Santa wording (embroidery leads the big-brother search).
+**Images (→ Bob / Penny):** Love Letter Society 4637999108 photo 1 = `listings/images/love-letter-pair.jpg` before Dec 26.
+**Promotion (→ Reel / Shout):** Dec 26 "Black lab people, your valentine already has muddy paws"; Penny's sweatshirt price proposal should show the $29.99 front-only. HOLIDAY20 ends Dec 23.
+**Tomorrow's searches (for the Mac, step 3e: 20 listings each = 100 products):** black lab dad shirt · classroom valentine kids shirt · book club sweatshirt · matching valentine sweatshirts couples · embroidered big brother sweatshirt
