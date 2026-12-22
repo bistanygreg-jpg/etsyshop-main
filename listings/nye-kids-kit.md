@@ -1,5 +1,7 @@
 # New Year's Eve Kit for Kids (printable): listing copy
 
+> **Dec 22 (Archie):** the 12-page expansion below was **dropped** (owner Dec 20). The live listing is the **6-page** kit: countdown bag labels, year in review, time capsule, 2 bingo cards, midnight certificate, how-to. No party hats or crowns. **Do not paste the 12-page description.**
+
 **Price:** $5.99 (owner approved Nov 17). **Type:** digital download, quantity 999. **Files:** `New-Years-Eve-Kit-2027-US-Letter.pdf` and `New-Years-Eve-Kit-2027-A4.pdf` (sellable, never in this repo; sent to the owner Dec 2). **Expanded to 12 pages Dec 11** (Reach: competing packs run 20–53 pages at $5–15; price stays $5.99). **Rebuilt Dec 2** because the original PDF couldn't be found. Source: `design/printables/nye-kit/` (`python3 build.py <outdir>`).
 
 **Photos (in order):** `listings/nye-kit-photos/01.jpg` (hero) → 02 (what's inside) → 03 (type, print, done) → 04 (countdown + certificate). All show the real pages.

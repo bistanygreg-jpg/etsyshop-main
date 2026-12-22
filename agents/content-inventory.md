@@ -335,3 +335,9 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Metricool Dec 21–Jan 4: nothing scheduled (Mac posts natively; Pinterest has its own scheduler).
 - Posts Dec 19–20 went out: TikTok 3 (reindeer food 41, cocoa menu 66, matching-shirts 91 views), IG 5 (reels + Love Letter image), FB 4, Pinterest 4 pins (all Dec 19; none seen Dec 20). **Gap:** the Sun Dec 20 10 AM Morning Walk Club TikTok never posted; Shout already re-slotted it to Sun Dec 27 7 PM (`wk-dec21-addendum`), so no change needed. nyefill stays dropped (NYE kit stays 6 pages, owner Dec 20).
 - Mon Dec 21 10 AM `nts-megabox` is READY TO POST for the Mac; recheck Dec 22.
+
+## Dec 22 (Archie)
+- Dropbox: shirts-and-posters/ empty; no new files (newest are the Dec 5 black lab AI scenes). Nothing new for Shout or Bob.
+- Metricool Dec 22 – Jan 12: nothing scheduled (Mac posts natively).
+- Posts: IG and FB for Dec 20–21 are out; the Pinterest public feed shows 4 pins on Dec 21 ET evening, so pins are fine (Metricool lags). TikTok Dec 20 7 PM and Dec 21 (10 AM, 7 PM) are not in Metricool yet: unconfirmed, not reposted; recheck Dec 23.
+- Fixed NYE "12 pages" leftovers (kit is 6 pages): wk-dec21-plan captions, pin title and nyefill rows; reels pack; Mac upload-queue row cancelled; note on `listings/nye-kids-kit.md`.

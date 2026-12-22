@@ -1176,3 +1176,8 @@ Published Date Night Co-Chair (https://www.etsy.com/listing/4645616401), queued 
 
 ## Dec 21, 2026 (Hawk, weekly check)
 - $128.55 from 2 orders (no new ones), 14% of the $900 Dec 24 checkpoint. Net about -$21.79 (ads and listing fees estimated). 19 Etsy visits and 0 orders Dec 15-21 (Mac-side read quoted on HQ); TikTok 369 views (807 the week before). Mac job is skipping the upload queue and stats. Wrote `hawk/test-cards.md` and the first Monday digest (growth plan); queued the announcement fix and stats read.
+
+## Dec 22, 2026 (Archie, 7:19 AM run)
+- Dropbox empty; Metricool calendar empty. IG, FB and Pinterest posts through Dec 21 are out. TikTok Dec 20–21 posts not in Metricool yet (unconfirmed, not reposted; recheck Dec 23).
+- Fixed a wrong claim waiting to post: the Dec 26–27 NYE rows in `wk-dec21-plan` said 12 pages with hats and crowns; the live kit is 6 pages. Also cancelled the old Mac "6 → 12 pages" upload row and noted the NYE listing copy.
+- CLAUDE.md: NYE kit stays 6 pages; front-only Big Brother toddler sweatshirt live (4645778550). HQ: closed the resolved Reel and Archie setup to-dos.

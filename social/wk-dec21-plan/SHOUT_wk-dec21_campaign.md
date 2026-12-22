@@ -12,6 +12,8 @@ STATUS: READY TO POST
 - `promo-trends.md` + owner's Dec 10 read: relatable humor brings the most social visits, so the daily humor post continues.
 - Metricool December cap used (20/20): **everything below is posted by the Mac** (TikTok Studio, Meta Business Suite, Pinterest's own scheduler). TikTok first. IG/FB 2 a day max; Pinterest 2 a day max.
 
+> **Archie fix, Dec 22:** the NYE kit is **6 pages** (owner Dec 20; listing checked Dec 19), with no party hats or crowns. The `nyefill` video says 12 pages, so its three rows are **dropped**. Caption Z, the Dec 27 pin title and Reel's Dec 25 build use 6 pages.
+
 ## 1. TikTok (@milestonemeaning, AI label on)
 | When | Video | Caption |
 |---|---|---|
@@ -24,7 +26,7 @@ STATUS: READY TO POST
 | Thu Dec 24, 9 AM | `reels-v2/nts-christmaseve` (full price $14.99) | pack |
 | Fri Dec 25 | none | – |
 | Sat Dec 26, 10 AM | **Reel builds Dec 25:** NYE "early midnight" story (Reach rec), NYE kit $5.99 | Reel adds the row |
-| Sun Dec 27, 10 AM | `reels-v2/nyefill` (re-run, full price: Reel re-renders the end card at $5.99) | pack |
+| Sun Dec 27, 10 AM | ~~`reels-v2/nyefill`~~ **dropped (says 12 pages)** | – |
 
 ## 2. Instagram + Facebook (Meta Business Suite; add the eBay line to FB and IG captions)
 | When | Post | Asset | Caption |
@@ -34,7 +36,7 @@ STATUS: READY TO POST
 | Tue Dec 22, 8 PM | FB image only: `09-tooth` | humor job | humor job |
 | **Fri Dec 25, 10 AM** | **Merry Christmas (no product)** | `social/celebrations/first-sale/` is internal, so use text only on FB; skip IG | Caption X |
 | **Sat Dec 26, 7 PM** | **ZOOM IN!** (weekly) | `social/wk-dec21-plan/01-zoomin-nye.jpg` | Caption Z |
-| Sun Dec 27, 12 PM | Reel cross-post: NYE | nyefill mp4 | Caption N |
+| Sun Dec 27, 12 PM | ~~NYE Reel cross-post~~ **dropped (says 12 pages)** | – | – |
 
 IG tags for the Christmas cross-posts (pick 8–12): #christmasevebox #christmaseve #lastminutechristmas #christmasprintables #christmastraditions #kidschristmas #instantdownload #letterfromsanta #momlife #santamagic #christmasmagic #printathome
 
@@ -43,19 +45,13 @@ Merry Christmas from our little shop. Thank you to everyone who printed a Santa 
 
 **Caption Z (ZOOM IN, NYE):**
 Zoom in 🔍
-For the parents planning an "early midnight". Our kids' New Year's Eve kit is 12 fillable pages: countdown bags, party hats, crowns and a certificate for staying up. Type their names, print, done. Link in bio. Also on eBay: milestoneandmeaning
+For the parents planning an "early midnight". Our kids' New Year's Eve kit is 6 fillable pages: countdown bag labels, a year in review, bingo, a time capsule and a certificate for staying up. Type their names, print, done. Link in bio.
 AI design tools were used in creating this design.
 #newyearseve #nyewithkids #newyearsevekids #kidsactivities #familytraditions #momlife #printables #happynewyear
 
-**Caption N (NYE Reel):**
-Midnight is at 8 PM this year. Nobody can tell. 🎉
-Type their names and the kids' New Year's Eve kit prints 12 pages: countdown bags, hats, crowns, a time capsule and a Stayed Up Till Midnight certificate. Instant download. Link in bio. Also on eBay: milestoneandmeaning
-AI design tools were used in creating this design.
-#newyearseve #nyewithkids #newyearsevekids #kidsactivities #countdowntomidnight #familytraditions #momlife #printables #happynewyear
-
 ## 3. Pinterest (Pinterest's own scheduler)
 - Dec 21–23: the Mac's 12 Santa/NYE pins (8:30 PM) + the humor pin (8 PM) = 2 a day. No more.
-- Dec 24: humor pins stop. **Dec 26–27:** `social/wk-dec14-plan/03-pin-moments-nye.jpg` (Dec 26) and the NYE what's-included grid `listings/images/nye-kids-kit_whats-included.jpg` (Dec 27, title "Kids New Year's Eve Printable Kit: 12 Fillable Pages"), both linking 4632604539.
+- Dec 24: humor pins stop. **Dec 26–27:** `social/wk-dec14-plan/03-pin-moments-nye.jpg` (Dec 26) and the NYE what's-included grid `listings/images/nye-kids-kit_whats-included.jpg` (Dec 27, title "Kids New Year's Eve Printable Kit: 6 Fillable Pages"), both linking 4632604539.
 - Valentine's pins start Tue Dec 29 (`social/backlog-2027/SHOUT_backlog-2027_campaign.md`).
 
 ## 4. Recurring
