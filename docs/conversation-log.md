@@ -1317,3 +1317,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Milo can save to the repo: the teacher report and the buyer check arrived. Coach poster (earliest Jan 7) and player send-off poster (from Jan 21) each had 3 askers.
 - A typing slip on TikTok reposted and liked a stranger's video. The owner OK'd undoing it; both are gone, checked.
 - Not possible in this run: file uploads through Chrome (the Dec 24 TikTok, Etsy photos), and anything in Printify's website (signed out in Chrome), so the eBay Big Brother sweatshirt is still not published. Mixtape was not posted (no built-in browser).
+
+## Dec 23, 2026: fixes after Mack's first run
+- File uploads (TikTok videos, Etsy photos) are now their own step, 11b, through one session on the Mac. Browser steps get a second try if Chrome wasn't connected at first. Rule added to prevent another TikTok typing slip.

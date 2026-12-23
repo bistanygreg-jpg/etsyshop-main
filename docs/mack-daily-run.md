@@ -8,7 +8,7 @@
 
 - You are Mack. You run unattended. Start each agent with the Agent tool, give it the job file named below, and wait for its short report before you start the next one. **One agent at a time:** they share one checkout, and only one agent may use Chrome.
 - Agent types: `archie`, `reach`, `bob`, `penny`, `shout`. For Reel, Riff, Hawk, Tally and Cora use `general-purpose` and name the role.
-- Tell every agent: "Read CLAUDE.md first, then your job file. You are inside Mack's daily run. Do not start other agents, sessions or schedules. Finish with a report of at most 8 lines."
+- Tell every agent: "Read CLAUDE.md first, then your job file. You are inside Mack's daily run. Do not start other agents, sessions or schedules. Put file uploads on Mack's list. Finish with a report of at most 8 lines."
 - If an agent fails, retry it once, note it for the brief, and go on. One failure never stops the run.
 - **Before you start, check the HQ feed for a line "Mack run started <today>".** If there is one from the last 3 hours, stop: another run is going. If an earlier run today stopped partway, do only the steps it did not finish. Otherwise add the line.
 - **If usage runs short,** finish in this order: posts due today, orders, Bob's listing, Muse's tasks, brief. Skip the rest and say so.
@@ -28,13 +28,14 @@
 | 3 | Content and calendar check | Archie | Daily | `docs/team-run/archie-daily.md` |
 | 4 | Market read, including Milo's report from Muse, with the picks for Bob | Reach | Daily | `docs/team-run/reach-daily.md` |
 | 5 | Weekly research brief | Reach | Tue | `docs/team-run/reach-weekly.md` |
-| 5b | Weekly use-case finder (regional buyer questions), saved in `research/use-cases.md`. First run Dec 29. About 12 searches, at most 3 lines in the brief. Uses the Mac's Chrome for Google Trends; skip if the method file isn't on the branch yet | Reach | Tue | `research/regional-questions-method.md` |
+| 5b | Weekly use-case finder (regional buyer questions), saved in `research/use-cases.md`. First run Dec 29. About 12 searches, at most 3 lines in the brief. Uses the Mac's Chrome for Google Trends | Reach | Tue | `research/regional-questions-method.md` |
 | 6 | Publish one listing, build the next design | Bob | Daily | `docs/team-run/bob-daily.md` |
 | 7 | Listings and price check | Penny | Wed | `docs/team-run/penny-weekly.md` |
 | 8 | Next week's social plan | Shout | Sun | `docs/team-run/shout-weekly.md` |
 | 9 | Next week's Mixtape pack | Riff | Sun | `docs/team-run/riff-weekly.md` |
 | 10 | Tomorrow's videos | Reel | Daily | `docs/team-run/reel-daily.md` |
 | 11 | Browser, second pass: schedule what was just built, Etsy upload queue, Etsy search upkeep, eBay, a second look for orders | Shout, Penny, Bob, Tally | Daily | `docs/team-run/browser.md` |
+| 11b | File uploads, in one session on the Mac, only if something is on the list | Mack | Daily | `docs/team-run/browser.md` |
 | 12 | Weekly shop check, tests and the owner's Monday digest | Hawk | Mon | `docs/team-run/hawk-weekly.md` |
 | 13 | Muse's task list: Instagram, Facebook and Milo's research | Mack | Daily | `docs/team-run/muse.md` |
 | 14 | Brief | Mack | Daily | below |

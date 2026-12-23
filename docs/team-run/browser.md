@@ -1,8 +1,16 @@
 # Browser steps (steps 2 and 11 of Mack's run)
 
-These use Claude in Chrome on the owner's Mac, where the shop's sign-ins are. Call `list_connected_browsers` first. If no browser is connected, skip every browser step, add one HQ feed line "Mac not reachable, browser steps skipped", and carry on. Tomorrow's run catches up, oldest first.
+These use Claude in Chrome on the owner's Mac, where the shop's sign-ins are. Call `list_connected_browsers` first. If no browser is connected, go on with the other agents and check again at step 11; if it is back, do both passes then. If it is still not connected, skip the browser steps and add one HQ feed line "Mac not reachable, browser steps skipped". Tomorrow's run catches up, oldest first.
 
 The detailed how-to, account checks and upload fixes are in `docs/shout-chrome-posting.md`, "Job steps". Follow it for the steps named here, except everything for Instagram, Facebook, Messenger and Meta Business Suite, which is Muse's.
+
+**TikTok typing:** letters typed outside a text box are shortcuts there (on Dec 23 a slip reposted and liked a stranger's video). Click into the comment box and check the cursor is in it before typing. If you can't confirm it, don't type.
+
+## File uploads (after step 11)
+
+The run's own Chrome tools can't upload files. During both passes, put every video, photo or PDF that needs uploading on one list. After step 11, if the list isn't empty, Mack starts **one** Remote Control session on the Mac with `start_remote_control` and the folder `list_devices` shows as approved, as on Dec 23. Its instructions: only the uploads listed, each with its public file link, account, exact caption, date and time; posts due soonest first; check nothing is already scheduled; TikTok's AI-generated switch on; the limits from `docs/mack-daily-run.md`; report each item as done or not done.
+
+If the Mac can't be reached, name the uploads and their deadlines under "Needs you" in the brief. Stop the session when it has reported.
 
 ## First pass (step 2)
 
