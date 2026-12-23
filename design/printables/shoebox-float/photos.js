@@ -1,0 +1,2 @@
+// node photos.js <dir with letter-N.png> <outdir>
+const {chromium}=require('playwright');(async()=>{const [d,o]=process.argv.slice(2);const b=await chromium.launch(),p=await b.newPage({viewport:{width:2000,height:2000}});for(let i=1;i<=4;i++){await p.goto('file://'+__dirname+'/kit.html?page='+(8+i)+'&d='+d,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${o}/0${i}.jpg`,type:'jpeg',quality:88})}await b.close()})()

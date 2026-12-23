@@ -8,7 +8,7 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 - Owner asked for market research on unanswered questions by US region and city.
 - Findings: `research/regional/2026-12-22.md`. Method for a monthly repeat inside Mack's run: `research/regional-questions-method.md`.
-- Best gap: kids' shoebox float kit (Louisiana, San Antonio). It needs the owner's exception to the no-new-printables rule before publishing.
+- Best gap: kids' shoebox float kit (Louisiana, San Antonio). The owner approved it Dec 22 as a one-off exception. Kit, photos and copy are built; it is queued to list Jan 5.
 - Hundred Day Club test should run about Jan 11-24, when people search.
 
 ---
