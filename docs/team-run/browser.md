@@ -10,6 +10,8 @@ The detailed how-to, account checks and upload fixes are in `docs/shout-chrome-p
 
 The run's own Chrome tools can't upload files. During both passes, put every video, photo or PDF that needs uploading on one list. After step 11, if the list isn't empty, Mack starts **one** Remote Control session on the Mac with `start_remote_control` and the folder `list_devices` shows as approved, as on Dec 23. Its instructions: only the uploads listed, each with its public file link, account, exact caption, date and time; posts due soonest first; check nothing is already scheduled; the limits from `docs/mack-daily-run.md`; report each item as done or not done.
 
+**Mixtape:** if a Mixtape row is due and this run has no built-in browser, add it to the same session. It posts the row only if the Claude app's built-in browser is available there, already signed in to Mixtape Mercantile, and can attach the video. Otherwise it reports "Mixtape not posted" and why. Never sign in, and never use Chrome for it.
+
 If the Mac can't be reached, name the uploads and their deadlines under "Needs you" in the brief. Stop the session when it has reported.
 
 ## First pass (step 2)

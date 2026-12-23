@@ -2,7 +2,7 @@
 
 **Owner, Dec 22 2026: Muse handles all Meta activity (Instagram, Facebook, Messenger, Meta Business Suite). Do not post, schedule, comment, reply or check inboxes there, including through Metricool; this overrides anything below or in any other file. Pinterest and Etsy stay with our team.**
 
-**Owner, Dec 23 2026: Milo (Muse) also runs TikTok @milestonemeaning:** posting, comments and results. Reel still builds the videos and Shout writes the captions; they reach Milo through `docs/muse-tasks.md`. No one else posts, schedules, comments or uploads on that account; this overrides anything below or in any other file. Mixtape Mercantile's TikTok is not part of this until the owner says so.
+**Owner, Dec 23 2026: Milo (Muse) also runs TikTok @milestonemeaning:** posting, comments and results. Reel still builds the videos and Shout writes the captions; they reach Milo through `docs/muse-tasks.md`. No one else posts, schedules, comments or uploads on that account; this overrides anything below or in any other file. Mixtape Mercantile's TikTok is not Milo's (owner, Dec 23); it stays with our team.
 
 **Owner, Dec 22 2026: Milo is Muse.** The daily market research reports signed "Milo" come from Muse. Reach reads them, and Muse's tasks for both jobs are in `docs/muse-tasks.md`.
 
