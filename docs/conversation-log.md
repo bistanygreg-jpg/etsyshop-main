@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Penny, eBay publish try (Mack's run)
+
+- Pressed Publish once in Printify's website for the front-only Big Brother toddler sweatshirt ($37.99). It failed with "Unexpected error occurred. Please contact support for help." Not on eBay; no second try.
+- The two products that failed on eBay both use blueprint 1644 and provider 217 (Fulfill Engine). The stitched crewnecks and quarter-zips planned for Jan 1 also use provider 217, so test one first.
+- `docs/team-run/ebay.md`: photo rule updated to the owner's Dec 23 rule (main photo stays first).
+
 ## 2026-12-23: Reach, Milo's two results (Mack's run)
 
 - Handled `R-1223` (teachers) and `X-1223` (buyer check); findings are in `research/daily/2026-12-23.md`. Both files are clean for the public repo.
