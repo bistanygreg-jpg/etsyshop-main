@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Mack, scheduled 1:12 PM run
+
+- Today's full run was already done by hand at 8 AM, so no agent was started again and no second listing was published.
+- Checked again: no new owner decisions on HQ, no new Printify orders on either store, no new file from Milo. The eBay Big Brother sweatshirt is still not on eBay (needs Printify support; don't press Publish again).
+- Chrome was not connected, so Etsy and eBay were not read this time.
+- **Open for Dec 24:** `nye-early` TikTok (Sat Dec 26, 10 AM) needs a file upload from a session on the Mac.
+
 ## 2026-12-23: Penny, eBay publish try (Mack's run)
 
 - Pressed Publish once in Printify's website for the front-only Big Brother toddler sweatshirt ($37.99). It failed with "Unexpected error occurred. Please contact support for help." Not on eBay; no second try.
