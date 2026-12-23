@@ -17,8 +17,9 @@ What we do is keep Muse's list, `docs/muse-tasks.md`, correct, with posts at lea
 6. Update the **"Research (Milo)"** section from Reach's report in this run: tomorrow's subject, plus at most 2 follow-up questions Reach wants answered. Keep the standing rules there. Ideas Reach has parked or rejected go on its "Don't re-pitch" line, so Milo stops re-pitching them.
 7. **Milo picks its tasks up from this file on its own runs (owner, Dec 22), about 9 AM ET, before Mack's next run.** So write the list for tomorrow:
    - Set the "Updated" line to today and the date of the next run. Keep the "Milo, start here" section as it is.
-   - First tick what Milo finished: a `[x]` or run log line Milo added, or the "TASKS" block at the end of its newest report (from Reach's report). Copy each result to the run log, newest first.
+   - First tick what Milo finished: a `[x]` or run log line Milo added, a result file in `research/muse/`, or the "TASKS" block at the end of its newest report (from Reach's report). Leave X-1223 open until its result arrives, even after 3 days, and name it in the brief from Dec 28. Copy each result to the run log, newest first.
    - Then rewrite "Your tasks": at most 6 lines, each `- [ ] **<id> <name>:** <task>`. Ids are a letter and the date: R research, P posts, C comments, X anything else, such as `R-1224`. Remove ticked tasks. Carry unfinished ones over with their old id. After 3 days unfinished, put it in the brief.
    - Each task must make sense to Milo alone, with full links and no reference to HQ or other files it can't open. Image and caption links use `https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/<path>`.
+   - Keep the steps on saving results to `research/muse/`. If Milo reports it can't save there, say so once in the brief and rely on the project chat.
    - If nothing shows Milo has read the list for 2 days, say so in the brief.
 8. Commit and push. Put the link in the brief: https://github.com/bistanygreg-jpg/etsyshop-main/blob/claude/focused-dirac-hd5erf/docs/muse-tasks.md

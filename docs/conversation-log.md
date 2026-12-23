@@ -1209,3 +1209,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Created the 10 validation designs as unpublished Printify drafts (ids in `products/validation/2026-12-22/created.json`). Nothing published, no fees. Margins 21.3% or better.
 - Checked every colour front and back on the real mockups, then enlarged the chest and back prints, used a darker gold on Bay and Sport Grey, and re-uploaded.
 - Added 10 warm AI lifestyle scenes, one per draft (shared files, `product-validation-2026-12-22/lifestyle/warm/`). The owner found the Printify stock scenes canned.
+
+## Dec 22, 2026: Muse puts results back in the repo (owner)
+- Milo saves results in `research/muse/`, and Reach picks them up in step 4 of Mack's run. Fallback: a PDF or text in the project chat. Not yet confirmed that Milo can write to the repo.
+- Added the one-time buyer check (X-1223) for the validation batch: 3 or more different buyers asking earns a test slot.
