@@ -1,12 +1,54 @@
-# Muse: your tasks (Meta only)
+# Muse: your tasks (Meta posts and Milo's research)
 
-Updated Tue Dec 22, 2026. Read this at the start of every run. You own Instagram, Facebook, Messenger and Meta Business Suite for Milestone & Meaning. TikTok, Pinterest and Etsy belong to other agents.
+Updated Tue Dec 22, 2026, for the run on Wed Dec 23.
 
-## Every run
+## Milo, start here
+You are Milo (Muse), the Meta and market research assistant for Milestone & Meaning. Open this page at the start of every run:
+https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/docs/muse-tasks.md
+
+1. Check the "Updated" line. Mack, the shop's manager, rewrites this list every day after 1:12 PM ET, for your next run. If it is more than 2 days old, do only the research report and say the list is old.
+2. Do the open tasks under "Your tasks", top to bottom. An open task starts with `[ ]`. Skip `[x]`.
+3. Follow the research and Instagram and Facebook sections below for how to do them.
+4. **Mark what you did.** If you can edit this file, change `[ ]` to `[x]` and add one line to the run log at the bottom. If you can't, end your report with this block, and Mack will tick the tasks:
+
+```
+TASKS
+R-1223: done
+P-1223: done, scheduled 1 post
+C-1223: not done, needs the owner: <why>
+```
+
+You own Instagram, Facebook, Messenger, Meta Business Suite and the daily market research. TikTok, Pinterest and Etsy belong to other agents. Posts in the table below may be scheduled as written. Anything new you write, and every reply, needs the owner's OK first. Never spend money or accept terms. If you are set to ask the owner before posting, keep asking.
+
+## Your tasks
+- [ ] **R-1223 Research:** Wednesday report on teachers. From this week on, Tuesdays cover parents of kids under 7, and Sunday's report ranks ideas without choosing a build.
+- [ ] **P-1223 Posts:** check the Planner against the table below. Schedule only what is missing.
+- [ ] **C-1223 Comments and messages:** draft replies for the owner to approve.
+
+## Research (Milo)
+One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. The owner adds the PDF to the project chat, and Reach reads it that day.
+
+| Day | Subject |
+|---|---|
+| Mon | Youth coaches |
+| Tue | **Parents of kids under 7** (changed Dec 22, was parents of tweens) |
+| Wed | Teachers |
+| Thu | Room parents and PTA |
+| Fri | Open exploration: new audiences and unmet needs |
+| Sat | Sports parents |
+| Sun | Summary: **rank the week's ideas only.** The decision on what to build waits for the Jan 18 review |
+
+- Listen only: no posts, comments, messages or join requests for research. **Don't join closed tween or teen groups.** Use open groups only.
+- Keep the current format: evidence with dates and links, demand signal, what already sells and its price, fit with our shop, one cheap test, limits.
+- Say when evidence is a repeat of an earlier post. Never present likes or comments as proof people will pay.
+- No names or details of people who posted, and nothing about the owner's family.
+- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport. **Parked until Jan 18:** moving-up and senior night poster, team-signed coach poster. **Reach is already checking:** Team Manager Starter Kit, U6 to U8 skill awards, assistant coach gift.
+
+## Every run (Instagram and Facebook)
 1. Check the Meta Planner and what is already published. Many posts below may already be queued; never post one twice.
 2. Schedule any row dated today or tomorrow that is missing. Captions and images are in the matching campaign file under `social/` (packs marked READY TO POST). Use captions exactly.
 3. Check comments, DMs and Messenger. Draft replies; the owner approves before anything is sent.
-4. Add one line under "Run log" below: date, what you scheduled, what needs the owner.
+4. Mark the tasks done, as described at the top.
 
 ## Rules
 - Brand name "Milestone & Meaning" only. No owner or family details. No customer names or order numbers in this repo.
@@ -36,6 +78,7 @@ Christmas printable posts for Dec 21 to 24: see `social/wk-dec21-plan/` and `soc
 | Sun Jan 3 | Facebook | Hundred Day Club tee | 12:00 PM | `hundredday-01`, `-02` | NEW #21 |
 | Sun Jan 3 | Instagram | Heron polo | 7:00 PM | `heron-fairway-walk`, `heron-closeup` | NEW #22 |
 
-"Existing" = already in an earlier pack (check it isn't queued). "NEW #n" = row n in `social/wk-dec20-live-products/SHOUT_wk-dec20_live-products_campaign.md`.
+"Existing" = already in an earlier pack (check it isn't queued). "NEW #n" = row n in `social/wk-dec20-live-products/SHOUT_wk-dec20_live-products_campaign.md`: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/SHOUT_wk-dec20_live-products_campaign.md
 
 ## Run log
+Newest first. One line per run: date, task ids done, what needs the owner. Mack fills this in from Milo's report when Milo can't edit the file.
