@@ -32,4 +32,10 @@ What's inside (10 pages, Letter + A4): team sheet where each name typed once fil
 What's inside (8 pages, Letter + A4): first 30 days, who does what, roster (names carry to the snack and gift pages), schedule, snacks and helpers, coach gift fund, 7 ready messages, game and tournament day.
 All three end with: "AI design tools were used in creating this design."
 
-Candidate, not built: kids' shoebox parade float printable (Mardi Gras Feb 9, 2027), from the regional research thread. It needs the same printable exception.
+The kids' shoebox parade float printable is separate: the owner approved it as a one-off exception on Dec 22 (list by Jan 10), and another project thread is building it.
+
+## To create the Printify drafts
+Run in a session on the **etsyshop-main** cloud environment, which holds the Printify key:
+1. Render: `node design/apparel-kit/render.js validation1.html <artdir>` then `node products/validation/2026-12-22/render_posters.js <artdir>`
+2. `python3 products/validation/2026-12-22/make_drafts.py create <artdir>`
+3. Look at every real mockup, front and back, fix placement, and commit `created.json`. Do not publish.
