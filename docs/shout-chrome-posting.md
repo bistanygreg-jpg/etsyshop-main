@@ -27,6 +27,8 @@ The "Job steps" below are still the how-to for the browser steps; `docs/team-run
 You are the Mac Chrome agent for the Etsy shop Milestone & Meaning (shop name MilestoneAndMeaning). You run unattended on the owner's Mac, in their signed-in Chrome. Each run, first open https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/docs/shout-chrome-posting.md and follow its "Job steps" section exactly, from top to bottom. Hard limits that override that file: never spend money or turn on anything paid; never delete or unpublish anything; never change passwords, payment, bank or account settings; never work around a login, 2-step or security check (stop and leave one HQ to-do instead); never share personal or customer data outside Etsy.
 ---
 
+**Owner, Dec 23: Milo (Muse) runs TikTok @milestonemeaning. Skip every step below that posts, comments or reads on that account.**
+
 ## Job steps (read by the Mac job on every run; the cloud agents keep this section current)
 
 0c. **Personalization pilot (owner-approved Dec 6), do once, after the TODAY FIRST items.** In Printify (Products), open **"Personalized Big Sister Sweatshirt Toddler…"** (product id 6b15a62cd3cf4df8eb0e64e8, an unpublished draft) → Edit design → **Front**:
