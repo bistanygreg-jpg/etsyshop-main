@@ -12,6 +12,8 @@
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 23 | Youth sports gifts | 3 people asked for a whole-team coach gift, 3 for a player send-off gift (18 months, open groups); prices paid unverified | Milo X-1223 | Low-medium |
+| Dec 23 | Teachers | 3 asked for low-prep 100th-day ideas in 2026; 5 asked about teacher gifts; 0 for January or Valentine printables, which circulate free | Milo R-1223 | Low-medium |
 | Dec 23 | Valentine couples sweatshirts | 14 of 20 Bestseller / Popular now | Shout read Dec 23 | Medium |
 | Dec 23 | Book club sweatshirts | 13 of 20 Bestseller / Popular now | Shout read Dec 23 | Medium |
 | Dec 23 | Embroidered big brother sweatshirts | 10 of 20 Bestseller / Popular now (Dec 22: about 13, personalizable filter on) | Shout read Dec 23 | Medium |

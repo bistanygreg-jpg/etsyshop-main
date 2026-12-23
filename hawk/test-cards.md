@@ -42,4 +42,7 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
   - **Cost cap:** $0 beyond the $0.20 fee. **Pass:** 1 order by Feb 10. **Stop (told to the owner):** no order by Feb 10, so no more work on it. It stays listed.
   - **Hint to read on day 14:** views and favourites. If it passes, retitle for San Antonio parade season in mid-March (Fiesta is Apr 15-25).
 - Coach audience (Soccer Award printable), proposed by Mack Dec 21 for the Jan 18 review.
-- Dec 22 validation batch (owner ask), 10 products and 3 held printables: order, windows and pass lines in `products/validation/2026-12-22/README.md`. First two proposed for Jan 5: the sign-the-jersey coach poster and the front-only Big Sister sweatshirt.
+- **Dec 22 validation batch** (owner ask), 10 products and 3 held printables. Reordered by Reach Dec 23 after Milo's buyer check, under the rule "at least 3 different buyers asking earns a slot, fewer waits". Pass and kill lines are unchanged. Full order: `products/validation/2026-12-22/README.md`.
+  1. **Sign-the-jersey coach poster** (3 askers): earliest **Jan 7**, after parent vs teacher is scored Jan 6. The float kit has the Jan 5 slot.
+  2. **Sign-the-jersey teammate poster** (3 askers): slot from Jan 21 at the earliest; season window Apr to May.
+  - **Waits for 3 askers:** the front-only Big Sister sweatshirt (was proposed for Jan 5; 0 found, but closed groups weren't read) and every other item in the batch.

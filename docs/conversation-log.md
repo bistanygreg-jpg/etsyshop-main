@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Reach, Milo's two results (Mack's run)
+
+- Handled `R-1223` (teachers) and `X-1223` (buyer check); findings are in `research/daily/2026-12-23.md`. Both files are clean for the public repo.
+- Two products reach 3 askers: coach poster (earliest Jan 7) and teammate poster (slot from Jan 21, planned for April). The front-only Big Sister sweatshirt drops from Jan 5 to waiting. The float kit keeps the Jan 5 slot.
+- Teachers want low-prep 100th-day ideas, not paid printables: use that in the planned tee posts. Open cards and pass or kill lines unchanged; nothing published.
+
 ## 2026-12-23: Reel, daily video (Mack's run)
 
 - Built one video, the payoff-first test for the Book Swap Society crewneck (`social/reels-v2/bookswap/`, 8.0 s, gate 8/8). On hold until that listing is live; earliest slot Sun Dec 27, 10 AM.

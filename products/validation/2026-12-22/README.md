@@ -6,19 +6,25 @@
 - Printables: `design/printables/team-kits/` (`python3 build.py <outdir>`). The finished PDFs are in the project's shared files, not in this public repo. They stay unlisted under the Dec 13 rule (no new printables until one sells) unless the owner makes an exception.
 - Overview: `contact-sheet.jpg` (flat artwork); `mockups.jpg` (Printify mockups).
 
-| Order | Product | Price | Test window |
-|---|---|---|---|
-| 1 | Sign-the-jersey coach poster | $34.99 / $44.99 | from Jan 5 |
-| 2 | Big Sister toddler sweatshirt, front only | $29.99 | from Jan 5 |
-| 3 | Assistant Coach tee | $28.99 | Jan to Mar |
-| 4 | Team Manager tee | $28.99 | Jan to Feb |
-| 5 | Big Sister crest toddler tee (T39) | $26.99 | after the sweatshirt reads |
-| 6 | Folding Chair Society tee | $28.99 | Mar to May |
-| 7 | Sign-the-jersey teammate poster | $34.99 / $44.99 | Apr to May |
-| 8 | Gimme Committee golf tee (in place of T42) | $28.99 | Apr to Jun |
-| 9 | Big Cousin crest toddler tee (T40) | $26.99 | any |
-| 10 | Rodeo Day kids tee (small regional test, Houston area, Feb 26) | kids tee price, $20.99 | list by late Jan |
-| Hold | Soccer / basketball skill awards, ages 5 to 8; Team Manager Starter Kit | $4.99 each; $6.99 | owner exception needed |
+**Order updated Dec 23 after Milo's buyer check** (`research/muse/2026-12-23-X-1223.md`). Rule: at least 3 different buyers asking earns a test slot; fewer waits. "Not checked" means the buyer check didn't cover it.
+
+**Slots (max 2 open):** eBay closes Jan 4 and the Shoebox Parade Float Kit takes that slot Jan 5 (until its Feb 10 stop date at the latest). Parent vs teacher closes Jan 6, so the coach poster can start **Thu Jan 7** and would close Jan 21. These are earliest dates, not a publish order: each start still needs a free slot and that day's one-listing place in the queue.
+
+| Order | Product | Price | Buyers asking | Earliest start |
+|---|---|---|---|---|
+| 1 | Sign-the-jersey coach poster | $34.99 / $44.99 | 3, passes | Jan 7 |
+| 2 | Sign-the-jersey teammate poster | $34.99 / $44.99 | 3, passes | slot from Jan 21; season window Apr to May |
+| Waits | Big Sister toddler sweatshirt, front only | $29.99 | 0 found (closed groups, not disproven) | was Jan 5; no date until 3 ask |
+| Waits | Assistant Coach tee | $28.99 | 0 (1 post on the problem) | no date (season Jan to Mar) |
+| Waits | Team Manager tee | $28.99 | 0 (limited coverage) | no date (season Jan to Feb) |
+| Waits | Big Sister crest toddler tee (T39) | $26.99 | 0 found | no date |
+| Waits | Big Cousin crest toddler tee (T40) | $26.99 | 0 found | no date |
+| Waits | Folding Chair Society tee | $28.99 | not checked | no date (season Mar to May) |
+| Waits | Gimme Committee golf tee (in place of T42) | $28.99 | not checked | no date (season Apr to Jun) |
+| Waits | Rodeo Day kids tee (small regional test, Houston area, Feb 26) | $20.99 | not checked | no date; needs listing by late Jan to be useful |
+| Hold | Soccer / basketball skill awards, ages 5 to 8; Team Manager Starter Kit | $4.99 each; $6.99 | awards 0; kit not checked | owner exception needed |
+
+Both passes sit exactly at 3, and what those buyers paid is unverified, so the test is what shows whether it sells.
 
 Pass: 1 order, or 15 views and 2 favorites in 14 days. Kill: 15+ views with no favorite and no order. Under 5 views is a traffic problem, not a product answer.
 

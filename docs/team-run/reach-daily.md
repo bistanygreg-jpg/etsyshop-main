@@ -20,7 +20,7 @@ MILO'S REPORT (owner, Dec 22: Milo is Muse): Muse does one market research repor
 - If none of the three places has a new report, write "No new Milo report" and carry on.
 - **Name the source file** in that section, so the next run knows it is handled. The same report in two places counts once.
 - **If a file in `research/muse/` has names, quotes, community links or family details,** remove those lines from the file, commit, and tell Mack. They stay in the public history, so it goes in the brief.
-- **Buyer check (task X-1223):** when it arrives, compare it with `products/validation/2026-12-22/README.md`. At least 3 different buyers asking means the product can take a test slot; fewer means it waits. Update the test order there and in `hawk/test-cards.md`. The first two proposed for Jan 5 are the coach poster and the front-only Big Sister sweatshirt. Nothing is published from this without an open test slot.
+- **Buyer check (task X-1223):** when it arrives, compare it with `products/validation/2026-12-22/README.md`. At least 3 different buyers asking means the product can take a test slot; fewer means it waits. Update the test order there and in `hawk/test-cards.md`. (X-1223 arrived and was handled Dec 23: the coach poster and the teammate poster pass; the rest wait.) Nothing is published from this without an open test slot.
 - Copy the "TASKS" block from the end of the report into your report to Mack, word for word.
 - In your report to Mack, give at most 2 follow-up questions for Milo and any idea to park.
 
