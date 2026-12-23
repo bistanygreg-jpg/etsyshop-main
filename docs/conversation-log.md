@@ -1204,3 +1204,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Muse's list now covers Milo's daily research as well as Instagram and Facebook. Reach reads each report in Mack's run and hands back follow-ups.
 - Owner: Mack puts Muse's tasks in the repo and Milo picks them up when it runs. The list now opens with instructions to Milo, open tasks with ids, and a way to mark them done. Not yet confirmed that Milo can open the file.
 - Two changes for Milo: Tuesdays cover parents of kids under 7 and no closed tween groups; Sunday only ranks ideas, because the build decision waits for Jan 18.
+
+## Dec 22, 2026 (project thread: Printify drafts for the validation batch)
+- Created the 10 validation designs as unpublished Printify drafts (ids in `products/validation/2026-12-22/created.json`). Nothing published, no fees. Margins 21.3% or better.
+- Checked every colour front and back on the real mockups, then enlarged the chest and back prints, used a darker gold on Bay and Sport Grey, and re-uploaded.
+- Added 10 warm AI lifestyle scenes, one per draft (shared files, `product-validation-2026-12-22/lifestyle/warm/`). The owner found the Printify stock scenes canned.

@@ -1,14 +1,15 @@
 # Validation batch, Dec 22 2026. Creates UNPUBLISHED Printify drafts only: this file never calls publish.json.
 #   python3 make_drafts.py check            validate titles, tags and art (no network)
-#   python3 make_drafts.py create <artdir>  upload art and create the drafts, copying variants and placement from a proven product
-# Art: node design/apparel-kit/render.js validation1.html <artdir>; posters need 3x (see render_posters below).
+#   python3 make_drafts.py update <artdir>  re-upload art and placement to the drafts already in created.json
+#   python3 make_drafts.py create <artdir>  upload art and create the drafts, copying variants and prices from a proven product
+# Art: node design/apparel-kit/render.js validation1.html <artdir>; posters need 3x (render_posters.js).
 import json,sys,os,base64,math,urllib.request,subprocess
 SHOP=29591075; API='https://api.printify.com/v1'; HERE=os.path.dirname(os.path.abspath(__file__))
 AI='AI design tools were used in creating this design.'
 CC='• Comfort Colors 1717, heavyweight garment-dyed cotton, relaxed fit. Size up for an oversized look.\n• Small print on the left chest, large print on the back.\n• Printed to order and shipped to you. Care: wash cold, inside out, tumble dry low.'
 TOD='• Bella+Canvas 3001T toddler tee, soft jersey cotton, sizes 2T to 5T.\n• One forest-green ink. The art looks stitched, but it is printed, not embroidered.\n• Printed to order and shipped to you.'
 POS='• Matte poster, 18 x 24 or 24 x 36 inches, unframed.\n• The jersey is left open for signatures. Lay it flat, sign, and let the ink dry before you roll it.\n• Works for any sport: there is no team name, league or logo.\n• Printed to order and shipped to you.'
-TEE,TODR,SWR,POSR='6b1b661bf39fa301ca05f625','6b2abec41902acb66406b9e2','6af6026750c3fa955a098231','6aee7a7a95c04f1e240a1ba4'
+TEE,TODR,SWR,POSR='6b1b661bf39fa301ca05f625','6b2abec41902acb66406b9e2','6b29a82057aea9a39806bfc4','6aee7a7a95c04f1e240a1ba4'
 D=[
  dict(id='assistant-coach',ref=TEE,front='ac_front',back='ac_back',title='Assistant Coach Shirt, Assistant Coach Gift, End of Season Coach Thank You, Youth Sports Coach Tee, Comfort Colors Shirt',
   desc='The one who knew every name by week two, and also carried the cones. A shirt for the assistant coach your team would be lost without.\n\nFRONT: "Assistant Coach Committee" with a small whistle.\nBACK: "Assistant Coach. Knew every name by week two. Also carried the cones."\n\nGOOD TO KNOW\n'+CC,
@@ -51,36 +52,41 @@ def check():
 def call(m,p,b=None):
     r=urllib.request.Request(API+p,method=m,data=json.dumps(b).encode() if b else None,headers={'Authorization':'Bearer proxy-injected','Content-Type':'application/json','User-Agent':'shop-drafts'})
     return json.load(urllib.request.urlopen(r,timeout=120))
-def create(art):
+# (x, y, scale) per print, set from the real mockups on Dec 22. Scale is the width of the whole art canvas, clear edges included.
+CHEST,WIDE=(.76,.17,.36),(.5,.47,.98)
+PLACE={'ac_front':CHEST,'tm_front':CHEST,'fc_front':CHEST,'gc_front':(.76,.17,.48),'rd_front':(.5,.26,.9),'bs_front':(.68,.23,.48),'bc_front':(.68,.23,.48),'bsw_front':(.5,.40,.9),
+ 'ac_back':(.5,.41,.98),'tm_back':(.5,.455,.98),'fc_back':WIDE,'gc_back':WIDE,'rd_back':(.5,.46,.98),'bs_back':(.5,.46,1.08),'bc_back':(.5,.46,1.08)}
+DARK=('Bay','Sport Grey')  # these shirt colours get the darker-gold art
+def areas(d,vs,art,everything=()):
+    def ph(pos,n,place):
+        f=next(p for p in (f'{art}/{n}.jpg',f'{art}/{n}.png') if os.path.exists(p))  # posters: the 300 dpi JPEG, not the small preview PNG
+        img=call('POST','/uploads/images.json',{'file_name':'val1_'+os.path.basename(f),'contents':base64.b64encode(open(f,'rb').read()).decode()})
+        return {'position':pos,'images':[dict(zip(('id','x','y','scale','angle'),(img['id'],*place,0)))]}
+    if d.get('poster'): groups=[([v['id'] for v in vs if v['title'].strip().startswith(k)],[('front',f"{d['poster']}_{size}",(.5,.5,1))]) for size,k in (('18x24','18'),('24x36','24'))]
+    else:
+        prints=[(pos,d[pos]) for pos in ('front','back') if d[pos]]; dark=[v['id'] for v in vs if any(c in v['title'] for c in DARK)]
+        groups=[(ids,[(pos,n+suf,PLACE[n]) for pos,n in prints]) for ids,suf in (([v['id'] for v in vs if v['id'] not in dark],''),(dark,'_dk')) if ids]
+    assert sorted(i for g,_ in groups for i in g)==sorted(v['id'] for v in vs),'variants not matched'
+    on={v['id'] for v in vs}; groups[0][0].extend(i for i in everything if i not in on)  # an update must list the switched-off variants too
+    return [{'variant_ids':ids,'placeholders':[ph(*p) for p in ps]} for ids,ps in groups]
+def create(art,update=False):
     log=os.path.join(HERE,'created.json'); done=json.load(open(log)) if os.path.exists(log) else {}
-    def up(n):
-        f=next(p for p in (f'{art}/{n}.png',f'{art}/{n}.jpg') if os.path.exists(p))
-        return call('POST','/uploads/images.json',{'file_name':'val1_'+os.path.basename(f),'contents':base64.b64encode(open(f,'rb').read()).decode()})
     for d in D:
-        if d['id'] in done: continue
-        ref=call('GET',f"/shops/{SHOP}/products/{d['ref']}.json"); vs=[v for v in ref['variants'] if v['is_enabled']]
+        if (d['id'] in done)!=update: continue
+        path=f'/shops/{SHOP}/products'; pid=done[d['id']]['printify_id'] if update else d['ref']
+        ref=call('GET',f'{path}/{pid}.json'); vs=[v for v in ref['variants'] if v['is_enabled']]
+        if update and ref.get('external'): print('skip, already on a sales channel:',d['id']); continue
         price=lambda v:d.get('price') or v['price']
         for v in vs:
             floor=(v['cost']+20)/.70
             if price(v)<floor: raise SystemExit(f"{d['id']}: {v['title']} price {price(v)} is under the 20% floor {floor:.0f}")
-        ids=[v['id'] for v in vs]
-        def ph(pos,img,x=.5,y=.5,s=1): return {'position':pos,'images':[{'id':img['id'],'x':x,'y':y,'scale':s,'angle':0}]}
-        if d.get('poster'):
-            areas=[]
-            for size,key in (('18x24','18'),('24x36','24')):
-                g=[v['id'] for v in vs if v['title'].strip().startswith(key)]
-                if g: areas.append({'variant_ids':g,'placeholders':[ph('front',up(f"{d['poster']}_{size}"))]})
-            assert sorted(i for a in areas for i in a['variant_ids'])==sorted(ids),'poster sizes not matched'
-        else:
-            pl={p['position']:p['images'][0] for p in ref['print_areas'][0]['placeholders'] if p['images']}
-            P=[ph('front',up(d['front']),*( (.5,.38,.62) if d['back'] is None else (pl['front']['x'],pl['front']['y'],pl['front']['scale'])))]
-            if d['back']: P.append(ph('back',up(d['back']),pl['back']['x'],pl['back']['y'],pl['back']['scale']))
-            areas=[{'variant_ids':ids,'placeholders':P}]
-        new=call('POST',f'/shops/{SHOP}/products.json',{'title':d['title'],'description':desc(d),'tags':d['tags'],'blueprint_id':ref['blueprint_id'],'print_provider_id':ref['print_provider_id'],
-            'variants':[{'id':v['id'],'price':price(v),'is_enabled':True} for v in vs],'print_areas':areas})
+        body={'print_areas':areas(d,vs,art,[v['id'] for v in ref['variants']] if update else ())}
+        if update: new=call('PUT',f'{path}/{pid}.json',body)
+        else: new=call('POST',f'{path}.json',{**body,'title':d['title'],'description':desc(d),'tags':d['tags'],'blueprint_id':ref['blueprint_id'],'print_provider_id':ref['print_provider_id'],
+            'variants':[{'id':v['id'],'price':price(v),'is_enabled':True} for v in vs]})
         worst=min((v['price']-v['cost']-.1*v['price']-20)/v['price'] for v in new['variants'] if v['is_enabled'])
         done[d['id']]={'printify_id':new['id'],'title':d['title'],'worst_margin':round(worst,3),'images':[i['src'] for i in new.get('images',[])][:6]}
         json.dump(done,open(log,'w'),indent=1); print(d['id'],new['id'],f'{worst:.1%}')
 if __name__=='__main__':
     if not check(): sys.exit(1)
-    if sys.argv[1]=='create': create(sys.argv[2])
+    if sys.argv[1] in ('create','update'): create(sys.argv[2],sys.argv[1]=='update')

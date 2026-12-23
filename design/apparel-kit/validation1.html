@@ -25,7 +25,10 @@
 <script>
 const NAVY='#1F3A5F',GOLD='#B0782A',FOREST='#204D39',RUST='#8F3F26',COURT='#1F5E4A';
 const T=(x,y,c,s,f,t,ls=0,extra='')=>`<text x="${x}" y="${y}" text-anchor="middle" class="${c}" font-size="${s}" fill="${f}" letter-spacing="${ls}" ${extra}>${t}</text>`;
-const add=(id,w,h,vw,vh,body)=>root.insertAdjacentHTML('beforeend',`<div class="wrap" id="${id}"><svg width="${w}" height="${h}" viewBox="0 0 ${vw} ${vh}">${body}</svg></div>`);
+const put=(id,w,h,vw,vh,body)=>root.insertAdjacentHTML('beforeend',`<div class="wrap" id="${id}"><svg width="${w}" height="${h}" viewBox="0 0 ${vw} ${vh}">${body}</svg></div>`);
+// The gold fades on sage (Bay) and Sport Grey, so the two-ink shirts also get a "_dk" copy with a darker gold for those colours.
+const DARKGOLD='#7A4A12';
+const add=(id,w,h,vw,vh,body)=>{put(id,w,h,vw,vh,body);if(/^(ac|tm|fc|gc|rd)_/.test(id))put(id+'_dk',w,h,vw,vh,body.replaceAll(GOLD,DARKGOLD))};
 const root=document.getElementById('root');
 const L=(y,c)=>`<line x1="80" y1="${y}" x2="920" y2="${y}" stroke="${c}" stroke-width="6"/>`;
 const front=(id,ic,it,w,c,s=70)=>add(id,1800,1100,600,366,`<use href="#${ic}" transform="translate(300 ${ic=="chair"?76:82}) scale(${ic=="chair"?.86:1})" style="color:${GOLD}"/>`+T(300,218,'i',s,c,it)+T(300,300,'b',44,GOLD,w,13));
@@ -53,7 +56,7 @@ add('fc_back',3000,3200,1000,1066,fit(90,'b',60,GOLD,'BOTH GAMES · ANY WEATHER'
 // 4. GIMME COMMITTEE (court green + gold)
 front('gc_front','flag','Gimme','COMMITTEE',COURT,84);
 add('gc_back',3000,3200,1000,1066,fit(90,'b',60,GOLD,'INSIDE THE LEATHER · MORE OR LESS',820,5)+L(132,COURT)+fit(390,'h',290,COURT,'GIMME',840)+T(500,545,'i',140,GOLD,'committee')+L(606,COURT)
- +`<use href="#flag" transform="translate(490 768) scale(1.9)" style="color:${COURT}"/>`+fit(960,'b',74,COURT,'THAT’S GOOD. PICK IT UP.',780,5)+fit(1040,'b',50,GOLD,'RULINGS FINAL UNTIL THE NEXT TEE',760,5));
+ +`<use href="#flag" transform="translate(490 745) scale(1.7)" style="color:${COURT}"/>`+fit(960,'b',74,COURT,'THAT’S GOOD. PICK IT UP.',780,5)+fit(1040,'b',50,GOLD,'RULINGS FINAL UNTIL THE NEXT TEE',760,5));
 
 // 4b. RODEO DAY (kids tee, rust + gold; generic rodeo wording only)
 front('rd_front','hat','Rodeo Day','COMMITTEE',RUST,84);
