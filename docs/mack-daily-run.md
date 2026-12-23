@@ -28,6 +28,7 @@
 | 3 | Content and calendar check | Archie | Daily | `docs/team-run/archie-daily.md` |
 | 4 | Market read, with the picks for Bob | Reach | Daily | `docs/team-run/reach-daily.md` |
 | 5 | Weekly research brief | Reach | Tue | `docs/team-run/reach-weekly.md` |
+| 5b | Regional buyer questions (uses the Mac's Chrome for Google Trends; skip if that file isn't on the branch yet) | Reach | First Tue of the month | `research/regional-questions-method.md` |
 | 6 | Publish one listing, build the next design | Bob | Daily | `docs/team-run/bob-daily.md` |
 | 7 | Listings and price check | Penny | Wed | `docs/team-run/penny-weekly.md` |
 | 8 | Next week's social plan | Shout | Sun | `docs/team-run/shout-weekly.md` |
