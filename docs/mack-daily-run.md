@@ -26,7 +26,7 @@
 | 1 | Send the owner's new HQ decisions to the right agent | Mack | Daily | below |
 | 2 | Browser, first pass: schedule posts that are ready, read orders, messages, stats and Etsy bestsellers | Shout, then Tally and Cora | Daily | `docs/team-run/browser.md` |
 | 3 | Content and calendar check | Archie | Daily | `docs/team-run/archie-daily.md` |
-| 4 | Market read, with the picks for Bob | Reach | Daily | `docs/team-run/reach-daily.md` |
+| 4 | Market read, including Milo's report from Muse, with the picks for Bob | Reach | Daily | `docs/team-run/reach-daily.md` |
 | 5 | Weekly research brief | Reach | Tue | `docs/team-run/reach-weekly.md` |
 | 5b | Regional buyer questions (uses the Mac's Chrome for Google Trends; skip if that file isn't on the branch yet) | Reach | First Tue of the month | `research/regional-questions-method.md` |
 | 6 | Publish one listing, build the next design | Bob | Daily | `docs/team-run/bob-daily.md` |
@@ -36,7 +36,7 @@
 | 10 | Tomorrow's videos | Reel | Daily | `docs/team-run/reel-daily.md` |
 | 11 | Browser, second pass: schedule what was just built, Etsy upload queue, Etsy search upkeep | Shout, then Penny | Daily | `docs/team-run/browser.md` |
 | 12 | Weekly shop check | Hawk | Mon | `docs/team-run/hawk-weekly.md` |
-| 13 | Muse's task list for Instagram and Facebook | Mack | Daily | `docs/team-run/muse.md` |
+| 13 | Muse's task list: Instagram, Facebook and Milo's research | Mack | Daily | `docs/team-run/muse.md` |
 | 14 | Brief | Mack | Daily | below |
 
 To add recurring work, add a row and a job file. **Never create another scheduled task.**
@@ -54,7 +54,7 @@ Under 150 words, posted as the final message of this run and as one HQ feed line
 1. **Needs you:** only spending, sign-ins or account settings. If nothing, say "Nothing needs you today."
 2. **Sales:** new orders and the total against the goal. Write "not read" if the browser step could not read them.
 3. **Done:** one line per agent that finished something.
-4. **For Muse:** what changed in the task list, with the link.
+4. **For Muse:** what changed in the task list, posts and research, with the link. Say if no Milo report came in today.
 5. **Stuck:** what was skipped and why.
 
 Then update HQ `agents/mack`, add one dated entry to `docs/conversation-log.md`, commit and push.
@@ -62,6 +62,7 @@ Then update HQ `agents/mack`, add one dated entry to `docs/conversation-log.md`,
 ## Rules that do not change
 
 - **Money:** the only spending allowed is the standing $0.20 for one new Etsy listing a day. Anything else is one HQ approval card.
+- **Milo is Muse** (owner, Dec 22). Same helper, two jobs: Meta and market research. Milo picks up its tasks from `docs/muse-tasks.md` on its own runs. The owner adds Milo's reports to the project chat.
 - **Meta belongs to Muse.** No agent opens, posts to or schedules for Instagram, Facebook, Messenger or Meta Business Suite.
 - Never delete or unpublish, accept terms, enter a password or code, or work around a security check.
 - The repo is public. No buyer names, addresses or order numbers, no owner details, no sellable files, no keys.

@@ -16,6 +16,7 @@ THIS WEEK'S JOB: Write research/YYYY-MM-DD_weekly-brief.md per your skill:
 - performance last week (Hawk's numbers, the browser step's Etsy stats, Etsy Ads results, Metricool analytics for the last 7 days and best posting times; TikTok is the main channel)
 - progress against the $1,000 goal and its checkpoints
 - DIGITAL DOWNLOADS DEEP DIVE (required every week): follow research/digital-downloads-playbook.md: (1) per-printable scorecard, (2) the season calendar with "list by" dates and what must be built now (e.g. Valentine's classroom printables from Dec 6), (3) a top-5 competitor read per main printable from web search, (4) community signal, (5) up to 3 digital actions with an owner agent and confidence. Update the playbook's findings table and lessons log.
+- Milo's reports from the last 7 days (the "Milo's report" sections in research/daily/): which signals repeated, and how Sunday's ranking compares with ours. The build decision waits for the Jan 18 review.
 - the 3 best next product ideas (printables and Printify) with sources and confidence
 - pricing flags for Penny; growth actions, each assigned to an agent
 Update research/product-ideas.md, pricing-benchmarks.md, growth-playbook.md and research/trend-list.md (keep at least 4 unbuilt IP-safe trend ideas for Bob). Keep listings/printify/backlog.md stocked.
