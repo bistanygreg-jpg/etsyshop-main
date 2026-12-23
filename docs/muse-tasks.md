@@ -9,7 +9,10 @@ https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-d
 1. Check the "Updated" line. Mack, the shop's manager, rewrites this list every day after 1:12 PM ET, for your next run. If it is more than 2 days old, do only the research report and say the list is old.
 2. Do the open tasks under "Your tasks", top to bottom. An open task starts with `[ ]`. Skip `[x]`.
 3. Follow the research and Instagram and Facebook sections below for how to do them.
-4. **Mark what you did.** If you can edit this file, change `[ ]` to `[x]` and add one line to the run log at the bottom. If you can't, end your report with this block, and Mack will tick the tasks:
+4. **Save your results in the repo**, where Mack's team picks them up at 1:12 PM ET. Make one new file per result on the branch `claude/focused-dirac-hd5erf`, named `research/muse/YYYY-MM-DD-<task id>.md`, such as `research/muse/2026-12-23-R-1223.md`.
+   - **This repo is public.** Leave out names, exact quotes, links to community posts or groups, buyer details and anything about the owner's family. Say it in your own words. Put quotes and links in a PDF for the owner.
+   - **If you can't save to the repo,** say so in one line and give the owner the result as a PDF or text to add to the project chat. Mack's team looks there too. Never ask for a password, key or token to get around it.
+5. **Mark what you did.** If you can edit this file, change `[ ]` to `[x]` and add one line to the run log at the bottom. Either way, end each result with this block, and Mack will tick the tasks:
 
 ```
 TASKS
@@ -22,11 +25,20 @@ You own Instagram, Facebook, Messenger, Meta Business Suite and the daily market
 
 ## Your tasks
 - [ ] **R-1223 Research:** Wednesday report on teachers. From this week on, Tuesdays cover parents of kids under 7, and Sunday's report ranks ideas without choosing a build.
+- [ ] **X-1223 Buyer check (one time, needed before Jan 5; skip if you already did it, and save that result):** listen only. For each item below, find posts from the last 18 months where a real buyer asks for it. Skip sellers.
+  1. A whole-team gift for a youth coach
+  2. A thank-you for an assistant coach
+  3. A gift for a team manager
+  4. A send-off gift for a player moving up or finishing
+  5. A big sister or big cousin announcement outfit with no holiday theme
+  6. Award certificates for ages 5 to 8, soccer or basketball, that name a skill
+
+  For each: how many different people asked, dates, what they bought, price or budget, and what they disliked. Mark what you could not verify. Rank by number of different buyers, not likes. This check is allowed even where an idea is parked or on the "Don't re-pitch" line below.
 - [ ] **P-1223 Posts:** check the Planner against the table below. Schedule only what is missing.
 - [ ] **C-1223 Comments and messages:** draft replies for the owner to approve.
 
 ## Research (Milo)
-One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. The owner adds the PDF to the project chat, and Reach reads it that day.
+One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. Save it in `research/muse/` as described at the top, or give the owner the PDF for the project chat. Reach reads it that day.
 
 | Day | Subject |
 |---|---|
@@ -39,7 +51,7 @@ One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. T
 | Sun | Summary: **rank the week's ideas only.** The decision on what to build waits for the Jan 18 review |
 
 - Listen only: no posts, comments, messages or join requests for research. **Don't join closed tween or teen groups.** Use open groups only.
-- Keep the current format: evidence with dates and links, demand signal, what already sells and its price, fit with our shop, one cheap test, limits.
+- Keep the current format: evidence with dates (links only in the PDF), demand signal, what already sells and its price, fit with our shop, one cheap test, limits.
 - Say when evidence is a repeat of an earlier post. Never present likes or comments as proof people will pay.
 - No names or details of people who posted, and nothing about the owner's family.
 - **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport. **Parked until Jan 18:** moving-up and senior night poster, team-signed coach poster. **Reach is already checking:** Team Manager Starter Kit, U6 to U8 skill awards, assistant coach gift.
