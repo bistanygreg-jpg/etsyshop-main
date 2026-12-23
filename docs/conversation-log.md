@@ -9,6 +9,7 @@ A dated record of each working session with Claude: what was asked, what was dec
 - Owner asked for market research on unanswered questions by US region and city.
 - Findings: `research/regional/2026-12-22.md`. Method for a monthly repeat inside Mack's run: `research/regional-questions-method.md`.
 - Best gap: kids' shoebox float kit (Louisiana, San Antonio). The owner approved it Dec 22 as a one-off exception. Kit, photos and copy are built; it is queued to list Jan 5.
+- Owner called the first float kit "not best in class", so it was fully redrawn the same night: 13 pages, 47 pieces, shaded cut-paper art, feathered name signs, an animal parade band, color-your-own set, and 3D renders of the finished float made from the real pages (`art.js`, `float3d.html`). Lesson: flat outlined shapes read as clip art; paper-craft kits need dimension, characters and a finished-build photo.
 - Hundred Day Club test should run about Jan 11-24, when people search.
 
 ---

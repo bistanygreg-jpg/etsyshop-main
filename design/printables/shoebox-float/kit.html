@@ -1,101 +1,57 @@
 <!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#3A2059;--pur:#5B2A86;--grn:#1F7A4D;--gld:#E3AE2B;--paper:#FFFDF7;--pink:#D9407F;--teal:#1597A5;--org:#EE7B2D}
-*{margin:0;box-sizing:border-box}html,body{background:var(--paper)}
-.page{position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Fraunces',serif}
-.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--grn)}
-h1{font-weight:900;line-height:.95;letter-spacing:-.01em}
-.f{position:absolute;border-bottom:1.5px dashed rgba(58,32,89,.5)}
-.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:11pt}
-.b{font-family:'Barlow Condensed';font-weight:500;font-size:13.5pt;line-height:1.3}
-.foot{left:0;right:0;bottom:.3in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(58,32,89,.6)}
-</style></head><body><div id="root"></div><script>
-const q=new URLSearchParams(location.search),size=q.get('size')||'letter',pg=+q.get('page')||1;
-const sq=pg>8,W=sq?2000/96:size==='a4'?8.27:8.5,H=sq?2000/96:size==='a4'?11.69:11,D=q.get('d');
+:root{--ink:#2B1245;--pur:#5A2796;--grn:#0A6B47;--gld:#C27A12;--mag:#CB2C74}
+*{margin:0;box-sizing:border-box}html,body{background:#fff}
+.page{position:relative;overflow:hidden;background:#fff;color:var(--ink);font-family:'Fraunces',serif}
+.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mag)}
+h1{font-weight:900;line-height:.95;letter-spacing:-.015em}
+.f{position:absolute;border-bottom:1.5px dashed rgba(43,18,69,.45)}
+.b{font-family:'Barlow Condensed';font-weight:500;font-size:13.5pt;line-height:1.28}
+.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11pt}
+.foot{left:0;right:0;bottom:.26in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(43,18,69,.6)}
+</style></head><body><div id="root"></div><script src="art.js"></script><script>
+const q=new URLSearchParams(location.search),size=q.get('size')||'letter',pg=+q.get('page')||1,W=size==='a4'?8.27:8.5,H=size==='a4'?11.69:11;
 const P=document.createElement('div');P.className='page';P.style.width=W+'in';P.style.height=H+'in';root.appendChild(P);
-function el(t,c,h,k){const e=document.createElement(t);if(k)e.className=k;Object.assign(e.style,{position:'absolute'},c||{});if(h!=null)e.innerHTML=h;P.appendChild(e);return e}
+P.insertAdjacentHTML('beforeend',`<svg width="0" height="0" style="position:absolute">${DEFS}</svg>`);
+function el(t,css,h,k){const n=document.createElement(t);if(k)n.className=k;Object.assign(n.style,{position:'absolute'},css||{});if(h!=null)n.innerHTML=h;P.appendChild(n);return n}
 function box(x,y,w,h,html,cls,css){return el('div',Object.assign({left:x+'in',top:y+'in',width:w+'in',height:h?h+'in':'auto'},css||{}),html,cls)}
-function field(n,x,y,w,h,o={}){const e=box(x,y,w,h,null,'f');e.dataset.name=n;e.dataset.fs=o.fs||12;e.dataset.ml=0;e.dataset.val=o.val||'';e.dataset.align=o.align||0;if(o.light){e.dataset.light=1;e.style.borderBottomColor='rgba(255,255,255,.75)'}return e}
-function svg(x,y,w,h,vb,s){return box(x,y,w,h,`<svg viewBox="${vb}" width="100%" height="100%" style="display:block;overflow:visible">${s}</svg>`)}
-function header(k,t,sub){box(0,.42,W,0,k,'k',{textAlign:'center',fontSize:'12pt'});el('h1',{left:0,width:W+'in',top:'.68in',textAlign:'center',fontSize:'31pt'},t);if(sub)box(.7,1.2,W-1.4,0,sub,'b',{textAlign:'center'})}
+function field(n,x,y,w,h,o={}){const n2=box(x,y,w,h,null,'f');Object.assign(n2.dataset,{name:n,fs:o.fs||12,bold:o.bold||0,ml:0,val:'',align:o.align||0})}
+function svg(x,y,w,h,vb,a,css){return box(x,y,w,h,`<svg viewBox="${vb}" width="100%" height="100%" style="display:block;overflow:visible">${a}</svg>`,'',css)}
+function header(k,t,sub){box(0,.36,W,0,k,'k',{textAlign:'center',fontSize:'11.5pt'});el('h1',{left:0,width:W+'in',top:'.6in',textAlign:'center',fontSize:'29pt'},t);if(sub)box(.8,1.08,W-1.6,0,sub,'b',{textAlign:'center'})}
 const foot=()=>el('div',{},'Milestone &amp; Meaning · Shoebox Parade Float Kit · personal and one-classroom use','foot');
-const SK=['#F3CDA8','#8A5533','#D89B6A','#5E3823','#F7DCC2','#B9764A','#E6B587','#75482C'],HR=['#6B3B1D','#1E1512','#2B1A12','#17100D','#D9A441','#231612','#A2481F','#1B1310'];
-// ---- shapes (cut-outs), fill or outline
-const star=(c,o)=>`<path d="M50 4 63 37 98 39 71 61 80 95 50 76 20 95 29 61 2 39 37 37Z" fill="${c}" stroke="#3A2059" stroke-width="3" stroke-linejoin="round"/>`;
-const crown=(a,b,c)=>`<path d="M8 84 4 26 28 50 50 12 72 50 96 26 92 84Z" fill="${a}" stroke="#3A2059" stroke-width="3" stroke-linejoin="round"/><rect x="8" y="72" width="84" height="15" rx="3" fill="${b}" stroke="#3A2059" stroke-width="3"/>${[[4,24],[50,11],[96,24]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${c}" stroke="#3A2059" stroke-width="3"/>`).join('')}`;
-const mask=(a,b,c)=>`<path d="M4 40C10 22 34 24 50 36 66 24 90 22 96 40 98 62 84 76 68 72 58 70 54 62 50 62 46 62 42 70 32 72 16 76 2 62 4 40Z" fill="${a}" stroke="#3A2059" stroke-width="3"/><path d="M18 47C24 40 36 42 41 51 34 58 22 57 18 47ZM82 47C76 40 64 42 59 51 66 58 78 57 82 47Z" fill="#FFFDF7" stroke="#3A2059" stroke-width="3"/><path d="M50 34C40 22 42 10 50 2 58 10 60 22 50 34ZM44 34C30 28 26 18 28 9 38 12 44 22 44 34ZM56 34C70 28 74 18 72 9 62 12 56 22 56 34Z" fill="${b}" stroke="#3A2059" stroke-width="2.5"/><circle cx="50" cy="38" r="5" fill="${c}" stroke="#3A2059" stroke-width="2.5"/>`;
-const note=(a)=>`<path d="M36 74V18L84 8V64" fill="none" stroke="#3A2059" stroke-width="11"/><path d="M36 74V18L84 8V64" fill="none" stroke="${a}" stroke-width="5"/><ellipse cx="24" cy="78" rx="16" ry="12" fill="${a}" stroke="#3A2059" stroke-width="3"/><ellipse cx="72" cy="68" rx="16" ry="12" fill="${a}" stroke="#3A2059" stroke-width="3"/>`;
-const flower=(a,c)=>[0,60,120,180,240,300].map(r=>`<ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(${r} 50 50)" fill="${a}" stroke="#3A2059" stroke-width="3"/>`).join('')+`<circle cx="50" cy="50" r="14" fill="${c}" stroke="#3A2059" stroke-width="3"/>`;
-const balloon=(a)=>`<path d="M50 74 44 84H56Z" fill="${a}" stroke="#3A2059" stroke-width="3"/><ellipse cx="50" cy="40" rx="30" ry="36" fill="${a}" stroke="#3A2059" stroke-width="3"/><path d="M36 26Q40 16 50 14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M50 84Q44 92 50 99" stroke="#3A2059" stroke-width="3" fill="none"/>`;
-const drum=(a,b)=>`<path d="M12 34V74C12 86 88 86 88 74V34" fill="${a}" stroke="#3A2059" stroke-width="3"/><path d="M12 40 30 80 50 44 70 80 88 40" fill="none" stroke="${b}" stroke-width="4"/><ellipse cx="50" cy="34" rx="38" ry="12" fill="#fff" stroke="#3A2059" stroke-width="3"/><path d="M34 30 8 6M66 30 92 6" stroke="#3A2059" stroke-width="5" stroke-linecap="round"/>`;
-const sun=(a,b)=>Array.from({length:12},(_,i)=>`<path d="M42 20 50 2 58 20Z" transform="rotate(${i*30} 50 50)" fill="${i%2?a:b}" stroke="#3A2059" stroke-width="2.5" stroke-linejoin="round"/>`).join('')+`<circle cx="50" cy="50" r="30" fill="${a}" stroke="#3A2059" stroke-width="3"/><circle cx="40" cy="46" r="3.5" fill="#3A2059"/><circle cx="60" cy="46" r="3.5" fill="#3A2059"/><path d="M38 58Q50 69 62 58" fill="none" stroke="#3A2059" stroke-width="3.5" stroke-linecap="round"/>`;
-// ---- rider with stand-up tab, blank face
-function rider(i,c1,c2,hat){const s=SK[i],h=HR[i],L='stroke="#3A2059" stroke-width="2.5" stroke-linejoin="round"';
- const hair=[`<path d="M22 58C14 14 86 14 78 58Z" fill="${h}" ${L}/>`,`<g fill="${h}" ${L}><circle cx="24" cy="36" r="12"/><circle cx="76" cy="36" r="12"/></g><path d="M27 46C24 18 76 18 73 46Z" fill="${h}" ${L}/>`,`<path d="M24 74C16 18 84 18 76 74Z" fill="${h}" ${L}/>`,`<circle cx="50" cy="40" r="30" fill="${h}" ${L}/>`][i%4];
- const H=hat==='crown'?`<path d="M31 30 28 8 41 19 50 4 59 19 72 8 69 30Z" fill="#E3AE2B" ${L}/>`:hat==='top'?`<path d="M34 28V4H66V28Z" fill="${c2}" ${L}/><rect x="24" y="24" width="52" height="8" rx="4" fill="${c2}" ${L}/><rect x="34" y="17" width="32" height="6" fill="#E3AE2B"/>`:hat==='party'?`<path d="M50 -2 32 31H68Z" fill="${c2}" ${L}/><circle cx="50" cy="-2" r="5" fill="#E3AE2B" ${L}/>`:`<path d="M28 34C30 12 70 12 72 34Z" fill="${c2}" ${L}/><circle cx="50" cy="15" r="6" fill="#fff" ${L}/>`;
- return `<rect x="22" y="150" width="56" height="26" fill="#fff" stroke="#3A2059" stroke-width="2"/><path d="M22 150H78" stroke="#3A2059" stroke-width="2" stroke-dasharray="4 3"/><text x="50" y="167" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="9" letter-spacing="1" fill="#3A2059">FOLD + GLUE</text>
- <path d="M30 96 8 62" stroke="#3A2059" stroke-width="17" stroke-linecap="round"/><path d="M70 96 92 62" stroke="#3A2059" stroke-width="17" stroke-linecap="round"/><path d="M30 96 12 68" stroke="${c1}" stroke-width="12" stroke-linecap="round"/><path d="M70 96 88 68" stroke="${c1}" stroke-width="12" stroke-linecap="round"/><circle cx="8" cy="60" r="8" fill="${s}" ${L}/><circle cx="92" cy="60" r="8" fill="${s}" ${L}/>
- ${hair}<path d="M26 150 28 96C30 80 70 80 72 96L74 150Z" fill="${c1}" ${L}/><path d="M43 84 50 96 57 84 60 150H40Z" fill="${c2}" ${L}/><circle cx="50" cy="108" r="2.5" fill="#fff"/><circle cx="50" cy="122" r="2.5" fill="#fff"/><circle cx="50" cy="136" r="2.5" fill="#fff"/>
- <circle cx="50" cy="54" r="25" fill="${s}" ${L}/>${H}`}
-// ---- skirt strip: scallops with fringe
-function strip(x,y,w,h,cols,line,ptn){const n=6,sw=100;let s='';for(let i=0;i<n;i++){const X=i*sw,c=line?'#fff':cols[i%cols.length],d=line?'#fff':cols[(i+1)%cols.length];
- s+=`<path d="M${X} 0H${X+sw}V150C${X+sw} 215 ${X} 215 ${X} 150Z" fill="${c}" stroke="#3A2059" stroke-width="2.5"/><path d="M${X+13} 34H${X+sw-13}V146C${X+sw-13} 194 ${X+13} 194 ${X+13} 146Z" fill="none" stroke="${line?'#3A2059':'rgba(255,255,255,.75)'}" stroke-width="2.5" stroke-dasharray="6 5"/>`;
- const g=[star,x=>flower(x,line?'#fff':'#FFFDF7')][(i+(ptn||0))%2](line?'#fff':d);s+=`<g transform="translate(${X+22} 68) scale(.56)">${g}</g>`}
- s+=`<rect x="0" y="0" width="${n*sw}" height="24" fill="${line?'#fff':cols[0]==='#5B2A86'?'#E3AE2B':'#3A2059'}" stroke="#3A2059" stroke-width="2.5"/>`+Array.from({length:n*4},(_,i)=>`<circle cx="${i*25+12.5}" cy="12" r="5" fill="${line?'#fff':'#FFFDF7'}" stroke="#3A2059" stroke-width="1.5"/>`).join('');
- svg(x,y,w,h,'0 0 600 200',s)}
-const A=['#5B2A86','#1F7A4D','#E3AE2B'],B=['#D9407F','#1597A5','#EE7B2D','#E3AE2B'];
-if(pg===1){header('Start here','Build a float in one evening');
- const bun=svg(.6,1.35,W-1.2,.42,'0 0 730 42','<path d="M0 4Q365 30 730 4" stroke="#3A2059" stroke-width="2" fill="none"/>'+Array.from({length:18},(_,i)=>{const x=20+i*40.5,y=4+26*(1-Math.pow((x-365)/365,2))*.5;return `<path d="M${x-13} ${y}H${x+13}L${x} ${y+24}Z" fill="${A[i%3]}"/>`}).join(''));
- const c=(W-1.4)/2;
- box(.6,2.0,c,0,'What you need','k',{fontSize:'13pt'});
- ['A shoebox, any size (lid off)','Pages 2 to 8, printed on cardstock if you have it','Scissors, glue stick and tape','Foil, tissue paper or gift wrap for the top','Beads, ribbon, stickers or small toys','String, if your float gets pulled'].forEach((t,i)=>{box(.6,2.38+i*.42,.19,.19,'','',{border:'2px solid var(--ink)',borderRadius:'3px'});box(.9,2.32+i*.42,c-.3,0,t,'b')});
- box(.8+c,2.0,c,0,'Our plan','k',{fontSize:'13pt'});
- [['name','Whose float'],['theme','Theme'],['due','Due date'],['size','Size limit from school'],['colors','Colors']].forEach(([n,l],i)=>{box(.8+c,2.36+i*.52,c,0,l,'lab',{fontSize:'10pt'});field(n,.8+c+1.62,2.27+i*.52,c-1.62,.3)});
- box(.6,5.05,W-1.2,0,'Six steps','k',{fontSize:'13pt'});
- [['Cover it.','Turn the box upside down. Wrap the top in foil, tissue or gift wrap.'],['Add the skirt.','Cut the strips on page 3 or 4. Tape them end to end and glue them around the box. Trim to fit.'],['Raise the sign.','Fill in the name sign on page 2. Fold the tab and glue it to the back.'],['Load the riders.','Cut out the riders. Draw faces, or glue on photos. Fold each tab and stand them up.'],['Decorate.','Add toppers, beads and ribbon. Glue on the wheels.'],['Fill in the float card.','Page 8 has a card about the float for class.']].forEach(([a,b],i)=>{const x=.6+(i%2)*(c+.2),y=5.42+Math.floor(i/2)*.98;svg(x,y,.42,.42,'0 0 42 42',`<circle cx="21" cy="21" r="20" fill="${A[i%3]}"/><text x="21" y="29" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="22" fill="${i%3===2?'#3A2059':'#fff'}">${i+1}</text>`);box(x+.52,y-.02,c-.55,0,`<b style="font-weight:700">${a}</b> ${b}`,'b',{fontSize:'12.5pt',lineHeight:1.25})});
- box(.6,8.42,W-1.2,1.75,'','',{background:'#F4ECFA',borderRadius:'14px'});
- box(.85,8.56,W-1.7,0,'Stuck for a theme? Twelve ideas','k',{fontSize:'13pt',color:'var(--pur)'});
- const T=['Under the sea','Outer space','Favorite book','Jazz band','Dinosaur party','Our city','Candy land of our own','Garden and bugs','Food we love','Sports day','Animals on parade','When I grow up'];T[6]='Sweet shop';
- T.forEach((t,i)=>box(.85+(i%3)*((W-1.7)/3),8.92+Math.floor(i/3)*.29,2.4,0,'★ '+t,'b'));foot()}
-if(pg===2){header('Name sign','Raise the sign','Type the name, print, cut around the outside, then fold the tab back.');
- const s=(y,bg,ac,tx,id,l1,ph,col)=>{const h=3.75;svg(.6,y,W-1.2,h,`0 0 730 ${360}`,`<path d="M30 60Q30 30 60 30H250Q300 30 320 14Q365 -14 410 14Q430 30 480 30H670Q700 30 700 60V300H30Z" fill="${bg}" stroke="#3A2059" stroke-width="4"/><path d="M46 66Q46 46 66 46H254Q306 46 328 27Q365 4 402 27Q424 46 476 46H664Q684 46 684 66V286H46Z" fill="none" stroke="${ac}" stroke-width="3" stroke-dasharray="9 7"/><rect x="30" y="300" width="670" height="50" fill="#fff" stroke="#3A2059" stroke-width="2.5"/><path d="M30 300H700" stroke="#3A2059" stroke-width="3" stroke-dasharray="8 6"/><text x="365" y="331" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="17" letter-spacing="3" fill="#3A2059">FOLD BACK + GLUE TO THE BOX</text><g transform="translate(338 28) scale(.54)">${star(ac)}</g>`+[[78,72],[600,72]].map(p=>`<g transform="translate(${p[0]} ${p[1]}) scale(.52)">${mask(ac,col,'#fff')}</g>`).join(''));
- box(0,y+.98,W,0,l1,'k',{textAlign:'center',fontSize:'14pt',color:tx});field(id,1.35,y+1.3,W-2.7,.85,{fs:40,align:1,light:1,val:''});box(0,y+2.3,W,0,ph,'',{textAlign:'center',fontSize:'20pt',fontStyle:'italic',fontWeight:600,color:'#fff'});};
- s(1.75,'#5B2A86','#E3AE2B','#F3D27A','sign1','Here comes','and the big parade','#1F7A4D');s(5.95,'#1597A5','#FFD25A','#FFE9A8','sign2','Make way for','and the best float in class','#D9407F');foot()}
-if(pg===3||pg===4){const a=pg===3;header('Float skirt',a?'Purple, green and gold':'Bright party colors','Cut out the strips, tape them end to end, and glue them around the box. Most shoeboxes need 5 or 6 strips, so print this page twice.');
- const h=(W-1)/3;for(let i=0;i<3;i++)strip(.5,1.95+i*(h+.18),W-1,h,a?A:B,0,i);foot()}
-if(pg===5){header('Riders','Everybody on board','Draw a face, or glue on a photo. Cut out, then fold the tab back to stand each rider up.');
- const c=(W-1)/4,hats=['crown','top','party','cap'],C=[['#5B2A86','#E3AE2B'],['#1F7A4D','#D9407F'],['#D9407F','#1597A5'],['#E3AE2B','#5B2A86'],['#1597A5','#EE7B2D'],['#EE7B2D','#5B2A86'],['#5B2A86','#1F7A4D'],['#1F7A4D','#E3AE2B']];
- for(let i=0;i<8;i++){const x=.5+(i%4)*c,y=2.1+Math.floor(i/4)*4.05;svg(x+.08,y,c-.16,(c-.16)*1.92,'-6 -10 112 192',rider(i,C[i][0],C[i][1],hats[(i+(i>3?1:0))%4]))}foot()}
-if(pg===6){header('Toppers','Crowns, music and more','Cut out and glue to toothpicks, straws or the box.');
- const S=[crown('#E3AE2B','#5B2A86','#D9407F'),mask('#5B2A86','#1F7A4D','#E3AE2B'),drum('#1597A5','#FFD25A'),sun('#FFD25A','#EE7B2D'),note('#1F7A4D'),flower('#D9407F','#FFD25A'),balloon('#EE7B2D'),star('#E3AE2B'),mask('#D9407F','#FFD25A','#1597A5'),crown('#D9407F','#1597A5','#FFD25A'),flower('#1597A5','#FFD25A'),note('#5B2A86')];
- const c=(W-1)/3,r=(H-2.55)/4;S.forEach((s,i)=>svg(.5+(i%3)*c+(c-1.7)/2,1.85+Math.floor(i/3)*r+(r-1.7)/2,1.7,1.7,'-4 -4 108 108',s));foot()}
-if(pg===7){header('Color your own','Your colors, your float','For kids who want to do it all themselves.');
- const h=(W-1)/3;for(let i=0;i<2;i++)strip(.5,1.75+i*(h+.15),W-1,h,A,1,i);
- const w='#fff',S=[crown(w,w,w),mask(w,w,w),drum(w,'#3A2059'),sun(w,w),flower(w,w),star(w),note(w),balloon(w)],c=(W-1)/4;S.forEach((s,i)=>svg(.5+(i%4)*c+.24,7.15+Math.floor(i/4)*1.68,1.42,1.42,'-4 -4 108 108',s));foot()}
-if(pg===8){header('Wheels and class card','The finishing touches');
- const c=(W-1.2)/4;for(let i=0;i<4;i++){const a=[A[0],A[1],'#D9407F','#1597A5'][i];svg(.6+i*c+.1,1.5,c-.2,c-.2,'0 0 100 100',`<circle cx="50" cy="50" r="47" fill="${a}" stroke="#3A2059" stroke-width="3"/><circle cx="50" cy="50" r="36" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/>`+Array.from({length:8},(_,k)=>`<path d="M50 50 45 20H55Z" transform="rotate(${k*45} 50 50)" fill="#E3AE2B" stroke="#3A2059" stroke-width="1.5"/>`).join('')+'<circle cx="50" cy="50" r="11" fill="#fff" stroke="#3A2059" stroke-width="3"/>')}
- const y=3.65,h=H-y-.75;box(.6,y,W-1.2,h,'','',{border:'3px solid var(--ink)',borderRadius:'18px',background:'#fff'});box(.72,y+.12,W-1.44,h-.24,'','',{border:'1.5px dashed var(--grn)',borderRadius:'13px'});
- svg(.95,y+.3,.75,.75,'-4 -4 108 108',mask('#5B2A86','#1F7A4D','#E3AE2B'));svg(W-1.7,y+.3,.75,.75,'-4 -4 108 108',crown('#E3AE2B','#5B2A86','#D9407F'));
- box(0,y+.38,W,0,'For class','k',{textAlign:'center',fontSize:'12pt'});el('h1',{left:0,width:W+'in',top:(y+.63)+'in',textAlign:'center',fontSize:'28pt'},'About my float');
- const st=(h-1.75)/6;[['My name',"name"],['My float is called','title'],['The theme is','th'],['I made it with','with'],['My favorite part is','fav'],['Someone who helped me','help']].forEach(([l,n],i)=>{const yy=y+1.42+i*st;box(1.05,yy+.12,2.2,0,l,'lab',{fontSize:'12pt'});field('card_'+n,3.2,yy,W-4.25,.36,{fs:14})});foot()}
-
-// ---- listing photos (page 9-12, 2000 x 2000 px)
-if(sq){const px=v=>v/96,cream='#FFFDF7',t=(y,s,h,o={})=>box(o.x?px(o.x):0,px(y),o.w?px(o.w):W,0,h,o.k?'k':'',Object.assign({textAlign:'center',fontSize:s+'px',fontWeight:900,lineHeight:1.05,color:cream},o.c||{}));
- const img=(n,x,y,w,r,h)=>box(px(x),px(y),px(w),h?px(h):0,`<img src="${D}/letter-${n}.png" style="width:100%;display:block;border-radius:6px;box-shadow:0 22px 50px rgba(20,8,40,.4)">`,'',{transform:`rotate(${r||0}deg)`});
- P.style.background='#3A2059';
- const chips=(y,a)=>t(y,46,a.map(c=>`<span style="display:inline-block;background:#E3AE2B;color:#3A2059;font-family:'Barlow Condensed';font-weight:700;letter-spacing:.1em;padding:14px 32px;border-radius:44px;margin:0 9px">${c}</span>`).join(''));
- if(pg===9){P.style.background='#FBF0D9';
-  t(80,48,'Fillable printable · Mardi Gras and school parades',{k:1,c:{color:'#1F7A4D',fontWeight:700}});t(155,146,'Shoebox Parade<br>Float Kit',{c:{color:'#3A2059'}});
-  // finished float, drawn from the kit art
-  svg(px(200),px(1000),px(1600),px(700),'0 0 1600 700','<ellipse cx="800" cy="668" rx="760" ry="34" fill="rgba(58,32,89,.16)"/><path d="M130 210 250 120H1350L1470 210Z" fill="#CDB2E6" stroke="#3A2059" stroke-width="6" stroke-linejoin="round"/>');
-  svg(px(560),px(545),px(880),px(435),'0 0 730 360',`<path d="M30 60Q30 30 60 30H250Q300 30 320 14Q365 -14 410 14Q430 30 480 30H670Q700 30 700 60V358H30Z" fill="#1597A5" stroke="#3A2059" stroke-width="5"/><path d="M46 66Q46 46 66 46H254Q306 46 328 27Q365 4 402 27Q424 46 476 46H664Q684 46 684 66V350H46Z" fill="none" stroke="#FFD25A" stroke-width="3" stroke-dasharray="9 7"/><g transform="translate(338 28) scale(.54)">${star('#FFD25A')}</g><g fill="#FFE9A8" font-family="Barlow Condensed" font-weight="700" text-anchor="middle"><text x="365" y="116" font-size="24" letter-spacing="5">MAKE WAY FOR</text></g><text x="365" y="192" text-anchor="middle" font-family="Liberation Sans,Arial" font-size="72" fill="#fff">Your name</text>`);
-  [[330,0,0,'crown'],[548,1,0,'top'],[766,2,0,'party'],[984,3,0,'cap'],[1202,4,0,'top'],[1420,7,0,'crown']].forEach(([x,i,_,h])=>{const C=[['#5B2A86','#E3AE2B'],['#1F7A4D','#D9407F'],['#D9407F','#1597A5'],['#E3AE2B','#5B2A86'],['#5B2A86','#EE7B2D'],0,0,['#1F7A4D','#E3AE2B']][i];svg(px(x),px(800),px(250),px(400),'-6 -10 112 180',rider(i,C[0],C[1],h).replace(/<rect x="22" y="150"[\s\S]*?<\/text>/,''))});
-  strip(px(330),px(1205),px(1340),px(1340/3),A,0,0);
-  [470,1330].forEach(x=>svg(px(x),px(1490),px(200),px(200),'0 0 100 100',`<circle cx="50" cy="50" r="47" fill="#D9407F" stroke="#3A2059" stroke-width="4"/><circle cx="50" cy="50" r="36" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="5 4"/>`+Array.from({length:8},(_,k)=>`<path d="M50 50 45 20H55Z" transform="rotate(${k*45} 50 50)" fill="#E3AE2B" stroke="#3A2059" stroke-width="1.5"/>`).join('')+'<circle cx="50" cy="50" r="11" fill="#fff" stroke="#3A2059" stroke-width="3"/>'));
-  chips(1770,['8 PAGES','TYPE THEIR NAME','INSTANT DOWNLOAD']);t(1890,34,'Drawing of a finished float. You add the shoebox. Nothing ships.',{c:{color:'#3A2059',fontWeight:600,fontStyle:'italic'}})}
- if(pg===10){t(80,118,"What's inside");[[1,'Plan and 12 themes'],[2,'2 name signs'],[3,'Mardi Gras skirt'],[4,'Bright color skirt'],[5,'8 riders'],[6,'12 toppers'],[7,'Color-your-own set'],[8,'Wheels, class card']].forEach(([n,l],i)=>{const x=80+(i%4)*468,y=280+Math.floor(i/4)*830;img(n,x,y,436);t(y+590,42,l,{x:x-14,w:464,c:{fontWeight:800}})});chips(1880,['US LETTER + A4 PDF'])}
- if(pg===11){t(100,112,'Two color sets, one kit');t(245,48,'Purple, green and gold for Mardi Gras.<br>Bright colors for any school parade.',{x:200,w:1600,c:{fontStyle:'italic',fontWeight:600,color:'#EADFF5'}});img(3,190,500,800,-4);img(4,1010,500,800,4);chips(1790,['PRINT AS MANY AS YOU NEED'])}
- if(pg===12){t(100,112,'Type it. Print it. Build it.');t(245,48,'Click a dashed line in free Adobe Reader and type.<br>Or print it and write by hand.',{x:200,w:1600,c:{fontStyle:'italic',fontWeight:600,color:'#EADFF5'}});img(2,190,500,800,-4);img(8,1010,500,800,4);chips(1790,['ONE EVENING','ANY SHOEBOX'])}
-}
+const tab=(x,y,w,t)=>`<rect x="${x}" y="${y}" width="${w}" height="26" fill="#fff" stroke="#8d7aa3" stroke-width="1"/><path d="M${x} ${y}H${x+w}" stroke="${C.ink}" stroke-width="1.6" stroke-dasharray="5 4"/><text x="${x+w/2}" y="${y+17}" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="11" letter-spacing="1.4" fill="${C.ink}">${t||'FOLD + GLUE'}</text>`;
+const BV='-12 -36 236 340',K=Object.keys(BAND);
+const animal=k=>k==='frog'?g(BAND[k](),'translate(-14 27) scale(.9)'):BAND[k]();
+function grid(items){const cw=(W-.9)/3,r=(H-2.15)/2,h=Math.min(r-.1,cw*340/236),w=h*236/340;items.forEach((a,i)=>svg(.45+(i%3)*cw+(cw-w)/2,1.6+Math.floor(i/3)*r+(r-h)/2,w,h,BV,cut(a)+tab(50,273,100)))}
+function sign(k,id,l1){const w=Math.min(W-1.05,(H-1.95)*.79),h=w*950/760,x=(W-w)/2,y=1.42,u=w/760;svg(x,y,w,h,'0 0 760 950',cut(backdrop(k))+tab(60,868,640,'FOLD BACK + GLUE TO THE BOX').replace(/height="26"/,'height="52"').replace(/font-size="11"/,'font-size="16"').replace(/y="885"/,'y="901"'));
+ box(0,y+632*u,W,0,l1,'k',{textAlign:'center',fontSize:'12pt',color:LINE?C.ink:C.mag});field(id,x+100*u,y+653*u,560*u,.56,{fs:38,align:1,bold:1})}
+function skirts(p){const t=(W-.7)/2/284*750,L=Math.min(H-1.95,t),Q=L*284/750;[0,1].forEach(i=>{const cx=W/2+(i?1:-1)*(Q/2+.07),cy=1.42+L/2+(H-1.9-L)/2;svg(cx-L/2,cy-Q/2,L,Q,'0 0 750 284',skirt(p),{transform:'rotate(90deg)'})})}
+if(pg===1){
+ svg(.35,.3,1.75,1.42,TOP[0][0],TOP[0][1]());svg(W-2.0,.36,1.6,1.3,TOP[1][0],TOP[1][1]());
+ box(0,.5,W,0,'Start here','k',{textAlign:'center',fontSize:'12pt'});el('h1',{left:0,width:W+'in',top:'.76in',textAlign:'center',fontSize:'34pt'},'Build it in<br>one evening');
+ const c1=(W-1.4)/2;
+ box(.6,2.0,c1,0,'What you need','k',{fontSize:'13pt'});
+ ['A shoebox, lid off','Pages 2 to 9 on cardstock or heavy paper','Scissors, glue stick and tape','Foil or gift wrap for the top of the box','Beads, ribbon or small toys, if you like','String, if your float gets pulled'].forEach((t,i)=>{box(.6,2.38+i*.4,.18,.18,'','',{border:'2px solid var(--pur)',borderRadius:'4px'});box(.9,2.32+i*.4,c1-.2,0,t,'b')});
+ box(.8+c1,2.0,c1,0,'Our plan','k',{fontSize:'13pt'});
+ [['name','Whose float'],['theme','Theme'],['due','Due date'],['size','Size limit'],['colors','Colors']].forEach(([n,l1],i)=>{box(.8+c1,2.38+i*.49,c1,0,l1,'lab');field(n,.8+c1+1.2,2.28+i*.49,c1-1.2,.3)});
+ box(.6,4.98,W-1.2,0,'Six steps','k',{fontSize:'13pt'});
+ const S=[['Cover it.','Turn the box upside down. Wrap the top in foil or gift wrap.'],['Add the skirt.','Cut out the skirt panels. Tape them end to end around the box and trim to fit.'],['Raise the sign.','Type the name on page 2 or 3. Fold the tab and glue the sign near the back.'],['Load the band.','Cut out the animals and the photo riders. Fold each tab and stand them up.'],['Decorate.','Add toppers, wheels, pennants and your own beads.'],['Fill in the card.','Page 13 is a card about the float for class.']],col=[C.pur,C.grn,C.mag];
+ S.forEach(([a,b],i)=>{const x=.6+(i%2)*(c1+.2),y=5.34+Math.floor(i/2)*.96;svg(x,y,.5,.5,'0 0 50 50',c(25,25,22,C.gld,{s:1})+c(25,25,18,col[i%3],{s:1})+`<text x="25" y="32" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="20" fill="#fff">${i+1}</text>`);box(x+.6,y-.01,c1-.62,0,`<b style="font-weight:700">${a}</b> ${b}`,'b',{fontSize:'12.5pt'})});
+ box(.6,8.32,W-1.2,1.72,'','',{background:'#F5EFFA',borderRadius:'14px'});box(.85,8.47,W-1.7,0,'Need a theme? Twelve ideas','k',{fontSize:'12.5pt'});
+ ['Jazz parade','Under the sea','Outer space','Favorite book','Dinosaur party','Our city','Sweet shop','Garden and bugs','Food we love','Sports day','Animals on parade','When I grow up'].forEach((t,i)=>{const x=.85+(i%3)*((W-1.7)/3),y=8.82+Math.floor(i/3)*.28;svg(x,y+.03,.18,.18,'-20 -20 40 40',star(0,0,18,C.gld));box(x+.26,y,2.4,0,t,'b')});foot()}
+if(pg===2){header('Name sign 1','The masked ball','Type a name, print, and cut around the edge. Fold the tab back.');sign(0,'sign1','The royal float of');foot()}
+if(pg===3){header('Name sign 2','The sunshine float','Type a name, print, and cut around the edge. Fold the tab back.');sign(1,'sign2','Make way for');foot()}
+if(pg===4||pg===5){header('Float skirt',pg===4?'Purple, green and gold':'Bright party colors','A kids shoebox takes about four panels, so print this page twice. A bigger box takes six.');skirts(pg===4?PAL1:PAL2);foot()}
+if(pg===6){header('The riders','Meet the parade band','Cut around the white edge. Fold each tab back to stand them up.');grid(K.map(animal));foot()}
+if(pg===7){header('The riders','Put your people on board','Glue a photo in each circle, or draw a face.');grid([0,1,2,3,4,5].map(photoRider));foot()}
+if(pg===8){header('Toppers','Crowns, masks and music','Glue them to the box, or tape them to straws so they stand tall.');const cw=(W-1)/3,r=(H-2.1)/4;TOP.forEach(([v,a],i)=>{const b=v.split(' ').map(Number),k=Math.min((cw-.25)/b[2],(r-.22)/b[3]),w=b[2]*k,h=b[3]*k;svg(.5+(i%3)*cw+(cw-w)/2,1.6+Math.floor(i/3)*r+(r-h)/2,w,h,v,cut(a()))});foot()}
+if(pg===9){header('Wheels and pennants','Ready to roll','Glue two wheels to each side. Hang the pennants anywhere.');const d=2.62,gx=(W-2*d)/3;[[C.mag,C.teal],[C.pur,C.grn],[C.pur,C.grn],[C.mag,C.teal]].forEach(([a,b],i)=>svg(gx+(i%2)*(d+gx),1.55+Math.floor(i/2)*(d+.12),d,d,'0 0 200 200',wheel(a,b)));[[C.pur,C.grn,C.mag],[C.mag,C.teal,C.org],[C.pur,C.grn,C.mag],[C.mag,C.teal,C.org]].forEach((p,i)=>svg(.6,7.0+i*.92,W-1.2,(W-1.2)*.12,'0 0 700 84',cut(pennants(p))));foot()}
+if(pg===10){LINE=true;header('Color your own','A sign in your colors','Type a name first if you like, then print and color.');sign(0,'sign3','Here comes');foot()}
+if(pg===11){LINE=true;header('Color your own','A band in your colors','Color first, then cut. Fold each tab back.');grid(K.map(animal));foot()}
+if(pg===12){LINE=true;header('Color your own','A skirt in your colors','Color first, then cut. Print twice to go all the way around.');skirts(PAL1);foot()}
+if(pg===13){header('For class','About my float');const y=1.4,h=H-y-.7;
+ svg(.45,y,W-.9,h,`0 0 760 ${760*h/(W-.9)}`,(()=>{const hh=760*h/(W-.9);return `<rect x="6" y="6" width="748" height="${hh-12}" rx="26" fill="${C.dpur}"/><rect x="34" y="34" width="692" height="${hh-68}" rx="14" fill="${C.gld}"/><rect x="42" y="42" width="676" height="${hh-84}" rx="10" fill="#FFFDF8"/>`+Array.from({length:24},(_,i)=>bulb(35+i*30,20,5)+bulb(35+i*30,hh-20,5)).join('')+Array.from({length:28},(_,i)=>{const yy=50+i*(hh-100)/27;return bulb(20,yy,5)+bulb(740,yy,5)}).join('')})());
+ const pic=(k,x,w)=>svg(x,y+.62,w,w*300/236,'-12 -36 236 310',cut(animal(k)));pic('gator',1.2,1.6);pic('pelican',W/2-.8,1.6);pic('rooster',W-2.8,1.6);
+ const st=(h-3.5)/6;[['My name','name'],['My float is called','title'],['The theme is','th'],['I made it with','with'],['My favorite part is','fav'],['Someone who helped me','help']].forEach(([t,n],i)=>{const yy=y+3.0+i*st;box(1.15,yy+.13,2.2,0,t,'lab',{fontSize:'12pt'});field('card_'+n,3.3,yy,W-4.45,.38,{fs:14})});foot()}
 </script></body></html>
