@@ -1320,3 +1320,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## Dec 23, 2026: fixes after Mack's first run
 - File uploads (TikTok videos, Etsy photos) are now their own step, 11b, through one session on the Mac. Browser steps get a second try if Chrome wasn't connected at first. Rule added to prevent another TikTok typing slip.
+
+## Dec 23, 2026: Milo runs TikTok (owner: "TikTok is executed by Milo")
+- Posting, comments and results for @milestonemeaning moved from Mack's browser step to `docs/muse-tasks.md`. Reel still builds the videos. Our Chrome no longer opens that account. Mixtape's TikTok is unchanged. Not yet confirmed that Milo can upload to TikTok.

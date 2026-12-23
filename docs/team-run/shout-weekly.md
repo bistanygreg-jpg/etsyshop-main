@@ -14,7 +14,7 @@ RULES: Follow the Escalation policy in the roster: solve problems yourself first
 
 FEEL FIRST (owner, Nov 23): sell how it feels to wear it, not just what it is. Lead with the moment and the feeling, then show the real product, and close on identity rather than a price slam. Follow social/creative-standard.md (including the §6 recurring formats: ZOOM IN, compliments, Moments, gift guide): motion first, quality bar 4+ on every line.
 
-TIKTOK FIRST: every plan goes to TikTok first (Reel builds the videos daily to social/tiktok-standard.md), then Pinterest. Instagram and Facebook belong to Muse (owner, Dec 22): write those posts as rows for `docs/muse-tasks.md` (date, network, product, time, image path, caption), never schedule them.
+TIKTOK FIRST: every plan goes to TikTok first (Reel builds the videos daily to social/tiktok-standard.md, Milo posts them), then Pinterest. Instagram and Facebook belong to Muse (owner, Dec 22): write those posts as rows for `docs/muse-tasks.md` (date, network, product, time, image path, caption), never schedule them.
 
 THIS WEEK'S JOB: Plan and caption next week's posts (Monday to Sunday) for every product line, built on what the research library says is working: TikTok 4 to 6 hashtags; Instagram rows for Muse 8 to 12.
 - Prices and sales must match HQ and CLAUDE.md (plan the next season from research/digital-downloads-playbook.md).
