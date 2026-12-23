@@ -4,6 +4,15 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Shout, first browser pass (Mack's run)
+
+- TikTok (10 AM, 7 PM) and Pinterest (2 pins) for Dec 23 were already scheduled. No Pinterest pin is planned for Dec 24.
+- **Open:** TikTok Dec 24 9 AM `nts-christmaseve` is not scheduled. Cloud runs that drive Chrome have no file-upload tool, and TikTok's page blocks loading files from GitHub. It needs a session on the Mac. The second pass will hit the same limit for new videos and photos.
+- 48 h read for the Dec 21 posts: megabox 13 views, 1.68 s average watch; diet 24 views, 1.82 s; 0% finished. Both under the 150 kill line.
+- Etsy bestseller read done, 100 of 100 (HQ feed `2026-12-23-shout-bestsellers`). Badges cluster in book club, couples and embroidered big brother; none in black lab dad or classroom valentine.
+- TikTok: 1 reply, 1 like, 4 compliments. Mistake: typed text went to TikTok's keyboard shortcuts and our account reposted and liked another creator's video. Left as is and reported. **Lesson:** take a screenshot showing the text in the comment box before typing more or pressing post.
+- Not done: the other 11 compliments, Pinterest saves, Mixtape.
+
 ## 2026-12-22: Regional buyer questions (project thread)
 
 - Owner asked for market research on unanswered questions by US region and city.
