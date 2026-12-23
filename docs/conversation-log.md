@@ -1269,6 +1269,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## 2026-12-22 (owner: make the use-case search weekly)
 - Step 5b of Mack's run, the regional buyer questions, now runs every Tuesday from Dec 29 instead of monthly. No new schedule.
 
+## 2026-12-23: eBay photo rule changed
+- Owner on the 16 person-wearing-it eBay photos: "I like those for backup pictures." The Dec 19 photo-1 rule is replaced: current main photos stay, and these go in slots 2+. CLAUDE.md and the Mac's upload-queue row are updated. Files: project folder `ebay-main-photos/`.
 ## Dec 23, 2026 (Penny, Mack's run)
 - Hundred Day Club: test version A (parents) live on Etsy at 8:25 AM ET; version B is written (`listings/hundred-day-club.md`).
 - Muddy Paws: black lab back view is photo 1; title, tags and Graphic fixed. Sideline Parent and Snack Board Society got short titles and openings. 4 of 10 edits used; all re-read after saving and copied into Printify without publishing.
