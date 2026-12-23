@@ -55,3 +55,10 @@ Fixed after the first mockups: chest prints enlarged, back prints enlarged and r
 **Before publishing a poster:** turn off Printify's `context-1`, `context-2` and `context-4` photos, which show Christmas decorations. `context-3` and `context-5` are season-free.
 
 To change the art or placement: `node design/apparel-kit/render.js validation1.html <artdir>`, then `node products/validation/2026-12-22/render_posters.js <artdir>`, then `python3 products/validation/2026-12-22/make_drafts.py update <artdir>`. It skips anything already on a sales channel and never publishes.
+
+## Lifestyle photos (Dec 22)
+In the project's shared files, `product-validation-2026-12-22/lifestyle/`:
+- **`warm/`: 10 AI scenes, one per draft (the owner asked for warm and inviting, not stock).** Leonardo made the people in blank shirts and the empty frames (free credits). Our real print file was then placed on top and every print was checked. Blank scenes and scripts are in `warm/source/`.
+- The parent folder has 23 Printify model and room photos. The owner finds these canned, so use them only as extras.
+
+House rules still apply: on Etsy, AI scenes go in slots 2 to 6, never photo 1, and the description says some lifestyle photos were made with AI tools. Posters are sold unframed; say so beside the framed scenes.

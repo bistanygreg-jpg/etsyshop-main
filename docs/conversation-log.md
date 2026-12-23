@@ -1199,3 +1199,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 22, 2026 (project thread: Printify drafts for the validation batch)
 - Created the 10 validation designs as unpublished Printify drafts (ids in `products/validation/2026-12-22/created.json`). Nothing published, no fees. Margins 21.3% or better.
 - Checked every colour front and back on the real mockups, then enlarged the chest and back prints, used a darker gold on Bay and Sport Grey, and re-uploaded.
+- Added 10 warm AI lifestyle scenes, one per draft (shared files, `product-validation-2026-12-22/lifestyle/warm/`). The owner found the Printify stock scenes canned.
