@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Archie, content and calendar check (Mack's run)
+
+- Dropbox and the Metricool calendar are empty. Every TikTok and pin due Dec 20 to 22 went out.
+- **Still open:** TikTok Dec 24 9 AM. Metricool can't take it (December limit reached Dec 12), so it needs a file upload from the Mac before then. From Dec 25 it is dropped.
+- Milo's Big Sister AI video is on hold: the sleeve print is on the right arm (the product prints the left wrist) and the year is grey, not green. Remake notes are in `social/ai-scenes/big-sister/README.md`.
+- Hundred Day Club video released for Jan 3; Big Brother acorn worn kit added to the inventory.
+
 ## 2026-12-23: Shout, first browser pass (Mack's run)
 
 - TikTok (10 AM, 7 PM) and Pinterest (2 pins) for Dec 23 were already scheduled. No Pinterest pin is planned for Dec 24.
