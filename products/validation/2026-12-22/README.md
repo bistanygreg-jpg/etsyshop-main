@@ -1,0 +1,64 @@
+# Validation batch, Dec 22, 2026 (owner ask: new products, unpublished, to test demand)
+
+**Nothing here is published. Do not publish from this folder without a test slot (max 2 open, `hawk/test-cards.md`).** The daily queue does not change.
+
+- Artwork: `design/apparel-kit/validation1.html`. Drafts: `make_drafts.py` (never calls publish; stops if a price is under the 20% floor). Ids are in `created.json`.
+- Printables: `design/printables/team-kits/` (`python3 build.py <outdir>`). The finished PDFs are in the project's shared files, not in this public repo. They stay unlisted under the Dec 13 rule (no new printables until one sells) unless the owner makes an exception.
+- Overview: `contact-sheet.jpg` (flat artwork); `mockups.jpg` (Printify mockups).
+
+| Order | Product | Price | Test window |
+|---|---|---|---|
+| 1 | Sign-the-jersey coach poster | $34.99 / $44.99 | from Jan 5 |
+| 2 | Big Sister toddler sweatshirt, front only | $29.99 | from Jan 5 |
+| 3 | Assistant Coach tee | $28.99 | Jan to Mar |
+| 4 | Team Manager tee | $28.99 | Jan to Feb |
+| 5 | Big Sister crest toddler tee (T39) | $26.99 | after the sweatshirt reads |
+| 6 | Folding Chair Society tee | $28.99 | Mar to May |
+| 7 | Sign-the-jersey teammate poster | $34.99 / $44.99 | Apr to May |
+| 8 | Gimme Committee golf tee (in place of T42) | $28.99 | Apr to Jun |
+| 9 | Big Cousin crest toddler tee (T40) | $26.99 | any |
+| 10 | Rodeo Day kids tee (small regional test, Houston area, Feb 26) | kids tee price, $20.99 | list by late Jan |
+| Hold | Soccer / basketball skill awards, ages 5 to 8; Team Manager Starter Kit | $4.99 each; $6.99 | owner exception needed |
+
+Pass: 1 order, or 15 views and 2 favorites in 14 days. Kill: 15+ views with no favorite and no order. Under 5 views is a traffic problem, not a product answer.
+
+Rubric (self-scored): concept 4-5, hierarchy 4-5, typography 4, craft 4, print-ready 4.
+
+## Printable listing copy
+**Soccer Skill Awards**: Soccer Award Certificates for Kids, U6 U8 Soccer Awards, Fillable Team Certificates, End of Season Printable, Coach Awards PDF
+**Basketball Skill Awards**: Basketball Award Certificates for Kids, Youth Basketball Awards, Fillable Team Certificates, End of Season Printable, Coach PDF
+What's inside (10 pages, Letter + A4): team sheet where each name typed once fills its certificate; 14 half-page awards that each name one thing the player did; 2 write-your-own awards; 8 backpack tags. Fills in free Adobe Acrobat Reader.
+**Team Manager Starter Kit**: Team Manager Binder Printable, Team Mom Planner, Soccer Team Manager Kit, Snack Schedule, Roster Template, Fillable Youth Sports PDF
+What's inside (8 pages, Letter + A4): first 30 days, who does what, roster (names carry to the snack and gift pages), schedule, snacks and helpers, coach gift fund, 7 ready messages, game and tournament day.
+All three end with: "AI design tools were used in creating this design."
+
+The kids' shoebox parade float printable is separate: the owner approved it as a one-off exception on Dec 22 (list by Jan 10), and another project thread is building it.
+
+## Printify drafts (created Dec 22, all unpublished)
+Every colour was checked front and back on Printify's real mockups (`mockups.jpg`). Worst margins include Etsy fees.
+
+| Draft | Printify id | Worst margin |
+|---|---|---|
+| assistant-coach | 6b2b245db2fdf113dc0eedde | 21.3% |
+| team-manager | 6b2b24620f0c2ed7140c01a9 | 21.3% |
+| folding-chair | 6b2b24674393902cfc00a495 | 21.3% |
+| gimme | 6b2b246d74b6fa6214001bc3 | 21.3% |
+| rodeo-day | 6b2b247291eefeb935016b47 | 22.7% |
+| sister-tee | 6b2b248191eefeb935016b54 | 22.0% |
+| cousin-tee | 6b2b2486f9de63237b0db7df | 22.0% |
+| sister-sweatshirt | 6b2b248af9de63237b0db7e0 | 23.0% |
+| coach-poster | 6b2b248e864e3d8c7b067925 | 54.5% |
+| teammate-poster | 6b2b249374b6fa6214001bf5 | 54.5% |
+
+Fixed after the first mockups: chest prints enlarged, back prints enlarged and raised, a darker gold on the Bay and Sport Grey shirts, and more room under the golf flag.
+
+**Before publishing a poster:** turn off Printify's `context-1`, `context-2` and `context-4` photos, which show Christmas decorations. `context-3` and `context-5` are season-free.
+
+To change the art or placement: `node design/apparel-kit/render.js validation1.html <artdir>`, then `node products/validation/2026-12-22/render_posters.js <artdir>`, then `python3 products/validation/2026-12-22/make_drafts.py update <artdir>`. It skips anything already on a sales channel and never publishes.
+
+## Lifestyle photos (Dec 22)
+In the project's shared files, `product-validation-2026-12-22/lifestyle/`:
+- **`warm/`: 10 AI scenes, one per draft (the owner asked for warm and inviting, not stock).** Leonardo made the people in blank shirts and the empty frames (free credits). Our real print file was then placed on top and every print was checked. Blank scenes and scripts are in `warm/source/`.
+- The parent folder has 23 Printify model and room photos. The owner finds these canned, so use them only as extras.
+
+House rules still apply: on Etsy, AI scenes go in slots 2 to 6, never photo 1, and the description says some lifestyle photos were made with AI tools. Posters are sold unframed; say so beside the framed scenes.

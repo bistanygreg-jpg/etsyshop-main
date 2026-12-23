@@ -1193,6 +1193,8 @@ Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's ti
 - Wrote the January–March lineup owed since Dec 15 (keep Easter Jan 18 and Communion Feb 22; tooth fairy pages go into the live kit, not a new listing, per the Dec 13 board rule). Removed the one-off line from Reach's skill.
 - Milo check first pass; picked Kit (free) for sign-ups; drafted 3 pitches. No spending, no approval card.
 
+## Dec 22, 2026 (project thread: validation batch)
+The owner asked for new products, even unpublished, to test demand from the Muse and Milo research. Designed 10 Printify products (Rodeo Day kids tee, assistant coach, team manager, folding chair and gimme tees; Big Sister and Big Cousin crest tees; front-only Big Sister sweatshirt; two sign-the-jersey posters) and built 3 fillable printables (soccer awards, basketball awards, Team Manager Starter Kit). Nothing is listed. The printables stay on hold under the Dec 13 rule. See `products/validation/2026-12-22/README.md`.
 ## Dec 22, 2026: one scheduled run for the whole team (owner)
 - Owner: consolidate everything into the project so all agents run when Mack runs, including the tasks for Muse.
 - New: `docs/mack-daily-run.md` (order and rules) and `docs/team-run/` (one job file per agent, copied from the 9 separate cloud schedules, plus browser and Muse steps).
@@ -1202,3 +1204,8 @@ Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's ti
 - Muse's list now covers Milo's daily research as well as Instagram and Facebook. Reach reads each report in Mack's run and hands back follow-ups.
 - Owner: Mack puts Muse's tasks in the repo and Milo picks them up when it runs. The list now opens with instructions to Milo, open tasks with ids, and a way to mark them done. Not yet confirmed that Milo can open the file.
 - Two changes for Milo: Tuesdays cover parents of kids under 7 and no closed tween groups; Sunday only ranks ideas, because the build decision waits for Jan 18.
+
+## Dec 22, 2026 (project thread: Printify drafts for the validation batch)
+- Created the 10 validation designs as unpublished Printify drafts (ids in `products/validation/2026-12-22/created.json`). Nothing published, no fees. Margins 21.3% or better.
+- Checked every colour front and back on the real mockups, then enlarged the chest and back prints, used a darker gold on Bay and Sport Grey, and re-uploaded.
+- Added 10 warm AI lifestyle scenes, one per draft (shared files, `product-validation-2026-12-22/lifestyle/warm/`). The owner found the Printify stock scenes canned.
