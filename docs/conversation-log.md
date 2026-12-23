@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Hawk, test cards (Mack's run)
+
+- Hundred Day Club test clock started Dec 23, 8:25 AM ET with version A (parents). Penny swaps in version B on Dec 30; the card is scored Jan 6. Pass and kill lines unchanged.
+- Reach suggested starting Jan 11, when searches are expected. The owner's start date stays, and Jan 11 to 24 is a second, hint-only reading.
+- eBay card: readers and dates added; closes Jan 4. Two tests are open, the maximum. The read, swap and scoring dates are in Mack's date table.
+
 ## 2026-12-23: Bob, daily production (Mack's run)
 
 - Published Muddy Paws Society (https://www.etsy.com/listing/4647009418), today's 1 listing; prices hold the 20% floor.

@@ -5,6 +5,8 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 ## Card template
 - **Who it is for / Hypothesis / Cost cap / Pass line / Kill rule / 14-day clock / Result**
 
+**Open now (Dec 23): 2 of 2.** No new test starts until one closes: eBay on Jan 4, parent vs teacher on Jan 6.
+
 ## Open 1: Parent vs teacher (Hundred Day Club, 6b1b661bf39fa301ca05f625)
 - **Who:** busy parents vs classroom teachers.
 - **Hypothesis:** one of the two title and opening-line versions draws more views and favourites.
@@ -12,8 +14,15 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Cost cap:** $0 beyond the $0.20 listing fee.
 - **Pass (proposed):** 1 order, or 15 views and 2 favourites in a version's 7 days.
 - **Kill (proposed):** under 5 views across the 14 days.
-- **Clock:** starts the day it publishes (planned Tue Dec 22).
-- **Result:** version A (parents) went live **Dec 23, 8:25 AM ET** on https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`. Hawk confirms the clock: from Dec 23, or from Jan 11 as Reach suggests, and tells Penny when to swap to B.
+- **Clock (set by Hawk, Dec 23):** 14 days, started **Wed Dec 23, 2026, 8:25 AM ET**.
+  - **Version A (parents):** Dec 23 to Dec 30. **Penny reads the numbers first, then swaps in version B on Wed Dec 30.**
+  - **Version B (teachers):** Dec 30 to Jan 6. Penny reads the numbers on **Wed Jan 6**; Hawk scores the card the same day.
+- **Who reads what:** Penny reads this listing's views, favourites and orders in Etsy on Dec 30 (before the swap) and Jan 6, and posts them on HQ. Tally reports any order. Hawk scores against the lines above and reports at Gate 1 (Jan 18). A number nobody read is "not read", never 0.
+- **Keep the same until Jan 6:** tags, price, photos and the rest of the text. The queued first photo and video go up today (Dec 23) or wait until after the Jan 6 read.
+- **Start point (Penny):** 0 views on Dec 22 and 0 on Dec 23 before the change.
+- **Known limits:** version A runs over Christmas week and version B as school returns. A Hundred Day video is planned for Jan 3, inside version B's week, so note social visits separately.
+- **Second reading (a hint only), Jan 11 to 24:** Reach's regional research puts 100th-day searches in this window and suggested starting the clock on Jan 11. The owner's plan starts it now, so the clock stays. Penny reads views, favourites and orders on Jan 11 (start point), Jan 18 and Jan 25, on whichever title is live, with no swap. It doesn't change the Jan 6 result or the lines; Hawk uses the Jan 18 numbers at Gate 1.
+- **Result:** open, version A running. https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`.
 
 ## Open 2: eBay as a wider audience
 - **Who:** eBay gift shoppers.
@@ -21,8 +30,10 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Baseline (Dec 18, 30 days):** 4,093 impressions, 50 views, 1 sale.
 - **Cost cap:** $0 up front.
 - **Pass (proposed):** 1 more order. **Kill (proposed):** 0 orders and under 50 views, so no more new eBay work until reviewed.
-- **Clock:** Dec 21 to Jan 4. The growth plan's own gate is Feb 15.
-- **Result:** open.
+- **Clock:** Dec 21 to Jan 4 (14 days). The growth plan's own gate is Feb 15.
+- **Who reads what:** the eBay step reads Seller Hub traffic (impressions, views, sales) on Mon Dec 28 and Mon Jan 4 (`docs/team-run/ebay.md`). Tally reports orders. Hawk scores on Jan 4.
+- **Known limit:** photo 1 changed to a person wearing the product on 13 listings on Dec 22, so a rise may come from the photos.
+- **Result:** open. No new eBay order as of Dec 23 (Tally); the only sale is the Dec 13 one in the baseline.
 
 ## Waiting for a slot
 - **Shoebox Parade Float Kit** (owner approved Dec 22; opens the day it is listed, planned Jan 5, after the eBay card closes Jan 4).

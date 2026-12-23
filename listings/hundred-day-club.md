@@ -8,8 +8,8 @@ Only the title and the first paragraph change between versions. Tags, photos, pr
 - Title: 100th Day of School Teacher Gift from Parents: Hundred Day Club Comfort Colors Tee
 - Opening: Busy parents, the 100th day of school teacher gift is sorted. The Hundred Day Club tee thanks the teacher who counted every one, with 100 tally marks on the back of a soft, garment-dyed Comfort Colors shirt.
 
-**Version B, teachers (Penny swaps it in on the date Hawk sets)**
+**Version B, teachers (Penny swaps it in on Wed Dec 30, after reading version A's numbers)**
 - Title: 100th Day of School Teacher Shirt: Hundred Day Club Comfort Colors Tee for Your Classroom
 - Opening: Your classroom counted every one. The Hundred Day Club teacher shirt marks the 100th day of school with 100 tally marks on the back, on a soft, garment-dyed Comfort Colors shirt.
 
-**Clock:** Hawk's card runs A for 7 days, then B for 7 days. Reach suggests counting the 14 days from Jan 11, when people start searching. Hawk decides and tells Penny the swap date. The listing had 0 views on Dec 22 and 0 on Dec 23 before the change.
+**Clock (Hawk, Dec 23):** A runs Dec 23 to 30, B runs Dec 30 to Jan 6. Read views, favourites and orders on Dec 30 before the swap, and again on Jan 6. A second, hint-only reading covers Jan 11 to 24, when Reach expects the searches. The listing had 0 views on Dec 22 and 0 on Dec 23 before the change.
