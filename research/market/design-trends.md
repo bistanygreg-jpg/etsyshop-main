@@ -4,6 +4,10 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 23 | Book club sweatshirts | Embroidered or varsity-script "Book Club", dry reading lines; one idea on the front | Shout read Dec 23 | Medium |
+| Dec 23 | Couples sweatshirts | Small embroidered motif, plus initials or a date on the sleeve | Shout read Dec 23 | Medium |
+| Dec 23 | Black lab tees | Small left-chest lab with a custom dog name, or one big back print, Comfort Colors | Shout read Dec 23 | Medium |
+| Dec 23 | Big brother sweatshirts | One-thread, small lower-case lettering | Shout read Dec 23 | Medium |
 | Dec 22 | Sibling sweatshirts: embroidery and name personalization dominate; try a one-thread year-round crest, no Santa wording | Mac read Dec 22 | Medium |
 | Dec 22 | Valentine husband tees: a short joke line about the partner carries the badges | Mac read Dec 22 | Medium |
 | Dec 21 | Teacher "club" tees: forest + gold, 100 tally marks on the back, role line on the front; a parent-facing title variant tests the same art on a second buyer | Dec 13 read + growth plan | Mac read, docs | Medium–low |

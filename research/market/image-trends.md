@@ -4,6 +4,9 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 23 | Couples / book / sibling sweatshirts | Couples: both garments side by side. Book: folded flat lay or on-model. Big brother: child on model or folded flat lay | Shout read Dec 23 (first 2-3 rows only) | Medium |
+| Dec 23 | All | 64 of 100 results have video | Shout read Dec 23, Reach count | High |
+| Dec 23 | Muddy Paws (ours) | Worn hero hides the lab, which is on the back; lead with front and back side by side | Reach, own photos | High (ours) |
 | Dec 22 | All | Dec 22 read did not capture photo style. Our worn heroes went live on Morning Walk, Date Night pair, Big Sister keepsake and Group Chat; Love Letter pair photo still open | HQ (Shout) | High (ours) |
 | Dec 21 | Apparel: worn hero first (person or both shirts); Morning Walk Club 4643554285 and Love Letter Society 4637999108 still open | HQ (Bob, Dec 20) | HQ | Medium |
 | Dec 20 | Apparel/couples: person or both shirts together first; Morning Walk Club still on Printify flat default (worn hero pending) | Dec 13 read + HQ | Mac read, HQ | Medium |

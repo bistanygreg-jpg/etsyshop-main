@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Reach, daily market read (Mack's run)
+
+- Read 100 Etsy results: couples sweatshirts (14 of 20) and book club sweatshirts (13 of 20) carry the most badges; classroom Valentine and black lab dad carry none.
+- Picks: Muddy Paws publishes today; Bob builds a front-only Book Swap crewneck ($28.99) for Dec 24, with the Book Swap tee as fallback. Muddy Paws photo 1 should show the lab.
+- No new Milo report. The Dec 21 and Dec 22 reports are now logged in `research/daily/2026-12-23.md`; the three Dec 23 uploads are settings screenshots.
+- Flag: start the Hundred Day Club 14-day clock Jan 11, when people search, rather than today.
+
 ## 2026-12-23: Archie, content and calendar check (Mack's run)
 
 - Dropbox and the Metricool calendar are empty. Every TikTok and pin due Dec 20 to 22 went out.

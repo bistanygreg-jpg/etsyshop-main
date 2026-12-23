@@ -4,6 +4,12 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 23 | Book club sweatshirts | $5.84-39.71, median $20.70 | Badged median $17.22, up to $32.99. Ours: front-only crewneck can hold $28.99 | Shout read Dec 23, Reach count | Medium |
+| Dec 23 | Valentine couples sweatshirts | $9.65-39.90, median $20.74 | All 20 on sale; badged $15.20-34.97. May be per garment (not checked) | Shout read Dec 23, Reach count | Medium |
+| Dec 23 | Embroidered big brother sweatshirts | $12.01-59.00, median $24.46 | Badged up to $29.83; ours $29.99 front-only, printed | Shout read Dec 23, Reach count | Medium |
+| Dec 23 | Classroom Valentine kids shirts | $0.81-48.00, median $16.27 | Includes a few cards and kits; ours $20.99 | Shout read Dec 23, Reach count | Medium |
+| Dec 23 | Black lab dad shirts | $8.01-30.73, median $17.87 | Ours $28.99 | Shout read Dec 23, Reach count | Medium |
+| Dec 23 | Gildan 18000 crewneck, front print only (ours) | Cost $19.45 / 2XL $22.35 / 3XL $23.79; floor $28.99 / $32.99 / $34.99 | bp 49, provider 29 | Printify API | High |
 | Dec 22 | Personalized big-brother sweatshirts | $8–31 (leaders about $26–30) | Ours: $29.99 front-only is in band, $40.99 front+back above | Mac read Dec 22 | Medium |
 | Dec 22 | Valentine husband tees | about $7–18 | Ours $28.99 Comfort Colors | Mac read Dec 22 | Medium |
 | Dec 22 | Galentine's sweatshirts | $14–30 | | Mac read Dec 22 | Medium |
