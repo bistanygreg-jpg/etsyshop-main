@@ -2,6 +2,8 @@
 
 Visual version for the owner: https://claude.ai/artifact/MSqTSSzKmuNQbmj5kUNghV (private). This file is the agents' rulebook. **Every agent reads it at the start of every run** and follows it exactly.
 
+**Owner, Dec 22 2026: one scheduled run.** Mack's daily run in the Milestone and Meaning project (1:12 PM ET) starts every other agent. Order, days and job files: `docs/mack-daily-run.md`. No agent has its own schedule any more, in the cloud or on the Mac, and no one creates another one. Any older time, "workspace session" or separate run named below is history.
+
 ## Three rules
 1. **One home.** All cloud agent work happens in the one team workspace session (`session_012r2w2rnZ41aNQk7ooqxwNx`), on one branch (`claude/focused-dirac-hd5erf`), with one HQ (claude.ai/artifact/QGJopFL731DnaQX5DuNHpY). Never start another session, branch or repo for shop work. Never use fire_trigger.
 2. **One job per device.**
