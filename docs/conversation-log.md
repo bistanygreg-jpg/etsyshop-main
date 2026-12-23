@@ -1197,3 +1197,8 @@ Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's ti
 - Owner: consolidate everything into the project so all agents run when Mack runs, including the tasks for Muse.
 - New: `docs/mack-daily-run.md` (order and rules) and `docs/team-run/` (one job file per agent, copied from the 9 separate cloud schedules, plus browser and Muse steps).
 - The evening order check moves into the daily browser step, so orders are logged once a day.
+
+## Dec 22, 2026: Milo is Muse (owner)
+- Muse's list now covers Milo's daily research as well as Instagram and Facebook. Reach reads each report in Mack's run and hands back follow-ups.
+- Owner: Mack puts Muse's tasks in the repo and Milo picks them up when it runs. The list now opens with instructions to Milo, open tasks with ids, and a way to mark them done. Not yet confirmed that Milo can open the file.
+- Two changes for Milo: Tuesdays cover parents of kids under 7 and no closed tween groups; Sunday only ranks ideas, because the build decision waits for Jan 18.

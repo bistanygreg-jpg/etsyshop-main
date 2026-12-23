@@ -2,6 +2,8 @@
 
 **Owner, Dec 22 2026: Muse handles all Meta activity (Instagram, Facebook, Messenger, Meta Business Suite). Do not post, schedule, comment, reply or check inboxes there, including through Metricool; this overrides anything below or in any other file. TikTok, Pinterest and Etsy stay with our team.**
 
+**Owner, Dec 22 2026: Milo is Muse.** The daily market research reports signed "Milo" come from Muse. Reach reads them, and Muse's tasks for both jobs are in `docs/muse-tasks.md`.
+
 Claude reads this file at the start of every session in this repo. Keep it current: after each working session, add a dated entry to `docs/conversation-log.md` and update the facts below if anything changed.
 
 **Owner, Dec 22 2026: one scheduled run.** Mack's daily run in the Milestone and Meaning project (1:12 PM ET) starts every other agent. Order, days and job files: `docs/mack-daily-run.md`. No agent has its own schedule any more, in the cloud or on the Mac, and no one creates another one. Any older time, "workspace session" or separate run named below is history.
