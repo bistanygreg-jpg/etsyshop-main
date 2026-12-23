@@ -17,6 +17,7 @@
 | 7 | Sign-the-jersey teammate poster | $34.99 / $44.99 | Apr to May |
 | 8 | Gimme Committee golf tee (in place of T42) | $28.99 | Apr to Jun |
 | 9 | Big Cousin crest toddler tee (T40) | $26.99 | any |
+| 10 | Rodeo Day kids tee (small regional test, Houston area, Feb 26) | kids tee price, $20.99 | list by late Jan |
 | Hold | Soccer / basketball skill awards, ages 5 to 8; Team Manager Starter Kit | $4.99 each; $6.99 | owner exception needed |
 
 Pass: 1 order, or 15 views and 2 favorites in 14 days. Kill: 15+ views with no favorite and no order. Under 5 views is a traffic problem, not a product answer.
@@ -30,3 +31,5 @@ What's inside (10 pages, Letter + A4): team sheet where each name typed once fil
 **Team Manager Starter Kit**: Team Manager Binder Printable, Team Mom Planner, Soccer Team Manager Kit, Snack Schedule, Roster Template, Fillable Youth Sports PDF
 What's inside (8 pages, Letter + A4): first 30 days, who does what, roster (names carry to the snack and gift pages), schedule, snacks and helpers, coach gift fund, 7 ready messages, game and tournament day.
 All three end with: "AI design tools were used in creating this design."
+
+Candidate, not built: kids' shoebox parade float printable (Mardi Gras Feb 9, 2027), from the regional research thread. It needs the same printable exception.

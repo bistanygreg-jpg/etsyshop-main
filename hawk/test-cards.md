@@ -26,4 +26,4 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 
 ## Waiting for a slot
 - Coach audience (Soccer Award printable), proposed by Mack Dec 21 for the Jan 18 review.
-- Dec 22 validation batch (owner ask), 9 products and 3 held printables: order, windows and pass lines in `products/validation/2026-12-22/README.md`. First two proposed for Jan 5: the sign-the-jersey coach poster and the front-only Big Sister sweatshirt.
+- Dec 22 validation batch (owner ask), 10 products and 3 held printables: order, windows and pass lines in `products/validation/2026-12-22/README.md`. First two proposed for Jan 5: the sign-the-jersey coach poster and the front-only Big Sister sweatshirt.
