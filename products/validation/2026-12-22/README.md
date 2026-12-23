@@ -2,9 +2,9 @@
 
 **Nothing here is published. Do not publish from this folder without a test slot (max 2 open, `hawk/test-cards.md`).** The daily queue does not change.
 
-- Artwork: `design/apparel-kit/validation1.html`. Drafts: `make_drafts.py` (never calls publish; stops if a price is under the 20% floor). Ids land in `created.json` once it runs.
+- Artwork: `design/apparel-kit/validation1.html`. Drafts: `make_drafts.py` (never calls publish; stops if a price is under the 20% floor). Ids are in `created.json`.
 - Printables: `design/printables/team-kits/` (`python3 build.py <outdir>`). The finished PDFs are in the project's shared files, not in this public repo. They stay unlisted under the Dec 13 rule (no new printables until one sells) unless the owner makes an exception.
-- Overview: `contact-sheet.jpg` (flat artwork, not product photos).
+- Overview: `contact-sheet.jpg` (flat artwork); `mockups.jpg` (Printify mockups).
 
 | Order | Product | Price | Test window |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 
 Pass: 1 order, or 15 views and 2 favorites in 14 days. Kill: 15+ views with no favorite and no order. Under 5 views is a traffic problem, not a product answer.
 
-Rubric (self-scored, artwork only; redo the thumbnail line on the real Printify mockups): concept 4-5, hierarchy 4-5, typography 4, craft 4, print-ready 4.
+Rubric (self-scored): concept 4-5, hierarchy 4-5, typography 4, craft 4, print-ready 4.
 
 ## Printable listing copy
 **Soccer Skill Awards**: Soccer Award Certificates for Kids, U6 U8 Soccer Awards, Fillable Team Certificates, End of Season Printable, Coach Awards PDF
@@ -34,8 +34,24 @@ All three end with: "AI design tools were used in creating this design."
 
 The kids' shoebox parade float printable is separate: the owner approved it as a one-off exception on Dec 22 (list by Jan 10), and another project thread is building it.
 
-## To create the Printify drafts
-Run in a session on the **etsyshop-main** cloud environment, which holds the Printify key:
-1. Render: `node design/apparel-kit/render.js validation1.html <artdir>` then `node products/validation/2026-12-22/render_posters.js <artdir>`
-2. `python3 products/validation/2026-12-22/make_drafts.py create <artdir>`
-3. Look at every real mockup, front and back, fix placement, and commit `created.json`. Do not publish.
+## Printify drafts (created Dec 22, all unpublished)
+Every colour was checked front and back on Printify's real mockups (`mockups.jpg`). Worst margins include Etsy fees.
+
+| Draft | Printify id | Worst margin |
+|---|---|---|
+| assistant-coach | 6b2b245db2fdf113dc0eedde | 21.3% |
+| team-manager | 6b2b24620f0c2ed7140c01a9 | 21.3% |
+| folding-chair | 6b2b24674393902cfc00a495 | 21.3% |
+| gimme | 6b2b246d74b6fa6214001bc3 | 21.3% |
+| rodeo-day | 6b2b247291eefeb935016b47 | 22.7% |
+| sister-tee | 6b2b248191eefeb935016b54 | 22.0% |
+| cousin-tee | 6b2b2486f9de63237b0db7df | 22.0% |
+| sister-sweatshirt | 6b2b248af9de63237b0db7e0 | 23.0% |
+| coach-poster | 6b2b248e864e3d8c7b067925 | 54.5% |
+| teammate-poster | 6b2b249374b6fa6214001bf5 | 54.5% |
+
+Fixed after the first mockups: chest prints enlarged, back prints enlarged and raised, a darker gold on the Bay and Sport Grey shirts, and more room under the golf flag.
+
+**Before publishing a poster:** turn off Printify's `context-2` photo, which shows Christmas decorations.
+
+To change the art or placement: `node design/apparel-kit/render.js validation1.html <artdir>`, then `node products/validation/2026-12-22/render_posters.js <artdir>`, then `python3 products/validation/2026-12-22/make_drafts.py update <artdir>`. It skips anything already on a sales channel and never publishes.

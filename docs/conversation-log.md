@@ -1195,3 +1195,7 @@ Published Hundred Day Club (https://www.etsy.com/listing/4646399068); Penny's ti
 
 ## Dec 22, 2026 (project thread: validation batch)
 The owner asked for new products, even unpublished, to test demand from the Muse and Milo research. Designed 10 Printify products (Rodeo Day kids tee, assistant coach, team manager, folding chair and gimme tees; Big Sister and Big Cousin crest tees; front-only Big Sister sweatshirt; two sign-the-jersey posters) and built 3 fillable printables (soccer awards, basketball awards, Team Manager Starter Kit). Nothing is listed. The printables stay on hold under the Dec 13 rule. See `products/validation/2026-12-22/README.md`.
+
+## Dec 22, 2026 (project thread: Printify drafts for the validation batch)
+- Created the 10 validation designs as unpublished Printify drafts (ids in `products/validation/2026-12-22/created.json`). Nothing published, no fees. Margins 21.3% or better.
+- Checked every colour front and back on the real mockups, then enlarged the chest and back prints, used a darker gold on Bay and Sport Grey, and re-uploaded.
