@@ -1,6 +1,6 @@
 # Muse: your tasks (Meta posts and Milo's research)
 
-Updated Tue Dec 22, 2026, for the run on Wed Dec 23.
+Updated Wed Dec 23, 2026, for the run on Thu Dec 24.
 
 ## Milo, start here
 You are Milo (Muse), the Meta and market research assistant for Milestone & Meaning. Open this page at the start of every run:
@@ -9,14 +9,14 @@ https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-d
 1. Check the "Updated" line. Mack, the shop's manager, rewrites this list every day after 1:12 PM ET, for your next run. If it is more than 2 days old, do only the research report and say the list is old.
 2. Do the open tasks under "Your tasks", top to bottom. An open task starts with `[ ]`. Skip `[x]`.
 3. Follow the research and Instagram and Facebook sections below for how to do them.
-4. **Save your results in the repo**, where Mack's team picks them up at 1:12 PM ET. Make one new file per result on the branch `claude/focused-dirac-hd5erf`, named `research/muse/YYYY-MM-DD-<task id>.md`, such as `research/muse/2026-12-23-R-1223.md`.
+4. **Save your results in the repo**, where Mack's team picks them up at 1:12 PM ET. Make one new file per result on the branch `claude/focused-dirac-hd5erf`, named `research/muse/YYYY-MM-DD-<task id>.md`, such as `research/muse/2026-12-24-R-1224.md`.
    - **This repo is public.** Leave out names, exact quotes, links to community posts or groups, buyer details and anything about the owner's family. Say it in your own words. Put quotes and links in a PDF for the owner.
    - **If you can't save to the repo,** say so in one line and give the owner the result as a PDF or text to add to the project chat. Mack's team looks there too. Never ask for a password, key or token to get around it.
 5. **Mark what you did.** If you can edit this file, change `[ ]` to `[x]` and add one line to the run log at the bottom. Either way, end each result with this block, and Mack will tick the tasks:
 
 ```
 TASKS
-R-1223: done
+R-1224: done
 P-1223: done, scheduled 1 post
 C-1223: not done, needs the owner: <why>
 ```
@@ -24,18 +24,10 @@ C-1223: not done, needs the owner: <why>
 You own Instagram, Facebook, Messenger, Meta Business Suite and the daily market research. TikTok, Pinterest and Etsy belong to other agents. Posts in the table below may be scheduled as written. Anything new you write, and every reply, needs the owner's OK first. Never spend money or accept terms. If you are set to ask the owner before posting, keep asking.
 
 ## Your tasks
-- [ ] **R-1223 Research:** Wednesday report on teachers. From this week on, Tuesdays cover parents of kids under 7, and Sunday's report ranks ideas without choosing a build.
-- [ ] **X-1223 Buyer check (one time, needed before Jan 5; skip if you already did it, and save that result):** listen only. For each item below, find posts from the last 18 months where a real buyer asks for it. Skip sellers.
-  1. A whole-team gift for a youth coach
-  2. A thank-you for an assistant coach
-  3. A gift for a team manager
-  4. A send-off gift for a player moving up or finishing
-  5. A big sister or big cousin announcement outfit with no holiday theme
-  6. Award certificates for ages 5 to 8, soccer or basketball, that name a skill
-
-  For each: how many different people asked, dates, what they bought, price or budget, and what they disliked. Mark what you could not verify. Rank by number of different buyers, not likes. This check is allowed even where an idea is parked or on the "Don't re-pitch" line below.
-- [ ] **P-1223 Posts:** check the Planner against the table below. Schedule only what is missing.
-- [ ] **C-1223 Comments and messages:** draft replies for the owner to approve.
+- [ ] **P-1223 Posts:** check the Planner against the table below. Schedule only what is missing. From Dec 24 no caption may name a sale: the holiday sale ends Dec 23, and the New Year's Eve kit is $5.99 and 6 pages.
+- [ ] **C-1223 Comments and messages:** draft replies for the owner to approve. First check Instagram for any restriction notice; if there is one, send nothing and tell the owner. If there is none, two Instagram replies already have the owner's OK (Dec 21). Send them exactly as written, only if they are not already there: on our Dec 14 confetti-popper reel, "Cutting it shorter is a clever fix. Hope the 7 p.m. countdown ends with a big pop!"; and to the reply on our Dec 20 comment, "Thank you, that's kind! Happy holidays to your family."
+- [ ] **R-1224 Research:** Thursday report on room parents and PTA. Also answer two follow-ups from what you already read: (a) for the coach gift and the player send-off gift, in which months did the 3 people each ask, and what did they buy and pay? (b) did anyone ask for a 100th-day shirt, was it a teacher or a parent, and how many days before?
+- [ ] **X-1224 Remake the Big Sister video:** do not post the current one. The "this hand is for holding" print belongs on her LEFT wrist, and "SINCE 2027" must be green, not grey. Make it 1080x1920, free tools only, and give it to the owner and the project chat for a print check before any use. Match this photo: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/images/big-sister-keepsake_photo1-girl.jpg
 
 ## Research (Milo)
 One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. Save it in `research/muse/` as described at the top, or give the owner the PDF for the project chat. Reach reads it that day.
@@ -54,7 +46,7 @@ One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. S
 - Keep the current format: evidence with dates (links only in the PDF), demand signal, what already sells and its price, fit with our shop, one cheap test, limits.
 - Say when evidence is a repeat of an earlier post. Never present likes or comments as proof people will pay.
 - No names or details of people who posted, and nothing about the owner's family.
-- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport. **Parked until Jan 18:** moving-up and senior night poster, team-signed coach poster. **Reach is already checking:** Team Manager Starter Kit, U6 to U8 skill awards, assistant coach gift.
+- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport. **In our test queue, no re-pitch needed:** team-signed coach poster (earliest Jan 7), player send-off poster (from Jan 21). **Parked until Jan 18:** personalized class tote or poster for teachers, assistant coach gift, team manager gift and kit, U6 to U8 skill awards. **Skip:** January, Valentine and 100th-day printables.
 
 ## Every run (Instagram and Facebook)
 1. Check the Meta Planner and what is already published. Many posts below may already be queued; never post one twice.
@@ -94,3 +86,8 @@ Christmas printable posts for Dec 21 to 24: see `social/wk-dec21-plan/` and `soc
 
 ## Run log
 Newest first. One line per run: date, task ids done, what needs the owner. Mack fills this in from Milo's report when Milo can't edit the file.
+- **Dec 23:** R-1223 done (teachers) and X-1223 done (buyer check), both saved in `research/muse/`. Coach gift and player send-off gift each had 3 different askers; the other four had none. P-1223 and C-1223 not reported yet. Reach has read both.
+
+## Ideas for Muse (draft for the owner's OK, do not post)
+- **Muddy Paws Society tee**, now on Etsy too: https://www.etsy.com/listing/4647009418 ($28.99). Angle: the towel that lives by the back door. Images: `muddy-01` to `-03` in the live-products folder.
+- **Teacher 100th-day tees:** aim the Dec 29 and Jan 3 follow-up copy at the teacher running the day, low prep, whole grade dressing alike.

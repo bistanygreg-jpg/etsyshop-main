@@ -1297,3 +1297,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - No new orders on Etsy or eBay (both read). Sales to date $128.55.
 - Etsy Dec 17-23: 13 visits, 0 orders, 0 from Etsy Search. Etsy Ads Dec 8-21: $3.23 real spend (Dec 8-14 $2.77, Dec 15-21 $0.46), against $14 estimated in the ledger. Handed to Hawk.
 - `listings/photo-mix-dec9.md` calls the Grandma crewneck front-only, but the live Printify product has a back print. The listing text is right; a back photo is missing (Bob).
+
+## Dec 23, 2026 (Mack's first single daily run, started by hand about 8 AM ET)
+- One run did the whole team: Shout, Tally, Archie, Reach, Bob, Penny, Hawk, Reel, then Muse's list. 0 new orders; $128.55 of $1,000; 13 visits in 7 days, 0 from Etsy search.
+- Live: Muddy Paws Society (4647009418). Hundred Day Club test clock started with title A; swap Dec 30, score Jan 6.
+- Milo can save to the repo: the teacher report and the buyer check arrived. Coach poster (earliest Jan 7) and player send-off poster (from Jan 21) each had 3 askers.
+- A typing slip on TikTok reposted and liked a stranger's video. The owner OK'd undoing it; both are gone, checked.
+- Not possible in this run: file uploads through Chrome (the Dec 24 TikTok, Etsy photos), and anything in Printify's website (signed out in Chrome), so the eBay Big Brother sweatshirt is still not published. Mixtape was not posted (no built-in browser).
