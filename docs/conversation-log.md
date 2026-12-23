@@ -4,6 +4,15 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-22: Regional buyer questions (project thread)
+
+- Owner asked for market research on unanswered questions by US region and city.
+- Findings: `research/regional/2026-12-22.md`. Method for a monthly repeat inside Mack's run: `research/regional-questions-method.md`.
+- Best gap: kids' shoebox float kit (Louisiana, San Antonio). It needs the owner's exception to the no-new-printables rule before publishing.
+- Hundred Day Club test should run about Jan 11-24, when people search.
+
+---
+
 ## 2026-11-18: Archie daily check
 
 - No uploads.
