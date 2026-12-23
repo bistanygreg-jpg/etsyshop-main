@@ -1219,3 +1219,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## 2026-12-22 (owner: "are we covering all our bases in Mack's single run?")
 - Compared every old job (9 cloud, 3 on the Mac) with Mack's run and added what was missing: a second look for orders, open orders and refunds, daily Etsy search upkeep with its audit tool (`docs/team-run/etsy-search.md`), eBay upkeep (`docs/team-run/ebay.md`), humor pins, 48-hour TikTok results, Reach's keyword library, Hawk's digest, tests and loss limit, unfinished approved work, and a list of dated tasks.
+
+## 2026-12-22 (owner: make the use-case search weekly)
+- Step 5b of Mack's run, the regional buyer questions, now runs every Tuesday from Dec 29 instead of monthly. No new schedule.
