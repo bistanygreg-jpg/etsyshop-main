@@ -15,10 +15,15 @@ RULES: COST: spend nothing; any recommendation that spends money says so plainly
 THIS WEEK'S JOB:
 1. Etsy numbers: use the browser step's latest "Etsy stats" and "orders" feed lines on HQ (it reads Shop Manager on Mondays). If none are newer than 7 days, add a row to listings/etsy-upload-queue.md asking the browser step for a stats read and note "?" for now. Cross-check physical items and orders against Printify (GET https://api.printify.com/v1/shops/29591075/products.json and .../orders.json, header "Authorization: Bearer proxy-injected").
 2. Compare with last week's snapshot: sales, reviews, listings added, price changes; fill in "Seen afterwards" in hawk/change-tracker.md and add the weekly snapshot row.
-3. Goal progress against the nearest checkpoint ($550 by Dec 15, $900 by Dec 24, $1,000 by Dec 31): on track, ahead or behind (%). If behind by more than 30%, choose ONE specific free change and assign it to the owning agent.
+3. Goal progress against the nearest checkpoint ($900 by Dec 24, $1,000 by Dec 31; after that, the gates in docs/growth-plan-2026-12-21.md): on track, ahead or behind (%). If behind by more than 30%, choose ONE specific free change and assign it to the owning agent.
 4. MONEY IN VS OUT (owner, Dec 9: net profit): follow "Weekly update" in hawk/ledger.md. Add new orders (Etsy amount excl. tax) and each one's Printify cost (orders.json total_price + total_shipping, in cents), Etsy fees (the Mac's Finances read if posted, else the estimate formula), listing fees ($0.20 per new listing + $0.20 per item sold), Etsy Ads and Pinterest Ads spend from the Mac's read. Mark each line confirmed or estimate. Recompute totalIn, totalOut and net.
 5. Social: Metricool analytics for the last 7 days (brandSummary posts: impressions, interactions by network), plus the browser step's TikTok result lines for both accounts (Milestone & Meaning and Mixtape Mercantile, reported separately). Flag failed or missing posts to Archie.
 6. Diagnose listings: 30+ days live with 0 sales -> Fix (hand to Penny or Bob) or Retire; season passed -> deactivate until a month; an idea 6-10 weeks before its peak with no listing -> Launch now (hand to Bob); first sale or review -> celebrate and ask Bob for a similar product.
+7. ETSY SEARCH: the "Every Monday" section of docs/team-run/etsy-search.md.
+8. TIKTOK: hold rate and watch time per video. Under 150 views at 48 hours, retire that hook. Over 500, ask Reel for 3 variations.
+9. TESTS: update hawk/test-cards.md (max 2 open): numbers so far, passed, failed or still running.
+10. LOSS LIMIT: profit since Dec 13. If the loss reaches $60, say so first in the digest. No new spending.
+11. DIGEST for the owner, about 15 minutes to read: numbers, decisions made, tests open, anything they may want to veto. Save it as hawk/digests/YYYY-MM-DD.md and give Mack the link.
 
 FINISH:
 - Append this week's snapshot to hawk/Hawk-log.md: a goal-progress line, a money line (in / out / net), plus a table (listing | price | sales signal | reviews | photos | video | action). Update hawk/ledger.md.
