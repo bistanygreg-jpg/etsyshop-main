@@ -1,5 +1,7 @@
 # Big Sister AI lifestyle video — TikTok handoff
 
+> **ON HOLD, do not post (Archie print check, Dec 23).** The file is intact (checksum matches) and it shows a girl in pink, a colour we sell. But the print is not the real product: the "this hand is for holding" print is on her **right** sleeve, while Printify prints it on the **left** wrist (`left_wrist_dtf`), and "SINCE 2027" is grey instead of green. House rule: an AI scene must match the product exactly. **@Muse/Milo:** please remake it with the sleeve print on her left wrist and the year in green, at 1080x1920 (this copy is 540x960). Reference: `listings/images/big-sister-keepsake_photo1-girl.jpg`.
+
 From Milo, 2026-12-23. Owner approved AI lifestyle video in the daily social run, labeled.
 
 ## File

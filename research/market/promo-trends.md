@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 23 | Etsy | 85 of 100 results show a sale, 10 show free shipping; we do not copy permanent "sales" | Shout read Dec 23, Reach count | High |
+| Dec 23 | TikTok (ours) | Dec 21 posts at 48 h: 13 views / 1.68 s and 24 views / 1.82 s average watch, 0% finished. Put the payoff line in frame one | HQ (Shout) | High (numbers) / low (cause) |
 | Dec 22 | Etsy / social | Super Bowl shares Feb 14, 2027; "galentine's day" searches peaked in January 2026, so post Galentine's through January | eRank blog (web search) | Low–medium |
 | Dec 22 | Etsy | 100th-day listings lean on 30–50% "sales"; we don't copy that | Mac read Dec 22 | Medium |
 | Dec 21 | Parent-vs-teacher Hundred Day Club test: two honest title and opening-line versions, tracked per version in `hawk/change-tracker.md`; no scarcity claims | Growth plan Dec 21 | docs | High |

@@ -4,6 +4,42 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Hawk, test cards (Mack's run)
+
+- Hundred Day Club test clock started Dec 23, 8:25 AM ET with version A (parents). Penny swaps in version B on Dec 30; the card is scored Jan 6. Pass and kill lines unchanged.
+- Reach suggested starting Jan 11, when searches are expected. The owner's start date stays, and Jan 11 to 24 is a second, hint-only reading.
+- eBay card: readers and dates added; closes Jan 4. Two tests are open, the maximum. The read, swap and scoring dates are in Mack's date table.
+
+## 2026-12-23: Bob, daily production (Mack's run)
+
+- Published Muddy Paws Society (https://www.etsy.com/listing/4647009418), today's 1 listing; prices hold the 20% floor.
+- Built the Book Swap Society crewneck draft (front print only, $28.99 / $32.99 / $34.99) and its worn kit for Dec 24.
+- Made the Muddy Paws front-beside-back photo. Printify's API can't change the first photo, so the queue has a no-upload drag step and an upload step. The Love Letter pair photo is still due before Dec 26.
+- The front-only Big Brother sweatshirt is still not on eBay; not re-sent, and Chrome steps are in `docs/team-run/ebay.md`.
+
+## 2026-12-23: Reach, daily market read (Mack's run)
+
+- Read 100 Etsy results: couples sweatshirts (14 of 20) and book club sweatshirts (13 of 20) carry the most badges; classroom Valentine and black lab dad carry none.
+- Picks: Muddy Paws publishes today; Bob builds a front-only Book Swap crewneck ($28.99) for Dec 24, with the Book Swap tee as fallback. Muddy Paws photo 1 should show the lab.
+- No new Milo report. The Dec 21 and Dec 22 reports are now logged in `research/daily/2026-12-23.md`; the three Dec 23 uploads are settings screenshots.
+- Flag: start the Hundred Day Club 14-day clock Jan 11, when people search, rather than today.
+
+## 2026-12-23: Archie, content and calendar check (Mack's run)
+
+- Dropbox and the Metricool calendar are empty. Every TikTok and pin due Dec 20 to 22 went out.
+- **Still open:** TikTok Dec 24 9 AM. Metricool can't take it (December limit reached Dec 12), so it needs a file upload from the Mac before then. From Dec 25 it is dropped.
+- Milo's Big Sister AI video is on hold: the sleeve print is on the right arm (the product prints the left wrist) and the year is grey, not green. Remake notes are in `social/ai-scenes/big-sister/README.md`.
+- Hundred Day Club video released for Jan 3; Big Brother acorn worn kit added to the inventory.
+
+## 2026-12-23: Shout, first browser pass (Mack's run)
+
+- TikTok (10 AM, 7 PM) and Pinterest (2 pins) for Dec 23 were already scheduled. No Pinterest pin is planned for Dec 24.
+- **Open:** TikTok Dec 24 9 AM `nts-christmaseve` is not scheduled. Cloud runs that drive Chrome have no file-upload tool, and TikTok's page blocks loading files from GitHub. It needs a session on the Mac. The second pass will hit the same limit for new videos and photos.
+- 48 h read for the Dec 21 posts: megabox 13 views, 1.68 s average watch; diet 24 views, 1.82 s; 0% finished. Both under the 150 kill line.
+- Etsy bestseller read done, 100 of 100 (HQ feed `2026-12-23-shout-bestsellers`). Badges cluster in book club, couples and embroidered big brother; none in black lab dad or classroom valentine.
+- TikTok: 1 reply, 1 like, 4 compliments. Mistake: typed text went to TikTok's keyboard shortcuts and our account reposted and liked another creator's video. Left as is and reported. **Lesson:** take a screenshot showing the text in the comment box before typing more or pressing post.
+- Not done: the other 11 compliments, Pinterest saves, Mixtape.
+
 ## 2026-12-22: Regional buyer questions (project thread)
 
 - Owner asked for market research on unanswered questions by US region and city.
@@ -1235,3 +1271,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## 2026-12-23: eBay photo rule changed
 - Owner on the 16 person-wearing-it eBay photos: "I like those for backup pictures." The Dec 19 photo-1 rule is replaced: current main photos stay, and these go in slots 2+. CLAUDE.md and the Mac's upload-queue row are updated. Files: project folder `ebay-main-photos/`.
+## Dec 23, 2026 (Penny, Mack's run)
+- Hundred Day Club: test version A (parents) live on Etsy at 8:25 AM ET; version B is written (`listings/hundred-day-club.md`).
+- Muddy Paws: black lab back view is photo 1; title, tags and Graphic fixed. Sideline Parent and Snack Board Society got short titles and openings. 4 of 10 edits used; all re-read after saving and copied into Printify without publishing.
+- Book Swap crewneck draft: title, opening and 4 tags changed in Printify; not published. $28.99 / $32.99 / $34.99 clear the 20% floor.
+- Price check, the 100 products in Printify's Etsy store (prices as Printify has them): every variant clears the floor except the Fine Art paper option on two posters (4634958363, 4634962026: $24.99, cost $18.73, floor $27.99). Not changed; flagged on HQ.
+- Toddler sweatshirt price proposal had never been posted; it is now HQ card `ap-toddler-price-proposal-dec23`. No price changed.
+- eBay front-only Big Brother: not published. Printify is signed out in Chrome.
+- Not read: eBay views (the page total came out below yesterday's 22, so it wasn't logged) and Etsy listing views for Dec 22-23 (only the first page was read).

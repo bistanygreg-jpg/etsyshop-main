@@ -2,16 +2,21 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 22)
-- **Rising:** embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
+## Summary (updated Dec 23)
+- **Rising:** book club sweatshirts (13 of 20 badged Dec 23); couples Valentine sweatshirts with initials or puzzle hearts (14 of 20); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
 - **Testing:** Hundred Day Club parent vs teacher; embroidered crest gifts on eBay (Heron polo live Dec 18; 15 drafts wait for Jan 1).
 - **Steady:** family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
-- **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23. 100th day shows no badges yet (early).
+- **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23. 100th day (Dec 22), classroom Valentine and black lab dad (Dec 23) show no badges yet.
 - **Confirmed (2+ weeks):** Etsy Search brings us almost nothing (Dec 1–22); visits come from social, Google, direct and eBay.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 23 | Valentine couples sweatshirts | 14 of 20 Bestseller / Popular now | Shout read Dec 23 | Medium |
+| Dec 23 | Book club sweatshirts | 13 of 20 Bestseller / Popular now | Shout read Dec 23 | Medium |
+| Dec 23 | Embroidered big brother sweatshirts | 10 of 20 Bestseller / Popular now (Dec 22: about 13, personalizable filter on) | Shout read Dec 23 | Medium |
+| Dec 23 | Classroom Valentine kids shirts; black lab dad shirts | No badges in either (3 Etsy's Picks in classroom) | Shout read Dec 23 | Medium |
+| Dec 23 | Our shop | 13 visits, 17 views, 0 orders in 7 days; 84 active listings | HQ (Tally) | High |
 | Dec 22 | Sibling sweatshirts | About 13 of 20 Bestseller or Popular now; embroidery dominates (personalizable filter on) | Mac read Dec 22 | Medium |
 | Dec 22 | Valentine husband tees | Wife-joke, "I love my wife" and custom photo tees carry Bestseller / Popular now | Mac read Dec 22 | Medium |
 | Dec 22 | Galentine's sweatshirts | "Social club" / "gang" wording; only 2 Etsy's Picks | Mac read Dec 22 | Medium |

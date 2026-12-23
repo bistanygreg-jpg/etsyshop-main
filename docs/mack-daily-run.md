@@ -54,14 +54,17 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 23 | Test cards posted; Hundred Day Club title version A set, so its test clock can start | Hawk, Penny |
 | Dec 24 | HOLIDAY20 has ended (Dec 23): confirm prices are back to normal, and that captions stop naming the sale | Penny |
 | Dec 25 | Undo the last-minute Christmas tags (`listings/last-minute-seo-2026-12.md`) | Penny |
 | Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
 | Dec 30 | Three one-line pitches for the shop | Reach |
+| Dec 30 | Hundred Day Club 4646399068: read version A's views, favourites and orders, then swap in version B (`listings/hundred-day-club.md`) | Penny |
 | Dec 31 | Final count against the $1,000 goal, and targets to propose for January | Hawk |
 | Jan 1 | eBay limit resets (`docs/team-run/ebay.md`) | Bob, Penny |
+| Jan 4 | Close and score the eBay test card (`hawk/test-cards.md`) | Hawk |
+| Jan 6 | Hundred Day Club: read version B's numbers, then score the card | Penny, Hawk |
+| Jan 11, 18, 25 | Hundred Day Club: second reading, views, favourites and orders, no title swap | Penny |
 | Jan 11 | Tooth Fairy add-on listed; product ladder and brand edge posted | Bob, Reach |
 | Jan 18 | Gate 1 review; Easter Egg Hunt Clues listed | Hawk, Bob |
 | Feb 15 | Gate 2 review | Hawk |

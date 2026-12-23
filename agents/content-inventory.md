@@ -341,3 +341,11 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Metricool Dec 22 – Jan 12: nothing scheduled (Mac posts natively).
 - Posts: IG and FB for Dec 20–21 are out; the Pinterest public feed shows 4 pins on Dec 21 ET evening, so pins are fine (Metricool lags). TikTok Dec 20 7 PM and Dec 21 (10 AM, 7 PM) are not in Metricool yet: unconfirmed, not reposted; recheck Dec 23.
 - Fixed NYE "12 pages" leftovers (kit is 6 pages): wk-dec21-plan captions, pin title and nyefill rows; reels pack; Mac upload-queue row cancelled; note on `listings/nye-kids-kit.md`.
+
+## Dec 23 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new files anywhere (newest are the Dec 5 black lab scenes).
+- Metricool Dec 23 to Jan 6: nothing scheduled. **December limit reached** (the Dec 12 pin failed with "You have reached your Metricool account limit"), so it is not a fallback before January.
+- Posts Dec 20 to 22 confirmed. TikTok: Dec 20 7 PM (68 views), Dec 21 10 AM (13) and 7 PM (24), Dec 22 10 AM (1 so far; Metricool lags). Pinterest: 4 pins on Dec 21 and 4 on Dec 22 (ET evenings). No gaps.
+- **Open:** TikTok Dec 24 9 AM `nts-christmaseve` needs a file upload from the Mac. No pin is planned for Dec 24, by design (wk-dec21 plan).
+- New assets: `listings/worn-kit/big-brother-oak/` (5 photos + video; draft product 6b2abec41902acb66406b9e2, so promote only once it is live). `social/ai-scenes/big-sister/` (AI video from Milo, 8 s): **on hold**, sleeve print on the wrong arm and wrong year colour.
+- Released: `social/reels-v2/hundredday/` for Sun Jan 3, 10 AM (the listing is live).

@@ -1,0 +1,14 @@
+{
+ "name": "Book Swap Society",
+ "kicker": "For the friend with a full shelf",
+ "feel": ["You'll get it back.", "Eventually."],
+ "back_line": "Return policy: eventually",
+ "close": "For everyone who says<br>\"you have to read this.\"",
+ "blankLine": "Crewneck sweatshirt · front print",
+ "coloursTitle": "Sand, Ash or Light Blue",
+ "fitLine": "3 colors · sizes S to 3XL",
+ "bullets": ["One big, readable chest print", "Gildan 18000 heavy blend fleece", "Plain back", "Unisex sizes S to 3XL", "Made to order for you"],
+ "cameras": {"model": 98504, "back": 98508, "front": 98502, "size": 110127},
+ "palette": {"ink": "#2E3A59", "accent": "#A87420", "accentLight": "#FFD27A", "bg": "#F3ECDD"},
+ "colours": [{"key": "sand", "label": "Sand"}, {"key": "ash", "label": "Ash"}, {"key": "light blue", "label": "Light Blue"}]
+}

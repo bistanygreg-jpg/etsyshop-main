@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 23 | Book lovers | Two tees (Chapter Chasers live, Book Swap draft) | 13 of 20 book club sweatshirts badged | Front-only Book Swap crewneck, $28.99, Dec 24 | Bob / Penny |
+| Dec 23 | Couples pairs | No initials or date; pair photo still not on Love Letter | Side-by-side photos, initials on sleeves | Pair photo before Dec 26; hold personalization until a pair gets favorites | Penny / Bob |
+| Dec 23 | Black lab | Muddy Paws hero shows only a paw | Lab visible on the chest or the back | Front and back side by side as photo 1 | Bob |
 | Dec 22 | Sibling sweatshirts | $29.99 front-only printed; $40.99 front+back | Embroidery leads, leaders about $26–30 | Point buyers to $29.99; embroidered sibling design after the queue | Penny / Bob |
 | Dec 22 | Dog parents | Black Lab Mama sold on eBay; Muddy Paws still a draft | Dog-Valentine demand weak so far | Publish Muddy Paws Dec 23 | Bob / Penny |
 | Dec 22 | Ads | 30 days: 1 order, $81.98 revenue, $7.40 spend; Christmas sweatshirt ads turned off today | – | Hawk reads by listing | Hawk |
