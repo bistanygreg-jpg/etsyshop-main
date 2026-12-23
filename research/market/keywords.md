@@ -31,4 +31,4 @@
 TikTok search keywords: `social/keyword-library.md` (Reach, Tuesdays).
 
 ## Check in Insights (Reach, Dec 22; for the Mac, max 5 a day)
-team manager binder · soccer award certificate · assistant coach gift · easter egg hunt clues · first communion card
+assistant coach gift · easter egg hunt clues · first communion card

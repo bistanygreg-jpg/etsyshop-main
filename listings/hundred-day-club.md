@@ -1,0 +1,15 @@
+# Hundred Day Club tee: parent-vs-teacher title test (Penny, Dec 23, 2026)
+
+Etsy: https://www.etsy.com/listing/4646399068 · Printify 6b1b661bf39fa301ca05f625 · $28.99 / 2XL $30.99 / 3XL $33.99 (unchanged). Test card: `hawk/test-cards.md`, Open 1.
+
+Only the title and the first paragraph change between versions. Tags, photos, price and the rest of the description stay the same.
+
+**Version A, parents (live since Wed Dec 23, 2026, 8:25 AM ET)**
+- Title: 100th Day of School Teacher Gift from Parents: Hundred Day Club Comfort Colors Tee
+- Opening: Busy parents, the 100th day of school teacher gift is sorted. The Hundred Day Club tee thanks the teacher who counted every one, with 100 tally marks on the back of a soft, garment-dyed Comfort Colors shirt.
+
+**Version B, teachers (Penny swaps it in on the date Hawk sets)**
+- Title: 100th Day of School Teacher Shirt: Hundred Day Club Comfort Colors Tee for Your Classroom
+- Opening: Your classroom counted every one. The Hundred Day Club teacher shirt marks the 100th day of school with 100 tally marks on the back, on a soft, garment-dyed Comfort Colors shirt.
+
+**Clock:** Hawk's card runs A for 7 days, then B for 7 days. Reach suggests counting the 14 days from Jan 11, when people start searching. Hawk decides and tells Penny the swap date. The listing had 0 views on Dec 22 and 0 on Dec 23 before the change.

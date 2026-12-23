@@ -134,6 +134,10 @@
 | Dec 21 | Front-only Big Brother toddler sweatshirt at $29.99 (price test vs $40.99 front + back) | 4645778550 | Etsy search clicks, orders | |
 | Dec 22 | Hundred Day Club published (teacher-worded title; parent-vs-teacher test waits on Penny's version A); worn hero queued as photo 1 | 4646399068 | Etsy search (100th day), views, favorites | |
 | Dec 23 | Muddy Paws Society tee published ($28.99-$33.99, black lab); photo 1 should become front beside back, queued | 4647009418 | Etsy search (black lab shirt), views, favorites | |
+| Dec 23, 8:25 AM ET | Hundred Day Club: title and opening set to test version A (parents); was teacher-worded. Version B in `listings/hundred-day-club.md` | 4646399068 | Views, favorites, orders per version (parent vs teacher) | |
+| Dec 23 | Muddy Paws: Ivory back view (black lab) moved to photo 1, short title, 2 repeated tags swapped, Graphic = Animal | 4647009418 | Etsy search, clicks (judge Jan 6) | |
+| Dec 23 | Sideline Parent crewneck: short title and opening for someone buying for a spouse, Christmas wording out, 1 tag swapped | 4623257914 | Etsy search, clicks (judge Jan 6) | |
+| Dec 23 | Snack Board Society: short title and opening (girls' night, Galentine's) | 4633119849 | Etsy search, clicks (judge Jan 6) | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |

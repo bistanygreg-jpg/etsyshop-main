@@ -1262,3 +1262,12 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## 2026-12-22 (owner: make the use-case search weekly)
 - Step 5b of Mack's run, the regional buyer questions, now runs every Tuesday from Dec 29 instead of monthly. No new schedule.
+
+## Dec 23, 2026 (Penny, Mack's run)
+- Hundred Day Club: test version A (parents) live on Etsy at 8:25 AM ET; version B is written (`listings/hundred-day-club.md`).
+- Muddy Paws: black lab back view is photo 1; title, tags and Graphic fixed. Sideline Parent and Snack Board Society got short titles and openings. 4 of 10 edits used; all re-read after saving and copied into Printify without publishing.
+- Book Swap crewneck draft: title, opening and 4 tags changed in Printify; not published. $28.99 / $32.99 / $34.99 clear the 20% floor.
+- Price check, the 100 products in Printify's Etsy store (prices as Printify has them): every variant clears the floor except the Fine Art paper option on two posters (4634958363, 4634962026: $24.99, cost $18.73, floor $27.99). Not changed; flagged on HQ.
+- Toddler sweatshirt price proposal had never been posted; it is now HQ card `ap-toddler-price-proposal-dec23`. No price changed.
+- eBay front-only Big Brother: not published. Printify is signed out in Chrome.
+- Not read: eBay views (the page total came out below yesterday's 22, so it wasn't logged) and Etsy listing views for Dec 22-23 (only the first page was read).
