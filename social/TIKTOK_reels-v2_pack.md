@@ -228,3 +228,16 @@ Tomorrow (Wed Dec 23) is already built and scheduled by Shout (`nts-lastday` 10 
 |---|---|---|---|
 | **Sat Dec 26, 10:00 AM** | `social/reels-v2/nye-early/nye-early-tiktok.mp4` (cover `nye-early-cover.jpg`, contact `nye-early-contact.jpg`) | New Year's Eve with kids? Midnight can be at 8 PM. 🎉 Countdown bag labels, a year in review, bingo, a time capsule and a stayed-up certificate: 6 fillable pages, instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #newyearsevekids #momtok #printables | READY TO POST (the video says $5.99: if the listing shows another price, don't post; say so on HQ) |
 | **Sun Jan 3, 10:00 AM** | `social/reels-v2/hundredday/hundredday-tiktok.mp4` (cover `hundredday-cover.jpg`, contact `hundredday-contact.jpg`) | 100th day of school shirt, and you counted every one. 🍎 The Hundred Day Club tee: 100 tally marks on the back, made to order. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #100daysofschool #100thdayofschool #teachershirt #teachertok #comfortcolors | READY TO POST (Archie, Dec 23: listing 4646399068 went live Dec 22 at $28.99; the video shows that price, so check it before posting) |
+
+## Dec 23 build (Reel): Book Swap Society, payoff-first test (ON HOLD)
+
+Reach's Dec 23 promotion rec: the payoff line sits in the very first frame, large, with motion. Source: `social/reels-v2/bookswap/build.py`.
+
+| Date / time (ET) | File | Caption | Status |
+|---|---|---|---|
+| **Earliest slot: Sun Dec 27, 10:00 AM** (free since `nyefill` was dropped), TikTok only | `social/reels-v2/bookswap/bookswap-tiktok.mp4` (cover `bookswap-cover.jpg`, contact `bookswap-contact.jpg`) | Book club sweatshirt. Return policy: eventually. 📚 For the friend who will absolutely give it back. The Book Swap Society crewneck, one front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bookclub #booktok #bookclubsweatshirt #booklovergift #bookswap | **ON HOLD, not uploaded.** Release only when the Book Swap **crewneck** (Printify 6b2bca8bee5b8991c10167b2) is live on Etsy at $28.99. If the tee is published instead, don't post it. |
+
+**Gate, bookswap (Dec 23):** 1 payoff line fully readable on frame 1, moving from frame 1 ✓ · 2 moment (the borrowed book, March to November) first, product rises at 2.8 s ✓ · 3 cb-2 voice + captions; a transcript check matched the script ✓ · 4 "book club sweatshirt" on screen at 0 s, spoken in sentence 1, first words of the caption ✓ · 5 longest near-still run 8 frames (0.27 s) ✓ · 6 8.0 s, last frame matches the first ✓ · 7 one next step: find us on Etsy ✓ · 8 AI line in the caption, AI label on at posting, real Printify renders, true price ✓ → **8/8**.
+**Read at 48 h:** average watch time against 1.68 s (megabox) and 1.82 s (diet); views against the 150 line.
+
+**Waiting for upload, in order (needs a session on the Mac):** 1) `nts-christmaseve`, Thu Dec 24 9 AM, drop it if missed · 2) `nye-early`, Sat Dec 26 10 AM · 3) `bookswap`, once released · 4) `hundredday`, Sun Jan 3 10 AM.

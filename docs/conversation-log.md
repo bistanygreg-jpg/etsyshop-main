@@ -4,6 +4,11 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Reel, daily video (Mack's run)
+
+- Built one video, the payoff-first test for the Book Swap Society crewneck (`social/reels-v2/bookswap/`, 8.0 s, gate 8/8). On hold until that listing is live; earliest slot Sun Dec 27, 10 AM.
+- No other builds, because uploads are blocked. Four videos now wait for upload; the order is in `social/TIKTOK_reels-v2_pack.md`.
+
 ## 2026-12-23: Hawk, test cards (Mack's run)
 
 - Hundred Day Club test clock started Dec 23, 8:25 AM ET with version A (parents). Penny swaps in version B on Dec 30; the card is scored Jan 6. Pass and kill lines unchanged.
