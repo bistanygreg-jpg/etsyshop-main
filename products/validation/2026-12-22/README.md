@@ -52,6 +52,6 @@ Every colour was checked front and back on Printify's real mockups (`mockups.jpg
 
 Fixed after the first mockups: chest prints enlarged, back prints enlarged and raised, a darker gold on the Bay and Sport Grey shirts, and more room under the golf flag.
 
-**Before publishing a poster:** turn off Printify's `context-2` photo, which shows Christmas decorations.
+**Before publishing a poster:** turn off Printify's `context-1`, `context-2` and `context-4` photos, which show Christmas decorations. `context-3` and `context-5` are season-free.
 
 To change the art or placement: `node design/apparel-kit/render.js validation1.html <artdir>`, then `node products/validation/2026-12-22/render_posters.js <artdir>`, then `python3 products/validation/2026-12-22/make_drafts.py update <artdir>`. It skips anything already on a sales channel and never publishes.
