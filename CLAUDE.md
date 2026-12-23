@@ -22,7 +22,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 - **The owner set up a Board of Advisors** (minutes and the final 90-day plan: `docs/board/2026-12-13-first-meeting.md` on the Mac, section 10 for the plan). The board reviews how the new listings are doing on **Dec 20**.
 - **Loss limit:** lose at most **$60 in total until mid-March**, tools included. So no new ads, boosts, samples or subscriptions unless profit covers them and the owner approves. Hawk tracks profit from Dec 13 and flags it if the loss reaches $60.
-- **Keep listing** (no pause). Bob keeps the current queue order. After the queue, he designs for **new siblings and cousins, labs and golf** (follow what sells). **No new printables until one sells**, but Easter clues (Jan 18) and First Communion (Feb 22) still get listed.
+- **Keep listing** (no pause). Bob keeps the current queue order. After the queue, he designs for **new siblings and cousins, labs and golf** (follow what sells). **No new printables until one sells** (owner exception Dec 22: the Shoebox Parade Float Kit only, list Jan 5, `listings/shoebox-parade-float-kit.md`), but Easter clues (Jan 18) and First Communion (Feb 22) still get listed.
 - **Prices stay.** Etsy Search check (Dec 13): the listings are indexed but rank too low for broad phrases. Penny aims her daily edits at narrower phrases that can reach page 1 (check the real search page first), and re-checks the 6 searches in section 11 of the minutes for Dec 20.
 - **Targets through Dec 31 (owner, Dec 13):** Etsy $800 and 50 visits and views a day; eBay $200 and 50 views a day.
 - **First eBay sale, Dec 13:** Black Lab Mama tee, $38.99. Sales to date are $128.55.

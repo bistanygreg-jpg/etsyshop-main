@@ -25,5 +25,10 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Result:** open.
 
 ## Waiting for a slot
+- **Shoebox Parade Float Kit** (owner approved Dec 22; opens the day it is listed, planned Jan 5, after the eBay card closes Jan 4).
+  - **Who:** Louisiana parents with a school float due before Mardi Gras (Feb 9, 2027).
+  - **Hypothesis:** a complete fillable kit gets orders where only one direct Etsy match exists.
+  - **Cost cap:** $0 beyond the $0.20 fee. **Pass:** 1 order by Feb 10. **Stop (told to the owner):** no order by Feb 10, so no more work on it. It stays listed.
+  - **Hint to read on day 14:** views and favourites. If it passes, retitle for San Antonio parade season in mid-March (Fiesta is Apr 15-25).
 - Coach audience (Soccer Award printable), proposed by Mack Dec 21 for the Jan 18 review.
 - Dec 22 validation batch (owner ask), 10 products and 3 held printables: order, windows and pass lines in `products/validation/2026-12-22/README.md`. First two proposed for Jan 5: the sign-the-jersey coach poster and the front-only Big Sister sweatshirt.

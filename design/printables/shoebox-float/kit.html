@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2B1245;--pur:#5A2796;--grn:#0A6B47;--gld:#C27A12;--mag:#CB2C74}
+*{margin:0;box-sizing:border-box}html,body{background:#fff}
+.page{position:relative;overflow:hidden;background:#fff;color:var(--ink);font-family:'Fraunces',serif}
+.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mag)}
+h1{font-weight:900;line-height:.95;letter-spacing:-.015em}
+.f{position:absolute;border-bottom:1.5px dashed rgba(43,18,69,.45)}
+.b{font-family:'Barlow Condensed';font-weight:500;font-size:13.5pt;line-height:1.28}
+.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11pt}
+.foot{left:0;right:0;bottom:.26in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(43,18,69,.6)}
+</style></head><body><div id="root"></div><script src="art.js"></script><script>
+const q=new URLSearchParams(location.search),size=q.get('size')||'letter',pg=+q.get('page')||1,W=size==='a4'?8.27:8.5,H=size==='a4'?11.69:11;
+const P=document.createElement('div');P.className='page';P.style.width=W+'in';P.style.height=H+'in';root.appendChild(P);
+P.insertAdjacentHTML('beforeend',`<svg width="0" height="0" style="position:absolute">${DEFS}</svg>`);
+function el(t,css,h,k){const n=document.createElement(t);if(k)n.className=k;Object.assign(n.style,{position:'absolute'},css||{});if(h!=null)n.innerHTML=h;P.appendChild(n);return n}
+function box(x,y,w,h,html,cls,css){return el('div',Object.assign({left:x+'in',top:y+'in',width:w+'in',height:h?h+'in':'auto'},css||{}),html,cls)}
+function field(n,x,y,w,h,o={}){const n2=box(x,y,w,h,null,'f');Object.assign(n2.dataset,{name:n,fs:o.fs||12,bold:o.bold||0,ml:0,val:'',align:o.align||0})}
+function svg(x,y,w,h,vb,a,css){return box(x,y,w,h,`<svg viewBox="${vb}" width="100%" height="100%" style="display:block;overflow:visible">${a}</svg>`,'',css)}
+function header(k,t,sub){box(0,.36,W,0,k,'k',{textAlign:'center',fontSize:'11.5pt'});el('h1',{left:0,width:W+'in',top:'.6in',textAlign:'center',fontSize:'29pt'},t);if(sub)box(.8,1.08,W-1.6,0,sub,'b',{textAlign:'center'})}
+const foot=()=>el('div',{},'Milestone &amp; Meaning · Shoebox Parade Float Kit · personal and one-classroom use','foot');
+const tab=(x,y,w,t)=>`<rect x="${x}" y="${y}" width="${w}" height="26" fill="#fff" stroke="#8d7aa3" stroke-width="1"/><path d="M${x} ${y}H${x+w}" stroke="${C.ink}" stroke-width="1.6" stroke-dasharray="5 4"/><text x="${x+w/2}" y="${y+17}" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="11" letter-spacing="1.4" fill="${C.ink}">${t||'FOLD + GLUE'}</text>`;
+const BV='-12 -36 236 340',K=Object.keys(BAND);
+const animal=k=>k==='frog'?g(BAND[k](),'translate(-14 27) scale(.9)'):BAND[k]();
+function grid(items){const cw=(W-.9)/3,r=(H-2.15)/2,h=Math.min(r-.1,cw*340/236),w=h*236/340;items.forEach((a,i)=>svg(.45+(i%3)*cw+(cw-w)/2,1.6+Math.floor(i/3)*r+(r-h)/2,w,h,BV,cut(a)+tab(50,273,100)))}
+function sign(k,id,l1){const w=Math.min(W-1.05,(H-1.95)*.79),h=w*950/760,x=(W-w)/2,y=1.42,u=w/760;svg(x,y,w,h,'0 0 760 950',cut(backdrop(k))+tab(60,868,640,'FOLD BACK + GLUE TO THE BOX').replace(/height="26"/,'height="52"').replace(/font-size="11"/,'font-size="16"').replace(/y="885"/,'y="901"'));
+ box(0,y+632*u,W,0,l1,'k',{textAlign:'center',fontSize:'12pt',color:LINE?C.ink:C.mag});field(id,x+100*u,y+653*u,560*u,.56,{fs:38,align:1,bold:1})}
+function skirts(p){const t=(W-.7)/2/284*750,L=Math.min(H-1.95,t),Q=L*284/750;[0,1].forEach(i=>{const cx=W/2+(i?1:-1)*(Q/2+.07),cy=1.42+L/2+(H-1.9-L)/2;svg(cx-L/2,cy-Q/2,L,Q,'0 0 750 284',skirt(p),{transform:'rotate(90deg)'})})}
+if(pg===1){
+ svg(.35,.3,1.75,1.42,TOP[0][0],TOP[0][1]());svg(W-2.0,.36,1.6,1.3,TOP[1][0],TOP[1][1]());
+ box(0,.5,W,0,'Start here','k',{textAlign:'center',fontSize:'12pt'});el('h1',{left:0,width:W+'in',top:'.76in',textAlign:'center',fontSize:'34pt'},'Build it in<br>one evening');
+ const c1=(W-1.4)/2;
+ box(.6,2.0,c1,0,'What you need','k',{fontSize:'13pt'});
+ ['A shoebox, lid off','Pages 2 to 9 on cardstock or heavy paper','Scissors, glue stick and tape','Foil or gift wrap for the top of the box','Beads, ribbon or small toys, if you like','String, if your float gets pulled'].forEach((t,i)=>{box(.6,2.38+i*.4,.18,.18,'','',{border:'2px solid var(--pur)',borderRadius:'4px'});box(.9,2.32+i*.4,c1-.2,0,t,'b')});
+ box(.8+c1,2.0,c1,0,'Our plan','k',{fontSize:'13pt'});
+ [['name','Whose float'],['theme','Theme'],['due','Due date'],['size','Size limit'],['colors','Colors']].forEach(([n,l1],i)=>{box(.8+c1,2.38+i*.49,c1,0,l1,'lab');field(n,.8+c1+1.2,2.28+i*.49,c1-1.2,.3)});
+ box(.6,4.98,W-1.2,0,'Six steps','k',{fontSize:'13pt'});
+ const S=[['Cover it.','Turn the box upside down. Wrap the top in foil or gift wrap.'],['Add the skirt.','Cut out the skirt panels. Tape them end to end around the box and trim to fit.'],['Raise the sign.','Type the name on page 2 or 3. Fold the tab and glue the sign near the back.'],['Load the band.','Cut out the animals and the photo riders. Fold each tab and stand them up.'],['Decorate.','Add toppers, wheels, pennants and your own beads.'],['Fill in the card.','Page 13 is a card about the float for class.']],col=[C.pur,C.grn,C.mag];
+ S.forEach(([a,b],i)=>{const x=.6+(i%2)*(c1+.2),y=5.34+Math.floor(i/2)*.96;svg(x,y,.5,.5,'0 0 50 50',c(25,25,22,C.gld,{s:1})+c(25,25,18,col[i%3],{s:1})+`<text x="25" y="32" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="20" fill="#fff">${i+1}</text>`);box(x+.6,y-.01,c1-.62,0,`<b style="font-weight:700">${a}</b> ${b}`,'b',{fontSize:'12.5pt'})});
+ box(.6,8.32,W-1.2,1.72,'','',{background:'#F5EFFA',borderRadius:'14px'});box(.85,8.47,W-1.7,0,'Need a theme? Twelve ideas','k',{fontSize:'12.5pt'});
+ ['Jazz parade','Under the sea','Outer space','Favorite book','Dinosaur party','Our city','Sweet shop','Garden and bugs','Food we love','Sports day','Animals on parade','When I grow up'].forEach((t,i)=>{const x=.85+(i%3)*((W-1.7)/3),y=8.82+Math.floor(i/3)*.28;svg(x,y+.03,.18,.18,'-20 -20 40 40',star(0,0,18,C.gld));box(x+.26,y,2.4,0,t,'b')});foot()}
+if(pg===2){header('Name sign 1','The masked ball','Type a name, print, and cut around the edge. Fold the tab back.');sign(0,'sign1','The royal float of');foot()}
+if(pg===3){header('Name sign 2','The sunshine float','Type a name, print, and cut around the edge. Fold the tab back.');sign(1,'sign2','Make way for');foot()}
+if(pg===4||pg===5){header('Float skirt',pg===4?'Purple, green and gold':'Bright party colors','A kids shoebox takes about four panels, so print this page twice. A bigger box takes six.');skirts(pg===4?PAL1:PAL2);foot()}
+if(pg===6){header('The riders','Meet the parade band','Cut around the white edge. Fold each tab back to stand them up.');grid(K.map(animal));foot()}
+if(pg===7){header('The riders','Put your people on board','Glue a photo in each circle, or draw a face.');grid([0,1,2,3,4,5].map(photoRider));foot()}
+if(pg===8){header('Toppers','Crowns, masks and music','Glue them to the box, or tape them to straws so they stand tall.');const cw=(W-1)/3,r=(H-2.1)/4;TOP.forEach(([v,a],i)=>{const b=v.split(' ').map(Number),k=Math.min((cw-.25)/b[2],(r-.22)/b[3]),w=b[2]*k,h=b[3]*k;svg(.5+(i%3)*cw+(cw-w)/2,1.6+Math.floor(i/3)*r+(r-h)/2,w,h,v,cut(a()))});foot()}
+if(pg===9){header('Wheels and pennants','Ready to roll','Glue two wheels to each side. Hang the pennants anywhere.');const d=2.62,gx=(W-2*d)/3;[[C.mag,C.teal],[C.pur,C.grn],[C.pur,C.grn],[C.mag,C.teal]].forEach(([a,b],i)=>svg(gx+(i%2)*(d+gx),1.55+Math.floor(i/2)*(d+.12),d,d,'0 0 200 200',wheel(a,b)));[[C.pur,C.grn,C.mag],[C.mag,C.teal,C.org],[C.pur,C.grn,C.mag],[C.mag,C.teal,C.org]].forEach((p,i)=>svg(.6,6.95+i*.88,W-1.2,(W-1.2)*.12,'0 0 700 84',cut(pennants(p))));foot()}
+if(pg===10){LINE=true;header('Color your own','A sign in your colors','Type a name first if you like, then print and color.');sign(0,'sign3','Here comes');foot()}
+if(pg===11){LINE=true;header('Color your own','A band in your colors','Color first, then cut. Fold each tab back.');grid(K.map(animal));foot()}
+if(pg===12){LINE=true;header('Color your own','A skirt in your colors','Color first, then cut. Print twice to go all the way around.');skirts(PAL1);foot()}
+if(pg===13){header('For class','About my float');const y=1.4,h=H-y-.7;
+ svg(.45,y,W-.9,h,`0 0 760 ${760*h/(W-.9)}`,(()=>{const hh=760*h/(W-.9);return `<rect x="6" y="6" width="748" height="${hh-12}" rx="26" fill="${C.dpur}"/><rect x="34" y="34" width="692" height="${hh-68}" rx="14" fill="${C.gld}"/><rect x="42" y="42" width="676" height="${hh-84}" rx="10" fill="#FFFDF8"/>`+Array.from({length:24},(_,i)=>bulb(35+i*30,20,5)+bulb(35+i*30,hh-20,5)).join('')+Array.from({length:28},(_,i)=>{const yy=50+i*(hh-100)/27;return bulb(20,yy,5)+bulb(740,yy,5)}).join('')})());
+ const pic=(k,x,w)=>svg(x,y+.62,w,w*300/236,'-12 -36 236 310',cut(animal(k)));pic('gator',1.2,1.6);pic('pelican',W/2-.8,1.6);pic('rooster',W-2.8,1.6);
+ const st=(h-3.5)/6;[['My name','name'],['My float is called','title'],['The theme is','th'],['I made it with','with'],['My favorite part is','fav'],['Someone who helped me','help']].forEach(([t,n],i)=>{const yy=y+3.0+i*st;box(1.15,yy+.13,2.2,0,t,'lab',{fontSize:'12pt'});field('card_'+n,3.3,yy,W-4.45,.38,{fs:14})});foot()}
+</script></body></html>
