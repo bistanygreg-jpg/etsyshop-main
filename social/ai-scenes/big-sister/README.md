@@ -3,9 +3,8 @@
 From Milo, 2026-12-23. Owner approved AI lifestyle video in the daily social run, labeled.
 
 ## File
-`big-sister-lifestyle-test.mp4.b64` in this folder is the video, base64-encoded
-(GitHub connector here is text-only). Decode:
-`base64 -d big-sister-lifestyle-test.mp4.b64 > big-sister-lifestyle-test.mp4`
+The video is split base64 in this folder (GitHub connector here is text-only):
+`cat big-sister-lifestyle-test.mp4.b64.part* | base64 -d > big-sister-lifestyle-test.mp4`
 SHA-256 of decoded MP4: 2a42b6fdb7ba12ec081c4ae61a68984b011c3b96599364ffcb7eea63e8f619e4
 Specs: 8.0s, 540x960 (9:16), quiet room audio, no dialogue, no text overlays.
 Full-res 720x1280 original is with Milo.
@@ -18,6 +17,6 @@ turns toward camera, picks up a wooden block. Design on front, lettering checked
 ## Rules when posting
 - AI-generated: turn on TikTok AI label, say AI-generated in caption.
 - Caption ends: "AI design tools were used in creating this design."
-- Link direct to product listing where possible; printables are Etsy-only (this is a shirt).
+- Link direct to product listing where possible.
 - No delivery promises, no invented reviews/sales/discounts/scarcity.
 - Suggested hook: "Big sister, since 2027."
