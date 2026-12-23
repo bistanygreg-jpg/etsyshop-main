@@ -256,3 +256,11 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - **Queue:** Muddy Paws Society 6b1b623ed547ab7e5e0b83f8 is next to publish (Reach pick Dec 22, for Wed Dec 23), then Book Swap, Kitchen Rules, Snack Distribution, Classroom Card (by Jan 15), Big Brother acorn crest, Egg Hunt (late Jan).
 - eBay front-only Big Brother sweatshirt (6b2a727c4ba992c3f6088a1a): read-only check today, `external` still empty. Not re-sent; the card says Dec 23 goes through Printify's eBay-shop page in Chrome.
 - Redesigns: none (rollout complete).
+
+## Dec 23, 2026 (Bob, daily run)
+- **Published:** Muddy Paws Society 6b1b623ed547ab7e5e0b83f8 → https://www.etsy.com/listing/4647009418 (Reach pick; full flags; today's 1 listing). Cost checked today: $19.73 / $20.97 / $23.13, floors $28.47 / $30.24 / $33.33, prices $28.99 / $30.99 / $33.99 hold.
+- **Photo 1:** the Printify API ignores `is_default` and `is_selected_for_publishing` on images (tested on both products today), so it went out with the Ivory front first. Built `listings/images/muddy-paws-front-back.jpg` (source `src/muddy-paws-pair.html`); queue rows give a no-upload step (drag the back view to slot 1) and the upload.
+- **Built (Reach product + design rec): Book Swap Society crewneck, front print only** 6b2bca8bee5b8991c10167b2, unpublished. **Next to publish (Reach pick Dec 23, for Thu Dec 24).** Gildan 18000 (bp 49 / provider 29), Sand + Ash + Light Blue, S to 3XL. Cost $19.45 / $22.35 / $23.79, floors $28.07 / $32.21 / $34.27, prices **$28.99 / $32.99 / $34.99** (22.2 / 21.6 / 21.4% margin). Sport Grey dropped (gold too weak on it). Navy + deeper gold, plain back. Art `design/apparel-kit/bookswap-crew.html`; worn kit `listings/worn-kit/book-swap-crew/`. Web search found no shirt using "Return policy: eventually". Rubric: concept 5, hierarchy 5, typography 4, craft 4, thumbnail 5, print-ready 4.
+- eBay front-only Big Brother sweatshirt 6b2a727c4ba992c3f6088a1a: `external` empty, not locked, not re-sent. Chrome steps are in `docs/team-run/ebay.md`.
+- **Queue:** Book Swap crewneck (Dec 24), then Kitchen Rules, Snack Distribution, Classroom Card (by Jan 15), Big Brother acorn crest, Egg Hunt (late Jan). Hold the Book Swap tee: not in the same week as the crewneck.
+- Redesigns: none.

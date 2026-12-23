@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-23: Bob, daily production (Mack's run)
+
+- Published Muddy Paws Society (https://www.etsy.com/listing/4647009418), today's 1 listing; prices hold the 20% floor.
+- Built the Book Swap Society crewneck draft (front print only, $28.99 / $32.99 / $34.99) and its worn kit for Dec 24.
+- Made the Muddy Paws front-beside-back photo. Printify's API can't change the first photo, so the queue has a no-upload drag step and an upload step. The Love Letter pair photo is still due before Dec 26.
+- The front-only Big Brother sweatshirt is still not on eBay; not re-sent, and Chrome steps are in `docs/team-run/ebay.md`.
+
 ## 2026-12-23: Reach, daily market read (Mack's run)
 
 - Read 100 Etsy results: couples sweatshirts (14 of 20) and book club sweatshirts (13 of 20) carry the most badges; classroom Valentine and black lab dad carry none.
