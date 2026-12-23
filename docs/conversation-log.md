@@ -1213,3 +1213,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 22, 2026: Muse puts results back in the repo (owner)
 - Milo saves results in `research/muse/`, and Reach picks them up in step 4 of Mack's run. Fallback: a PDF or text in the project chat. Not yet confirmed that Milo can write to the repo.
 - Added the one-time buyer check (X-1223) for the validation batch: 3 or more different buyers asking earns a test slot.
+
+## Dec 22, 2026: Tally's shipping check restored
+- Tally's after-shipping check (tracking and ship date match Printify) was missing from Mack's run. Added to the browser step, read only.

@@ -12,6 +12,7 @@ The detailed how-to, account checks and upload fixes are in `docs/shout-chrome-p
    - Add the income and costs to `shop/ledger`, marked confirmed or estimate, then set `costed: true`.
    - Update `shop/goal` `salesToDate`, and add one feed line (shop, product, amount).
    - Check it against its Printify order (product, colour, size, quantity). Read only. A mismatch, or an order still missing from Printify after a day, becomes one HQ approval card.
+   - **Shipping:** for each order Printify shows as shipped, check that Etsy or eBay shows the same tracking number and ship date. Read only: never enter tracking or complete an order, because that can stop Printify's own fulfilment. A mismatch becomes one HQ to-do for the owner, with no order number in the repo.
 3. **Messages (Cora).** Read Etsy and eBay messages.
    - Send a short thank-you only for orders Tally marked OK (owner's standing approval, Dec 6 for Etsy and Dec 13 for eBay). No links in eBay messages.
    - Never send a refund, delivery date, discount, custom promise or review request. Questions she can't answer go on one HQ to-do, with no buyer name.
