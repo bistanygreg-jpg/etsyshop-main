@@ -1213,3 +1213,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 22, 2026: Muse puts results back in the repo (owner)
 - Milo saves results in `research/muse/`, and Reach picks them up in step 4 of Mack's run. Fallback: a PDF or text in the project chat. Not yet confirmed that Milo can write to the repo.
 - Added the one-time buyer check (X-1223) for the validation batch: 3 or more different buyers asking earns a test slot.
+
+## Dec 22, 2026: Tally's shipping check restored
+- Tally's after-shipping check (tracking and ship date match Printify) was missing from Mack's run. Added to the browser step, read only.
+
+## 2026-12-22 (owner: "are we covering all our bases in Mack's single run?")
+- Compared every old job (9 cloud, 3 on the Mac) with Mack's run and added what was missing: a second look for orders, open orders and refunds, daily Etsy search upkeep with its audit tool (`docs/team-run/etsy-search.md`), eBay upkeep (`docs/team-run/ebay.md`), humor pins, 48-hour TikTok results, Reach's keyword library, Hawk's digest, tests and loss limit, unfinished approved work, and a list of dated tasks.

@@ -34,8 +34,8 @@
 | 8 | Next week's social plan | Shout | Sun | `docs/team-run/shout-weekly.md` |
 | 9 | Next week's Mixtape pack | Riff | Sun | `docs/team-run/riff-weekly.md` |
 | 10 | Tomorrow's videos | Reel | Daily | `docs/team-run/reel-daily.md` |
-| 11 | Browser, second pass: schedule what was just built, Etsy upload queue, Etsy search upkeep | Shout, then Penny | Daily | `docs/team-run/browser.md` |
-| 12 | Weekly shop check | Hawk | Mon | `docs/team-run/hawk-weekly.md` |
+| 11 | Browser, second pass: schedule what was just built, Etsy upload queue, Etsy search upkeep, eBay, a second look for orders | Shout, Penny, Bob, Tally | Daily | `docs/team-run/browser.md` |
+| 12 | Weekly shop check, tests and the owner's Monday digest | Hawk | Mon | `docs/team-run/hawk-weekly.md` |
 | 13 | Muse's task list: Instagram, Facebook and Milo's research | Mack | Daily | `docs/team-run/muse.md` |
 | 14 | Brief | Mack | Daily | below |
 
@@ -48,16 +48,38 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 - **Rejected:** record that the agent was told "not now".
 - Write `routed` and `routedAt`, and one feed line. Mark it "Done" only once the agent has reported.
 
+**Then finish what was already sent out.** An approved card can say `routed`, or even `done`, while its text still names work left. Read the approved cards from the last 14 days, and give any unfinished step to its owner today. Instagram and Facebook work goes on Muse's list, word for word as approved.
+
+**Then check the dates below** and hand out what is due. If a run was missed, do it late rather than skip it. Remove a row when it's done.
+
+| When | What | Who |
+|---|---|---|
+| Dec 23 | Test cards posted; Hundred Day Club title version A set, so its test clock can start | Hawk, Penny |
+| Dec 24 | HOLIDAY20 has ended (Dec 23): confirm prices are back to normal, and that captions stop naming the sale | Penny |
+| Dec 25 | Undo the last-minute Christmas tags (`listings/last-minute-seo-2026-12.md`) | Penny |
+| Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
+| Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
+| Dec 30 | Three one-line pitches for the shop | Reach |
+| Dec 31 | Final count against the $1,000 goal, and targets to propose for January | Hawk |
+| Jan 1 | eBay limit resets (`docs/team-run/ebay.md`) | Bob, Penny |
+| Jan 11 | Tooth Fairy add-on listed; product ladder and brand edge posted | Bob, Reach |
+| Jan 18 | Gate 1 review; Easter Egg Hunt Clues listed | Hawk, Bob |
+| Feb 15 | Gate 2 review | Hawk |
+| Feb 22 | First Communion card listed | Bob |
+| Mar 22 | Gate 3 review | Hawk |
+
+Details: `docs/growth-plan-2026-12-21.md` and `CLAUDE.md`.
+
 ## Step 14: brief
 
 Under 150 words, posted as the final message of this run and as one HQ feed line:
 1. **Needs you:** only spending, sign-ins or account settings. If nothing, say "Nothing needs you today."
-2. **Sales:** new orders and the total against the goal. Write "not read" if the browser step could not read them.
+2. **Sales:** new orders and the total against the goal. Write "not read" if the browser step could not read them. Add visits for the last 7 days and how many came from Etsy search.
 3. **Done:** one line per agent that finished something.
 4. **For Muse:** what changed in the task list, posts and research, with the link. Say if no Milo report came in today.
 5. **Stuck:** what was skipped and why.
 
-Then update HQ `agents/mack`, add one dated entry to `docs/conversation-log.md`, commit and push.
+On Mondays, add the link to Hawk's digest. Then check that every agent's state on HQ matches what happened today, update `agents/mack`, add one dated entry to `docs/conversation-log.md`, commit and push.
 
 ## Rules that do not change
 
