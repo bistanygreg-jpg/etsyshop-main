@@ -1284,3 +1284,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Toddler sweatshirt price proposal had never been posted; it is now HQ card `ap-toddler-price-proposal-dec23`. No price changed.
 - eBay front-only Big Brother: not published. Printify is signed out in Chrome.
 - Not read: eBay views (the page total came out below yesterday's 22, so it wasn't logged) and Etsy listing views for Dec 22-23 (only the first page was read).
+
+## Dec 23, 2026 (Shout and Tally, second browser pass, Mack's run)
+- Tonight's 7 PM TikTok is still scheduled. Nothing new scheduled, no comments typed.
+- Upload queue: no Etsy edit made. 15 rows marked open were already live, so they are now marked done; the rest need a file upload from a Mac session (Love Letter pair, Muddy Paws part 2, Nice List Kit photo 2, Big Sister toddler tee pack, Game Night Score Book listing). Announcement text: from Dec 24.
+- No new orders on Etsy or eBay (both read). Sales to date $128.55.
+- Etsy Dec 17-23: 13 visits, 0 orders, 0 from Etsy Search. Etsy Ads Dec 8-21: $3.23 real spend (Dec 8-14 $2.77, Dec 15-21 $0.46), against $14 estimated in the ledger. Handed to Hawk.
+- `listings/photo-mix-dec9.md` calls the Grandma crewneck front-only, but the live Printify product has a back print. The listing text is right; a back photo is missing (Bob).
