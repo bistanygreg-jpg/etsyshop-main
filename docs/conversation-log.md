@@ -4,6 +4,14 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Mack's 1:12 PM run (only what the morning run left open)
+
+- No new orders on Etsy or eBay (both read), no new messages, no new owner decisions on HQ. Sales to date $128.55. No listing published: today's one was the Book Swap crewneck.
+- Milo's R-1224 is in and handled by Reach. The coach and send-off posters rest on 5 different people, not 6, with no price verified; the test order holds. Nobody asked for a 100th-day shirt.
+- Big Sister toddler tee: title and description now match the print. The AI-photo line is in Printify for 25 listings, not published.
+- eBay Black Lab Mama: Ivory raised to 3 per size in Seller Hub. **Open:** the public page still said "Last one"; look again on Dec 25, before the Dec 26, 8 PM pin.
+- Muse's list is written for Dec 25. Mixtape not posted (no built-in browser).
+
 ## 2026-12-24: Penny, Tally and Cora (Mack's 1:12 PM run)
 
 - Orders: Etsy (new and completed) and eBay both read, nothing new. Sales to date $128.55. Messages: both inboxes read, no new buyer message, nothing sent.

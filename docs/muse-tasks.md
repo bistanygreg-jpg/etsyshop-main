@@ -1,6 +1,6 @@
 # Muse: your tasks (Meta, TikTok and Milo's research)
 
-Updated Thu Dec 24, 2026 (late morning), for the run on Fri Dec 25.
+Updated Thu Dec 24, 2026 (after the 1:12 PM ET run), for the run on Fri Dec 25.
 
 ## Milo, start here
 You are Milo (Muse), the Meta, TikTok and market research assistant for Milestone & Meaning. Open this page at the start of every run:
@@ -27,7 +27,6 @@ You own Instagram, Facebook, Messenger, Meta Business Suite, TikTok @milestoneme
 - [ ] **P-1223 Posts:** check the Planner against the posts table below. Schedule only what is missing. No caption may name a sale (it ended Dec 23). The New Year's Eve kit is $5.99 and 6 pages. **If the photo saying "12 printable pages" is queued for Dec 28 or any other day, swap it** for https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/nye-whats-included-6pages.jpg
 - [ ] **T-1224 TikTok:** (1) Tell us which of our videos went out on Dec 23 (10 AM and 7 PM) and Dec 24 (9 AM, Christmas Eve). Don't post any of them now; a missed Christmas video is dropped. (2) Schedule the 5 videos in the TikTok table below; 3 are new today. (3) Report views and average watch time for each video from the last 3 days. If you can't open or upload to TikTok, say so in the result.
 - [ ] **C-1223 Comments and messages:** the owner approved this again on Dec 24. First check Instagram for a restriction notice; if there is one, send nothing and tell the owner. If there is none, send these exactly as written, only if they are not already there, in this order: (1) to the reply on our Dec 20 comment, "Thank you, that's kind! Happy holidays to your family." (2) Only if that one posts: on our Dec 14 confetti-popper reel, "Cutting it shorter is a clever fix. Hope the 7 p.m. countdown ends with a big pop!" One try each. If either fails, stop commenting and tell the owner. Draft all other replies for the owner to approve.
-- [ ] **R-1224 Research (carried over unless already saved):** Thursday report on room parents and PTA. Also answer two follow-ups from what you already read: (a) for the coach gift and the player send-off gift, in which months did the 3 people each ask, and what did they buy and pay? (b) did anyone ask for a 100th-day shirt, was it a teacher or a parent, and how many days before?
 - [ ] **R-1225 Research:** Friday open exploration, new audiences and unmet needs. Also: (a) who asks for Valentine gifts to wear (couples, friends, or for themselves), sweatshirt or tee, and what price do they name? (b) when do room parents start shopping for class Valentine's parties, and do any ask for kids' shirts?
 - [ ] **X-1224 Remake the Big Sister video:** do not post the current one. The "this hand is for holding" print belongs on her LEFT wrist, and "SINCE 2027" must be green, not grey. Make it 1080x1920, free tools only, and give it to the owner and the project chat for a print check before any use. Match this photo: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/images/big-sister-keepsake_photo1-girl.jpg
 
@@ -44,11 +43,13 @@ One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. S
 | Sat | Sports parents |
 | Sun | Summary: **rank the week's ideas only.** The decision on what to build waits for the Jan 18 review |
 
+**Follow-ups for the Sat Dec 26 report** (after R-1225): (1) in open groups, what did people finally give the room parent or coach, and what price did they name? (2) has anyone given or asked for something signed by the whole class or team, and in what form?
+
 - Listen only: no posts, comments, messages or join requests for research. **Don't join closed tween or teen groups.** Use open groups only.
 - Keep the current format: evidence with dates (links only in the PDF), demand signal, what already sells and its price, fit with our shop, one cheap test, limits.
 - Say when evidence is a repeat of an earlier post. Never present likes or comments as proof people will pay.
 - No names or details of people who posted, and nothing about the owner's family.
-- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport. **In our test queue, no re-pitch needed:** team-signed coach poster (earliest Jan 7), player send-off poster (from Jan 21). **Parked until Jan 18:** personalized class tote or poster for teachers, assistant coach gift, team manager gift and kit, U6 to U8 skill awards. **Skip:** January, Valentine and 100th-day printables.
+- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport. **In our test queue, no re-pitch needed:** team-signed coach poster (earliest Jan 7), player send-off poster (from Jan 21). **Parked until Jan 18:** personalized class tote or poster for teachers, assistant coach gift, team manager gift and kit, U6 to U8 skill awards, class-signed thank-you poster for room parents. **Parked until next October:** kid-made holiday gifts for parents. **Skip:** class party and end-of-year ideas, PTO volunteer templates, January, Valentine and 100th-day printables.
 
 ## TikTok, @milestonemeaning
 Our team makes the videos; you post them. Nobody else posts there now.
@@ -107,6 +108,7 @@ Christmas printable posts for Dec 21 to 24: see `social/wk-dec21-plan/` and `soc
 
 ## Run log
 Newest first. One line per run: date, task ids done, what needs the owner. Mack fills this in from Milo's report when Milo can't edit the file.
+- **Dec 24 (Mack, 1:12 PM run):** R-1224 done (room parents and PTA), saved in `research/muse/` and read by Reach. P-1223, C-1223, T-1224 and X-1224 not reported yet, so they carry over.
 - **Dec 24 (Mack, 10:45 AM):** no new result from Milo yet, so nothing is ticked. The 1:12 PM run looks again for R-1224.
 - **Dec 23:** R-1223 done (teachers) and X-1223 done (buyer check), both saved in `research/muse/`. Coach gift and player send-off gift each had 3 different askers; the other four had none. P-1223 and C-1223 not reported yet. Reach has read both.
 
