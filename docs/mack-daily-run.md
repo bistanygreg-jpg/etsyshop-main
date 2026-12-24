@@ -56,6 +56,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | When | What | Who |
 |---|---|---|
 | Dec 24 | HOLIDAY20 has ended (Dec 23): confirm prices are back to normal, and that captions stop naming the sale | Penny |
+| Dec 24, first job | **Fix 3 live shirts whose back print is cut off** (seen on Printify's own photos, Dec 23). Rest Day 6b0483110a62aa83c90fd2fd (4626334094): the top line "STRETCHING · SNACKING · RECOVERING" is sliced; move the back art down until it is fully inside the print area. Puzzle Night 6b09c8c59eaaae364b081ed5 (4629129483): the top line "EDGES FIRST · SNACKS SECOND" is missing; same fix. Backyard Birding 6b1303876089914595015bd2 (4636331279): the B and D of BACKYARD are cut in the art file itself; render it again with a smaller word (`design/apparel-kit/retail14.html`) and upload it. Check every size's print area and the new Printify photos before saving. Then replace the back photos on Etsy, eBay if listed, and in the worn kits. Check open orders for these 3 first. Also look at small overlaps at the top of 4 front prints: Mulled It Over 6b0e14659376fbc4db09d41d, No Nog Regrets 6b0e14693e54c7dbe7059534, Cookie Baker 6af9f6a29e11cae2680c621b, Cookie Taster toddler 6af75398ce141b335b0bd384. Add a cut-off check to every new design | Bob, Tally |
 | Dec 25 | Undo the last-minute Christmas tags (`listings/last-minute-seo-2026-12.md`) | Penny |
 | Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |

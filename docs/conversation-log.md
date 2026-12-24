@@ -1327,3 +1327,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 23, 2026: Grok trial, first photo set
 - Owner has Grok free for about two weeks and pastes its tasks by hand. Best use: people in blank shirts, with our real print added afterwards, while Leonardo credits are limited.
 - 7 of the first 8 photos were usable (`social/ai-scenes/grok-2026-12/`). Owner: "Use them". Five Etsy listings are queued for backup photos (slots 3 and 4) with the AI line. Hundred Day Club is left alone until its test ends Jan 6.
+
+## Dec 23, 2026: Grok photos 7 to 24
+- 13 of 18 passed with the real print and are queued as Etsy backup photos. Snack Board (hand reaches backwards) and Trail Snack (shirt colour) are being remade.
+- Adding the real prints showed that 3 live shirts have a cut-off back print: Rest Day, Puzzle Night and Backyard Birding. The fix is Bob's first job on Dec 24 (`docs/mack-daily-run.md`); their Grok photos wait for it.
