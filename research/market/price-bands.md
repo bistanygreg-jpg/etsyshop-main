@@ -4,6 +4,11 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 24 | Couples date night shirts | $4.99-23.99, median $12.14 | Ours $28.99, above the whole page; maybe per garment (not checked) | Shout read Dec 24, Reach count | Medium |
+| Dec 24 | Soccer coach gifts | $2.52-56.25, median $18.02 | Badged median $16.24; our poster draft $34.99 | Shout read Dec 24, Reach count | Medium |
+| Dec 24 | Big sister toddler sweatshirts | $7.99-29.89, median $23.30 | Badged up to $28.27; ours $29.99 front-only | Shout read Dec 24, Reach count | Medium |
+| Dec 24 | Book club shirts | $7.95-34.46, median $17.97 | Badged up to $21.00 | Shout read Dec 24, Reach count | Medium |
+| Dec 24 | Black lab mom shirts | $8.01-34.12, median $16.49 | Ours $28.99 | Shout read Dec 24, Reach count | Medium |
 | Dec 23 | Book club sweatshirts | $5.84-39.71, median $20.70 | Badged median $17.22, up to $32.99. Ours: front-only crewneck can hold $28.99 | Shout read Dec 23, Reach count | Medium |
 | Dec 23 | Valentine couples sweatshirts | $9.65-39.90, median $20.74 | All 20 on sale; badged $15.20-34.97. May be per garment (not checked) | Shout read Dec 23, Reach count | Medium |
 | Dec 23 | Embroidered big brother sweatshirts | $12.01-59.00, median $24.46 | Badged up to $29.83; ours $29.99 front-only, printed | Shout read Dec 23, Reach count | Medium |

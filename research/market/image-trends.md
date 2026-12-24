@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 24 | Couples / big sister / book | Couples: two garments side by side. Big sister: folded flat lay on a woven mat. Book: folded flat lay or on-model | Shout read Dec 24 (first 1-2 rows) | Medium |
+| Dec 24 | Our worn heroes | Slogan left, model at the right edge: the shirt is small in search. Lead with a centered on-model view on Book Swap crewneck | Reach, own photos | Medium-low |
 | Dec 23 | Couples / book / sibling sweatshirts | Couples: both garments side by side. Book: folded flat lay or on-model. Big brother: child on model or folded flat lay | Shout read Dec 23 (first 2-3 rows only) | Medium |
 | Dec 23 | All | 64 of 100 results have video | Shout read Dec 23, Reach count | High |
 | Dec 23 | Muddy Paws (ours) | Worn hero hides the lab, which is on the back; lead with front and back side by side | Reach, own photos | High (ours) |

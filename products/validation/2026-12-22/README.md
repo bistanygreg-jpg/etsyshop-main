@@ -30,6 +30,8 @@ Pass: 1 order, or 15 views and 2 favorites in 14 days. Kill: 15+ views with no f
 
 Rubric (self-scored): concept 4-5, hierarchy 4-5, typography 4, craft 4, print-ready 4.
 
+**Coach poster, market check Dec 24:** none of the first 20 results for "soccer coach gift from team" is a poster; badged items are engraved or named, median $16.24 against our $34.99. Etsy Insights rates the broad phrase "Very low" for conversion. The test stays; title it for the use ("team signed coach gift").
+
 ## Printable listing copy
 **Soccer Skill Awards**: Soccer Award Certificates for Kids, U6 U8 Soccer Awards, Fillable Team Certificates, End of Season Printable, Coach Awards PDF
 **Basketball Skill Awards**: Basketball Award Certificates for Kids, Youth Basketball Awards, Fillable Team Certificates, End of Season Printable, Coach PDF

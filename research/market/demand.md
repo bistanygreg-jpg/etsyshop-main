@@ -2,16 +2,21 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 23)
-- **Rising:** book club sweatshirts (13 of 20 badged Dec 23); couples Valentine sweatshirts with initials or puzzle hearts (14 of 20); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
+## Summary (updated Dec 24)
+- **Rising:** book club sweatshirts (13 of 20 badged Dec 23); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
 - **Testing:** Hundred Day Club parent vs teacher; embroidered crest gifts on eBay (Heron polo live Dec 18; 15 drafts wait for Jan 1).
 - **Steady:** family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
-- **Fading:** shirts for Christmas delivery; Christmas printables after HOLIDAY20 ends Dec 23. 100th day (Dec 22), classroom Valentine and black lab dad (Dec 23) show no badges yet.
+- **Fading:** shirts for Christmas delivery; Christmas printables since HOLIDAY20 ended Dec 23. 100th day (Dec 22), classroom Valentine and black lab dad (Dec 23) show no badges yet.
 - **Confirmed (2+ weeks):** Etsy Search brings us almost nothing (Dec 1–22); visits come from social, Google, direct and eBay.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 24 | Couples date night shirts | 9 of 18 Bestseller (14 of 20 for Valentine sweatshirts Dec 23) | Shout read Dec 24 | Medium |
+| Dec 24 | Soccer coach gifts | 8 of 20 badged, all physical items; no poster among the 20; Insights rates the broad phrase "Very low" conversion | Shout read Dec 24 + Insights Dec 23 | Medium |
+| Dec 24 | Book club shirts | 4 of 20 badged vs 13 for "book club sweatshirt" on Dec 23 | Shout read Dec 24 | Medium |
+| Dec 24 | Big sister toddler sweatshirts; black lab mom shirts | 5 of 18; 1 of 18 | Shout read Dec 24 | Medium |
+| Dec 24 | Our shop | 10 visits, 0 orders Dec 18-24, Etsy Search 0; NYE kit 3 views | HQ (Shout) | High |
 | Dec 23 | Youth sports gifts | 3 people asked for a whole-team coach gift, 3 for a player send-off gift (18 months, open groups); prices paid unverified | Milo X-1223 | Low-medium |
 | Dec 23 | Teachers | 3 asked for low-prep 100th-day ideas in 2026; 5 asked about teacher gifts; 0 for January or Valentine printables, which circulate free | Milo R-1223 | Low-medium |
 | Dec 23 | Valentine couples sweatshirts | 14 of 20 Bestseller / Popular now | Shout read Dec 23 | Medium |

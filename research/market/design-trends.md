@@ -4,6 +4,9 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 24 | Book club shirts | Arched varsity "Book Club" or a custom club name with an open book, one big chest print | Shout read Dec 24 | Medium |
+| Dec 24 | Big sister sweatshirts | Small embroidered chest lettering with bows or florals | Shout read Dec 24 | Medium |
+| Dec 24 | Coach gifts | Engraved, with names; end-of-season wording | Shout read Dec 24 | Medium |
 | Dec 23 | Book club sweatshirts | Embroidered or varsity-script "Book Club", dry reading lines; one idea on the front | Shout read Dec 23 | Medium |
 | Dec 23 | Couples sweatshirts | Small embroidered motif, plus initials or a date on the sleeve | Shout read Dec 23 | Medium |
 | Dec 23 | Black lab tees | Small left-chest lab with a custom dog name, or one big back print, Comfort Colors | Shout read Dec 23 | Medium |

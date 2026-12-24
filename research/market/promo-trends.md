@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 24 | Etsy | 85 of 94 results (ours left out) show a sale; we don't copy it | Shout read Dec 24, Reach count | High |
+| Dec 24 | Etsy / social | Valentine's push from Dec 26; older guides put the search peak in January to early February. Class parties likely Fri Feb 12, 2027 | eRank and Etsy guides (search summaries) + calendar | Low-medium |
 | Dec 23 | Etsy | 85 of 100 results show a sale, 10 show free shipping; we do not copy permanent "sales" | Shout read Dec 23, Reach count | High |
 | Dec 23 | TikTok (ours) | Dec 21 posts at 48 h: 13 views / 1.68 s and 24 views / 1.82 s average watch, 0% finished. Put the payoff line in frame one | HQ (Shout) | High (numbers) / low (cause) |
 | Dec 22 | Etsy / social | Super Bowl shares Feb 14, 2027; "galentine's day" searches peaked in January 2026, so post Galentine's through January | eRank blog (web search) | Low–medium |

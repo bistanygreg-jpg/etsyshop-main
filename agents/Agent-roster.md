@@ -250,6 +250,7 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-23 Archie: Dropbox and calendar empty; TikTok and pins for Dec 20-22 all confirmed; Metricool's December limit is used up, so Dec 24 9 AM TikTok needs a Mac upload; Milo's Big Sister AI video held (print mismatch); Hundred Day video released for Jan 3.
 - 2026-12-23 Reach: daily read (100 products); Book Swap front-only crewneck to Bob for Dec 24; Muddy Paws photo 1 must show the lab; first-frame payoff rule to Reel; Milo's Dec 21-22 reports logged, no new one.
 - 2026-12-23 Reach: Milo's R-1223 and X-1223 handled; test order now coach poster (earliest Jan 7), teammate poster (from Jan 21, planned April), rest wait for 3 askers.
+- 2026-12-24 Reach: daily read (morning run); Love Letter front-only crewneck to Bob for Dec 26, Classroom Card tee as fallback and Dec 27 pick; coach poster check; no Milo report yet.
 - 2026-12-23 Bob: published Muddy Paws (4647009418); built the Book Swap crewneck draft + worn kit (Dec 24); front-beside-back photo queued; eBay sweatshirt still not live, Chrome steps written.
 - 2026-12-23 Penny: Hundred Day version A live 8:25 AM ET (Hawk: clock); Muddy Paws photo 1, title, tags; 2 more titles; Book Swap draft text; toddler sweatshirt price card on HQ; eBay sweatshirt blocked by Printify sign-in in Chrome.
 - 2026-12-23 Hawk: test cards completed (2 of 2 open). Hundred Day clock started Dec 23; Penny swaps to version B Dec 30; scored Jan 6; second reading Jan 11-24. eBay card closes Jan 4.

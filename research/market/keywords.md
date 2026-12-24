@@ -4,6 +4,9 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 24 | Read phrases used: book club shirt · soccer coach gift from team · big sister toddler sweatshirt · black lab mom shirt · matching date night shirts couples | Etsy read | Shout read Dec 24 | High |
+| Dec 24 | Searches for Dec 25: valentines day sweatshirt women · galentines day shirts · kids valentine shirt · golf gift for dad · big cousin toddler shirt | daily-pick.md | Reach | – |
+| Dec 24 | "Sweatshirt" wording showed more badges than "shirt" for book club (13 vs 4) | Two reads, one day each | Shout reads Dec 23-24 | Low-medium |
 | Dec 23 | Read phrases used: black lab dad shirt · classroom valentine kids shirt · book club sweatshirt · matching valentine sweatshirts couples · embroidered big brother sweatshirt | Etsy read | Shout read Dec 23 | High |
 | Dec 23 | Searches for Dec 24: book club shirt · soccer coach gift from team · big sister toddler sweatshirt · black lab mom shirt · matching date night shirts couples | daily-pick.md | Reach | – |
 | Dec 23 | Title words on badged listings: "embroidered", "custom", "book club", "puzzle", "initial" | Etsy read | Shout read Dec 23 | Medium |

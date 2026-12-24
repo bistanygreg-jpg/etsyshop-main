@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 24 | Valentine's | Four couples tees, 0 views Dec 18-24; no Valentine sweatshirt | Couples items lead two reads | Love Letter crewneck, front print, Dec 26; pair video "One wrote. One kept." | Bob / Reel |
+| Dec 24 | Coach poster draft | $34.99 poster | Engraved or named items, no poster in the first 20 | Keep the Jan 7 test; title on "team signed" use, not "soccer coach gift" | Penny |
+| Dec 24 | Search position | Ours shown first in 3 of 5 reads | Browser signed in as the shop; Etsy Search 0 visits | Don't read it as rank | All |
 | Dec 23 | Book lovers | Two tees (Chapter Chasers live, Book Swap draft) | 13 of 20 book club sweatshirts badged | Front-only Book Swap crewneck, $28.99, Dec 24 | Bob / Penny |
 | Dec 23 | Couples pairs | No initials or date; pair photo still not on Love Letter | Side-by-side photos, initials on sleeves | Pair photo before Dec 26; hold personalization until a pair gets favorites | Penny / Bob |
 | Dec 23 | Black lab | Muddy Paws hero shows only a paw | Lab visible on the chest or the back | Front and back side by side as photo 1 | Bob |

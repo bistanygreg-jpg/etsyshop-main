@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Reach, daily market read (Mack's morning run)
+
+- 100-product read: couples 9 badges, coach gifts 8, big sister 5, book club shirts 4, black lab mom 1. Our shop: 10 visits, 0 from Etsy search, 0 orders in 7 days.
+- **Pick for Sat Dec 26:** Love Letter Society crewneck, front print only, $28.99. Fallback and Dec 27 pick: Classroom Card Committee kids tee. Also: Book Swap crewneck photo 1 should be a centered on-model view; next video is the Love Letter pair.
+- **No new Milo report by about 10 AM.** The 1:12 PM run should look again for R-1224. A "role tryout" PDF in the uploads is from another helper, not Milo.
+
 ## 2026-12-24: Shout, Tally and Cora, first browser pass (Mack's morning run)
 
 - **Orders:** none new on Etsy or eBay (both read). The Dec 13 eBay tee shipped: carrier scan Dec 23, same tracking and ship date on eBay and Printify. Sales to date $128.55.
