@@ -48,7 +48,7 @@ The photos are AI-generated scenes. AI design tools were used in creating this d
 #blacklab #labrador #dogmom #labmom #blacklabrador #dogmomlife #dogloversgift #valentinesgift #comfortcolors #dogmomshirt
 
 ### 4. Sun Dec 27, 7:00 PM, TikTok
-Use the Morning Walk caption from `social/TIKTOK_reels-v2_pack.md` ("Sun Dec 20" row) unchanged; AI label on.
+Use the Morning Walk caption from the Dec 24 section of `social/TIKTOK_reels-v2_pack.md` (rebuilt video, new ending); AI label on.
 
 ## Metrics for Hawk (Mon Dec 28)
 IG saves/shares on rows 1 and 3 at 48 h (identity hook vs product pitch); Morning Walk TikTok 48 h views (kill <150, scale >500); Etsy views on Date Night Chair 4644907845 and Black Lab Mama 4622869328.

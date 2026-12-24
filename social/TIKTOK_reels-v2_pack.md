@@ -212,7 +212,7 @@ Shout's wk-dec14 brief: the A/B winner's variation, or if both hooks stayed unde
 
 Result: **8/8**. Contact sheet: `scorebook/scorebook-contact.jpg`. The pages shown are low-resolution previews of the real printable, not the sellable file.
 
-## Sun Dec 20, 10 AM: Morning Walk Club (built by Reel, Sat Dec 19, Reach Dec 19 promo rec): READY TO POST
+## Sun Dec 20, 10 AM: Morning Walk Club (built Dec 19): NOT POSTED, REPLACED by the Dec 24 version at the end of this file
 Replaces `nyefill` in the Dec 20 slot: Shout's Chrome job held nyefill because the NYE listing is still the 6-page kit. **nyefill is dropped** (NYE kit stays 6 pages, owner Dec 20). Reach's Dec 19 promotion rec: "Resolution: walk every morning. Reality: the dog walks me." as a Morning Walk product post (Reach said black lab; no lab art exists in the repo, so the joke is text only and no dog is drawn).
 | When | Where | File | Caption |
 |---|---|---|---|
@@ -229,15 +229,37 @@ Tomorrow (Wed Dec 23) is already built and scheduled by Shout (`nts-lastday` 10 
 | **Sat Dec 26, 10:00 AM** | `social/reels-v2/nye-early/nye-early-tiktok.mp4` (cover `nye-early-cover.jpg`, contact `nye-early-contact.jpg`) | New Year's Eve with kids? Midnight can be at 8 PM. 🎉 Countdown bag labels, a year in review, bingo, a time capsule and a stayed-up certificate: 6 fillable pages, instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #newyearsevekids #momtok #printables | READY TO POST (the video says $5.99: if the listing shows another price, don't post; say so on HQ) |
 | **Sun Jan 3, 10:00 AM** | `social/reels-v2/hundredday/hundredday-tiktok.mp4` (cover `hundredday-cover.jpg`, contact `hundredday-contact.jpg`) | 100th day of school shirt, and you counted every one. 🍎 The Hundred Day Club tee: 100 tally marks on the back, made to order. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #100daysofschool #100thdayofschool #teachershirt #teachertok #comfortcolors | READY TO POST (Archie, Dec 23: listing 4646399068 went live Dec 22 at $28.99; the video shows that price, so check it before posting) |
 
-## Dec 23 build (Reel): Book Swap Society, payoff-first test (ON HOLD)
+## Dec 23 build (Reel): Book Swap Society, payoff-first test (released Dec 24)
 
 Reach's Dec 23 promotion rec: the payoff line sits in the very first frame, large, with motion. Source: `social/reels-v2/bookswap/build.py`.
 
 | Date / time (ET) | File | Caption | Status |
 |---|---|---|---|
-| **Earliest slot: Sun Dec 27, 10:00 AM** (free since `nyefill` was dropped), TikTok only | `social/reels-v2/bookswap/bookswap-tiktok.mp4` (cover `bookswap-cover.jpg`, contact `bookswap-contact.jpg`) | Book club sweatshirt. Return policy: eventually. 📚 For the friend who will absolutely give it back. The Book Swap Society crewneck, one front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bookclub #booktok #bookclubsweatshirt #booklovergift #bookswap | **ON HOLD, not uploaded.** Release only when the Book Swap **crewneck** (Printify 6b2bca8bee5b8991c10167b2) is live on Etsy at $28.99. If the tee is published instead, don't post it. |
+| **Earliest slot: Sun Dec 27, 10:00 AM** (free since `nyefill` was dropped), TikTok only | `social/reels-v2/bookswap/bookswap-tiktok.mp4` (cover `bookswap-cover.jpg`, contact `bookswap-contact.jpg`) | Book club sweatshirt. Return policy: eventually. 📚 For the friend who will absolutely give it back. The Book Swap Society crewneck, one front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bookclub #booktok #bookclubsweatshirt #booklovergift #bookswap | **RELEASED Dec 24, READY TO POST** (listing 4647798993; see the Dec 24 section below). |
 
 **Gate, bookswap (Dec 23):** 1 payoff line fully readable on frame 1, moving from frame 1 ✓ · 2 moment (the borrowed book, March to November) first, product rises at 2.8 s ✓ · 3 cb-2 voice + captions; a transcript check matched the script ✓ · 4 "book club sweatshirt" on screen at 0 s, spoken in sentence 1, first words of the caption ✓ · 5 longest near-still run 8 frames (0.27 s) ✓ · 6 8.0 s, last frame matches the first ✓ · 7 one next step: find us on Etsy ✓ · 8 AI line in the caption, AI label on at posting, real Printify renders, true price ✓ → **8/8**.
 **Read at 48 h:** average watch time against 1.68 s (megabox) and 1.82 s (diet); views against the 150 line.
 
 **Waiting for upload, in order (needs a session on the Mac):** 1) ~~`nts-christmaseve`~~ scheduled · 2) `nye-early`, Sat Dec 26 10 AM · 3) `bookswap`, once released · 4) `hundredday`, Sun Jan 3 10 AM.
+
+## Dec 24 build (Reel): 3 videos READY TO POST, for Milo's table
+
+Mack: copy these rows into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, AI-generated label on.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Sun Dec 27, 10:00 AM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/bookswap/bookswap-tiktok.mp4 | Book club sweatshirt. Return policy: eventually. 📚 For the friend who will absolutely give it back. The Book Swap Society crewneck, one front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bookclub #booktok #bookclubsweatshirt #booklovergift #bookswap | Etsy listing 4647798993 shows $28.99. If not, don't post |
+| Sun Dec 27, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/morningwalk/morningwalk-tiktok.mp4 | New year resolution gift for the one who swears she'll walk every morning. 🌅 Day one: very confident. Day four: the dog is walking me. The Morning Walk Club tee, Comfort Colors, front and back print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearresolution #walkingclub #giftformom #morningwalk #momtok | Etsy listing 4643554285 shows $28.99. If not, don't post |
+| Mon Dec 28, 10:00 AM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/loveletters/loveletters-tiktok.mp4 | Valentine shirts for couples: one wrote the letters, one kept every single one. 💌 Love Letter Society and Love Letter Keeper, two Comfort Colors tees, sold separately, made to order, from $28.99 each. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #valentinesday #couplesshirts #matchingshirts #valentinesgift #loveletters | Etsy listings 4637999108 and 4638742319 both show $28.99. If not, don't post |
+
+- **bookswap, released:** Printify shows the crewneck linked to 4647798993 at $28.99 / $32.99 / $34.99, Sand and Light Blue on sale. The sweatshirt pictures were replaced with today's Printify renders, so the print sits where it does after Bob's Dec 24 move. Voice and words unchanged. 8.0 s.
+- **loveletters, new:** Reach's Dec 24 promotion rec. "One wrote. One kept." is on frame 1 with letters flying into a shoebox; Society (Blossom) at 2.2 s, Keeper (Ivory) at 4.0 s, both backs from real Printify renders. 8.4 s. Replaces row 7 (Dec 29 photo post) of `social/wk-dec20-live-products/`.
+- **morningwalk, rebuilt:** the Dec 19 version failed the gate on a second look (product only at 8.1 s, "Link in bio"). Now the tee is on screen from 2.9 s, the ending says "Find MilestoneAndMeaning on Etsy", and it loops. 9.8 s. Not in Metricool's TikTok posts for Dec 14 to 24, so it has not run.
+
+**Gate, all three:** 1 hook readable and moving on frame 1 ✓ · 2 moment, then product by 2.2 to 2.9 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 phrase on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 6 to 8 frames (0.27 s at most) ✓ · 6 8.0 to 9.8 s, last frame leads into the first ✓ · 7 one next step ✓ · 8 AI line, true prices, no sale, no Christmas ✓ → **8/8**. Every frame viewed on a full frame sheet.
+
+**Shout's other TikTok rows, Dec 28 to Jan 2 (`social/wk-dec20-live-products/`): no video passes, so no Milo rows.** They are photo posts. The older clips we have (Black Lab Mama reel, Group Chat, Love Letter Keeper and Muddy Paws worn clips) have no voice; the ones viewed also show the tee on white and say "link in bio" or "shop now".
+- Row 5 Black Lab Mama, row 11 Group Chat, row 18 Muddy Paws: need a new video.
+- Row 7 Love Letter pair: replaced by `loveletters`.
+- Row 14 New Year's kit, Dec 31: `nye-early` already runs Dec 26 and can't run twice; the older `nye` video shows party hats and noisemakers that aren't in the kit, so never use it.
+- Row 16 Love Letter Keeper, Jan 1: skip, same product as `loveletters` four days earlier.

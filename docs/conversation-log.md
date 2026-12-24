@@ -1369,3 +1369,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - The last 3 known cut-off prints on live shirts are fixed (Big Sister toddler, Lights Tour, Aunt); the row is gone from `docs/mack-daily-run.md`.
 - Ready to publish: front-only Big Sister sweatshirt (Dec 25) and Love Letter Society crewneck (Dec 26, built today). Worn kits done for both.
 - **Open:** Book Swap photo 1 needs a Mac upload. Printify sends boy model photos to the Big Sister toddler tee; removing them is in the upload queue. Reel's Book Swap video can come off hold.
+
+## Dec 24, 2026 (Reel, Mack's one-off morning run)
+- Three TikToks are READY TO POST for Milo: Book Swap crewneck (Sun Dec 27, 10 AM; off hold, sweatshirt pictures updated to the new print position), Morning Walk (Sun Dec 27, 7 PM; rebuilt because the old one showed the tee too late and said "link in bio") and the Love Letter pair (Mon Dec 28, 10 AM; new, Reach's rec). Rows are at the end of `social/TIKTOK_reels-v2_pack.md`; Mack copies them to `docs/muse-tasks.md`.
+- Of Shout's other TikTok rows, 5, 11, 14 and 18 have no video that passes. 7 is replaced by the Love Letter video and 16 is skipped as a repeat.
+- **For the 1:12 PM run:** nothing more to build today. All 15 TikToks from Dec 14 to 22 are under 150 views in Metricool.

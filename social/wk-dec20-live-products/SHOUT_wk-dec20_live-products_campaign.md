@@ -14,6 +14,8 @@ Rules for every row (job: read once)
 - Never say these items arrive by Christmas. Never state a Valentine's order-by date (Penny has not set one).
 - NYE rows now say "6 pages" to match the live Etsy listing 4632604539 (checked Dec 19: 6 pages; countdown bag labels, year in review, time capsule, bingo, certificate, how-to; no hats or crowns). The listing showed a sale price of $4.79 (was $5.99): check the price before posting. **Archie, Dec 24: never use the older `nye-whats-included` photo (no "-6pages" in the name). It says "12 printable pages" and shows party hats and crowns that are not in the kit. HOLIDAY20 has ended: the price is $5.99.**
 
+**Reel, Dec 24:** TikTok row 7 is replaced by the `loveletters` video (Mon Dec 28, 10 AM) and row 16 is skipped. Rows 5, 11, 14 and 18 have no finished video. Details: end of `social/TIKTOK_reels-v2_pack.md`.
+
 ## Calendar (all times ET)
 
 | # | When | Network | Post | Files |
