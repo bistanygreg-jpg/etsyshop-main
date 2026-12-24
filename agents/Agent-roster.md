@@ -253,6 +253,7 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-24 Reach: daily read (morning run); Love Letter front-only crewneck to Bob for Dec 26, Classroom Card tee as fallback and Dec 27 pick; coach poster check; no Milo report yet.
 - 2026-12-24 Reach (1:12 PM run): Milo's R-1224 handled (room parents, PTA). 4 recs unchanged. Class-signed room parent poster parked until the coach poster readout; asker count corrected to 5 people; note on the Hundred Day card.
 - 2026-12-23 Bob: published Muddy Paws (4647009418); built the Book Swap crewneck draft + worn kit (Dec 24); front-beside-back photo queued; eBay sweatshirt still not live, Chrome steps written.
+- 2026-12-24 Penny (with Tally and Cora, 1:12 PM run): no new orders or messages; Big Sister toddler tee text fixed on Etsy; AI-photo line synced to 25 Printify descriptions, unpublished; eBay Black Lab Mama Ivory raised to 3 per size.
 - 2026-12-23 Penny: Hundred Day version A live 8:25 AM ET (Hawk: clock); Muddy Paws photo 1, title, tags; 2 more titles; Book Swap draft text; toddler sweatshirt price card on HQ; eBay sweatshirt blocked by Printify sign-in in Chrome.
 - 2026-12-23 Hawk: test cards completed (2 of 2 open). Hundred Day clock started Dec 23; Penny swaps to version B Dec 30; scored Jan 6; second reading Jan 11-24. eBay card closes Jan 4.
 - 2026-12-23 Reel: built bookswap (payoff line on frame 1, 8.0 s, gate 8/8), ON HOLD until the Book Swap crewneck is live; no other build while uploads are blocked.

@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Penny, Tally and Cora (Mack's 1:12 PM run)
+
+- Orders: Etsy (new and completed) and eBay both read, nothing new. Sales to date $128.55. Messages: both inboxes read, no new buyer message, nothing sent.
+- Big Sister toddler tee 4609447926: title, opening line and print bullets now match the real front and back prints. Checked on the live page: $26.99, shipping unchanged. Same text in Printify, not published.
+- Printify: AI-photo line added to 25 descriptions without publishing (Date Night pair also got its second line). Titles, prices, variants, print areas and photos compared before and after: unchanged.
+- eBay Black Lab Mama 860226208915: Ivory raised from 1 to 3 in all 6 sizes. $1,916.01 of the monthly limit is left. Bay is still 1 per size, and Bay L is 0 (sold). Seller Hub shows the new total (23), but the public page still said "Last one" for Ivory M a few minutes later; look again Dec 25.
+
 ## 2026-12-24: Reach, Milo's R-1224 (Mack's 1:12 PM run)
 
 - Read Milo's room parent and PTA report and marked each finding in `research/daily/2026-12-24.md`. The 4 recs for today did not change. The file is clean for the public repo.
