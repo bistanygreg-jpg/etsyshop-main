@@ -139,6 +139,11 @@
 | Dec 23 | Muddy Paws: Ivory back view (black lab) moved to photo 1, short title, 2 repeated tags swapped, Graphic = Animal | 4647009418 | Etsy search, clicks (judge Jan 6) | |
 | Dec 23 | Sideline Parent crewneck: short title and opening for someone buying for a spouse, Christmas wording out, 1 tag swapped | 4623257914 | Etsy search, clicks (judge Jan 6) | |
 | Dec 23 | Snack Board Society: short title and opening (girls' night, Galentine's) | 4633119849 | Etsy search, clicks (judge Jan 6) | |
+| Dec 24, 10:03 AM ET | Etsy Ads paused (owner's choice; the Dec 8 to 23 window is over). Last 30 days: 1,913 views, 22 clicks, 1 order, $7.13. December: 18 clicks, $4.65. Offsite Ads untouched | all | Etsy Ads visits go to 0 (they were 0 in the last 7 days) | |
+| Dec 24 | Shop announcement: ended sale removed, now the plain non-sale line | shop | Trust, conversion | |
+| Dec 24 | Short titles (old ones were keyword lists): Black Lab Mama, Chapter Chasers, Night Shift. Titles copied to Printify, not published | 4622869328, 4625581199, 4624014130 | Etsy search, clicks (judge Jan 7) | |
+| Dec 24 | Graphic filled in: Book Swap = Literary, Snack Board = Food & drink | 4647798993, 4633119849 | Etsy search filters | |
+| Dec 24 | Big Sister toddler tee: 3 photos of a boy moved from photos 2-4 to the end | 4609447926 | Conversion | |
 | Dec 24 | Cut-off back prints fixed on Rest Day, Puzzle Night, Backyard Birding (Etsy back photos and videos still show the old print until the Mac swaps them) | 4626334094, 4629129483, 4636331279 | Conversion, returns; not a traffic change | |
 | Dec 24 | Published Book Swap Society crewneck, front print only (Reach pick); on-model photo 1 queued for upload | 4647798993 | Etsy search (book club sweatshirt) | |
 | Dec 24 | Small print cut-offs fixed on Big Sister toddler tee, Lights Tour, Aunt tee | 4609447926, 4624782705, 4617288781 | Conversion; not a traffic change | |

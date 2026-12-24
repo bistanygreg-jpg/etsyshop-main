@@ -4,6 +4,17 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Shout, Penny and Tally, second browser pass (Mack's morning run)
+
+- **Etsy Ads are paused** (owner's choice today) and still show paused after a reload. Spend: $4.65 in December, $7.13 in the last 30 days, 1 order. Offsite Ads untouched.
+- **Pins:** both New Year's Eve pins (Dec 26 and 27, 9 AM) already say 6 pages, with no hats or crowns. Nothing changed. Nothing new to schedule for Dec 25.
+- **Etsy:** the announcement no longer names the ended sale. Big Sister toddler tee: the 3 boy photos are now last. Book Swap crewneck is live at $28.99 / $32.99 / $34.99 with 4 plain photos.
+- **Prices after Bob's republish:** the "from" price is right on all 10 fixed shirts; every size checked on 3.
+- **Search (Penny):** 3 titles and 2 Graphic fields. Titles are in Printify too, not published.
+- **Orders:** none new on Etsy or eBay. Sales to date $128.55.
+- **Uploads:** exact list in `docs/uploads-2026-12-24.md`.
+- **Open:** nearly all shirts, Book Swap included, have no production partner set in Etsy, though the descriptions mention one. Etsy asks sellers to disclose it. Not changed.
+
 ## 2026-12-24: Reach, daily market read (Mack's morning run)
 
 - 100-product read: couples 9 badges, coach gifts 8, big sister 5, book club shirts 4, black lab mom 1. Our shop: 10 visits, 0 from Etsy search, 0 orders in 7 days.

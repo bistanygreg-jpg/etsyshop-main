@@ -34,4 +34,4 @@
 TikTok search keywords: `social/keyword-library.md` (Reach, Tuesdays).
 
 ## Check in Insights (Reach, Dec 22; for the Mac, max 5 a day)
-assistant coach gift · easter egg hunt clues · first communion card
+first communion card (assistant coach gift and easter egg hunt clues: done, `insights-2026-12-24.md`)
