@@ -4,6 +4,17 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Mack's one-off morning run (owner asked for 9:05 AM ET)
+
+**For the 1:12 PM run today: every agent already ran. Do only this:**
+1. **No new Etsy listing.** Today's one $0.20 listing is used: Book Swap crewneck 4647798993.
+2. **Don't start a second upload session** while the morning one is working. It started about 10:20 AM on `docs/uploads-2026-12-24.md`. Look at the live listings before uploading anything from that list; if it stopped partway, do only what is missing.
+3. Look again for new orders, new owner decisions on HQ, and Milo's R-1224 in `research/muse/`; add the result to `docs/muse-tasks.md`.
+4. Don't repeat the bestseller read, the search edits (5 of 10 used), the Pinterest saves (9 done), Bob's build or Reel's videos.
+
+**Done:** 0 new orders, $128.55 of $1,000; 10 visits in 7 days, 0 from Etsy search. 10 live shirts with cut-off prints fixed. Etsy Ads paused (owner's choice). Two owner decisions passed on: front-only Big Sister at $29.99 for Dec 25 (Bob), and the two Instagram replies (Muse). 3 TikToks added to Milo's table.
+**Open:** production partner missing on 81 of 86 listings (row added for Dec 25). Mixtape not posted (no built-in browser).
+
 ## 2026-12-24: Shout, Penny and Tally, second browser pass (Mack's morning run)
 
 - **Etsy Ads are paused** (owner's choice today) and still show paused after a reload. Spend: $4.65 in December, $7.13 in the last 30 days, 1 order. Offsite Ads untouched.

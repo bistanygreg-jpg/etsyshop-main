@@ -55,7 +55,8 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 24 | HOLIDAY20 has ended (Dec 23): confirm prices are back to normal, and that captions stop naming the sale | Penny |
+| Dec 25 | Set the production partner on every made-to-order listing in Etsy. 81 of 86 listings show none (printables don't need one); Etsy asks sellers to disclose it. Copy how the front-only Big Brother sweatshirt 4645778550 is set. Free. Change nothing else on the listing. Finish over several days if needed, and leave Hundred Day Club 4646399068 until its test ends Jan 6 unless only that field changes | Penny, Bob |
+| Dec 25 | Publish the front-only Big Sister sweatshirt 6b2b248af9de63237b0db7e0 at $29.99 (owner's OK Dec 24). Then check in Etsy that shipping is buyer-paid and its ad switch is off | Bob |
 | Dec 25 | Undo the last-minute Christmas tags (`listings/last-minute-seo-2026-12.md`) | Penny |
 | Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
