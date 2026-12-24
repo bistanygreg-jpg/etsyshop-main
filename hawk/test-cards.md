@@ -21,6 +21,7 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Keep the same until Jan 6:** tags, price, photos and the rest of the text. The queued first photo and video go up today (Dec 23) or wait until after the Jan 6 read.
 - **Start point (Penny):** 0 views on Dec 22 and 0 on Dec 23 before the change.
 - **Known limits:** version A runs over Christmas week and version B as school returns. A Hundred Day video is planned for Jan 3, inside version B's week, so note social visits separately.
+- **Note (Reach, Dec 24, from Milo's R-1224):** nobody was found asking for a 100th-day shirt. The 3 askers were teachers who wanted easy activities. So this card tests our own guess, not a stated request. Nothing in the test changes.
 - **Second reading (a hint only), Jan 11 to 24:** Reach's regional research puts 100th-day searches in this window and suggested starting the clock on Jan 11. The owner's plan starts it now, so the clock stays. Penny reads views, favourites and orders on Jan 11 (start point), Jan 18 and Jan 25, on whichever title is live, with no swap. It doesn't change the Jan 6 result or the lines; Hawk uses the Jan 18 numbers at Gate 1.
 - **Result:** open, version A running. https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`.
 
@@ -45,4 +46,5 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Dec 22 validation batch** (owner ask), 10 products and 3 held printables. Reordered by Reach Dec 23 after Milo's buyer check, under the rule "at least 3 different buyers asking earns a slot, fewer waits". Pass and kill lines are unchanged. Full order: `products/validation/2026-12-22/README.md`.
   1. **Sign-the-jersey coach poster** (3 askers): earliest **Jan 7**, after parent vs teacher is scored Jan 6. The float kit has the Jan 5 slot.
   2. **Sign-the-jersey teammate poster** (3 askers): slot from Jan 21 at the earliest; season window Apr to May.
+  - **Correction (Dec 24):** one person is in both lists, so 5 different people in all. Coach gifts were asked for in March, May and October, so a January run is off season; read a weak result with that in mind.
   - **Waits for 3 askers:** the front-only Big Sister sweatshirt (was proposed for Jan 5; 0 found, but closed groups weren't read) and every other item in the batch.

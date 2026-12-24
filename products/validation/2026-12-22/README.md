@@ -26,6 +26,8 @@
 
 Both passes sit exactly at 3, and what those buyers paid is unverified, so the test is what shows whether it sells.
 
+**Corrected Dec 24 (`research/muse/2026-12-24-R-1224.md`):** the two lists share one person, so they are 5 different people, not 6. The order stays. Coach gifts were asked for in March, May and October; player send-offs in March, April and September. A January coach poster test runs before that season, so weak numbers then are not a final answer.
+
 Pass: 1 order, or 15 views and 2 favorites in 14 days. Kill: 15+ views with no favorite and no order. Under 5 views is a traffic problem, not a product answer.
 
 Rubric (self-scored): concept 4-5, hierarchy 4-5, typography 4, craft 4, print-ready 4.

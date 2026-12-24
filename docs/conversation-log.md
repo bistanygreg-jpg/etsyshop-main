@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Reach, Milo's R-1224 (Mack's 1:12 PM run)
+
+- Read Milo's room parent and PTA report and marked each finding in `research/daily/2026-12-24.md`. The 4 recs for today did not change. The file is clean for the public repo.
+- **Parked:** a class-signed thank-you poster for room parents, until the coach poster readout (about Jan 21).
+- **Corrected:** the coach and send-off posters rest on 5 different people, not 6, with no verified price paid. Nobody asked for a 100th-day shirt; noted on the Hundred Day card, test unchanged.
+
 ## 2026-12-24: Mack's one-off morning run (owner asked for 9:05 AM ET)
 
 **For the 1:12 PM run today: every agent already ran. Do only this:**
