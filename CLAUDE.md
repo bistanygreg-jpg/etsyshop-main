@@ -130,6 +130,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 ## Owner autonomy rule (Nov 24, 2026): read before any approval step
 
 **The owner taps approve ONLY for new spending. The agents own every other task end to end, without asking.** That covers designing, publishing within the standing budget, editing live listings (art, photos, titles, tags, descriptions), redesigns, making, scheduling and posting social content, and fixing problems. This rule overrides every older line in this file, the roster or a run prompt that asks for an owner tap, approval card or go-ahead on something free.
+- **Owner, Dec 24, when asked about scheduling one free pin:** "Why are you asking me? You know, you can make this decision. Do whatever needs to happen in order to sell product." So don't ask about free posts, pins, photos or listing edits: decide, do it, report it. The limits below (new spending, deleting or unpublishing, security checks, Muse's accounts) still stand.
 - **Standing budget:** Bob publishes at most **1 new Etsy listing a day** ($0.20 fee) with no tap (owner chose 1/day). Editing or republishing an existing listing is free.
 - **Still needs one HQ approval card:** anything that spends money beyond that (ads, boosts, upgrades, samples, paid tools, more listings per day).
 - **Still never:** deleting or unpublishing posts or listings, sharing personal data, or working around a safety or permission block (report it instead).
