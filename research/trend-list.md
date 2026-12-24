@@ -114,3 +114,4 @@ Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100t
 | ID | Idea | Product | Season | Why |
 |---|---|---|---|---|
 | T43 | **One-thread embroidered sibling sweatshirt**: original crest, "Big Brother" / "Big Sister", no Santa | Toddler/youth sweatshirt (cost check first) | Year-round | Embroidery leads the big-brother search (Mac read Dec 22) |
+| T44 | **(built Dec 24: 6b2d30683f838ad54408f1ed)** **Love Letter Society crewneck**, front print only: envelope, LOVE LETTER society, "Members since February 14" | Gildan 18000 | Jan–Feb | Reach pick Dec 24, for Dec 26. No Keeper crewneck until this one gets a favorite or an order |

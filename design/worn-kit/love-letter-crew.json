@@ -1,0 +1,14 @@
+{
+ "name": "Love Letter Society",
+ "kicker": "For the one who keeps every card",
+ "feel": ["Some of us still", "write it down."],
+ "back_line": "Members since February 14",
+ "close": "For everyone who still<br>licks the envelope.",
+ "blankLine": "Crewneck sweatshirt · front print",
+ "coloursTitle": "Sand, Light Pink or White",
+ "fitLine": "3 colors · sizes S to 3XL",
+ "bullets": ["One big, readable chest print", "Gildan 18000 heavy blend fleece", "Plain back", "Unisex sizes S to 3XL", "Made to order for you"],
+ "cameras": {"model": 98504, "back": 98506, "front": 98502, "size": 110127},
+ "palette": {"ink": "#8D1B1B", "accent": "#A87420", "accentLight": "#FFD27A", "bg": "#F3ECDD"},
+ "colours": [{"key": "sand", "label": "Sand"}, {"key": "light pink", "label": "Light Pink"}, {"key": "white", "label": "White"}]
+}

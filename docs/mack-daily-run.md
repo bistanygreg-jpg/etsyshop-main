@@ -56,7 +56,6 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | When | What | Who |
 |---|---|---|
 | Dec 24 | HOLIDAY20 has ended (Dec 23): confirm prices are back to normal, and that captions stop naming the sale | Penny |
-| Dec 24 on, when Bob has a free slot | **Smaller print cut-offs, not fixed yet** (found by the new check, Dec 24). Live: Big Sister toddler tee 6aea9b0a353cd790030c7574 (star tip, about 0.6% of the area height), Lights Tour 6b04830a656f1ffc110953d4 (top line shaved, 0.2%), Aunt tee 6af75394aa7a8b17d208b6b4 (0.1%). Draft: Book Swap crewneck 6b2bca8bee5b8991c10167b2 (2 pixels; nudge y down before it publishes). Fix = move y down a little, look at the mockups, republish with everything false, queue any pack photos. Etsy photo swaps for Rest Day, Puzzle Night and Backyard Birding are the top rows of `listings/etsy-upload-queue.md` | Bob |
 | Dec 25 | Undo the last-minute Christmas tags (`listings/last-minute-seo-2026-12.md`) | Penny |
 | Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |

@@ -140,6 +140,8 @@
 | Dec 23 | Sideline Parent crewneck: short title and opening for someone buying for a spouse, Christmas wording out, 1 tag swapped | 4623257914 | Etsy search, clicks (judge Jan 6) | |
 | Dec 23 | Snack Board Society: short title and opening (girls' night, Galentine's) | 4633119849 | Etsy search, clicks (judge Jan 6) | |
 | Dec 24 | Cut-off back prints fixed on Rest Day, Puzzle Night, Backyard Birding (Etsy back photos and videos still show the old print until the Mac swaps them) | 4626334094, 4629129483, 4636331279 | Conversion, returns; not a traffic change | |
+| Dec 24 | Published Book Swap Society crewneck, front print only (Reach pick); on-model photo 1 queued for upload | 4647798993 | Etsy search (book club sweatshirt) | |
+| Dec 24 | Small print cut-offs fixed on Big Sister toddler tee, Lights Tour, Aunt tee | 4609447926, 4624782705, 4617288781 | Conversion; not a traffic change | |
 | Dec 24 | Cut-off top of front print fixed on I Mulled It Over, No Nog Regrets, Cookie Baker, Cookie Taster toddler; republished with new Printify photos | 4629385526, 4630780243, 4618724776, 4617288887 | Conversion; not a traffic change | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |

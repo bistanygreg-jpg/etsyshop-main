@@ -1363,3 +1363,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Not confirmed: the Dec 23 (10 AM, 7 PM) and Dec 24 (9 AM) TikToks. Metricool shows none yet.
 - Milo's TikTok table lacks 7 videos and photo posts that Shout planned for Dec 27 to Jan 2 (Morning Walk, plus rows 5, 7, 11, 14, 16, 18 of the live-products pack). Handed to Mack.
 - CLAUDE.md: added the Dec 25 front-only Big Sister sweatshirt, the print fixes and the end of the sale.
+
+## Dec 24, 2026 (Bob, Mack's one-off morning run)
+- Published today's one listing: Book Swap Society crewneck (https://www.etsy.com/listing/4647798993). The 1:12 PM run must not publish another.
+- The last 3 known cut-off prints on live shirts are fixed (Big Sister toddler, Lights Tour, Aunt); the row is gone from `docs/mack-daily-run.md`.
+- Ready to publish: front-only Big Sister sweatshirt (Dec 25) and Love Letter Society crewneck (Dec 26, built today). Worn kits done for both.
+- **Open:** Book Swap photo 1 needs a Mac upload. Printify sends boy model photos to the Big Sister toddler tee; removing them is in the upload queue. Reel's Book Swap video can come off hold.
