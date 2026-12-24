@@ -256,3 +256,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-23 Reel: built bookswap (payoff line on frame 1, 8.0 s, gate 8/8), ON HOLD until the Book Swap crewneck is live; no other build while uploads are blocked.
 - 2026-12-23 Shout and Tally (Mack's run, second pass): 7 PM TikTok confirmed; upload queue checked against Etsy (15 stale rows closed, no edits needed, rest need a Mac upload); stats, Ads and fees read; no new orders on Etsy or eBay.
 - 2026-12-24 Bob (Mack's run, first job): 7 cut-off prints fixed and republished; packs and Grok scenes rebuilt; Etsy photo swaps queued for the Mac; cut-off check added. 4 tiny cut-offs left.
+- 2026-12-24 Shout, Tally and Cora (Mack's morning run, first pass): no new orders or messages; eBay tee shipped, tracking matches; NYE pins already scheduled for Dec 26-27; Etsy read 100/100; stats 10 visits; HOLIDAY20 ended, prices normal; Etsy Ads still on at $1 a day (reported).

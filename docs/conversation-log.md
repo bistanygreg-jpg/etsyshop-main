@@ -4,6 +4,15 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-24: Shout, Tally and Cora, first browser pass (Mack's morning run)
+
+- **Orders:** none new on Etsy or eBay (both read). The Dec 13 eBay tee shipped: carrier scan Dec 23, same tracking and ship date on eBay and Printify. Sales to date $128.55.
+- **Messages:** none new on Etsy or eBay; nothing sent.
+- **Pinterest:** no pin planned for Dec 24 or 25. Both New Year's Eve pins are already scheduled (Dec 26 and 27, 9 AM). 9 confirmed saves, no comments.
+- **Etsy stats, Dec 18 to 24:** 10 visits, 0 from Etsy search, 0 orders. Bestseller read done, 100 of 100 (HQ feed `2026-12-24-shout-bestsellers`).
+- HOLIDAY20 has ended and all 10 printables show normal prices. Rest Day, Puzzle Night and Backyard Birding are live from $28.99 after the print fix.
+- **Open:** Etsy Ads are still on at $1 a day although the approved window ended Dec 23 (no charge since Dec 17; not changed). The Black Lab Mama pin for Sat Dec 26, 8 PM needs a file upload. The shop announcement change waits for the second pass. Mixtape not posted.
+
 ## 2026-12-23: Mack, scheduled 1:12 PM run
 
 - Today's full run was already done by hand at 8 AM, so no agent was started again and no second listing was published.
