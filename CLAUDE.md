@@ -62,6 +62,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 ## What's working: owner reads (keep adding, newest first)
 
+- **Dec 24, owner on the day's listing (read as the Book Swap Society crewneck, 4647798993): "that's a great listing let's keep it up."** Keep building in that style: a crewneck with one large, witty front print and a plain back. This is the owner's taste, not sales proof yet.
 - **Dec 10, best day so far (22 views, 8 visits by mid-afternoon):** half the visits came from **social media** the day after the cookie **humor** post went out on TikTok, IG, FB and Pinterest. Etsy search and Etsy Ads sent **0**. Views were spread across the shop (Backyard Birding and Soup Season tees, which got on-model photos and a video that morning, and the Tooth Fairy kit), so social visitors browse rather than buy the linked item. **Lessons:** keep a daily humor post (the Dec 10–17 humor pins plus the 8 humor TikToks); keep upgrading first photos and videos; Etsy search is still the gap the refresh must fix; the Tooth Fairy view is an early sign for the January add-on. Next read: which social network (owner to send the Social media breakdown).
 - **Before changing what we post, read the traffic sources first** (Etsy → Stats → Visits → "How shoppers found you", plus the Social media dropdown by network). Don't add extra posts on a busy night: IG/FB stay at 2 a day.
 
