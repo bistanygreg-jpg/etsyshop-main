@@ -1323,3 +1323,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## Dec 23, 2026: Milo runs TikTok (owner: "TikTok is executed by Milo")
 - Posting, comments and results for @milestonemeaning moved from Mack's browser step to `docs/muse-tasks.md`. Reel still builds the videos. Our Chrome no longer opens that account. Mixtape's TikTok is unchanged. Not yet confirmed that Milo can upload to TikTok.
+
+## Dec 23, 2026: Grok trial, first photo set
+- Owner has Grok free for about two weeks and pastes its tasks by hand. Best use: people in blank shirts, with our real print added afterwards, while Leonardo credits are limited.
+- 7 of the first 8 photos were usable (`social/ai-scenes/grok-2026-12/`). Owner: "Use them". Five Etsy listings are queued for backup photos (slots 3 and 4) with the AI line. Hundred Day Club is left alone until its test ends Jan 6.
