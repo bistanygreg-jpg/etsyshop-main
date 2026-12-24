@@ -1335,3 +1335,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 24, 2026: Grok's full set of 72 photos
 - 50 of the 72 were new. 38 passed with the real print (Ivory and Butter shirts), 8 were rejected for photo flaws, and 4 wait for the Rest Day, Puzzle Night and Backyard Birding print fixes.
 - Queued as Etsy backup photos 3 to 6 on 20 listings. Hundred Day Club's 2 new photos are for social only until its title test ends Jan 6.
+
+## Dec 24, 2026 (Bob, first job in Mack's run: cut-off prints)
+- Fixed the sliced back prints on Rest Day, Puzzle Night and Backyard Birding, and the sliced tops of 4 front prints (I Mulled It Over, No Nog Regrets, Cookie Baker, Cookie Taster toddler). Republished the existing listings; prices unchanged; no fee. None of the 7 is in the eBay store.
+- **Still open:** Etsy's uploaded back photos and videos on the first 3 show the old print until a Mac session swaps them (top rows of `listings/etsy-upload-queue.md`). Etsy's own pages could not be read from the cloud, so live status is as Printify reports it.
+- The waiting Grok photos are done with the corrected prints: 6 queued for Etsy, 1 spare.
+- New required cut-off check for every design (`docs/design-system.md` §7). It found 3 more live shirts with a very small cut-off, plus 2 pixels on the Book Swap draft; those are not fixed.

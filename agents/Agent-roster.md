@@ -255,3 +255,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-23 Hawk: test cards completed (2 of 2 open). Hundred Day clock started Dec 23; Penny swaps to version B Dec 30; scored Jan 6; second reading Jan 11-24. eBay card closes Jan 4.
 - 2026-12-23 Reel: built bookswap (payoff line on frame 1, 8.0 s, gate 8/8), ON HOLD until the Book Swap crewneck is live; no other build while uploads are blocked.
 - 2026-12-23 Shout and Tally (Mack's run, second pass): 7 PM TikTok confirmed; upload queue checked against Etsy (15 stale rows closed, no edits needed, rest need a Mac upload); stats, Ads and fees read; no new orders on Etsy or eBay.
+- 2026-12-24 Bob (Mack's run, first job): 7 cut-off prints fixed and republished; packs and Grok scenes rebuilt; Etsy photo swaps queued for the Mac; cut-off check added. 4 tiny cut-offs left.

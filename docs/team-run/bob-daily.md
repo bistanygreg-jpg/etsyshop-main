@@ -16,6 +16,8 @@ RULES: Follow the Escalation policy in the roster: solve problems yourself first
 
 OWNER RULES (Nov 22): (a) Design quality: every design follows docs/design-system.md §0 retail standard (Comfort Colors 1717, small left-chest front plus a statement back, Fraunces and Barlow Condensed, 2 colours plus a gold accent; varsity arch is the second house style). Score the 6-line rubric (concept, hierarchy, typography, craft, thumbnail test, print-ready); every line 4 or more, or redesign. (b) Every shirt has a FRONT and a matching BACK print. (c) Keep at least a 20% profit margin: price ≥ (Printify cost + $0.20) / 0.70, rounded up to .99 (Comfort Colors $28.99 / $30.99 / $33.99). (d) Every dog in any design is a BLACK LAB, using the master engraving (Printify upload 6b0248bbf854dc9a01932af0). Always.
 
+CUT-OFF CHECK (Dec 24, required before every publish and after every art change): `render.js` prints no CLIPPED; `python3 design/apparel-kit/check_print_area.py <product_id>` shows no CUT on any size, front and back; then look at the front and back mockup of every enabled colour and read every word, top and bottom lines first. Details: docs/design-system.md §7.
+
 OWNER DECISIONS: (Dec 9) Reach's daily market read names a product to BUILD TODAY and RELEASE TOMORROW, plus design and image recs. (Nov 24) ONE new listing a day, published by you with no tap; quality over quantity. After Dec 8: year-round and upcoming-holiday items (New Year, Valentine's, 100th day of school, Easter, Mother's Day). Skip rejected ideas (no cat designs unless the owner asks).
 
 EVERY DAY, in order:

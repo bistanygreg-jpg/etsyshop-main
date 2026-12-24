@@ -62,7 +62,14 @@ Grok made the people in blank shirts. The product's own Printify print file was 
 | `trail-snack_peaks.jpg` | Trail Snack Society, Butter | 4624014260 |
 | `night-shift_window.jpg` | Night Shift Society, Ivory | 4624014130 |
 | `night-shift_kitchen.jpg` | Night Shift Society, Butter | 4624014130 |
+| `rest-day_couch.jpg` | Rest Day, Ivory | 4626334094 |
+| `rest-day_sunlit.jpg` | Rest Day, Ivory | 4626334094 |
+| `rest-day_evening.jpg` | Rest Day, Butter | 4626334094 |
+| `puzzle-night_table.jpg` | Puzzle Night, Ivory | 4629129483 |
+| `puzzle-night_evening.jpg` | Puzzle Night, Butter | 4629129483 |
+| `backyard-birding_porch-feeder.jpg` | Backyard Birding, Ivory | 4636331279 |
+| `backyard-birding_porch.jpg` | Backyard Birding, Bay | spare, not for Etsy (small gold line looks rough) |
 
-Blossom and Bay shirts were recoloured to match Printify's own colour photos. **On hold until the print is fixed:** Backyard Birding, Rest Day, Puzzle Night (their blank scenes are saved in the project files).
+Blossom and Bay shirts were recoloured to match Printify's own colour photos. Backyard Birding, Rest Day and Puzzle Night were added Dec 24 with the corrected prints.
 
 Rules: Etsy photo slots 2 to 6, never photo 1. On social, switch on the AI label and add the AI line. No added text on eBay photos. Upload steps: `listings/etsy-upload-queue.md`.

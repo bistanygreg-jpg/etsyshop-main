@@ -264,3 +264,11 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - eBay front-only Big Brother sweatshirt 6b2a727c4ba992c3f6088a1a: `external` empty, not locked, not re-sent. Chrome steps are in `docs/team-run/ebay.md`.
 - **Queue:** Book Swap crewneck (Dec 24), then Kitchen Rules, Snack Distribution, Classroom Card (by Jan 15), Big Brother acorn crest, Egg Hunt (late Jan). Hold the Book Swap tee: not in the same week as the crewneck.
 - Redesigns: none.
+
+## Dec 24, 2026 (Bob, first job: cut-off prints)
+- **7 live shirts fixed and republished** (existing Etsy listings, free; title, description, tags, variants false). Prices, variants, costs and text read back unchanged; every size inside the print area; every enabled colour looked at, front and back.
+  - Backs: Rest Day 6b0483110a62aa83c90fd2fd (y 0.42 → 0.455), Puzzle Night 6b09c8c59eaaae364b081ed5 (y 0.42 → 0.47, scale 0.85 → 0.80), Backyard Birding 6b1303876089914595015bd2 (re-rendered on a wider canvas, upload 6b2d287e914acd1c912abc2a, scale 0.80 → 0.85). `images: false`, because they use uploaded packs.
+  - Fronts, all really cut: I Mulled It Over 6b0e14659376fbc4db09d41d (steam also clipped in the file: re-rendered, upload 6b2d287f914acd1c912abc2b; y 0.475, scale 0.80), No Nog Regrets 6b0e14693e54c7dbe7059534 (y 0.475, scale 0.80), Cookie Baker 6af9f6a29e11cae2680c621b (y 0.33 → 0.37), Cookie Taster toddler 6af75398ce141b335b0bd384 (y 0.40 → 0.435). `images: true`: no uploaded pack is logged for these 4.
+- None of the 7 exists in the eBay store.
+- New check: `design/apparel-kit/check_print_area.py`, plus a CLIPPED warning in `render.js`. Run on all 100 Etsy-store products: 4 more tiny cut-offs, listed in `docs/mack-daily-run.md`. eBay store: no shirt cut.
+- Rebuilt: Rest Day photos 03 and 04 + video, Puzzle Night and Backyard Birding 02-back + video, and new plain back photos in 4 colours each.

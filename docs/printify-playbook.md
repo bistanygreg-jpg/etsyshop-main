@@ -33,7 +33,7 @@ Before trying a new blueprint (mugs, ornaments, sweatshirts, onesies), check its
    - **Follow `docs/design-system.md` (v2, Nov 22).** Build in `design/apparel-kit/`, score the 6-line rubric (each line 4 or more) and put the scores on the HQ card. Front and back art for every shirt; any dog is a black lab.
    - Make it with free tools (HTML plus Playwright, or PIL) as a transparent PNG.
    - **Crop tight to the artwork** before uploading. Big empty margins print tiny.
-   - Shirts: front at x 0.5, y about 0.36–0.42, scale 0.85–1.0 (near-square art); back at x 0.5, y 0.24, scale up to 0.95.
+   - Shirts: front at x 0.5, y about 0.36–0.42, scale 0.85–1.0 (near-square art); tall art needs a lower y or a smaller scale: run the cut-off check (step 4); back at x 0.5, y 0.24, scale up to 0.95.
    - Price at or above the 20% margin floor: (cost + $0.20) ÷ 0.70, rounded up to .99. A back print raises the cost (adult tee $16.48, crewneck $26.69, kids tee $13.92).
    - Keep print files in the session scratchpad. **Never commit full-resolution print files**, because the repo is public.
 3. **Create:** `POST /uploads/images.json` (base64), then `POST /shops/29591075/products.json`, copying the reference product's variants and price.
@@ -42,7 +42,8 @@ Before trying a new blueprint (mugs, ornaments, sweatshirts, onesies), check its
    - 13 tags, 20 characters max each.
    - The description ends with the design-tools disclosure.
    - Size note for kids sizes.
-4. **Check:** download the default mockup from `images.printify.com` and look at it. Fix placement if the print is small or off-center. Save a small mockup to `listings/printify/<date>_<slug>_mockup.png`.
+4. **Cut-off check (required, every size):** `python3 design/apparel-kit/check_print_area.py <product_id>` must show no `CUT`, and `render.js` no `CLIPPED`. Printify silently slices anything outside the print area. In a `PUT` of `print_areas`, leave out the `neck` text layer on Gildan 18000: sending it back fails with error 8253, and Printify adds it again by itself.
+   **Check:** download the default mockup from `images.printify.com` and look at it. Fix placement if the print is small or off-center. Save a small mockup to `listings/printify/<date>_<slug>_mockup.png`.
 5. **Ask:** put ONE HQ approval card per product: "Publish <title> to Etsy", with chips "$0.20 Etsy listing fee" and the price. Include the mockup link and `ifYes`.
 6. **Publish approved drafts:** on the next run, for each approved card, call `POST /shops/29591075/products/<id>/publish.json` with `{"title":true,"description":true,"images":true,"variants":true,"tags":true,"keyFeatures":true,"shipping_template":true}`. Then read the product back for its Etsy link (`external.handle`) and record it in CLAUDE.md and `listings/printify/log.md`.
    - Rejected cards: leave the draft unpublished. Never delete.
