@@ -8,7 +8,8 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 **For the 1:12 PM run today: every agent already ran. Do only this:**
 1. **No new Etsy listing.** Today's one $0.20 listing is used: Book Swap crewneck 4647798993.
-2. **The uploads on `docs/uploads-2026-12-24.md` are done** (session on the Mac, each listing checked after a reload): Book Swap photos, the 3 cut-off back prints, the Big Sister toddler tee pack, and AI scenes on 23 listings. Don't start another upload session, except for the Black Lab Mama pin (Sat Dec 26, 8 PM) if it is still open; the owner has a decision card for it.
+2. **The uploads on `docs/uploads-2026-12-24.md` are done** (session on the Mac, each listing checked after a reload): Book Swap photos, the 3 cut-off back prints, the Big Sister toddler tee pack, and AI scenes on 23 listings. Don't start another upload session. The Black Lab Mama pin is scheduled too (Sat Dec 26, 8 PM ET, checked).
+2a. eBay: one job is due, raising the Ivory stock on Black Lab Mama (`docs/team-run/ebay.md`).
 2b. Two text jobs for Penny, no upload, in `listings/etsy-upload-queue.md`: the Big Sister toddler tee description (first row), and copying the AI-photo line into Printify.
 3. Look again for new orders, new owner decisions on HQ, and Milo's R-1224 in `research/muse/`; add the result to `docs/muse-tasks.md`.
 4. Don't repeat the bestseller read, the search edits (5 of 10 used), the Pinterest saves (9 done), Bob's build or Reel's videos.
