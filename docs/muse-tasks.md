@@ -88,7 +88,7 @@ Christmas printable posts for Dec 21 to 24: see `social/wk-dec21-plan/` and `soc
 | Sat Dec 26 | IG + FB | NYE ZOOM IN | 7:00 PM | `wk-dec21-plan/01-zoomin-nye.jpg` | Existing |
 | Sun Dec 27 | Facebook | Group Chat Society tee | 6:00 PM | `groupchat-01`, `-02` | NEW #3 |
 | Sun Dec 27 | Instagram | Black Lab Dad (Muddy Paws) | 7:00 PM | `muddy-01/02/03` | NEW #4 |
-| Mon Dec 28 | IG + FB | NYE kit, 3 days left | 12:00 PM | `nye-whats-included.jpg` | NEW #6 |
+| Mon Dec 28 | IG + FB | NYE kit, 3 days left | 12:00 PM | `nye-whats-included-6pages.jpg` (changed Dec 24: the older photo wrongly says 12 pages; if it is already queued, swap the image) | NEW #6 |
 | Mon Dec 28 | Facebook | humor (golf) | 7 to 8 PM | humor job | Existing |
 | Tue Dec 29 | Facebook | 100 Days teacher tee | 12:00 PM | `100days-01-hero`, `-03-back` | NEW #8 |
 | Tue Dec 29 | Instagram | Love Letter Keeper | 7:00 PM | `keeper-01/02/03` | NEW #9 |

@@ -51,7 +51,7 @@ AI design tools were used in creating this design.
 
 ## 3. Pinterest (Pinterest's own scheduler)
 - Dec 21–23: the Mac's 12 Santa/NYE pins (8:30 PM) + the humor pin (8 PM) = 2 a day. No more.
-- Dec 24: humor pins stop. **Dec 26–27:** `social/wk-dec14-plan/03-pin-moments-nye.jpg` (Dec 26) and the NYE what's-included grid `listings/images/nye-kids-kit_whats-included.jpg` (Dec 27, title "Kids New Year's Eve Printable Kit: 6 Fillable Pages"), both linking 4632604539.
+- Dec 24: humor pins stop. **Dec 26–27:** `social/wk-dec14-plan/03-pin-moments-nye.jpg` (Dec 26) and the NYE what's-included grid `social/wk-dec20-live-products/nye-pin-6pages.jpg` (changed Dec 24: the old grid says 12 pages, never post it) (Dec 27, title "Kids New Year's Eve Printable Kit: 6 Fillable Pages"), both linking 4632604539.
 - Valentine's pins start Tue Dec 29 (`social/backlog-2027/SHOUT_backlog-2027_campaign.md`).
 
 ## 4. Recurring

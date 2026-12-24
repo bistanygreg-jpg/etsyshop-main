@@ -1350,3 +1350,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - **Still open:** Etsy's uploaded back photos and videos on the first 3 show the old print until a Mac session swaps them (top rows of `listings/etsy-upload-queue.md`). Etsy's own pages could not be read from the cloud, so live status is as Printify reports it.
 - The waiting Grok photos are done with the corrected prints: 6 queued for Etsy, 1 spare.
 - New required cut-off check for every design (`docs/design-system.md` §7). It found 3 more live shirts with a very small cut-off, plus 2 pixels on the Book Swap draft; those are not fixed.
+
+## Dec 24, 2026 (Archie, Mack's morning run: content check)
+- Captions from today on: none names the ended sale, and no Christmas product post sits after Dec 25. Removed one leftover Christmas line from the Dec 26 Black Lab Mama caption.
+- The New Year's photo planned for Dec 27, 28 and 31 said "12 printable pages" with hats and crowns; the kit has 6. Made two correct images and pointed the plans and Muse's list at them. **Open:** the Dec 27 pin is already scheduled and may carry the old photo; it needs a check in Chrome and a Mac upload (top row of `listings/etsy-upload-queue.md`).
+- Not confirmed: the Dec 23 (10 AM, 7 PM) and Dec 24 (9 AM) TikToks. Metricool shows none yet.
+- Milo's TikTok table lacks 7 videos and photo posts that Shout planned for Dec 27 to Jan 2 (Morning Walk, plus rows 5, 7, 11, 14, 16, 18 of the live-products pack). Handed to Mack.
+- CLAUDE.md: added the Dec 25 front-only Big Sister sweatshirt, the print fixes and the end of the sale.

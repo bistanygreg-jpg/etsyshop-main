@@ -349,3 +349,11 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Open:** TikTok Dec 24 9 AM `nts-christmaseve` needs a file upload from the Mac. No pin is planned for Dec 24, by design (wk-dec21 plan).
 - New assets: `listings/worn-kit/big-brother-oak/` (5 photos + video; draft product 6b2abec41902acb66406b9e2, so promote only once it is live). `social/ai-scenes/big-sister/` (AI video from Milo, 8 s): **on hold**, sleeve print on the wrong arm and wrong year colour.
 - Released: `social/reels-v2/hundredday/` for Sun Jan 3, 10 AM (the listing is live).
+
+## Dec 24 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new files anywhere (newest are the Dec 5 black lab scenes).
+- Metricool Dec 24 to Jan 14: nothing scheduled.
+- Posts: Dec 22 10 AM TikTok and both Dec 23 pins (8:08 and 8:32 PM ET) confirmed. **Not confirmed:** TikTok Dec 23 10 AM and 7 PM and Dec 24 9 AM; Metricool shows none yet and it has lagged by a day before. Milo to confirm; nothing reposted.
+- Captions dated Dec 24 to Jan 5: none names HOLIDAY20 or a sale price. No Christmas product post after Dec 25.
+- **Wrong image caught:** `nye-whats-included.jpg` and `listings/images/nye-kids-kit_whats-included.jpg` say "12 printable pages" and show hats and crowns; the kit has 6 pages. New: `social/wk-dec20-live-products/nye-whats-included-6pages.jpg` (1350x1350) and `nye-pin-6pages.jpg` (1000x1500), made from the real 6-page listing photos. Packs, plans and Muse's list now use them.
+- New assets: `listings/worn-kit/book-swap-crew/` (Book Swap crewneck, promote only once live); corrected back photos and videos for `listings/photo-pack/cc-tee-rest-day/`, `listings/worn-kit/puzzle-night-society/` and `listings/worn-kit/backyard-birding-society/`; `social/ai-scenes/grok-2026-12/` (65 people-wearing-it scenes for 20+ shirts, index in its README; Hundred Day Club's 3 are for social only until Jan 6). Shout can use these scenes for January posts, AI label on.

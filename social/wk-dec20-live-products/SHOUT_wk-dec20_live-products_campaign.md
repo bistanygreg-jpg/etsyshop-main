@@ -12,7 +12,7 @@ Rules for every row (job: read once)
 - Do not post a row if its time has passed by more than a day. Check Meta Planner, TikTok Studio scheduled list and Pinterest scheduled-pins first; skip anything already there.
 - Spend nothing. No boosts.
 - Never say these items arrive by Christmas. Never state a Valentine's order-by date (Penny has not set one).
-- NYE rows now say "6 pages" to match the live Etsy listing 4632604539 (checked Dec 19: 6 pages; countdown bag labels, year in review, time capsule, bingo, certificate, how-to; no hats or crowns). The listing showed a sale price of $4.79 (was $5.99): check the price before posting. Check the chosen NYE photo does not say 12 pages.
+- NYE rows now say "6 pages" to match the live Etsy listing 4632604539 (checked Dec 19: 6 pages; countdown bag labels, year in review, time capsule, bingo, certificate, how-to; no hats or crowns). The listing showed a sale price of $4.79 (was $5.99): check the price before posting. **Archie, Dec 24: never use the older `nye-whats-included` photo (no "-6pages" in the name). It says "12 printable pages" and shows party hats and crowns that are not in the kit. HOLIDAY20 has ended: the price is $5.99.**
 
 ## Calendar (all times ET)
 
@@ -23,7 +23,7 @@ Rules for every row (job: read once)
 | 3 | Sun Dec 27, 6:00 PM | Facebook | Group Chat Society tee | `groupchat-01-worn-hero.jpg`, `groupchat-02-back.jpg` |
 | 4 | Sun Dec 27, 7:00 PM | Instagram | Black Lab Dad (Muddy Paws) carousel | `muddy-01-worn-hero.jpg`, `muddy-02-back.jpg`, `muddy-03-colours.jpg` |
 | 5 | Mon Dec 28, 10:00 AM | TikTok photo mode | Black Lab Mama | `blacklab-1-walk-back.jpg`, `blacklab-2-rug-front.jpg`, `blacklab-3-garden-back.jpg` |
-| 6 | Mon Dec 28, 12:00 PM | Instagram + Facebook | NYE kit, 3 days left | `nye-whats-included.jpg` |
+| 6 | Mon Dec 28, 12:00 PM | Instagram + Facebook | NYE kit, 3 days left | `nye-whats-included-6pages.jpg` |
 | 7 | Tue Dec 29, 10:00 AM | TikTok photo mode | Love Letter pair (Valentine's) | `01-pin-love-letter-pair.jpg`, `keeper-02-back.jpg`, `keeper-01-worn-hero.jpg` |
 | 8 | Tue Dec 29, 12:00 PM | Facebook | 100 Days of School teacher tee | `100days-01-hero.jpg`, `100days-03-back.jpg` |
 | 9 | Tue Dec 29, 7:00 PM | Instagram | Love Letter Keeper carousel | `keeper-01-worn-hero.jpg`, `keeper-02-back.jpg`, `keeper-03-colours.jpg` |
@@ -31,7 +31,7 @@ Rules for every row (job: read once)
 | 11 | Wed Dec 30, 10:00 AM | TikTok photo mode | Group Chat Society | `groupchat-01-worn-hero.jpg`, `groupchat-02-back.jpg`, `groupchat-03-colours.jpg` |
 | 12 | Wed Dec 30, 12:00 PM | Facebook | Kids Classroom Card Committee tee | `classroomcard-01-hero.jpg`, `classroomcard-03-back.jpg` |
 | 13 | Wed Dec 30, 8:00 PM | Pinterest | Black Lab Dad pin | `muddy-01-worn-hero.jpg` |
-| 14 | Thu Dec 31, 9:00 AM | TikTok photo mode | NYE kit, last day | `nye-whats-included.jpg`, `nye-zoomin.jpg` |
+| 14 | Thu Dec 31, 9:00 AM | TikTok photo mode | NYE kit, last day | `nye-whats-included-6pages.jpg`, `nye-zoomin.jpg` |
 | 15 | Thu Dec 31, 9:30 AM | Instagram + Facebook | NYE kit, print this afternoon | `nye-zoomin.jpg` |
 | 16 | Fri Jan 1, 10:00 AM | TikTok photo mode | Love Letter Keeper | `keeper-01-worn-hero.jpg`, `keeper-02-back.jpg`, `keeper-03-colours.jpg` |
 | 17 | Fri Jan 1, 12:00 PM | Instagram + Facebook | Date Night Committee (Chair) tee | `datenight-01-worn-hero.jpg`, `datenight-02-back.jpg` |
@@ -51,7 +51,7 @@ Image notes: `blacklab-*` are AI-generated scenes (AI label on, caption says so)
 For the lab mama with muddy paw prints on everything. 🐾 The Black Lab Mama tee: a small lab on the chest, the full design on the back. Comfort Colors garment-dyed cotton, made to order.
 Etsy: https://www.etsy.com/listing/4622869328
 eBay: https://www.ebay.com/itm/860226208915
-The photo is an AI-generated scene. AI design tools were used in creating this design. Not a Christmas delivery item: it ships after the holidays.
+The photo is an AI-generated scene. AI design tools were used in creating this design.
 
 ### 2. Sat Dec 26, 8:00 PM, Pinterest
 - **Title:** Black Lab Mom Shirt, Labrador Mama Tee for Dog Lovers
