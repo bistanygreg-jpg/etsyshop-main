@@ -1331,3 +1331,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 23, 2026: Grok photos 7 to 24
 - 13 of 18 passed with the real print and are queued as Etsy backup photos. Snack Board (hand reaches backwards) and Trail Snack (shirt colour) are being remade.
 - Adding the real prints showed that 3 live shirts have a cut-off back print: Rest Day, Puzzle Night and Backyard Birding. The fix is Bob's first job on Dec 24 (`docs/mack-daily-run.md`); their Grok photos wait for it.
+
+## Dec 24, 2026: Grok's full set of 72 photos
+- 50 of the 72 were new. 38 passed with the real print (Ivory and Butter shirts), 8 were rejected for photo flaws, and 4 wait for the Rest Day, Puzzle Night and Backyard Birding print fixes.
+- Queued as Etsy backup photos 3 to 6 on 20 listings. Hundred Day Club's 2 new photos are for social only until its title test ends Jan 6.
