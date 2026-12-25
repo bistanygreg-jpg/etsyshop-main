@@ -263,3 +263,21 @@ Mack: copy these rows into the TikTok table in `docs/muse-tasks.md`. TikTok @mil
 - Row 7 Love Letter pair: replaced by `loveletters`.
 - Row 14 New Year's kit, Dec 31: `nye-early` already runs Dec 26 and can't run twice; the older `nye` video shows party hats and noisemakers that aren't in the kit, so never use it.
 - Row 16 Love Letter Keeper, Jan 1: skip, same product as `loveletters` four days earlier.
+
+## Dec 25 build (Reel): New Year's Eve kit for Wed Dec 30, READY TO POST
+
+Mack: copy this row into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, AI-generated label on. Reach's Dec 25 promotion rec.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Wed Dec 30, 10:00 AM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/nye-today/nye-today-tiktok.mp4 | New Year's Eve with kids, planned today. 🖨️ The printer did the work: hourly countdown bag labels, bingo, a year in review, a time capsule and a stayed-up certificate. 6 fillable pages, US Letter and A4, $5.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #newyearsevekids #momtok #printables | Etsy listing 4632604539 shows $5.99. If not, don't post. Post on Dec 30 only (or Dec 31 morning if missed); after that, drop it |
+
+- 9.0 s, cover `nye-today-cover.jpg`, contact sheet `nye-today-contact.jpg`, source `nye-today/build.py`. The pages are the real 6 from the listing photo. On the 7:00 bag label we typed "Pizza and pajamas" over the default "Make your party hats" (the line is fillable), so nothing suggests hats are included.
+
+**Gate, nye-today:** 1 "Kids' New Year's Eve party. Planned today." readable and moving on frame 1 ✓ · 2 the to-do note first; page 1 starts printing under it by 1 s, all 6 pages from 2.8 s ✓ · 3 cb-2 voice (sped up 1.08×), transcript matches the script, captions ✓ · 4 "new years eve with kids" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 no near-still frames ✓ · 6 9.0 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, true price and page count, no sale ✓ → **8/8**.
+
+## Next week's A/B hook pair: New Year's Eve kit (Fri Dec 25)
+Same product, price, voice, keyword and 10 AM slot; two hooks (the pictures and length also differ).
+- **A, Sat Dec 26:** "Midnight is at 8 PM this year." (`nye-early`, 12 s)
+- **B, Wed Dec 30:** "Kids' New Year's Eve party. Planned today." (`nye-today`, 9 s)
+- **Read at 48 h:** A on Mon Dec 28, B on Fri Jan 1: views and average watch time from Milo. Under 150 views, retire that hook; over 500, make up to 3 variations. B runs closer to the day, so treat a small gap as a hint only.

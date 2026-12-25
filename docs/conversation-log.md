@@ -1449,3 +1449,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Took Santa off the live Big Cousin toddler tee 4614211984, front and back. **Its Etsy text still says Santa and Christmas until Penny changes it** (exact list in `listings/printify/log.md`).
 - Love Letter crewneck photo 1 (Light Pink, on-model) is ready but needs a Mac upload tomorrow: Printify is signed out in Chrome.
 - **Open:** an extra Etsy draft of the Big Sister sweatshirt was left by Printify; don't publish it. eBay 860226208915 shows the AI scene in slot 1 since Dec 22; Penny to move the mockup back and check the other 12.
+
+## Dec 25, 2026 (Reel, Mack's daily run)
+- Built one new TikTok for Wed Dec 30, 10 AM: `social/reels-v2/nye-today/` (New Year's Eve kit, "Kids' New Year's Eve party. Planned today.", 9.0 s, gate 8/8). Row at the end of `social/TIKTOK_reels-v2_pack.md` for Mack to copy to `docs/muse-tasks.md`.
+- Friday A/B hook pair: `nye-early` (Dec 26) against `nye-today` (Dec 30), same product and price.
+- **Open for Penny/Archie:** the live kit's 7:00 bag label comes with "Make your party hats" typed in, though the kit has no hats. Buyers can change it, but the wording could confuse.
