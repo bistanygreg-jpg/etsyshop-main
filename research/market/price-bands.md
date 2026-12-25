@@ -4,6 +4,11 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 25 | Golf gifts for dad | $5.51-46.00, median $17.70 | Badged clothes $14.28-32.00, median $26.80; ours $28.99 fits near the top | Shout read Dec 25, Reach count | Medium |
+| Dec 25 | Valentine sweatshirts, women | $5.99-29.99, median $15.49 | All 20 on sale; ours $28.99 | Shout read Dec 25, Reach count | Medium |
+| Dec 25 | Galentine's shirts | $5.68-28.50, median $14.85 | Group Chat tee $28.99 is above the page | Shout read Dec 25, Reach count | Medium |
+| Dec 25 | Kids Valentine shirts | $6.99-34.00, median $16.02 | Classroom Card draft $20.99 | Shout read Dec 25, Reach count | Medium |
+| Dec 25 | Big cousin toddler tops | $6.99-34.95, median $9.32 | Badged $7.50-11.99; ours $26.99 with back print (20% floor) | Shout read Dec 25, Reach count | Medium |
 | Dec 24 | Couples date night shirts | $4.99-23.99, median $12.14 | Ours $28.99, above the whole page; maybe per garment (not checked) | Shout read Dec 24, Reach count | Medium |
 | Dec 24 | Soccer coach gifts | $2.52-56.25, median $18.02 | Badged median $16.24; our poster draft $34.99 | Shout read Dec 24, Reach count | Medium |
 | Dec 24 | Big sister toddler sweatshirts | $7.99-29.89, median $23.30 | Badged up to $28.27; ours $29.99 front-only | Shout read Dec 24, Reach count | Medium |

@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-25: Reach, daily market read and Milo's R-1225 (Mack's 1:12 PM run)
+
+- **Market:** golf gifts for dad have the most badges (14 of 20; 6 are clothes, median $26.80). Galentine's and kids Valentine shirts have none yet.
+- **Bob:** build the Winter Rules Society golf crewneck for Sun Dec 27 (front print, $28.99); Classroom Card tee is the fallback. Take Santa off the Big Cousin toddler tee; Penny changes its text the same day. Love Letter crewneck leads with Light Pink.
+- **Reel:** one new New Year's Eve kit video for Wed Dec 30.
+- **Milo's R-1225:** clean file. Scout leader thank-you parked to Jan 18 (3 askers over two years, trademark risk). Nobody asking among grandparents, lab owners, cheer coaches or for homeschool printables. Test order unchanged. Two unanswered questions move to Tue Dec 29.
+
 ## 2026-12-25: Shout, first browser pass (Mack's 1:12 PM run)
 
 - **Pins:** nothing missing. New Year's Eve pins (Sat Dec 26 and Sun Dec 27, 9 AM) and Black Lab Mama (Sat Dec 26, 8 PM) are scheduled. No upload needed today; the next is the Love Letter pair, Tue Dec 29, 8 PM.

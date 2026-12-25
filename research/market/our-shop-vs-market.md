@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 25 | Big Cousin toddler tee | "Promoted by Santa", Christmas title, $26.99 | Badged ones are year-round, $7.50-11.99 | Santa off the art and text this week; price stays at the 20% floor | Bob / Penny |
+| Dec 25 | Golf on Etsy | 4 wall prints, no golf clothes (crest line is eBay only) | 6 badged golf shirts, median $26.80 | Winter Rules Society crewneck, front print, Dec 27 | Bob |
+| Dec 25 | Valentine crewneck photo | Sand first | Red, pink and white fill the results | Light Pink on-model as photo 1 before Dec 26 | Bob |
 | Dec 24 | Valentine's | Four couples tees, 0 views Dec 18-24; no Valentine sweatshirt | Couples items lead two reads | Love Letter crewneck, front print, Dec 26; pair video "One wrote. One kept." | Bob / Reel |
 | Dec 24 | Coach poster draft | $34.99 poster | Engraved or named items, no poster in the first 20 | Keep the Jan 7 test; title on "team signed" use, not "soccer coach gift" | Penny |
 | Dec 24 | Search position | Ours shown first in 3 of 5 reads | Browser signed in as the shop; Etsy Search 0 visits | Don't read it as rank | All |

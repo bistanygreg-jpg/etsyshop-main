@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 25 | Etsy | 87 of 98 results (ours left out) show a sale; we don't copy it | Shout read Dec 25, Reach count | High |
+| Dec 25 | Pinterest (ours) | 10 saves: 6 New Year's with kids, 3 golf dad, 1 big sister | HQ (Shout) | High (small numbers) |
 | Dec 24 | Etsy | 85 of 94 results (ours left out) show a sale; we don't copy it | Shout read Dec 24, Reach count | High |
 | Dec 24 | Etsy / social | Valentine's push from Dec 26; older guides put the search peak in January to early February. Class parties likely Fri Feb 12, 2027 | eRank and Etsy guides (search summaries) + calendar | Low-medium |
 | Dec 23 | Etsy | 85 of 100 results show a sale, 10 show free shipping; we do not copy permanent "sales" | Shout read Dec 23, Reach count | High |

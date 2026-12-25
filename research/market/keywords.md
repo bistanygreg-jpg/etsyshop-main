@@ -4,6 +4,10 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 25 | Read phrases used: valentines day sweatshirt women · galentines day shirts · kids valentine shirt · golf gift for dad · big cousin toddler shirt | Etsy read | Shout read Dec 25 | High |
+| Dec 25 | Searches for Dec 26: funny golf sweatshirt · valentine sweatshirt for couples · teacher valentine shirt · promoted to big brother shirt · easter shirt for kids | daily-pick.md | Reach | – |
+| Dec 25 | Check in Insights: funny golf sweatshirt · golf gift for dad · promoted to big cousin | – | Reach | – |
+| Dec 25 | "Promoted to big cousin" and "Est 2027" on badged listings; ours say Santa | Etsy read | Shout read Dec 25 | Medium |
 | Dec 24 | Read phrases used: book club shirt · soccer coach gift from team · big sister toddler sweatshirt · black lab mom shirt · matching date night shirts couples | Etsy read | Shout read Dec 24 | High |
 | Dec 24 | Searches for Dec 25: valentines day sweatshirt women · galentines day shirts · kids valentine shirt · golf gift for dad · big cousin toddler shirt | daily-pick.md | Reach | – |
 | Dec 24 | "Sweatshirt" wording showed more badges than "shirt" for book club (13 vs 4) | Two reads, one day each | Shout reads Dec 23-24 | Low-medium |

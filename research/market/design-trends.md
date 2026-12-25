@@ -4,6 +4,9 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 25 | Golf dad shirts | Dry golf-dad line in green ink on ivory or green Comfort Colors; small chest print plus big back print | Shout read Dec 25 | Medium |
+| Dec 25 | Valentine sweatshirts | One centered heart or the word LOVE; red, pink or white; script or distressed varsity | Shout read Dec 25 | Medium |
+| Dec 25 | Big cousin tees | Large centered groovy or varsity lettering, 'Promoted to' plus 'Est 2027' or a month | Shout read Dec 25 | Medium |
 | Dec 24 | Book club shirts | Arched varsity "Book Club" or a custom club name with an open book, one big chest print | Shout read Dec 24 | Medium |
 | Dec 24 | Big sister sweatshirts | Small embroidered chest lettering with bows or florals | Shout read Dec 24 | Medium |
 | Dec 24 | Coach gifts | Engraved, with names; end-of-season wording | Shout read Dec 24 | Medium |
