@@ -55,9 +55,9 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 25 | Set the production partner on every made-to-order listing in Etsy. 81 of 86 listings show none (printables don't need one); Etsy asks sellers to disclose it. Copy how the front-only Big Brother sweatshirt 4645778550 is set. Free. Change nothing else on the listing. Finish over several days if needed, and leave Hundred Day Club 4646399068 until its test ends Jan 6 unless only that field changes | Penny, Bob |
-| Dec 25 | Publish the front-only Big Sister sweatshirt 6b2b248af9de63237b0db7e0 at $29.99 (owner's OK Dec 24). Then check in Etsy that shipping is buyer-paid and its ad switch is off | Bob |
-| Dec 25 | Undo the last-minute Christmas tags (`listings/last-minute-seo-2026-12.md`), and take out expired lines such as "Order by Dec 8 for Christmas delivery" (seen on the Big Sister toddler tee 4609447926; check the other made-to-order listings) | Penny |
+| Dec 26 | Production partner on the last 6 made-to-order listings (4 golf prints, 2 posters). They need a new "Printify Choice" entry in Etsy; 71 of 77 are done (`listings/production-partner-progress.md`). If Etsy asks for new terms, stop and put it in the brief | Penny |
+| Dec 26 | Publish the Love Letter Society crewneck 6b2d30683f838ad54408f1ed as the one listing. Its photos then go on the Mac upload list (rows in `listings/etsy-upload-queue.md`) | Bob, Mack |
+| Dec 27 | Publish the Winter Rules Society golf crewneck 6b2eb84fb91f20367a0615f2 as the one listing | Bob |
 | Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
 | Dec 30 | Three one-line pitches for the shop | Reach |
