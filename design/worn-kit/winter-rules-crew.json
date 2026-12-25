@@ -1,0 +1,14 @@
+{
+ "name": "Winter Rules Society",
+ "kicker": "For the golfer stuck indoors",
+ "feel": ["The course is closed.", "The rug is open."],
+ "back_line": "Putting on the living room rug",
+ "close": "For everyone who aims<br>at the coffee mug.",
+ "blankLine": "Crewneck sweatshirt · front print",
+ "coloursTitle": "Sand, Ash or White",
+ "fitLine": "3 colors · sizes S to 3XL",
+ "bullets": ["One big, readable chest print", "Gildan 18000 heavy blend fleece", "Plain back", "Unisex sizes S to 3XL", "Made to order for you"],
+ "cameras": {"model": 98505, "back": 98508, "front": 98502, "size": 110127},
+ "palette": {"ink": "#204D39", "accent": "#A87420", "accentLight": "#FFD27A", "bg": "#F3ECDD"},
+ "colours": [{"key": "sand", "label": "Sand"}, {"key": "ash", "label": "Ash"}, {"key": "white", "label": "White"}]
+}

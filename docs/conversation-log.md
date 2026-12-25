@@ -1442,3 +1442,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - TikToks of Dec 23 (10 AM, 7 PM) and Dec 24 (9 AM) are confirmed out: 2, 92 and 1 views so far.
 - Milo's R-1225 file has no names, quotes or links. It doesn't answer two questions it was asked: Valentine gifts to wear, and when room parents shop.
 - Worn kits for the Big Sister sweatshirt and the Love Letter crewneck are in the inventory.
+
+## Dec 25, 2026 (Bob, Mack's daily run)
+- Published today's one listing: front-only Big Sister toddler sweatshirt, $29.99, https://www.etsy.com/listing/4648470200.
+- Built the Winter Rules Society golf crewneck (draft, for Sun Dec 27) and its worn kit.
+- Took Santa off the live Big Cousin toddler tee 4614211984, front and back. **Its Etsy text still says Santa and Christmas until Penny changes it** (exact list in `listings/printify/log.md`).
+- Love Letter crewneck photo 1 (Light Pink, on-model) is ready but needs a Mac upload tomorrow: Printify is signed out in Chrome.
+- **Open:** an extra Etsy draft of the Big Sister sweatshirt was left by Printify; don't publish it. eBay 860226208915 shows the AI scene in slot 1 since Dec 22; Penny to move the mockup back and check the other 12.

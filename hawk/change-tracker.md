@@ -151,6 +151,8 @@
 | Dec 24 | Big Sister toddler tee: title, opening line and print bullets now name the real print ("Promoted by Santa"), matching the other reveal listings | 4609447926 | Etsy search (old phrase "Santa promoted me to Big Sister" left the title); conversion, fewer wrong expectations | |
 | Dec 24 | AI-photo line copied into Printify descriptions for 25 listings, not published (Etsy already had it). Any later republish uses `images: false` | 23 Dec 24 AI-scene listings, 4622869328, 4623248557 | None; keeps Etsy text safe on a republish | |
 | Dec 24 | eBay: Ivory raised from 1 to 3 in all 6 sizes; price, free shipping and 5% ad unchanged | eBay 860226208915 (Black Lab Mama) | Conversion from the Dec 26 Pinterest pin | |
+| Dec 25 | Published front-only Big Sister toddler sweatshirt, $29.99 (compare with its pair 4645778550 at the Jan 18 review) | 4648470200 | Etsy search clicks, orders | |
+| Dec 25 | Santa taken off the print, front and back ("Promoted to Big Cousin, Est. 2027"); price unchanged; text to follow (Penny) | 4614211984 | Etsy search (promoted to big cousin), year-round views | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |
