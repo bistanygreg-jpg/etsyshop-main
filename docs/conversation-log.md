@@ -4,6 +4,14 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-25: Shout, first browser pass (Mack's 1:12 PM run)
+
+- **Pins:** nothing missing. New Year's Eve pins (Sat Dec 26 and Sun Dec 27, 9 AM) and Black Lab Mama (Sat Dec 26, 8 PM) are scheduled. No upload needed today; the next is the Love Letter pair, Tue Dec 29, 8 PM.
+- **Etsy stats Dec 19-25:** 17 visits, 0 orders, 0 from Etsy search. Etsy app and pages 4, Etsy marketing 4, direct 6, Facebook 2, Instagram 1, Pinterest 0. Most viewed: the Big Sister reveal poster (8).
+- **Bestseller read:** 100 of 100, on the HQ feed. Badges of 20: golf gift for dad 14, big cousin toddler 5, Valentine sweatshirt 3, Galentine shirts 0, kids Valentine shirts 0.
+- **Pinterest:** no messages, no comments seen; 10 saves (goal 15), no links, no warnings.
+- Mixtape not posted (no built-in browser).
+
 ## 2026-12-24: Mack's 1:12 PM run (only what the morning run left open)
 
 - No new orders on Etsy or eBay (both read), no new messages, no new owner decisions on HQ. Sales to date $128.55. No listing published: today's one was the Book Swap crewneck.
