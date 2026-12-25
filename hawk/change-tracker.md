@@ -153,6 +153,11 @@
 | Dec 24 | eBay: Ivory raised from 1 to 3 in all 6 sizes; price, free shipping and 5% ad unchanged | eBay 860226208915 (Black Lab Mama) | Conversion from the Dec 26 Pinterest pin | |
 | Dec 25 | Published front-only Big Sister toddler sweatshirt, $29.99 (compare with its pair 4645778550 at the Jan 18 review) | 4648470200 | Etsy search clicks, orders | |
 | Dec 25 | Santa taken off the print, front and back ("Promoted to Big Cousin, Est. 2027"); price unchanged; text to follow (Penny) | 4614211984 | Etsy search (promoted to big cousin), year-round views | |
+| Dec 25 | Big Cousin toddler tee: title, description, 4 tags now match the new print (no Santa or Christmas), Holiday cleared, SwiftPOD set | 4614211984 | Etsy search (promoted to big cousin); judge Jan 8 | |
+| Dec 25 | Expired Christmas delivery line removed from 58 made-to-order descriptions (56 in bulk, plus Big Cousin toddler tee and Personalized Big Sister) | all listings that had it | Conversion; not a traffic change | |
+| Dec 25 | Production partner set on 65 listings (`listings/production-partner-progress.md`) | 71 of 77 made-to-order now show one | None expected; disclosure | |
+| Dec 25 | New listing gate: keyword-list title shortened to "Big Sister Sweatshirt for Toddlers: Est. 2027 Flower Crewneck, Pregnancy Announcement"; tag big sister gift swapped for new baby on the way | 4648470200 | Etsy search clicks; judge Jan 8 | |
+| Dec 25 | NYE kit description: the party-hats sample label can be typed over, hats not included | 4632604539 | Conversion | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |

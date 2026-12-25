@@ -1,5 +1,7 @@
 # Last-minute search pass, Dec 15–24 (Penny, Dec 11; owner: "Go ahead with 1 and 2")
 
+> **Closed Dec 25 (Penny):** nothing to undo. The Mega Bundle, Nice List Kit, Wish List, Complete Bundle, Elf Letters, Countdown and Scavenger Hunt were read in Etsy, and none carries the last-minute tags below. They were not in place on Dec 25.
+
 **Why:** Etsy search still sent 0 visits on Dec 10, although the Mega Bundle, Nice List Kit, Wish List (Dec 1 pass) and NYE kit already have buyer-phrase titles. So wording alone isn't the block: a new shop with one sale ranks low on broad phrases. What we can still change is **which phrases** we compete on. After the Dec 17 shipping cutoff, shoppers add "printable", "instant download" and "christmas eve" to their searches, and those phrases have far fewer listings than "christmas printable" (Marmalead, Dec 3: ~446 searches vs 1.16M listings for the broad phrase; `research/market/keywords.md`).
 
 **Who:** the Mac (job step 1c, shop refresh, group A). **When:** on the first run on or after **Tue Dec 15**; undo the swaps on the first run on or after **Fri Dec 25** (restore the Dec 1 tags in `listings/seo-pass-2026-12-01.md`). Titles stay as they are unless noted. Swap tags only; leave the other tags alone.

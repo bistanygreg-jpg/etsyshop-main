@@ -1454,3 +1454,12 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Built one new TikTok for Wed Dec 30, 10 AM: `social/reels-v2/nye-today/` (New Year's Eve kit, "Kids' New Year's Eve party. Planned today.", 9.0 s, gate 8/8). Row at the end of `social/TIKTOK_reels-v2_pack.md` for Mack to copy to `docs/muse-tasks.md`.
 - Friday A/B hook pair: `nye-early` (Dec 26) against `nye-today` (Dec 30), same product and price.
 - **Open for Penny/Archie:** the live kit's 7:00 bag label comes with "Make your party hats" typed in, though the kit has no hats. Buyers can change it, but the wording could confuse.
+
+## Dec 25, 2026 (Penny and Tally, Mack's daily run, second pass)
+- Big Cousin toddler tee 4614211984: title, description, tags and Holiday now match the print without Santa. $26.99 unchanged.
+- Expired Christmas delivery line removed from 58 made-to-order listings. The last-minute Christmas tags were not on any listing, so there was nothing to undo.
+- Production partner set on 65 listings, 71 of 77 done. The 4 golf prints and 2 posters need a new "Printify Choice" entry in Etsy.
+- New listing 4648470200: shorter title, one repeated tag swapped. NYE kit: note about the party-hats sample label.
+- **Open, eBay photos:** 13 listings still lead with a person-wearing-it photo. The run's Chrome tools can't drag photos in eBay's editor; nothing was saved. Steps and links are in `docs/team-run/ebay.md`.
+- **Open, eBay stock:** the Black Lab Mama public page still says "Last one" on 11 of 12 choices, seen signed out.
+- No new orders on Etsy or eBay. The Dec 13 eBay order shows a carrier scan on Dec 23. Etsy, Dec 19 to 25: 17 visits, 0 orders, 0 from search.

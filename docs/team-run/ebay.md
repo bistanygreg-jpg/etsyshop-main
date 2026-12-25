@@ -28,7 +28,8 @@ Read Seller Hub > Performance > Traffic for the last 7 days (impressions, click 
 | When | What |
 |---|---|
 | Blocked: Printify support | Front-only Big Brother toddler sweatshirt, $37.99, owner approved Dec 22. Printify product `6b2a727c4ba992c3f6088a1a`. **Not on eBay. Don't press Publish or use the API again until Printify support answers.** Published once from Printify's website on Dec 23, 8:53 AM ET (signed in, eBay store, 15 variants, quantity 1). Still not live 5 minutes later: `external` id empty, no copy in Seller Hub. Exact error, shown before and after the try: "Unexpected error occurred. Please contact support for help." Not the selling limit ($2,397.89 left; Printify said $1,828.04 would remain). **Pattern:** the Personalized Big Sister sweatshirt (`6b1fde13890bdef06d0720bb`) also has an empty eBay id, and both use blueprint 1644 with provider 217 (Fulfill Engine). None of our live eBay listings comes from provider 217. If it goes live later, do steps 1 to 5 above. |
-| Dec 25 | Look only: Black Lab Mama 860226208915, size M, Ivory. Ivory was raised to 3 per size on Dec 24 (Seller Hub shows 23 in all), but the public page still said "Last one" minutes later. If it still does, check the saved quantities in Seller Hub before the Dec 26, 8 PM pin. |
+| Before the Dec 26, 8 PM pin | Black Lab Mama 860226208915: the public page read signed out on Dec 25 still says "Last one" on 11 of 12 size and colour choices, size M Ivory included; Seller Hub shows 23 in all. Not checked: the saved quantity of each size. Read only first. |
+| Now | Put the mockup back as photo 1 on 13 listings, table at the end of this file. |
 | Dec 26 | Take out "Orders placed now may arrive after Christmas" where it still shows. |
 | From Jan 1 | The monthly limit resets. Publish the stitched drafts below as far as the limit allows, at the prices in `CLAUDE.md`, best fits first (black lab and heron). Then raise quantities on the listings still at 1. **The crewneck and quarter-zip drafts use provider 217, which has not published to eBay yet (see the blocked row). Try one of them first, once; the caps and polos use provider 99, which works.** |
 | Jan 1 | Compare views and sales with Dec 18 for the Black Lab titles and the heron polo. Give Hawk the result for the eBay test card (closes Jan 4). |
@@ -36,3 +37,27 @@ Read Seller Hub > Performance > Traffic for the last 7 days (impressions, click 
 **Stitched drafts (Printify ids).** Crewneck: heron 6b25885f2d1e54fca70f9940, lab 6b25dccadbb74eee3b0bb7b6, pheasant 6b25dcd7dbb74eee3b0bb7be, stag 6b25dce366fc15d0e001e125. Quarter-zip: heron 6b25dcf0f7b3b16fb60a2c49, lab 6b25dcfce5250db0bb07d376, pheasant 6b25dd079ea5887ba20335f4, stag 6b258867b0cb4b41a206971d. Cap: heron 6b220e324af1ac89d60d439e, lab 6b25dd29e5250db0bb07d3a0, pheasant 6b25dd34e3f855b9c100532f, stag 6b25dd3fab6cd885ea0ea20f. The other three polos (lab, pheasant, stag) are unpublished in the same Printify store; find them there.
 
 Remove a row when it's done and log it in `hawk/change-tracker.md`.
+
+## eBay: put the mockup back as photo 1 (13 listings, open since Dec 25, for a person or a Mac session that can drag photos)
+
+Penny looked at all 15 wearable listings on Dec 25. 13 lead with a person-wearing-it photo; Classroom Card 860234793989 and 100 Days 860226287196 already lead with the mockup. In eBay's Revise screen the person photo sits alone in "Default photos" and the mockups sit under the colour photos, so there is nothing to reorder until the mockup is also added to "Default photos".
+
+**Steps, each listing:** Revise > Variations > Edit > Default photos > Add > Upload from web > paste the link > Done. Drag it onto the Main slot. The person photo must stay, in slot 2. Save, then check the public page: mockup first, price, free shipping and the 5% ad unchanged. Delete nothing. The link import works (tested on Black Lab Mama, not saved); dragging does not work with the run's Chrome tools. Start with Black Lab Mama, before its Dec 26, 8 PM pin.
+
+The mockup named is the one now in the first slot after the person photos.
+
+| eBay item | View | Mockup link |
+|---|---|---|
+| 860226208915 | front | https://images.printify.com/mockup/6b1cb95d32f8c4fad20216f7/78993/98445/black-lab-mama-shirt-labrador-dog-mom-gift-garment-dyed-tee-front-and-back.jpg?camera_label=front |
+| 860226277147 | back | https://images.printify.com/mockup/6b1cc430b0f79b8c1a0a3140/78993/98446/valentines-day-shirt-love-letter-society-tee-envelope-heart-valentine-gift-women.jpg?camera_label=back |
+| 860245303057 | front | https://images.printify.com/mockup/6b220e2e4af1ac89d60d4390/118288/109526/embroidered-golf-polo-shirt-men-heron-crest-classic-pique-polo-golfer-gift.jpg?camera_label=front |
+| 860226291348 | front | https://images.printify.com/mockup/6b1cc42f2f6c15917a061f51/25458/98502/funny-mom-sweatshirt-running-on-coffee-and-snack-requests-crewneck-parent-gift.jpg?camera_label=front |
+| 860234788350 | front | https://images.printify.com/mockup/6b1f4d46df3b11e1e90ae6b3/78993/98445/black-lab-shirt-muddy-paws-society-tee-labrador-mom-dad-dog-lover-gift.jpg?camera_label=front |
+| 860234792810 | front | https://images.printify.com/mockup/6b1f4d4cf7b29f54680f5318/78993/98445/hundred-day-club-teacher-shirt-100th-day-of-school-tally-marks-team-gift-tee.jpg?camera_label=front |
+| 860234791450 | front | https://images.printify.com/mockup/6b1f4d4b6db1e425240b4226/78993/98445/best-friend-shirt-group-chat-society-tee-galentines-day-bestie-gift-girls-trip.jpg?camera_label=front |
+| 860234790519 | front | https://images.printify.com/mockup/6b1f4d496006e6251c0dd59b/78993/98445/date-night-committee-shirt-funny-couples-valentines-gift-husband-wife-tee.jpg?camera_label=front |
+| 860234789570 | front | https://images.printify.com/mockup/6b1f4d486006e6251c0dd594/78993/98445/valentines-day-shirt-love-letter-keeper-tee-couples-anniversary-gift-him-her.jpg?camera_label=front |
+| 860226270426 | back | https://images.printify.com/mockup/6b1cc42c2f6c15917a061f4b/78993/98446/snow-day-committee-shirt-teacher-winter-tee-funny-school-closed-gift-back-print.jpg?camera_label=back |
+| 860226265579 | back | https://images.printify.com/mockup/6b1cc4297af0efc5df0210f1/78993/98446/field-trip-teacher-shirt-survivors-club-school-bus-funny-teacher-gift-back-print.jpg?camera_label=back |
+| 860226259943 | back | https://images.printify.com/mockup/6b1cc42a7af0efc5df0210f2/78993/98446/room-mom-shirt-room-parent-committee-class-party-school-volunteer-gift-tee.jpg?camera_label=back |
+| 860226290282 | front | https://images.printify.com/mockup/6b1cc42d8827d9c11300a0b3/25458/98502/soccer-mom-sweatshirt-official-sideline-parent-crewneck-soccer-dad-game-day-gift.jpg?camera_label=front |

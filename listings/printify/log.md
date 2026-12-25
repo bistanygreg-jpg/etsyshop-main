@@ -297,3 +297,5 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
   - Tags to replace: christmas pregnancy, toddler christmas, sibling christmas, christmas reveal. Clear the Holiday attribute if it says Christmas; production partner is SwiftPOD.
 - **eBay 860226208915 (looked only):** slot 1 is the AI woman-with-lab scene. It is not the intended main photo: Shout moved it there on Dec 22 under the old rule, on 13 listings, and the Dec 23 upload-queue row says to move the original mockup back to slot 1. The original Ivory front is now slot 2. The other 12 were not opened.
 - **Queue:** Love Letter crewneck (Dec 26), Winter Rules (Dec 27), Classroom Card (by Jan 15), Kitchen Rules, Snack Distribution, Big Brother acorn crest, Egg Hunt (late Jan).
+
+- **Penny, Dec 25: text synced, nothing published.** 4614211984 (title, description, tags), 4648470200 (title, tags), and the expired Christmas line removed from 56 other product descriptions. Prices and variants read back unchanged. Exception: the Personalized Big Sister 6b1fdac25b4473afa3021587 (Etsy 4639971342) was changed in Etsy only, because the API could wipe its name and year boxes.

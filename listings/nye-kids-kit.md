@@ -20,7 +20,7 @@ A ready-to-print New Year's Eve kit that keeps kids busy and excited right up to
 Looking for New Year's Eve activities for kids, or an easy way to do countdown bags this year? Everything's here in one instant download.
 
 WHAT'S INSIDE (6 pages, US Letter and A4):
-• Countdown bag labels: 7:00, 8:00, 9:00, 10:00, 11:00 and Midnight, with activity ideas already typed in (change them or keep them)
+• Countdown bag labels: 7:00, 8:00, 9:00, 10:00, 11:00 and Midnight, with activity ideas already typed in (change them or keep them). One sample idea says "Make your party hats"; hats are not included, so type over it if you like
 • 2026 year in review: favourite memory, best thing I ate, something I learned, 2026 in one word
 • 2027 time capsule: 3 goals, predictions, height and shoe size, handprint box, "do not open until New Year's Eve 2027"
 • New Year's Eve bingo: 2 different cards
