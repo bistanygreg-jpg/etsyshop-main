@@ -42,6 +42,8 @@ Remove a row when it's done and log it in `hawk/change-tracker.md`.
 
 Penny looked at all 15 wearable listings on Dec 25. 13 lead with a person-wearing-it photo; Classroom Card 860234793989 and 100 Days 860226287196 already lead with the mockup. In eBay's Revise screen the person photo sits alone in "Default photos" and the mockups sit under the colour photos, so there is nothing to reorder until the mockup is also added to "Default photos".
 
+**Tried on the Mac too, Dec 25:** the mockup imports, but eBay ignored 3 tries at dragging it. Nothing was saved; an unsaved revision draft may exist. **Don't drag again. Next try (Penny, Dec 26, on Black Lab Mama only):** inside one unsaved revision, note the person photo's link, take that photo out of "Default photos", add the mockup first, then add the person photo back second. Save only if both photos are there in that order; otherwise leave without saving. If it works, do the other 12. If not, report it once in the brief and stop.
+
 **Steps, each listing:** Revise > Variations > Edit > Default photos > Add > Upload from web > paste the link > Done. Drag it onto the Main slot. The person photo must stay, in slot 2. Save, then check the public page: mockup first, price, free shipping and the 5% ad unchanged. Delete nothing. The link import works (tested on Black Lab Mama, not saved); dragging does not work with the run's Chrome tools. Start with Black Lab Mama, before its Dec 26, 8 PM pin.
 
 The mockup named is the one now in the first slot after the person photos.

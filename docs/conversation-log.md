@@ -1463,3 +1463,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - **Open, eBay photos:** 13 listings still lead with a person-wearing-it photo. The run's Chrome tools can't drag photos in eBay's editor; nothing was saved. Steps and links are in `docs/team-run/ebay.md`.
 - **Open, eBay stock:** the Black Lab Mama public page still says "Last one" on 11 of 12 choices, seen signed out.
 - No new orders on Etsy or eBay. The Dec 13 eBay order shows a carrier scan on Dec 23. Etsy, Dec 19 to 25: 17 visits, 0 orders, 0 from search.
+
+## Dec 25, 2026 (Mack, 1:12 PM daily run)
+- All daily steps ran. 0 new orders; $128.55 of $1,000; 17 visits in 7 days, 0 from Etsy search.
+- From the Mac: Big Sister sweatshirt 4648470200 got 5 photos and its video; Big Cousin tee 4614211984 got its new back photo. Both checked after a reload.
+- **Not done:** the mockup as photo 1 on 13 eBay listings (eBay ignored dragging on the Mac too; a method without dragging is in `docs/team-run/ebay.md` for Dec 26). Mixtape not posted: the Claude app's built-in browser is not signed in to TikTok.
+- Muse's list is written for Dec 26. Milo answered R-1225 and both follow-ups: nobody in its open groups asked for Valentine shirts, so those posts test a guess. P-1223, C-1223, T-1224 and X-1224 have no report yet.
