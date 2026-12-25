@@ -34,7 +34,8 @@ Rules for every row (job: read once)
 | 12 | Wed Dec 30, 12:00 PM | Facebook | Kids Classroom Card Committee tee | `classroomcard-01-hero.jpg`, `classroomcard-03-back.jpg` |
 | 13 | Wed Dec 30, 8:00 PM | Pinterest | Black Lab Dad pin | `muddy-01-worn-hero.jpg` |
 | 14 | Thu Dec 31, 9:00 AM | TikTok photo mode | NYE kit, last day | `nye-whats-included-6pages.jpg`, `nye-zoomin.jpg` |
-| 15 | Thu Dec 31, 9:30 AM | Instagram + Facebook | NYE kit, print this afternoon | `nye-zoomin.jpg` |
+| 14b | Wed Dec 30, 7:00 PM | Instagram + Facebook | NYE kit, tomorrow night (added Dec 25, only if Mack puts it on Muse's list) | `../../listings/nye-kit-photos/01.jpg` |
+| 15 | Thu Dec 31, 9:30 AM | Instagram + Facebook | NYE kit, print this afternoon | `../../listings/nye-kit-photos/03.jpg` (changed Dec 25: `nye-zoomin.jpg` is the same file as the Dec 26 ZOOM IN post) |
 | 16 | Fri Jan 1, 10:00 AM | TikTok photo mode | Love Letter Keeper | `keeper-01-worn-hero.jpg`, `keeper-02-back.jpg`, `keeper-03-colours.jpg` |
 | 17 | Fri Jan 1, 12:00 PM | Instagram + Facebook | Date Night Committee (Chair) tee | `datenight-01-worn-hero.jpg`, `datenight-02-back.jpg` |
 | 18 | Sat Jan 2, 10:00 AM | TikTok photo mode | Black Lab Dad (Muddy Paws) | `muddy-01-worn-hero.jpg`, `muddy-02-back.jpg`, `muddy-03-colours.jpg` |
@@ -125,6 +126,14 @@ AI design tools were used in creating this design.
 
 ### 14. Thu Dec 31, 9:00 AM, TikTok photo mode (2 slides)
 It's New Year's Eve and you have a printer. 🎉 Our kids' kit prints this afternoon: countdown bags, a year in review, bingo, a time capsule and a Stayed Up Till Midnight certificate. 6 fillable pages, instant download. Etsy: MilestoneAndMeaning. AI design tools were used in creating this design. #newyearseve #nyewithkids #newyearsevekids #momtok #printables
+
+### 14b. Wed Dec 30, 7:00 PM, Instagram + Facebook
+New Year's Eve is tomorrow, and the kids want a countdown too. 🎉 Our kids' kit is an instant download: countdown bag labels, a 2026 year in review, a 2027 time capsule, bingo and a "Stayed Up Till Midnight" certificate. 6 fillable pages, $5.99.
+Facebook ending: https://www.etsy.com/listing/4632604539
+Instagram ending: Link in bio.
+AI design tools were used in creating this design.
+Instagram tags: #newyearseve #nyewithkids #newyearsevekids #kidsactivities #familytraditions #momlife #printables #happynewyear #countdowntomidnight
+*No eBay line (printables are Etsy only).*
 
 ### 15. Thu Dec 31, 9:30 AM, Instagram + Facebook
 Midnight is tonight. 🎉 The kids' New Year's Eve kit is an instant download: print it this afternoon, type their names, cut the bingo cards, fill the countdown bags. 6 pages.

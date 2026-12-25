@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-11-11.
+Last checked: 2026-12-25 (newest entries at the bottom).
 
 ## By product
 
@@ -357,3 +357,11 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Captions dated Dec 24 to Jan 5: none names HOLIDAY20 or a sale price. No Christmas product post after Dec 25.
 - **Wrong image caught:** `nye-whats-included.jpg` and `listings/images/nye-kids-kit_whats-included.jpg` say "12 printable pages" and show hats and crowns; the kit has 6 pages. New: `social/wk-dec20-live-products/nye-whats-included-6pages.jpg` (1350x1350) and `nye-pin-6pages.jpg` (1000x1500), made from the real 6-page listing photos. Packs, plans and Muse's list now use them.
 - New assets: `listings/worn-kit/book-swap-crew/` (Book Swap crewneck, promote only once live); corrected back photos and videos for `listings/photo-pack/cc-tee-rest-day/`, `listings/worn-kit/puzzle-night-society/` and `listings/worn-kit/backyard-birding-society/`; `social/ai-scenes/grok-2026-12/` (65 people-wearing-it scenes for 20+ shirts, index in its README; Hundred Day Club's 3 are for social only until Jan 6). Shout can use these scenes for January posts, AI label on.
+
+## Dec 25 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new files anywhere (newest are the Dec 5 black lab scenes).
+- Metricool Dec 23 to Jan 8: nothing scheduled.
+- Posts: the three open TikToks went out as planned: Dec 23 10 AM (2 views), Dec 23 7 PM (92), Dec 24 9 AM (1 so far). Facebook and Instagram for Dec 22 to 24 are out too. Pinterest: one untitled pin on Dec 24 evening, probably a save; none of ours was planned.
+- Dec 26 to Jan 3, all packs: no Christmas product post, no sale named, no "12 pages", hats or crowns in any row or caption. `nye-early` checked at 6 points in the video: 6 pages, $5.99.
+- **Repeat caught:** `nye-zoomin.jpg` (Dec 31) is the same file as `01-zoomin-nye.jpg` (Dec 26). Dec 31 now uses `listings/nye-kit-photos/03.jpg` ("Type their name. Print. Done."). `listings/nye-kit-photos/01` to `04` all show the real 6 pages and are safe for posts.
+- **New assets:** `listings/worn-kit/big-sister-bloom/` (front-only Big Sister toddler sweatshirt, $29.99) and `listings/worn-kit/love-letter-crew/` (Love Letter Society crewneck, planned Dec 26). Each has 5 photos at 2000x2000 (00, 01, 03, 04, 05; no 02 because the back is plain) and an 11 s video, 1080x1920. Real Printify renders, girl model only on Big Sister. Both products are plain-backed. Promote each only once it is live. The Mac uploads are queued.

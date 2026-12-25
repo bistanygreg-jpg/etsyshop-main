@@ -43,7 +43,7 @@ IG tags for the Christmas cross-posts (pick 8–12): #christmasevebox #christmas
 **Caption X (Christmas Day, Facebook only):**
 Merry Christmas from our little shop. Thank you to everyone who printed a Santa letter, a box label or a reindeer tag this year. We hope your mornings are loud and your coffee stays warm. 🎄
 
-**Caption Z (ZOOM IN, NYE):**
+**Caption Z (ZOOM IN, NYE):** *(Archie, Dec 25: no eBay line on this post, printables are Etsy only. On Facebook, replace "Link in bio." with https://www.etsy.com/listing/4632604539)*
 Zoom in 🔍
 For the parents planning an "early midnight". Our kids' New Year's Eve kit is 6 fillable pages: countdown bag labels, a year in review, bingo, a time capsule and a certificate for staying up. Type their names, print, done. Link in bio.
 AI design tools were used in creating this design.

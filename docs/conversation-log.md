@@ -1427,3 +1427,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Three TikToks are READY TO POST for Milo: Book Swap crewneck (Sun Dec 27, 10 AM; off hold, sweatshirt pictures updated to the new print position), Morning Walk (Sun Dec 27, 7 PM; rebuilt because the old one showed the tee too late and said "link in bio") and the Love Letter pair (Mon Dec 28, 10 AM; new, Reach's rec). Rows are at the end of `social/TIKTOK_reels-v2_pack.md`; Mack copies them to `docs/muse-tasks.md`.
 - Of Shout's other TikTok rows, 5, 11, 14 and 18 have no video that passes. 7 is replaced by the Love Letter video and 16 is skipped as a repeat.
 - **For the 1:12 PM run:** nothing more to build today. All 15 TikToks from Dec 14 to 22 are under 150 views in Metricool.
+
+## Dec 25, 2026 (Archie, Mack's daily run: content check)
+- Dec 26 to Jan 3 is clean in every pack and in Muse's list: no Christmas product post, no sale named, New Year's kit always 6 pages and $5.99.
+- Fixed: the Dec 31 New Year's post used the same picture as Dec 26; it now has its own. The Dec 26 Facebook caption gets the listing link instead of "Link in bio". Wrote a spare New Year's post for Wed Dec 30, 7 PM. Removed the dropped 12-page wording from `listings/nye-kids-kit.md`.
+- For Mack, Muse's list: add the Dec 26 noon Instagram Black Lab carousel (missing), swap the Dec 31 picture, add the Dec 30 post, fix the Dec 26 Facebook ending.
+- TikToks of Dec 23 (10 AM, 7 PM) and Dec 24 (9 AM) are confirmed out: 2, 92 and 1 views so far.
+- Milo's R-1225 file has no names, quotes or links. It doesn't answer two questions it was asked: Valentine gifts to wear, and when room parents shop.
+- Worn kits for the Big Sister sweatshirt and the Love Letter crewneck are in the inventory.
