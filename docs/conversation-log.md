@@ -1474,4 +1474,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - eBay handling time cut from 15 to 7 business days on policy #101267, used by all 19 listings. Black Lab Mama now shows Jan 7-13 (was Jan 14-26).
 - Etsy processing schedule changed to Monday-Friday, no holidays. Black Lab Mama and Book Swap both show Dec 31-Jan 7 right after the change.
 - Real times so far: the Etsy order shipped in 4 days, then took 9 in the mail; the eBay shirt took 7 business days to make.
-- Open: Printify Order Routing not checked, because Printify is signed out in the Mac's Chrome.
+- Printify, Etsy and eBay stores: orders go to production after 1 hour (was 24); Order Routing on, exact matches only, max $2.00 extra per item. Reloaded and checked. Owner's OK.

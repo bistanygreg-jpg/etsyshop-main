@@ -160,6 +160,7 @@
 | Dec 25 | NYE kit description: the party-hats sample label can be typed over, hats not included | 4632604539 | Conversion | |
 | Dec 26 | eBay handling time cut from 15 to 7 business days (policy #101267; owner's OK). Black Lab Mama delivery date went from Jan 14-26 to Jan 7-13 | all 19 eBay listings | eBay conversion; recheck against real Printify times mid-January | |
 | Dec 26 | Etsy processing schedule set to Monday-Friday with no holidays (was every day and every holiday; owner's OK) | all made-to-order Etsy listings | On-time shipping and accurate dates; not a traffic change | |
+| Dec 26 | Printify: orders go to production after 1 hour (was 24) and Order Routing on, exact matches only, max $2.00 extra per item (owner's OK) | Etsy and eBay stores | Faster delivery; watch cost per order for a rerouted item | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |
