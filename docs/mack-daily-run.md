@@ -55,10 +55,11 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 26 | Publish the Love Letter Society crewneck 6b2d30683f838ad54408f1ed as the one listing. Its photos then go on the Mac upload list (rows in `listings/etsy-upload-queue.md`) | Bob, Mack |
 | Dec 27 | Publish the Winter Rules Society golf crewneck 6b2eb84fb91f20367a0615f2 as the one listing | Bob |
+| Dec 27 | After Bob publishes the golf crewneck: put its listing number in the `winterrules` row at the end of `social/TIKTOK_reels-v2_pack.md` and copy the row to `docs/muse-tasks.md` (Tue Dec 29, 7 PM) | Mack |
+| Dec 27 | Recheck the public eBay pages for the old "after Christmas" line (10 of 19 still showed it on Dec 26, although the saves were confirmed) | Penny |
+| Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
 | Dec 27 | Check the AI generator box on the other listings, up to 25 a day (Etsy editor > How It's Made; 4649044161 and 4648470200 are done) | Penny |
-| Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
 | Dec 30 | Three one-line pitches for the shop | Reach |
 | Dec 30 | Hundred Day Club 4646399068: read version A's views, favourites and orders, then swap in version B (`listings/hundred-day-club.md`) | Penny |
