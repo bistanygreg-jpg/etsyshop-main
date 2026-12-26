@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 26 | Couples sweatshirts | Both garments side by side, flat lay, contrasting colors (also Dec 23 and 24) | Shout read Dec 26 (top 8-14) | Medium |
+| Dec 26 | Golf sweatshirts | Folded flat lay or on-model | Shout read Dec 26 (top 8-14) | Medium |
 | Dec 25 | Valentine sweatshirts | Folded flat lay with one sleeve crossed; red, pink or white garment | Shout read Dec 25 (top 12-16) | Medium |
 | Dec 25 | Golf / kids Valentine shirts | Front beside back in one photo; kids' shirts shown on a child | Shout read Dec 25 (top 12-16) | Medium |
 | Dec 25 | Galentine's | Worn by a woman, or a stack of tees | Shout read Dec 25 (top 12-16) | Medium |

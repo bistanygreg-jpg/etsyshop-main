@@ -1483,3 +1483,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Today's 10 AM TikTok (`nye-early`) is not in Metricool as of 1:30 PM ET. Unconfirmed, because Metricool has lagged by a day before. If Milo finds it missing, the open slot is Mon Dec 28, 7 PM.
 - The 10 TikToks from Dec 18 (7 PM) to Dec 24 have 1 to 92 views each. The five 7 PM posts (humor) got 24 to 92; the five morning product posts got 67, 14, 4, 2 and 1.
 - Handed Mack the row changes for Muse's list.
+
+## Dec 26, 2026 (Reach, Mack's daily run)
+- Daily read: `research/daily/2026-12-26.md`. Couples Valentine sweatshirts have 13 badges of 20; the other four searches have none.
+- Pick for Mon Dec 28: Love Letter Keeper crewneck (front print, Maroon first), the other half of today's listing, then no more new Valentine adult listings until one gets a favorite or an order. Classroom Card tee moves up to Jan 5 at the latest.
+- Asked Bob and Penny to take Santa off the two Big Brother tees (4609447862, 4609448036).
+- No Milo report today (R-1226). The follow-up answers in R-1225 are handled.

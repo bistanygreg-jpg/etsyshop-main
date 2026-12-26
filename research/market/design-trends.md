@@ -4,6 +4,10 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 26 | Couples sweatshirts | Two halves in contrasting colors (green and cream, maroon and sand, navy and grey); small chest motif, initials on the cuff | Shout read Dec 26 | Medium |
+| Dec 26 | Golf sweatshirts | One dry line plus one small drawing on forest or military green, sand or grey | Shout read Dec 26 | Medium |
+| Dec 26 | Big brother tees | Large centered 'Promoted to Big Brother' with Est. year or month, cream or navy; trucks and tractors; none with Santa in what was read | Shout read Dec 26 | Medium |
+| Dec 26 | Teacher Valentine / Easter kids | Smiling hearts or varsity TEACH in pink and red / child's name in bunny letters | Shout read Dec 26 | Medium |
 | Dec 25 | Golf dad shirts | Dry golf-dad line in green ink on ivory or green Comfort Colors; small chest print plus big back print | Shout read Dec 25 | Medium |
 | Dec 25 | Valentine sweatshirts | One centered heart or the word LOVE; red, pink or white; script or distressed varsity | Shout read Dec 25 | Medium |
 | Dec 25 | Big cousin tees | Large centered groovy or varsity lettering, 'Promoted to' plus 'Est 2027' or a month | Shout read Dec 25 | Medium |

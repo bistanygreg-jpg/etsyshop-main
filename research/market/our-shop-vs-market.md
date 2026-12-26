@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 26 | Couples sweatshirts | Society crewneck alone, light colors | Pairs in contrasting colors carry 13 badges | Keeper crewneck in Maroon, Dec 28, plus one pair photo; then no new Valentine adult listing until a favorite or an order | Bob / Penny |
+| Dec 26 | Big Brother tees (2) | Santa print and Christmas title, $26.99 and $20.99 | Year-round wording, median $11.16 | Santa off art and text; prices stay at the floor | Bob / Penny |
 | Dec 25 | Big Cousin toddler tee | "Promoted by Santa", Christmas title, $26.99 | Badged ones are year-round, $7.50-11.99 | Santa off the art and text this week; price stays at the 20% floor | Bob / Penny |
 | Dec 25 | Golf on Etsy | 4 wall prints, no golf clothes (crest line is eBay only) | 6 badged golf shirts, median $26.80 | Winter Rules Society crewneck, front print, Dec 27 | Bob |
 | Dec 25 | Valentine crewneck photo | Sand first | Red, pink and white fill the results | Light Pink on-model as photo 1 before Dec 26 | Bob |

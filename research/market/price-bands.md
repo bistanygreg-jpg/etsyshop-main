@@ -4,6 +4,11 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 26 | Valentine couples sweatshirts | $9.35-28.14, median $19.86 | Badged $15.20-27.99, median $19.97; ours $28.99 each | Shout read Dec 26, Reach count | Medium |
+| Dec 26 | Funny golf sweatshirts | $14.99-36.12, median $26.15 | Ours $28.99 fits | Shout read Dec 26, Reach count | Medium |
+| Dec 26 | Teacher Valentine shirts | $3.70-27.70, median $14.96 | Ours $28.99 (Comfort Colors) | Shout read Dec 26, Reach count | Medium |
+| Dec 26 | Big brother announcement tops | $1.35-24.56, median $11.16 | Ours $20.99 kids, $26.99 toddler, both at the 20% floor | Shout read Dec 26, Reach count | Medium |
+| Dec 26 | Easter shirts for kids | $3.70-23.75, median $9.49 | Egg Hunt draft $20.99 | Shout read Dec 26, Reach count | Medium |
 | Dec 25 | Golf gifts for dad | $5.51-46.00, median $17.70 | Badged clothes $14.28-32.00, median $26.80; ours $28.99 fits near the top | Shout read Dec 25, Reach count | Medium |
 | Dec 25 | Valentine sweatshirts, women | $5.99-29.99, median $15.49 | All 20 on sale; ours $28.99 | Shout read Dec 25, Reach count | Medium |
 | Dec 25 | Galentine's shirts | $5.68-28.50, median $14.85 | Group Chat tee $28.99 is above the page | Shout read Dec 25, Reach count | Medium |

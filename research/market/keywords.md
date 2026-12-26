@@ -4,6 +4,10 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 26 | Read phrases used: funny golf sweatshirt · valentine sweatshirt for couples · teacher valentine shirt · promoted to big brother shirt · easter shirt for kids | Etsy read | Shout read Dec 26 | High |
+| Dec 26 | Searches for Dec 27: pickleball sweatshirt women · funny mom sweatshirt · tooth fairy letter printable · easter egg hunt clues printable · matching couples sweatshirts | daily-pick.md | Reach | – |
+| Dec 26 | Check in Insights: valentine sweatshirt for couples · matching couples sweatshirts · promoted to big brother | – | Reach | – |
+| Dec 26 | "Golf gift for dad" had 14 badges Dec 25, "funny golf sweatshirt" none Dec 26: use gift wording too | Two reads, one day each | Shout reads Dec 25-26 | Low-medium |
 | Dec 25 | Read phrases used: valentines day sweatshirt women · galentines day shirts · kids valentine shirt · golf gift for dad · big cousin toddler shirt | Etsy read | Shout read Dec 25 | High |
 | Dec 25 | Searches for Dec 26: funny golf sweatshirt · valentine sweatshirt for couples · teacher valentine shirt · promoted to big brother shirt · easter shirt for kids | daily-pick.md | Reach | – |
 | Dec 25 | Check in Insights: funny golf sweatshirt · golf gift for dad · promoted to big cousin | – | Reach | – |
