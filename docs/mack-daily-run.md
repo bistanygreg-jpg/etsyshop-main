@@ -61,6 +61,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
 | Dec 27 | Check the AI generator box on the other listings, up to 25 a day (Etsy editor > How It's Made; 4649044161 and 4648470200 are done) | Penny |
 | Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
+| Daily from Dec 27 until answered | Read Printify Help > My Requests (signed in on the Mac) for the answer about Fulfill Engine products on eBay. Then finish the two sweatshirts (`docs/team-run/ebay.md`), and check the title of the Big Brother one no longer says Santa. If there is no answer by Dec 30, tell the owner and plan another supplier for the Jan 1 crewnecks and quarter-zips. Never use Printify's chat: starting it accepts recording terms | Penny |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
 | Dec 30 | Three one-line pitches for the shop | Reach |
 | Dec 30 | Hundred Day Club 4646399068: read version A's views, favourites and orders, then swap in version B (`listings/hundred-day-club.md`) | Penny |
