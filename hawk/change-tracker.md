@@ -28,6 +28,10 @@
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
 | Not live (tried Dec 23) | eBay: front-only Big Brother toddler sweatshirt, $37.99; Printify publish failed, so nothing to measure | none yet | none | |
+| Dec 26 | Big Brother tees: title, tags, description year-round, no Santa; Holiday cleared (Penny) | 4609447862, 4609448036 | Etsy search (promoted to big brother shirt) | |
+| Dec 26 | Title out of keyword-list style; Holiday, Graphic and production partner set on the crewneck (Penny) | 4649044161, 4636331279 | Etsy search (valentine sweatshirt for women; bird watching shirt) | |
+| Dec 26 | Production partner added, so all 78 made-to-order listings have one (Penny) | 4634962026, 4634958363, 4611643362, 4611626909, 4611644710, 4611630609 | Trust and Etsy rules; no traffic change expected | |
+| Dec 26 | eBay: "Orders placed now may arrive after Christmas" taken out (Penny). Photo 1 swap tried on Black Lab Mama, not saved | all 19 eBay listings | eBay conversion | |
 | Dec 14 | Group Chat Society tee published (Galentine's, Comfort Colors; Reach pick Dec 13); Ivory worn hero queued as photo 1 | 4640218575 | Etsy search (galentines gift, best friend shirt), Pinterest | Dec 21 (Hawk): 0 sales; views ? |
 | Dec 14 (queued) | Big Sister keepsake: girl on-model render as photo 1 (Reach image rec + owner's girl-only rule) | 4639971342 | Etsy conversion, social click-through | Dec 21 (Hawk): 0 sales; photo change not confirmed done |
 | Dec 14 (draft) | Personalized Big Brother keepsake sweatshirt built (pair to the Big Sister keepsake; oak leaf + acorn; His name + Year layers); waits for the owner's OK | 6b203251ed8b2e259806b7ba | Etsy search (big brother announcement), sibling pairs | Dec 21 (Hawk): still a draft |

@@ -319,3 +319,7 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
   - Once both are live, Penny links each half in the other's description. Society's text says it "doesn't need a matching second shirt": keep it, or point to the Keeper there.
 - **Pair photo (Reach):** `listings/images/love-letter-crew-pair.jpg`, Society Light Pink beside Keeper Maroon, real Printify renders, "each sold separately". Goes up Dec 28, because Keeper isn't live before that.
 - **Queue:** Winter Rules (Dec 27), Keeper (Dec 28), Classroom Card (by Jan 5), Kitchen Rules, Snack Distribution, Big Brother acorn crest, Egg Hunt (late Jan). Next Santa removals: Big Sister toddler and kids tees (4609447926, 4615009470).
+
+## Dec 26, 2026: Etsy text copied to Printify (Penny, nothing published)
+- Title, description and tags: 6aea9b1240a6113740075848 (Big Brother toddler tee), 6aea8ee3365c19e4ba07e3c9 (Big Brother kids tee). Titles only: 6b1303876089914595015bd2 (Backyard Birding), 6b2d30683f838ad54408f1ed (Love Letter Society crewneck). Prices, sizes and prints unchanged.
+- **"Love Letter Keeper" name check: clear.** Two Etsy searches, no other shop uses it. Bob can publish the crewneck Mon Dec 28.

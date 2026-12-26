@@ -1,19 +1,15 @@
 # Production partner on made-to-order Etsy listings
 
+**Done Dec 26, 2026 (Penny): all 78 made-to-order listings show their partner, read back from Etsy.** The last 6 use a new entry, "Printify Choice" (provider 99, Miami, FL; buyers see "A print-on-demand print shop"). Today's new crewneck 4649044161 was missing its partner and got Monster Digital.
+
 **Dec 25, 2026 (Penny): 71 of 77 made-to-order listings show their partner, all read back.** 65 were set today with Etsy's own Bulk edit > Production partners; 6 already had one. Each partner matches the print provider in Printify. Nothing else on the listings changed in that step. The 10 printables need none.
 
 | Partner in Etsy | Printify provider | Listings |
 |---|---|---|
-| Monster Digital | 29 | 56 |
+| Monster Digital | 29 | 57 |
 | SwiftPOD | 39 | 9 |
 | Fulfill Engine | 217 | 6 |
-
-## Remaining: 6
-
-Printify makes these through "Printify Choice" (provider 99), and Etsy has no partner entry for it. A new entry has to be created first. Not done, because it was outside this task.
-
-- Golf prints: 4611643362, 4611626909, 4611644710, 4611630609
-- Posters: 4634962026 (Big Sister), 4634958363 (Nice List)
+| Printify Choice | 99 | 6 |
 
 ## New listings
 

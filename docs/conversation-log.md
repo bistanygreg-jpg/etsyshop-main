@@ -4,6 +4,15 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-26: Penny and Tally (Mack's run)
+
+- **Done on Etsy (10 listings):** both Big Brother tees no longer name Santa in the text; Love Letter Society crewneck got a plainer title, Holiday, Graphic and production partner; Backyard Birding title; production partner on the last 6, so all 78 made-to-order listings have one. Text copied to Printify, nothing published.
+- **Done on eBay:** "may arrive after Christmas" taken out of all 19 listings. Public pages may show the old text for some hours.
+- **Not done:** eBay photo 1 on Black Lab Mama. eBay refuses to import the person photo from its own server. Nothing saved; a copy outside eBay is ready for the next try (`docs/team-run/ebay.md`).
+- **Found:** kids Big Brother video still shows "Promoted by Santa" (Mack's upload list). Two eBay ads are at 6.5% and 7%, not 5%. Etsy's AI-generator box is unticked on 4649044161 and 4648470200, though their descriptions say AI tools were used; Mack to decide for the whole shop.
+- **Name check:** nobody on Etsy uses "Love Letter Keeper". Bob can publish it Mon Dec 28.
+- **Orders:** none new on Etsy or eBay. Total stays $128.55. Etsy 24 visits in 7 days, 0 from Etsy search.
+
 ## 2026-12-25: Reach, daily market read and Milo's R-1225 (Mack's 1:12 PM run)
 
 - **Market:** golf gifts for dad have the most badges (14 of 20; 6 are clothes, median $26.80). Galentine's and kids Valentine shirts have none yet.

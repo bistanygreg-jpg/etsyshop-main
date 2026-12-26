@@ -19,6 +19,8 @@ Never republish with `images: true` once photos have been changed. Never republi
 
 **Selling limit:** eBay caps the total value listed each month. Read what's left in Seller Hub first and keep at least $300 unused.
 
+**Text change on many listings:** Seller Hub > Active > Bulk edit > Item description > "Find text and replace it" (free; used on 18 listings Dec 26). **Watch for the warning icon: bulk edit drops any size with quantity 0.** Take that listing out of the bulk edit and revise it on its own. Public descriptions can show the old text for hours after a save; check the saved text in Revise.
+
 ## Every Monday
 
 Read Seller Hub > Performance > Traffic for the last 7 days (impressions, click rate, views, sales) and add it to the HQ "Etsy stats" line for Hawk.
@@ -28,9 +30,9 @@ Read Seller Hub > Performance > Traffic for the last 7 days (impressions, click 
 | When | What |
 |---|---|
 | Blocked: Printify support | Front-only Big Brother toddler sweatshirt, $37.99, owner approved Dec 22. Printify product `6b2a727c4ba992c3f6088a1a`. **Not on eBay. Don't press Publish or use the API again until Printify support answers.** Published once from Printify's website on Dec 23, 8:53 AM ET (signed in, eBay store, 15 variants, quantity 1). Still not live 5 minutes later: `external` id empty, no copy in Seller Hub. Exact error, shown before and after the try: "Unexpected error occurred. Please contact support for help." Not the selling limit ($2,397.89 left; Printify said $1,828.04 would remain). **Pattern:** the Personalized Big Sister sweatshirt (`6b1fde13890bdef06d0720bb`) also has an empty eBay id, and both use blueprint 1644 with provider 217 (Fulfill Engine). None of our live eBay listings comes from provider 217. If it goes live later, do steps 1 to 5 above. |
-| Before the Dec 26, 8 PM pin | Black Lab Mama 860226208915: the public page read signed out on Dec 25 still says "Last one" on 11 of 12 size and colour choices, size M Ivory included; Seller Hub shows 23 in all. Not checked: the saved quantity of each size. Read only first. |
-| Now | Put the mockup back as photo 1 on 13 listings, table at the end of this file. |
-| Dec 26 | Take out "Orders placed now may arrive after Christmas" where it still shows. |
+| Next run | Photo 1 on Black Lab Mama only, with the person photo hosted outside eBay (steps at the end of this file). |
+| Next run, read only | Ad rate: 860226277147 shows 6.5% and 860226287196 shows 7%, not 5% (seen Dec 26; the last few listings were not read). Find out why, then set both back to 5%. |
+| When next signed out | Black Lab Mama still says "Last one" signed in (Dec 26). The saved quantities are right: Ivory 3 in every size; Bay S, M, XL, 2XL, 3XL 1 each, L 0; 23 in all. So it is eBay's display. Don't change the quantities. |
 | From Jan 1 | The monthly limit resets. Publish the stitched drafts below as far as the limit allows, at the prices in `CLAUDE.md`, best fits first (black lab and heron). Then raise quantities on the listings still at 1. **The crewneck and quarter-zip drafts use provider 217, which has not published to eBay yet (see the blocked row). Try one of them first, once; the caps and polos use provider 99, which works.** |
 | Jan 1 | Compare views and sales with Dec 18 for the Black Lab titles and the heron polo. Give Hawk the result for the eBay test card (closes Jan 4). |
 
@@ -38,13 +40,17 @@ Read Seller Hub > Performance > Traffic for the last 7 days (impressions, click 
 
 Remove a row when it's done and log it in `hawk/change-tracker.md`.
 
-## eBay: put the mockup back as photo 1 (13 listings, open since Dec 25, for a person or a Mac session that can drag photos)
+## eBay: put the mockup back as photo 1 (13 listings, open since Dec 25)
 
 Penny looked at all 15 wearable listings on Dec 25. 13 lead with a person-wearing-it photo; Classroom Card 860234793989 and 100 Days 860226287196 already lead with the mockup. In eBay's Revise screen the person photo sits alone in "Default photos" and the mockups sit under the colour photos, so there is nothing to reorder until the mockup is also added to "Default photos".
 
-**Tried on the Mac too, Dec 25:** the mockup imports, but eBay ignored 3 tries at dragging it. Nothing was saved; an unsaved revision draft may exist. **Don't drag again. Next try (Penny, Dec 26, on Black Lab Mama only):** inside one unsaved revision, note the person photo's link, take that photo out of "Default photos", add the mockup first, then add the person photo back second. Save only if both photos are there in that order; otherwise leave without saving. If it works, do the other 12. If not, report it once in the brief and stop.
+**Tried Dec 26 (Penny, Black Lab Mama only): not done, nothing saved.** With the person photo taken out, the mockup imports as first photo without dragging. Adding the person photo back failed twice ("Upload failed. Try again."), because its link is on eBay's own server (i.ebayimg.com). The person photo is still photo 1. The other 12 were not tried.
 
-**Steps, each listing:** Revise > Variations > Edit > Default photos > Add > Upload from web > paste the link > Done. Drag it onto the Main slot. The person photo must stay, in slot 2. Save, then check the public page: mockup first, price, free shipping and the 5% ad unchanged. Delete nothing. The link import works (tested on Black Lab Mama, not saved); dragging does not work with the run's Chrome tools. Start with Black Lab Mama, before its Dec 26, 8 PM pin.
+**Next try, Black Lab Mama only:** the same steps with this copy of the person photo, which is not on eBay:
+`https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/images/ebay-black-lab-mama-worn.jpg`
+(checked against eBay's photo Dec 26: same picture.) If it works, put the other 12 person photos in `listings/images/` the same way (files: `/mnt/project-files/ebay-main-photos/`, compare each with the live photo first) and do them. If it fails, report once and stop.
+
+**Steps:** Revise > Variations > Edit > Default photos. Take the person photo out, then Add > Upload from web: the mockup link first, the person photo second. Save only if both are there in that order; otherwise leave without saving. Then check the public page: mockup first, price, free shipping and the ad rate unchanged. Don't drag: it doesn't work with the run's Chrome tools.
 
 The mockup named is the one now in the first slot after the person photos.
 
