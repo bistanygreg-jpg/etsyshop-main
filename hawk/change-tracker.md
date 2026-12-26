@@ -158,6 +158,8 @@
 | Dec 25 | Production partner set on 65 listings (`listings/production-partner-progress.md`) | 71 of 77 made-to-order now show one | None expected; disclosure | |
 | Dec 25 | New listing gate: keyword-list title shortened to "Big Sister Sweatshirt for Toddlers: Est. 2027 Flower Crewneck, Pregnancy Announcement"; tag big sister gift swapped for new baby on the way | 4648470200 | Etsy search clicks; judge Jan 8 | |
 | Dec 25 | NYE kit description: the party-hats sample label can be typed over, hats not included | 4632604539 | Conversion | |
+| Dec 26 | Published Love Letter Society crewneck, $28.99 | 4649044161 | Etsy search (valentine sweatshirt), favorites | |
+| Dec 26 | Santa taken off the print, front and back ("Promoted to Big Brother, Est. 2027"); prices unchanged; text to follow (Penny) | 4609447862, 4609448036 | Etsy search (promoted to big brother), year-round views | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |

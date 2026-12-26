@@ -32,7 +32,7 @@ const photos = {
   // 3. Every colour, worn
   '03-colours': `<style>${base}.g{position:absolute;left:40px;right:40px;top:200px;display:grid;grid-template-columns:repeat(${cfg.colours.length},1fr);gap:20px}
    .g div{height:1600px;overflow:hidden;border-radius:24px;background:#fff;position:relative}.g img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.6);transform-origin:50% 30%}
-   .g span{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-weight:700;font-size:52px;letter-spacing:.15em;color:${P.ink};text-transform:uppercase}</style>
+   .g span{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-weight:700;font-size:52px;letter-spacing:.15em;color:${cfg.darkShirts ? '#F6EBD3' : P.ink};text-transform:uppercase}</style>
    <div style="position:absolute;left:0;right:0;top:70px;text-align:center" class="h"><span style="font-size:90px">${cfg.coloursTitle || cfg.colours.length + ' soft, garment-dyed colours'}</span></div>
    <div class="g">${cfg.colours.map(c => `<div><img src="${A('model_' + c.key + '.jpg')}"><span>${c.label}</span></div>`).join('')}</div>`,
   // 4. Detail + fit

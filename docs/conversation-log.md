@@ -1489,3 +1489,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Pick for Mon Dec 28: Love Letter Keeper crewneck (front print, Maroon first), the other half of today's listing, then no more new Valentine adult listings until one gets a favorite or an order. Classroom Card tee moves up to Jan 5 at the latest.
 - Asked Bob and Penny to take Santa off the two Big Brother tees (4609447862, 4609448036).
 - No Milo report today (R-1226). The follow-up answers in R-1225 are handled.
+
+## Dec 26, 2026 (Bob, Mack's daily run)
+- Published today's one listing: Love Letter Society crewneck, https://www.etsy.com/listing/4649044161 ($28.99 / $32.99 / $34.99).
+- Took Santa off both Big Brother tees (4609447862, 4609448036), front and back; prices unchanged. Penny's exact text changes are in `listings/printify/log.md`.
+- Built the Love Letter Keeper crewneck for Mon Dec 28 (6b30093d0fefbf347206c1c0, unpublished), its worn kit, and the pair photo.
+- **Open:** the kids Big Brother listing had an uploaded photo pack and video naming Santa and Dec 8; new files are queued. Not checked on Etsy (no browser in this job).
