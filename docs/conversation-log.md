@@ -1516,3 +1516,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - **Open:** Love Letter's Etsy video ends on "Link in bio", and it shows two size charts. 10 of 19 public eBay pages still showed the old "after Christmas" line. Mixtape not posted: no built-in browser.
 - Muse's list is written for Dec 27. No Milo report came in today; P-1223 and C-1223 are 3 days old with no result.
 - **Waiting for the owner's yes:** the 2 free Pinterest pins for Dec 28 and 29, 8 PM (`docs/uploads-2026-12-26.md`). The rules file on the Mac still asks for an OK on every post, so they were not scheduled.
+
+## Dec 26, 2026 (shipping, owner's OK)
+- eBay handling time cut from 15 to 7 business days on policy #101267, used by all 19 listings. Black Lab Mama now shows Jan 7-13 (was Jan 14-26).
+- Etsy processing schedule changed to Monday-Friday, no holidays. Black Lab Mama and Book Swap both show Dec 31-Jan 7 right after the change.
+- Real times so far: the Etsy order shipped in 4 days, then took 9 in the mail; the eBay shirt took 7 business days to make.
+- Printify, Etsy and eBay stores: orders go to production after 1 hour (was 24); Order Routing on, exact matches only, max $2.00 extra per item. Reloaded and checked. Owner's OK.

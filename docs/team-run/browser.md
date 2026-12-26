@@ -21,7 +21,7 @@ If the Mac can't be reached, name the uploads and their deadlines under "Needs y
    - Add it to `orders`: `{channel, order, date, amount, item, costed: false}`, amount paid with shipping and without tax.
    - Add the income and costs to `shop/ledger`, marked confirmed or estimate, then set `costed: true`.
    - Update `shop/goal` `salesToDate`, and add one feed line (shop, product, amount).
-   - Check it against its Printify order (product, colour, size, quantity). Read only. A mismatch, or an order still missing from Printify after a day, becomes one HQ approval card.
+   - Check it against its Printify order (product, colour, size, quantity). Read only. A mismatch, or an order still missing from Printify after a day, becomes one HQ approval card. **Orders go to print 1 hour after they arrive (Dec 26; was 24), so a cancellation or address change can only be caught within that hour.** Order routing is on: also check that the order's Printify cost is at most $2.00 per item above normal.
    - **Look again at open orders:** repeat that check for every order marked at risk or mismatched, until it is OK. If a logged order was cancelled or refunded, change its `amount` to what we kept, say so in `item`, and put it in the brief.
    - Never report "no new orders" for a shop you could not read. Say "not read".
    - **Shipping:** for each order Printify shows as shipped, check that Etsy or eBay shows the same tracking number and ship date. Read only: never enter tracking or complete an order, because that can stop Printify's own fulfilment. Flag an order that is past its ship-by date. A mismatch becomes one HQ to-do for the owner, with no order number in the repo.
