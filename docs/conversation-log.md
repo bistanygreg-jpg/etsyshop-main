@@ -8,8 +8,8 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 - **Done on Etsy (10 listings):** both Big Brother tees no longer name Santa in the text; Love Letter Society crewneck got a plainer title, Holiday, Graphic and production partner; Backyard Birding title; production partner on the last 6, so all 78 made-to-order listings have one. Text copied to Printify, nothing published.
 - **Done on eBay:** "may arrive after Christmas" taken out of all 19 listings. Public pages may show the old text for some hours.
-- **Not done:** eBay photo 1 on Black Lab Mama. eBay refuses to import the person photo from its own server. Nothing saved; a copy outside eBay is ready for the next try (`docs/team-run/ebay.md`).
-- **Found:** kids Big Brother video still shows "Promoted by Santa" (Mack's upload list). Two eBay ads are at 6.5% and 7%, not 5%. Etsy's AI-generator box is unticked on 4649044161 and 4648470200, though their descriptions say AI tools were used; Mack to decide for the whole shop.
+- **Done later the same run:** the product mockup is photo 1 again on all 13 eBay listings, person photos after it (method: `docs/team-run/ebay.md`). Two eBay ads set back to 5%; all 19 now read 5%. Etsy's AI-generator box ticked on 4649044161 and 4648470200; the other listings from Dec 27, 25 a day.
+- **Found:** kids Big Brother video still shows "Promoted by Santa" (Mack's upload list).
 - **Name check:** nobody on Etsy uses "Love Letter Keeper". Bob can publish it Mon Dec 28.
 - **Orders:** none new on Etsy or eBay. Total stays $128.55. Etsy 24 visits in 7 days, 0 from Etsy search.
 

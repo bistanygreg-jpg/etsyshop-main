@@ -55,10 +55,9 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 26 | Production partner on the last 6 made-to-order listings (4 golf prints, 2 posters). They need a new "Printify Choice" entry in Etsy; 71 of 77 are done (`listings/production-partner-progress.md`). If Etsy asks for new terms, stop and put it in the brief | Penny |
 | Dec 26 | Publish the Love Letter Society crewneck 6b2d30683f838ad54408f1ed as the one listing. Its photos then go on the Mac upload list (rows in `listings/etsy-upload-queue.md`) | Bob, Mack |
-| Dec 26 | eBay photo 1 on 13 listings, new method without dragging (`docs/team-run/ebay.md`), Black Lab Mama first, before its 8 PM pin | Penny |
 | Dec 27 | Publish the Winter Rules Society golf crewneck 6b2eb84fb91f20367a0615f2 as the one listing | Bob |
+| Dec 27 | Check the AI generator box on the other listings, up to 25 a day (Etsy editor > How It's Made; 4649044161 and 4648470200 are done) | Penny |
 | Dec 26 | No more Christmas posts; New Year's kit leads | Shout |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
 | Dec 30 | Three one-line pitches for the shop | Reach |

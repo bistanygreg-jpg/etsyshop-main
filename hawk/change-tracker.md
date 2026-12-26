@@ -31,7 +31,10 @@
 | Dec 26 | Big Brother tees: title, tags, description year-round, no Santa; Holiday cleared (Penny) | 4609447862, 4609448036 | Etsy search (promoted to big brother shirt) | |
 | Dec 26 | Title out of keyword-list style; Holiday, Graphic and production partner set on the crewneck (Penny) | 4649044161, 4636331279 | Etsy search (valentine sweatshirt for women; bird watching shirt) | |
 | Dec 26 | Production partner added, so all 78 made-to-order listings have one (Penny) | 4634962026, 4634958363, 4611643362, 4611626909, 4611644710, 4611630609 | Trust and Etsy rules; no traffic change expected | |
-| Dec 26 | eBay: "Orders placed now may arrive after Christmas" taken out (Penny). Photo 1 swap tried on Black Lab Mama, not saved | all 19 eBay listings | eBay conversion | |
+| Dec 26 | eBay: "Orders placed now may arrive after Christmas" taken out (Penny) | all 19 eBay listings | eBay conversion | |
+| Dec 26 | eBay: product mockup back as photo 1, person photos after it (Penny; reverses the Dec 22 change) | 13 eBay listings: 860226208915, 860226277147, 860245303057, 860226291348, 860234788350, 860234792810, 860234791450, 860234790519, 860234789570, 860226270426, 860226265579, 860226259943, 860226290282 | eBay click-through (compare Jan 9) | |
+| Dec 26 | eBay ad rate back to the approved 5%, from 6.5% and 7% (Penny) | 860226277147, 860226287196 | eBay ad fees per sale | |
+| Dec 26 | Etsy "An AI generator" box ticked, to match our disclosure (Penny) | 4649044161, 4648470200 | Trust and Etsy rules; no traffic change expected | |
 | Dec 14 | Group Chat Society tee published (Galentine's, Comfort Colors; Reach pick Dec 13); Ivory worn hero queued as photo 1 | 4640218575 | Etsy search (galentines gift, best friend shirt), Pinterest | Dec 21 (Hawk): 0 sales; views ? |
 | Dec 14 (queued) | Big Sister keepsake: girl on-model render as photo 1 (Reach image rec + owner's girl-only rule) | 4639971342 | Etsy conversion, social click-through | Dec 21 (Hawk): 0 sales; photo change not confirmed done |
 | Dec 14 (draft) | Personalized Big Brother keepsake sweatshirt built (pair to the Big Sister keepsake; oak leaf + acorn; His name + Year layers); waits for the owner's OK | 6b203251ed8b2e259806b7ba | Etsy search (big brother announcement), sibling pairs | Dec 21 (Hawk): still a draft |
