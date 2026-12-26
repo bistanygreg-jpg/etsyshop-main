@@ -1528,3 +1528,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - The two Fulfill Engine sweatshirts (6b2a727c4ba992c3f6088a1a, 6b1fde13890bdef06d0720bb) still have no eBay id. No record that Printify support was ever contacted; the owner has a card asking to send them a message. The 8 stitched crewnecks and quarter-zips for January use the same supplier.
 - The Big Brother one's Printify title still says "Promoted by Santa": fix it before it goes live.
 - Sent, with the owner's OK: one request to Printify support about the two Fulfill Engine sweatshirts (help center form, topic Publishing Issues, eBay). My Requests was empty before, so support had never been contacted.
+- The owner said yes to the pins at 4:26 PM: golf humor (Mon Dec 28) and Love Letter pair (Tue Dec 29), both 8 PM, are scheduled on Pinterest and checked after a reload. Alt text entered, not re-readable there.
