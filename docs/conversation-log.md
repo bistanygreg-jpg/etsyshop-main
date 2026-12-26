@@ -1508,3 +1508,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 26, 2026 (Reel, Mack's daily run)
 - Built one TikTok for Tue Dec 29, 7 PM: `social/reels-v2/winterrules/` (Winter Rules golf crewneck, "Winter golf. The course is my living room rug.", 9.2 s, gate 8/8). Row at the end of `social/TIKTOK_reels-v2_pack.md`; it needs the Etsy listing number and a $28.99 check after Dec 27, then goes to Muse's list.
 - All TikToks of Dec 18 to 24 are under 150 views, so none of their hooks is reused; new videos carry one joke through one action and show the product by 2 s.
+
+## Dec 26, 2026 (Mack, 1:12 PM daily run)
+- All daily steps ran. 0 new orders; $128.55 of $1,000; 24 visits in 7 days (Dec 20 to 26), 0 from Etsy search.
+- From the Mac, each checked after a reload: Love Letter crewneck 4649044161 got its photos and video, the kids Big Brother tee 4609448036 its new video (the Santa one is gone) and 10 photos, the toddler Big Brother tee 4609447862 its back photo.
+- eBay: the mockup is photo 1 again on all 13 listings, and all 19 ads are at 5%.
+- **Open:** Love Letter's Etsy video ends on "Link in bio", and it shows two size charts. 10 of 19 public eBay pages still showed the old "after Christmas" line. Mixtape not posted: no built-in browser.
+- Muse's list is written for Dec 27. No Milo report came in today; P-1223 and C-1223 are 3 days old with no result.
