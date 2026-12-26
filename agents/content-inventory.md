@@ -365,3 +365,11 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Dec 26 to Jan 3, all packs: no Christmas product post, no sale named, no "12 pages", hats or crowns in any row or caption. `nye-early` checked at 6 points in the video: 6 pages, $5.99.
 - **Repeat caught:** `nye-zoomin.jpg` (Dec 31) is the same file as `01-zoomin-nye.jpg` (Dec 26). Dec 31 now uses `listings/nye-kit-photos/03.jpg` ("Type their name. Print. Done."). `listings/nye-kit-photos/01` to `04` all show the real 6 pages and are safe for posts.
 - **New assets:** `listings/worn-kit/big-sister-bloom/` (front-only Big Sister toddler sweatshirt, $29.99) and `listings/worn-kit/love-letter-crew/` (Love Letter Society crewneck, planned Dec 26). Each has 5 photos at 2000x2000 (00, 01, 03, 04, 05; no 02 because the back is plain) and an 11 s video, 1080x1920. Real Printify renders, girl model only on Big Sister. Both products are plain-backed. Promote each only once it is live. The Mac uploads are queued.
+
+## Dec 26 (Archie)
+- Dropbox: `shirts-and-posters/` empty, no new files. Metricool Dec 24 to Jan 16: nothing scheduled.
+- **Every image and video dated Dec 26 to Jan 3 opened** (Meta, Pinterest, TikTok): no Christmas, Santa or sale in any picture, video or caption; New Year's kit 6 pages, $5.99. `social/humor-pins/14-golf-nohat.jpg` is clean.
+- **Caught in Mixtape:** the catch-up rule could still have posted `vcr-timer` (holiday special, date 12/24) and `christmas-eve-awake`. Both are on hold until next December. `catalog-circle` lost its Christmas hashtag. Safe to post: `catalog-circle`, `cartridge-blow`, `dialup-phone`, `tape-pencil`, `vhs-rewind`, `snow-day`, `cd-burn`.
+- Never use `social/humor-pins/14-golf.jpg` or `14-golf-tiktok.mp4` until next December (Santa hat).
+- TikTok `nye-early` (Dec 26, 10 AM): not in Metricool at 1:30 PM ET. Metricool has lagged by a day before, so this is unconfirmed, not missed.
+- TikTok views in Metricool (posted, ET): Dec 18 7 PM 41, Dec 19 10 AM 67, Dec 19 7 PM 92, Dec 20 7 PM 68, Dec 21 10 AM 14, Dec 21 7 PM 24, Dec 22 10 AM 4, Dec 23 10 AM 2, Dec 23 7 PM 92, Dec 24 9 AM 1. All under 150.

@@ -1476,3 +1476,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Two pins need a Mac upload (Dec 28 and Dec 29, 8 PM): `docs/uploads-2026-12-26.md`.
 - Etsy, Dec 20 to 26: 24 visits, 0 orders, 0 from Etsy search. Bestseller read 100 of 100: "valentine sweatshirt for couples" has 13 badges of 20; the other four searches have none.
 - **Open:** our two Big Brother tees (4609447862, 4609448036) still have Christmas in the title, and the toddler one shows a "Promoted by Santa" front.
+
+## Dec 26, 2026 (Archie, Mack's daily run: content check)
+- Opened every image and video dated Dec 26 to Jan 3: no Christmas, Santa or sale. Shout's new golf image is clean.
+- Mixtape: the catch-up rule could still have posted two Christmas videos (`vcr-timer`, `christmas-eve-awake`). Both are on hold until next December; one Christmas hashtag swapped on `catalog-circle`.
+- Today's 10 AM TikTok (`nye-early`) is not in Metricool as of 1:30 PM ET. Unconfirmed, because Metricool has lagged by a day before. If Milo finds it missing, the open slot is Mon Dec 28, 7 PM.
+- The 10 TikToks from Dec 18 (7 PM) to Dec 24 have 1 to 92 views each. The five 7 PM posts (humor) got 24 to 92; the five morning product posts got 67, 14, 4, 2 and 1.
+- Handed Mack the row changes for Muse's list.

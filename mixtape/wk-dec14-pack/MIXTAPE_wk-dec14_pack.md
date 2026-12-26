@@ -28,13 +28,13 @@ If a day is missed, post the oldest unposted row next. Each video has the voice 
 
 **Mon, catalog-circle:**
 1993: the big toy catalog shows up and you circle everything. In pen. So nobody could argue 🖊️📖 What did you circle first? AI voice.
-#90snostalgia #90skids #christmasmemories #toycatalog #takemeback
+#90snostalgia #90skids #childhoodmemories #toycatalog #takemeback
 
 **Wed, cartridge-blow:**
 1996: the game won't load, so you blow on it and try again 🎮💨 Did that ever actually work, or did we just believe it did? AI voice.
 #90snostalgia #retrogaming #90skids #childhoodmemories #takemeback
 
-**Fri, vcr-timer:**
+**Fri, vcr-timer:** *(Archie, Dec 26: HOLD until next December. The video shows a holiday special and the date 12/24.)*
 1995: the holiday special is on at eight, and you set the VCR timer twice to be safe 📼⏰ What did it end up taping instead? AI voice.
 #90snostalgia #vcr #90skids #christmasmemories #takemeback
 

@@ -20,8 +20,10 @@ Fully animated (CSS motion, no photos, no slow zooms). Longest run of near-ident
 | Wed Dec 23 | `wk-dec21-pack/answering-machine/mixtape-answering-machine.mp4` (11 s) | none | no |
 | Thu Dec 24 | `wk-dec21-pack/christmas-eve-awake/mixtape-christmas-eve-awake.mp4` (11 s, Christmas Eve) | none | no |
 | Fri Dec 25 | `wk-dec21-pack/polaroid-shake/mixtape-polaroid-shake.mp4` (11 s) | none | no |
-| Sat Dec 26 | oldest unposted wk-dec14 video (catalog-circle, cartridge-blow, vcr-timer, dialup-phone), else oldest unposted wk-dec7 video, else skip | none | no |
+| Sat Dec 26 | oldest unposted wk-dec14 video (catalog-circle, cartridge-blow, dialup-phone; **not vcr-timer**), else oldest unposted wk-dec7 video, else skip | none | no |
 | Sun Dec 27 | next unposted from the same list, else skip | none | no |
+
+**Archie, Dec 26: hold two videos until next December, even if unposted: `christmas-eve-awake` (Christmas Eve) and wk-dec14 `vcr-timer` (holiday special, timer set for 12/24). The catch-up rule skips them.**
 
 If a day is missed, post the oldest unposted row next (catch-up rule). Voice is built in (Kokoro af_nicole) with burned-in captions: **turn on "AI-generated content"** and add no TikTok sound. Covers: `cover.jpg` in each folder. Older captions: `../wk-dec14-pack/MIXTAPE_wk-dec14_pack.md`, `../wk-dec7-pack/MIXTAPE_wk-dec7_pack.md`.
 
