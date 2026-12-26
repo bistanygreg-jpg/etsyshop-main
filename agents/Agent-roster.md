@@ -274,3 +274,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-26 Archie (Mack's run): Dropbox and calendar empty; every Dec 26 to Jan 3 image and video opened, all clean; 2 Christmas Mixtape videos put on hold; today's 10 AM TikTok unconfirmed in Metricool; Muse list changes sent to Mack.
 - 2026-12-26 Reach (Mack's run): daily read; Love Letter Keeper crewneck to Bob for Dec 28; Santa off the two Big Brother tees (Bob, Penny); pair photo; golf humor video for Dec 29, 7 PM; no Milo report today, R-1225 follow-ups handled.
 - 2026-12-26 Bob (Mack's run): published Love Letter Society crewneck (4649044161); Santa off both Big Brother tees (Penny: text today); built Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 for Dec 28 with pair photo; kids Big Brother photo pack rebuilt (upload).
+- 2026-12-26 Reel (Mack's run): Winter Rules golf video for Tue Dec 29, 7 PM (`social/reels-v2/winterrules/`, 8/8); waits for the listing number.

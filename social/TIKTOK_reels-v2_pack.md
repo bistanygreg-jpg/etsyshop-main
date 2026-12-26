@@ -281,3 +281,18 @@ Same product, price, voice, keyword and 10 AM slot; two hooks (the pictures and 
 - **A, Sat Dec 26:** "Midnight is at 8 PM this year." (`nye-early`, 12 s)
 - **B, Wed Dec 30:** "Kids' New Year's Eve party. Planned today." (`nye-today`, 9 s)
 - **Read at 48 h:** A on Mon Dec 28, B on Fri Jan 1: views and average watch time from Milo. Under 150 views, retire that hook; over 500, make up to 3 variations. B runs closer to the day, so treat a small gap as a hint only.
+
+
+## Dec 26 build (Reel): Winter Rules golf crewneck for Tue Dec 29, 7 PM, READY TO POST once the listing is live
+
+Mack: **add listing number and check price $28.99 once live** (Bob publishes Printify 6b2eb84fb91f20367a0615f2 on Sun Dec 27), then copy this row into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, Milo posts, AI-generated label on. Reach's Dec 26 promotion rec.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Tue Dec 29, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/winterrules/winterrules-tiktok.mp4 | Golf gift for dad, because the course is my living room rug. ⛳ The mug is the hole. The coffee is a water hazard. The Winter Rules Society crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #golf #golfhumor #golfgifts #golfdad #golfsweatshirt | Etsy listing [NUMBER, add after Dec 27] is live and shows $28.99. If not, don't post |
+
+- 9.2 s, cover `winterrules-cover.jpg`, contact sheet `winterrules-contact.jpg`, source `winterrules/build.py`. The ball clips the tipped mug, rolls past the sweatshirt and lands in a full coffee while the stroke count climbs to 9. Sweatshirts (Sand, Ash) are real Printify renders.
+
+**Gate, winterrules:** 1 "Winter golf. The course is my living room rug." readable, ball rolling from frame 1 ✓ · 2 the putt first, sweatshirt on screen by 2 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "golf gift for dad" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 5 frames (0.17 s) ✓ · 6 9.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no Christmas, no sale ✓ → **8/8**. All 276 frames viewed.
+
+**What changes because of the numbers (Dec 18 to 24: every post 1 to 92 views, under the 150 kill line):** no hook from those posts is reused, and new videos tell one joke through one action, with the product on screen by 2 s. Evening humor (24 to 92) did better than morning product posts (1 to 67), but time and type changed together, so that is only a hint. Read this one at 48 h, Thu Dec 31, 7 PM.

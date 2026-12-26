@@ -1495,3 +1495,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Took Santa off both Big Brother tees (4609447862, 4609448036), front and back; prices unchanged. Penny's exact text changes are in `listings/printify/log.md`.
 - Built the Love Letter Keeper crewneck for Mon Dec 28 (6b30093d0fefbf347206c1c0, unpublished), its worn kit, and the pair photo.
 - **Open:** the kids Big Brother listing had an uploaded photo pack and video naming Santa and Dec 8; new files are queued. Not checked on Etsy (no browser in this job).
+
+## Dec 26, 2026 (Reel, Mack's daily run)
+- Built one TikTok for Tue Dec 29, 7 PM: `social/reels-v2/winterrules/` (Winter Rules golf crewneck, "Winter golf. The course is my living room rug.", 9.2 s, gate 8/8). Row at the end of `social/TIKTOK_reels-v2_pack.md`; it needs the Etsy listing number and a $28.99 check after Dec 27, then goes to Muse's list.
+- All TikToks of Dec 18 to 24 are under 150 views, so none of their hooks is reused; new videos carry one joke through one action and show the product by 2 s.
