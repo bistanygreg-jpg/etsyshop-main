@@ -1522,3 +1522,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Etsy processing schedule changed to Monday-Friday, no holidays. Black Lab Mama and Book Swap both show Dec 31-Jan 7 right after the change.
 - Real times so far: the Etsy order shipped in 4 days, then took 9 in the mail; the eBay shirt took 7 business days to make.
 - Printify, Etsy and eBay stores: orders go to production after 1 hour (was 24); Order Routing on, exact matches only, max $2.00 extra per item. Reloaded and checked. Owner's OK.
+
+## Dec 26, 2026 (Mack, 4:20 PM, owner asked about eBay)
+- The old "after Christmas" line is gone from all 19 public eBay descriptions (each reloaded). It was eBay's cache.
+- The two Fulfill Engine sweatshirts (6b2a727c4ba992c3f6088a1a, 6b1fde13890bdef06d0720bb) still have no eBay id. No record that Printify support was ever contacted; the owner has a card asking to send them a message. The 8 stitched crewnecks and quarter-zips for January use the same supplier.
+- The Big Brother one's Printify title still says "Promoted by Santa": fix it before it goes live.
