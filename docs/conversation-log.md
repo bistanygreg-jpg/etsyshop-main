@@ -1469,3 +1469,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - From the Mac: Big Sister sweatshirt 4648470200 got 5 photos and its video; Big Cousin tee 4614211984 got its new back photo. Both checked after a reload.
 - **Not done:** the mockup as photo 1 on 13 eBay listings (eBay ignored dragging on the Mac too; a method without dragging is in `docs/team-run/ebay.md` for Dec 26). Mixtape not posted: the Claude app's built-in browser is not signed in to TikTok.
 - Muse's list is written for Dec 26. Milo answered R-1225 and both follow-ups: nobody in its open groups asked for Valentine shirts, so those posts test a guess. P-1223, C-1223, T-1224 and X-1224 have no report yet.
+
+## Dec 26, 2026 (Shout, Mack's daily run, first pass)
+- Pinterest: the New Year's Eve pin of 9 AM is live with the right link; Black Lab Mama (tonight, 8 PM) and the second New Year's Eve pin (Dec 27, 9 AM) are scheduled. No messages. 10 saves, no warnings.
+- The Dec 28 golf humor image showed a Santa hat. Made `social/humor-pins/14-golf-nohat.jpg` and pointed the humor job and Muse's list at it.
+- Two pins need a Mac upload (Dec 28 and Dec 29, 8 PM): `docs/uploads-2026-12-26.md`.
+- Etsy, Dec 20 to 26: 24 visits, 0 orders, 0 from Etsy search. Bestseller read 100 of 100: "valentine sweatshirt for couples" has 13 badges of 20; the other four searches have none.
+- **Open:** our two Big Brother tees (4609447862, 4609448036) still have Christmas in the title, and the toddler one shows a "Promoted by Santa" front.
