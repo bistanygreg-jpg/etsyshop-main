@@ -1515,3 +1515,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - eBay: the mockup is photo 1 again on all 13 listings, and all 19 ads are at 5%.
 - **Open:** Love Letter's Etsy video ends on "Link in bio", and it shows two size charts. 10 of 19 public eBay pages still showed the old "after Christmas" line. Mixtape not posted: no built-in browser.
 - Muse's list is written for Dec 27. No Milo report came in today; P-1223 and C-1223 are 3 days old with no result.
+- **Waiting for the owner's yes:** the 2 free Pinterest pins for Dec 28 and 29, 8 PM (`docs/uploads-2026-12-26.md`). The rules file on the Mac still asks for an OK on every post, so they were not scheduled.
