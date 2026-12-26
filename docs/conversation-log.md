@@ -1469,3 +1469,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - From the Mac: Big Sister sweatshirt 4648470200 got 5 photos and its video; Big Cousin tee 4614211984 got its new back photo. Both checked after a reload.
 - **Not done:** the mockup as photo 1 on 13 eBay listings (eBay ignored dragging on the Mac too; a method without dragging is in `docs/team-run/ebay.md` for Dec 26). Mixtape not posted: the Claude app's built-in browser is not signed in to TikTok.
 - Muse's list is written for Dec 26. Milo answered R-1225 and both follow-ups: nobody in its open groups asked for Valentine shirts, so those posts test a guess. P-1223, C-1223, T-1224 and X-1224 have no report yet.
+
+## Dec 26, 2026 (shipping, owner's OK)
+- eBay handling time cut from 15 to 7 business days on policy #101267, used by all 19 listings. Black Lab Mama now shows Jan 7-13 (was Jan 14-26).
+- Etsy processing schedule changed to Monday-Friday, no holidays. Black Lab Mama and Book Swap both show Dec 31-Jan 7 right after the change.
+- Real times so far: the Etsy order shipped in 4 days, then took 9 in the mail; the eBay shirt took 7 business days to make.
+- Open: Printify Order Routing not checked, because Printify is signed out in the Mac's Chrome.
