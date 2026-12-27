@@ -4,6 +4,12 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 27 | Matching couples sweatshirts | $9.00-34.97, median $21.62 | Badged $15.20-34.97; ours $28.99 each | Shout read Dec 27, Reach count | Medium |
+| Dec 27 | Pickleball sweatshirts, women | $10.32-43.00, median $24.49 | Badged $24.99 and $26.00; ours would be $28.99 | Shout read Dec 27, Reach count | Medium |
+| Dec 27 | Funny mom sweatshirts | $8.39-41.25, median $14.99 | Badged up to $23.78; $28.99 is above 19 of 20 | Shout read Dec 27, Reach count | Medium |
+| Dec 27 | Tooth fairy letters | $0.99-4.12, median $2.70 (ours left out) | Ours $4.99, the highest | Shout read Dec 27, Reach count | Medium |
+| Dec 27 | Easter clue printables | $1.82-7.99, median $3.50 | Ours planned at $4.99, 6 pages | Shout read Dec 27, Reach count | Medium |
+| Dec 27 | Our 2 posters, Fine Art paper option | $24.99, cost $18.73 | Under the 20% floor ($27.99); Penny raises that option only | Printify API | High |
 | Dec 26 | Valentine couples sweatshirts | $9.35-28.14, median $19.86 | Badged $15.20-27.99, median $19.97; ours $28.99 each | Shout read Dec 26, Reach count | Medium |
 | Dec 26 | Funny golf sweatshirts | $14.99-36.12, median $26.15 | Ours $28.99 fits | Shout read Dec 26, Reach count | Medium |
 | Dec 26 | Teacher Valentine shirts | $3.70-27.70, median $14.96 | Ours $28.99 (Comfort Colors) | Shout read Dec 26, Reach count | Medium |

@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 27 | Etsy | 80 of 99 results (ours left out) show a sale; Easter clues only 9 of 20. We don't copy it | Shout read Dec 27, Reach count | High |
+| Dec 27 | Pinterest (ours) | 15 saves: 10 Valentine traditions with kids, 5 first lost tooth; 0 visits from Pinterest in 7 days | HQ (Shout) | High (small numbers) |
 | Dec 25 | Etsy | 87 of 98 results (ours left out) show a sale; we don't copy it | Shout read Dec 25, Reach count | High |
 | Dec 25 | Pinterest (ours) | 10 saves: 6 New Year's with kids, 3 golf dad, 1 big sister | HQ (Shout) | High (small numbers) |
 | Dec 24 | Etsy | 85 of 94 results (ours left out) show a sale; we don't copy it | Shout read Dec 24, Reach count | High |

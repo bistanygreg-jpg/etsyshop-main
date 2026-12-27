@@ -4,6 +4,9 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 27 | Funny mom sweatshirts | One dry line or one animal; military green, sand, grey | Shout read Dec 27 | Medium |
+| Dec 27 | Pickleball sweatshirts | Script word with a small heart, retro stripes, small embroidered crossed paddles; cream, green, navy, grey | Shout read Dec 27 | Medium |
+| Dec 27 | Easter clue printables | A numbered promise, an age range and a story hook | Shout read Dec 27 | Medium |
 | Dec 26 | Couples sweatshirts | Two halves in contrasting colors (green and cream, maroon and sand, navy and grey); small chest motif, initials on the cuff | Shout read Dec 26 | Medium |
 | Dec 26 | Golf sweatshirts | One dry line plus one small drawing on forest or military green, sand or grey | Shout read Dec 26 | Medium |
 | Dec 26 | Big brother tees | Large centered 'Promoted to Big Brother' with Est. year or month, cream or navy; trucks and tractors; none with Santa in what was read | Shout read Dec 26 | Medium |

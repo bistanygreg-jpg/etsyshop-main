@@ -4,6 +4,10 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 27 | Read phrases used: pickleball sweatshirt women · funny mom sweatshirt · tooth fairy letter printable · easter egg hunt clues printable · matching couples sweatshirts | Etsy read | Shout read Dec 27 | High |
+| Dec 27 | Searches for Dec 28: big brother shirt toddler · big sister announcement · coach gift basketball · scavenger hunt clues printable · book club sweatshirt | daily-pick.md | Reach | – |
+| Dec 27 | Check in Insights: funny mom sweatshirt · tooth fairy letter · big sister announcement | – | Reach | – |
+| Dec 27 | Easter: put "scavenger hunt clues" early (183 searches, High) beside "easter egg hunt clues" (177, Very low) | Insights | Penny, Dec 24 | Medium |
 | Dec 26 | Read phrases used: funny golf sweatshirt · valentine sweatshirt for couples · teacher valentine shirt · promoted to big brother shirt · easter shirt for kids | Etsy read | Shout read Dec 26 | High |
 | Dec 26 | Searches for Dec 27: pickleball sweatshirt women · funny mom sweatshirt · tooth fairy letter printable · easter egg hunt clues printable · matching couples sweatshirts | daily-pick.md | Reach | – |
 | Dec 26 | Check in Insights: valentine sweatshirt for couples · matching couples sweatshirts · promoted to big brother | – | Reach | – |

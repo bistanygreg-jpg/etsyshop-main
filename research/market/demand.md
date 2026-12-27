@@ -2,16 +2,21 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 26)
-- **Rising:** golf gifts for dad (14 of 20 badged Dec 25, partly Christmas buying); book club sweatshirts (13 of 20 badged Dec 23); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23 and 13 of 20 Dec 26, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
+## Summary (updated Dec 27)
+- **Rising:** golf gifts for dad (14 of 20 badged Dec 25, partly Christmas buying); book club sweatshirts (13 of 20 badged Dec 23); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23, 13 Dec 26, 15 Dec 27, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
 - **Testing:** Hundred Day Club parent vs teacher; embroidered crest gifts on eBay (Heron polo live Dec 18; 15 drafts wait for Jan 1).
-- **Steady:** family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
-- **Fading:** "Santa" reveal wording (Dec 25: badged cousin tees are all year-round); shirts for Christmas delivery; Christmas printables since HOLIDAY20 ended Dec 23. 100th day (Dec 22), classroom Valentine and black lab dad (Dec 23) show no badges yet; Galentine's and kids Valentine shirts also none on Dec 25. Funny golf sweatshirts, teacher Valentine, big brother announcement and Easter kids shirts: none on Dec 26.
+- **Steady:** tooth fairy letters (11 of 20 badged Dec 27, median $2.70); funny mom sweatshirts (5 of 20, median $14.99); family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
+- **Fading:** "Santa" reveal wording (Dec 25: badged cousin tees are all year-round); shirts for Christmas delivery; Christmas printables since HOLIDAY20 ended Dec 23. 100th day (Dec 22), classroom Valentine and black lab dad (Dec 23) show no badges yet; Galentine's and kids Valentine shirts also none on Dec 25. Funny golf sweatshirts, teacher Valentine, big brother announcement and Easter kids shirts: none on Dec 26; Easter clue printables none on Dec 27 (early season).
 - **Confirmed (2+ weeks):** Etsy Search brings us almost nothing (Dec 1–22); visits come from social, Google, direct and eBay.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 27 | Matching couples sweatshirts | 15 of 20 Bestseller / Popular now, third read in a row (14, 13, 15) | Shout read Dec 27 | Medium |
+| Dec 27 | Tooth fairy letter printables | 11 of 20 badged, at $1.09-4.00; evergreen | Shout read Dec 27 | Medium |
+| Dec 27 | Funny mom / pickleball sweatshirts | 5 and 2 of 20 badged | Shout read Dec 27 | Medium |
+| Dec 27 | Easter egg hunt clues | No badges; 14 of 20 about a day old by listing number (sellers arriving, not proof of buyers) | Shout read Dec 27 | Low-medium |
+| Dec 27 | Our shop | 29 visits, 0 orders Dec 21-27, Etsy Search 1, direct 12; Big Sister poster 10 views | HQ (Shout) | High |
 | Dec 26 | Valentine sweatshirts for couples | 13 of 20 Bestseller / Popular now (14 of 20 on Dec 23); mostly embroidered and personalized | Shout read Dec 26 | Medium |
 | Dec 26 | Funny golf sweatshirts; teacher Valentine shirts; promoted to big brother; Easter shirts for kids | No badges in any; early season for the last | Shout read Dec 26 | Medium |
 | Dec 26 | Valentine clothes, kids' Valentine shirts | Nobody asking in open groups; couples groups closed | Milo R-1225 follow-ups | Low-medium |

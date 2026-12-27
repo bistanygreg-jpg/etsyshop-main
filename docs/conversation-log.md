@@ -1542,3 +1542,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - The Dec 26 Black Lab Mama posts do not show on Instagram or Facebook in Metricool. The Jan 1 Date Night post would repeat Dec 22 and 24, so Mack got a swap: Black Lab Mama in the Jan 1 slot.
 - Two more pins (Jan 2 and 3) are ready in `docs/uploads-2026-12-27.md`, so one Mac session covers three.
 - CLAUDE.md needed no change.
+
+## Dec 27, 2026 (Reach, Mack's daily run)
+- Market read: couples sweatshirts 15 badges of 20 (third read in a row), tooth fairy letters 11, funny mom 5, pickleball 2, Easter clues 0.
+- Recommended: Easter clues Mon Jan 4 instead of Jan 18 (eRank's 8 to 12 week window opens Jan 3; Jan 18 would not be late). Mack decides.
+- Date conflict found: Jan 5 is the float kit's day, so the Classroom Card kids tee goes out Dec 29.
+- The Jan 11 row "Tooth Fairy add-on listed" conflicts with the board's Dec 13 rule. The Dec 22 brief already chose to add the pages to the live kit.
+- Our most viewed listing, the Big Sister poster 4634962026, still says Santa in its art and text; sent to Bob and Penny.
+- No new Milo report (R-1226 and R-1227 not in the repo, uploads or project chat).

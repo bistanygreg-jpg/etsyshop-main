@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 27 | Big Sister poster (most viewed, 10) | "Santa promoted me", Christmas title | Sibling results are year-round | Santa off art and text now; Fine Art option to $27.99 | Bob / Penny |
+| Dec 27 | Tooth Fairy kit | $4.99, highest of 20 | Median $2.70, 11 badged | Add the 6 finished add-on pages to the live kit; keep the price | Penny / Bob |
+| Dec 27 | Easter clues | Built, planned Jan 18 | 14 of 20 about a day old, no badges | List Mon Jan 4 (8 to 12 week window opens Jan 3) | Mack / Bob |
 | Dec 26 | Couples sweatshirts | Society crewneck alone, light colors | Pairs in contrasting colors carry 13 badges | Keeper crewneck in Maroon, Dec 28, plus one pair photo; then no new Valentine adult listing until a favorite or an order | Bob / Penny |
 | Dec 26 | Big Brother tees (2) | Santa print and Christmas title, $26.99 and $20.99 | Year-round wording, median $11.16 | Santa off art and text; prices stay at the floor | Bob / Penny |
 | Dec 25 | Big Cousin toddler tee | "Promoted by Santa", Christmas title, $26.99 | Badged ones are year-round, $7.50-11.99 | Santa off the art and text this week; price stays at the 20% floor | Bob / Penny |
