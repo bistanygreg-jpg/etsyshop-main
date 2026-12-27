@@ -37,6 +37,8 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Result:** open. No new eBay order as of Dec 23 (Tally); the only sale is the Dec 13 one in the baseline.
 
 ## Waiting for a slot
+- **Exception to the 2-test limit (Greg, Dec 26: "Why not both"):** the guest book print and the coach poster both run in January next to the Shoebox Parade Float Kit, so 3 tests are open at once. This one time only; the limit stays 2 for everything else. The wedding thread told Greg it read his words this way; if he corrects it, follow him.
+- **Golf wedding guest book print** (6b30881ebe8c0cf8b305f42c, $39.99 / $49.99): Jan 7, only if Printify confirms the paper takes pen and the name fields pass a very-short-names test. **Hawk proposes pass and kill lines before Jan 7.** Known limit: our 4 golf prints had no sales as of Dec 21.
 - **Shoebox Parade Float Kit** (owner approved Dec 22; opens the day it is listed, planned Jan 5, after the eBay card closes Jan 4).
   - **Who:** Louisiana parents with a school float due before Mardi Gras (Feb 9, 2027).
   - **Hypothesis:** a complete fillable kit gets orders where only one direct Etsy match exists.
@@ -44,7 +46,7 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
   - **Hint to read on day 14:** views and favourites. If it passes, retitle for San Antonio parade season in mid-March (Fiesta is Apr 15-25).
 - Coach audience (Soccer Award printable), proposed by Mack Dec 21 for the Jan 18 review.
 - **Dec 22 validation batch** (owner ask), 10 products and 3 held printables. Reordered by Reach Dec 23 after Milo's buyer check, under the rule "at least 3 different buyers asking earns a slot, fewer waits". Pass and kill lines are unchanged. Full order: `products/validation/2026-12-22/README.md`.
-  1. **Sign-the-jersey coach poster** (3 askers): earliest **Jan 7**, after parent vs teacher is scored Jan 6. The float kit has the Jan 5 slot.
+  1. **Sign-the-jersey coach poster** (3 askers): **Jan 8** (Jan 7 if the guest book print isn't ready), after parent vs teacher is scored Jan 6. The float kit has the Jan 5 slot.
   2. **Sign-the-jersey teammate poster** (3 askers): slot from Jan 21 at the earliest; season window Apr to May.
   - **Correction (Dec 24):** one person is in both lists, so 5 different people in all. Coach gifts were asked for in March, May and October, so a January run is off season; read a weak result with that in mind.
   - **Waits for 3 askers:** the front-only Big Sister sweatshirt (was proposed for Jan 5; 0 found, but closed groups weren't read) and every other item in the batch.

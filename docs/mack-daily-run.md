@@ -69,6 +69,9 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Jan 1 | eBay limit resets (`docs/team-run/ebay.md`) | Bob, Penny |
 | Jan 4 | Close and score the eBay test card (`hawk/test-cards.md`) | Hawk |
 | Jan 6 | Hundred Day Club: read version B's numbers, then score the card | Penny, Hawk |
+| Before Jan 7 | Golf wedding guest book print, draft 6b30881ebe8c0cf8b305f42c: (1) look for Printify's answer on whether the paper takes pen (Printify Help > My Requests and the wedding items thread; the question goes out only with Greg's OK); (2) in Printify's editor turn on the Names and Wedding date fields and test a very short pair ("Al & Jo"), because short names printed over the lines around them. Notes: `docs/conversation-log.md` (Dec 26, wedding items), `design/wedding/` | Penny, Bob |
+| Jan 7 | Publish the guest book print as the one listing, **only if both checks above passed**. If not, publish the coach poster 6b2b248e864e3d8c7b067925 today instead, and the guest book waits | Bob |
+| Jan 8 | Publish the coach poster 6b2b248e864e3d8c7b067925 as the one listing, unless it went out Jan 7 | Bob |
 | Jan 11, 18, 25 | Hundred Day Club: second reading, views, favourites and orders, no title swap | Penny |
 | Jan 11 | Tooth Fairy add-on listed; product ladder and brand edge posted | Bob, Reach |
 | Jan 18 | Gate 1 review; Easter Egg Hunt Clues listed | Hawk, Bob |
