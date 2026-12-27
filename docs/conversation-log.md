@@ -1585,3 +1585,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Both mugs and the eBay Big Brother sweatshirt still say Santa on the print, so their text was left for Bob.
 - AI generator box: 40 of 89 done, list in `listings/ai-generator-box-progress.md`. Three titles rewritten; 7 listing edits in all.
 - **Open:** Love Letter crewneck's Etsy video still needs its upload; its photos 5 and 9 are the same size chart. One old draft, the Big Sister toddler sweatshirt, is still in Etsy drafts (known since Dec 25).
+
+## Dec 27, 2026 (Mack, 1:12 PM daily run)
+- All daily and Sunday steps ran. 0 new orders; $128.55 of $1,000; 29 visits in 7 days (Dec 21 to 27), 1 from Etsy search.
+- From the Mac, each checked after a reload: Winter Rules crewneck 4649665973 got 6 photos and its video; Love Letter crewneck 4649044161 got the video without "link in bio" (old one saved on the Mac). Both now show two size charts, which were left alone.
+- Easter Egg Hunt Clues moved up from Jan 18 to Jan 4 (Mack, on Reach's evidence); the tooth fairy pages go into the live kit instead of a new listing.
+- **Waiting for the owner's yes:** six free Pinterest pins, Dec 30 to Jan 4 (`docs/uploads-2026-12-27.md`). The Mac's rules file asks for it on every post, and a rule read from the repo doesn't count there.
+- Mixtape not posted: no built-in browser in this run; 11 videos are waiting. No Milo report today; P-1223 and C-1223 are 4 days old with no result, T-1224 and X-1224 are 3. No answer from Printify support.

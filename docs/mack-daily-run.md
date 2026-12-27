@@ -56,6 +56,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | When | What | Who |
 |---|---|---|
 | Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
+| By Wed Dec 30, 8 PM | Once the owner has said yes: schedule the six pins in `docs/uploads-2026-12-27.md` (rows 1, 7, 8, 2, 3, 9) from the Mac, passing on the owner's own words | Mack |
 | Dec 28 | After Bob publishes: put the Keeper listing number in Plan B of `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md` and in `docs/muse-tasks.md`. Do the same each day for Plans C (Dec 29), F and G (Dec 30, plus the snack TikTok row in `social/TIKTOK_reels-v2_pack.md`, copied to Muse's list for Sat Jan 2, 7 PM) and J (Dec 31) | Mack |
 | Dec 28 or 29 | Build the Kitchen Rules front-only crewneck for Jan 1 | Bob |
 | Dec 28 | Take Santa off the Big Sister and Big Brother mugs (4634961732, 4634961808) and the unpublished eBay Big Brother sweatshirt 6b2a727c4ba992c3f6088a1a, then Penny fixes the text. Check the Big Sister tees 4609447926 and 4615009470 too | Bob, Penny |
