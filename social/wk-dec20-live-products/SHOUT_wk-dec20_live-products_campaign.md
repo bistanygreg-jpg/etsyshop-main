@@ -117,7 +117,7 @@ eBay: https://www.ebay.com/itm/860234793989
 AI design tools were used in creating this design.
 
 ### 13. Wed Dec 30, 8:00 PM, Pinterest
-- **Title:** Black Lab Dad Shirt, Labrador Retriever Tee for Dog Dads
+- **Title:** Black Lab Shirt for Dog Moms and Dads, Labrador Retriever Tee (changed Dec 27: the photo shows a woman)
 - **Description:** Muddy Paws Society: a small paw badge on the chest and a black lab on the back, on a soft Comfort Colors tee. Unisex sizes S to 3XL, made to order, free US shipping on eBay. AI design tools were used in creating this design.
 - **Link:** https://www.ebay.com/itm/860234788350
 - **Board:** best existing gift or dog board
