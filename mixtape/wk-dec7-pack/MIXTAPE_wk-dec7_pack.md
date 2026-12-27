@@ -1,4 +1,6 @@
-> **STATUS: READY TO POST** (Mixtape Mercantile, a separate brand). **Nostalgia rows only (no products).** Mac Chrome agent: post on the **Mixtape Mercantile TikTok account only** (@mixtape.mercantile). Check the active account first; if TikTok Studio shows no way to confirm it's Mixtape, post nothing and say so on HQ. Switch back to @milestonemeaning at the end.
+> **STATUS: REPLACED Dec 27** by `../wk-dec28-pack/MIXTAPE_wk-dec28_pack.md`. Post in that file's order, not from this calendar.
+
+> **Old status: ready to post** (Mixtape Mercantile, a separate brand). **Nostalgia rows only (no products).** Mac Chrome agent: post on the **Mixtape Mercantile TikTok account only** (@mixtape.mercantile). Check the active account first; if TikTok Studio shows no way to confirm it's Mixtape, post nothing and say so on HQ. Switch back to @milestonemeaning at the end.
 
 # Mixtape week Dec 7–13 (built by Riff, Sun Dec 6)
 

@@ -1566,3 +1566,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - The Jan 11 row "Tooth Fairy add-on listed" conflicts with the board's Dec 13 rule. The Dec 22 brief already chose to add the pages to the live kit.
 - Our most viewed listing, the Big Sister poster 4634962026, still says Santa in its art and text; sent to Bob and Penny.
 - No new Milo report (R-1226 and R-1227 not in the repo, uploads or project chat).
+
+## Dec 27, 2026 (Riff, weekly Mixtape pack)
+- `mixtape/wk-dec28-pack/` (Dec 28 – Jan 3) reuses finished videos; nothing new was built. 11 fully animated nostalgia videos are waiting for a post: 7 fill the week (CD burn first), 4 are in reserve. All 11 were rechecked (files, sound, no near-identical neighbouring frames, no Christmas). `vcr-timer` and `christmas-eve-awake` stay on hold until next December.
+- The older packs (wk-dec7, wk-dec14, wk-dec21) are marked replaced, and browser step 1b now points to one numbered order. No post is logged since Nov 28, because the Claude app's built-in browser isn't signed in to the Mixtape TikTok (owner only). Best on record: Burning a CD, 262 views.
+- All 12 Mixtape products are live, none stuck. Next: try one real-motion product clip after Canva's Dec 31 reset.

@@ -1,4 +1,6 @@
-> **STATUS: READY TO POST** (Mixtape Mercantile, a separate brand). **Nostalgia rows only (no products).** Mac: post on the **Mixtape Mercantile TikTok account only**, from the Claude desktop app's built-in browser (Chrome stays on @milestonemeaning). Check the active account first; if you can't confirm it's Mixtape, post nothing and say so on HQ.
+> **STATUS: REPLACED Dec 27** by `../wk-dec28-pack/MIXTAPE_wk-dec28_pack.md`. Post in that file's order, not from this calendar.
+
+> **Old status: ready to post** (Mixtape Mercantile, a separate brand). **Nostalgia rows only (no products).** Mac: post on the **Mixtape Mercantile TikTok account only**, from the Claude desktop app's built-in browser (Chrome stays on @milestonemeaning). Check the active account first; if you can't confirm it's Mixtape, post nothing and say so on HQ.
 
 # Mixtape week Dec 21–27 (built by Riff, Sun Dec 20)
 
