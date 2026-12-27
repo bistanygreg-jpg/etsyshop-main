@@ -4,6 +4,11 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-27: Custom-face tube people priced (owner's ask)
+
+- **Answer: not now.** A custom mini (2.5 ft) lands at about $73 and needs $104.99 for our 20% margin; buyers can get it from the maker for $73. Full-size custom face lands at about $502. Details: `research/custom-face-tube-people-2026-12-27.md`.
+- Nobody contacted, nothing ordered or listed.
+
 ## 2026-12-26: Penny and Tally (Mack's run)
 
 - **Done on Etsy (10 listings):** both Big Brother tees no longer name Santa in the text; Love Letter Society crewneck got a plainer title, Holiday, Graphic and production partner; Backyard Birding title; production partner on the last 6, so all 78 made-to-order listings have one. Text copied to Printify, nothing published.
