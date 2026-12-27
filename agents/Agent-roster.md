@@ -57,6 +57,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 29 | `SHOUT_wk-nov30_campaign.md` (social/wk-nov30-motion-pack): new "Promoted by Santa" reveal reel + 5 worn-kit TikToks, Dec 1–6, all scheduled in Metricool (ids 446736400–446736652); IG/FB copies for the Mac job. Hawk: TikTok views per post, Social/Direct visits, shirt orders before Dec 8 |
 | Dec 1 | `SHOUT_couples-party_campaign.md` (social/wk-dec1-couples): first AI-people video, couples party in the Mulled + No Nog crewnecks, Dec 2 6 PM TikTok/IG/FB (448731562). Hawk: shares, saves, crewneck visits |
 | Dec 6 | `SHOUT_wk-dec7_campaign.md` (social/wk-dec7-plan): week Dec 7–13. Last 2 Metricool December slots: Wish List pin Dec 11 (456751023) and reindeer food tags pin Dec 12 (456751052), so December is at 20/20. Reel briefs for Dec 8 (last-day reveal sweatshirt) and Dec 11–13 (Wish List, reindeer food, Mega Bundle A/B winner). Mac IG/FB: Dec 8 reveal cross-post, Dec 9 Black Lab Mama AI carousel (AI label), Dec 13 Wish List. Hawk: Pinterest outbound clicks on the new pins, IG saves on the AI carousel, Dec 8 sweatshirt orders. |
+| Dec 27 | `SHOUT_wk-dec28_campaign.md` (social/wk-dec28-plan): Dec 28 to Jan 4 rows for Muse (Winter Rules, Love Letter crewneck pair, Black Lab, Morning Walk, Snack, Book Swap ZOOM IN, Big Brother acorn) + 3 pins. Hawk: visits by network vs Dec 21 to 27, TikTok 48 h views |
 
 ## Reel activity log
 
@@ -280,3 +281,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-27 Archie (Mack's run): Dropbox and calendar empty; Dec 26 TikTok confirmed, today's 10 AM unconfirmed; Black Lab Mama not seen on Meta Dec 26, swap for the repeated Jan 1 Date Night post sent to Mack; Jan 2 and 3 pins added to the upload list.
 - 2026-12-27 Reach (Mack's run): daily read; Snack Distribution crewneck to Bob for Dec 30, slots Dec 29 to Jan 6 filled or marked open; Santa off the Big Sister poster (Bob, Penny); Easter clues recommended for Jan 4 instead of Jan 18; tooth fairy pages go into the live kit; snack humor video to Reel for Jan 2. No Milo report.
 - 2026-12-27 Bob (Mack's run): published Winter Rules golf crewneck (4649665973); Santa off the Big Sister poster 4634962026 (Penny: text today); Etsy versions of worn-kit videos without "link in bio"; built Snack Distribution crewneck 6b315b5778a1624730027fa8 for Dec 30; Easter clues cover and PDFs rebuilt for Jan 4.
+- 2026-12-27 Shout (Mack's run, weekly plan): `social/wk-dec28-plan/` built, 4 new images, upload rows 7 to 9 added; nothing posted.

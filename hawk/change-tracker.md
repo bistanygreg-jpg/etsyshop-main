@@ -27,6 +27,7 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Planned from Dec 28 (Muse posts) | Social week Dec 28 to Jan 4: worn and scene photos, moment or joke first (Shout); not live yet | 4649665973, 4643554285, 4647798993, 4634962026 | Facebook, Instagram and Pinterest visits (2, 1, 0 in Dec 21 to 27) | |
 | Not live (tried Dec 23) | eBay: front-only Big Brother toddler sweatshirt, $37.99; Printify publish failed, so nothing to measure | none yet | none | |
 | Dec 26 | Big Brother tees: title, tags, description year-round, no Santa; Holiday cleared (Penny) | 4609447862, 4609448036 | Etsy search (promoted to big brother shirt) | |
 | Dec 26 | Title out of keyword-list style; Holiday, Graphic and production partner set on the crewneck (Penny) | 4649044161, 4636331279 | Etsy search (valentine sweatshirt for women; bird watching shirt) | |

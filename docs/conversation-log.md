@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-27: Shout, weekly plan Dec 28 to Jan 4 (Mack's 1:12 PM run)
+
+- **Plan:** `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md`, with exact rows and captions for Muse. Most of the week was already planned; this swaps two rows (Love Letter crewneck pair on Dec 29, Black Lab Mama on Jan 1) and adds Winter Rules, Morning Walk, Snack crewneck, a Book Swap ZOOM IN and the Big Brother acorn tee.
+- **Gates:** posts for listings not yet live carry `[NUMBER]` and wait for it.
+- **Pins:** 3 new upload rows, 7 to 9 (Dec 31, Jan 1, Jan 4). The Big Sister poster pin waits until its title no longer says Santa.
+- Nothing posted or scheduled; Metricool not used.
+
 ## 2026-12-27: Bob (Mack's 1:12 PM run)
 
 - **Published:** Winter Rules Society golf crewneck, https://www.etsy.com/listing/4649665973 ($28.99 / $32.99 / $34.99), today's one listing.

@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');const R='file://'+__dirname+'/';
+const go=async(p,u,o)=>{await p.goto(u);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);
+if(!await p.evaluate(()=>document.fonts.size>0))throw Error('fonts missing');await p.screenshot({path:__dirname+'/'+o,type:'jpeg',quality:93})};
+(async()=>{const b=await chromium.launch();let p=await b.newPage({viewport:{width:1000,height:1500}});const q=o=>new URLSearchParams(o);
+await go(p,R+'pin.html?'+q({i:'The course is closed.',b:'The rug is open.',m:'src-winter.jpg',f:'WINTER RULES SOCIETY CREWNECK'}),'01-pin-winter-rules.jpg');
+await go(p,R+'pin.html?'+q({i:'Tell her first.',b:'Then let the wall tell everyone.',m:'src-poster.jpg',f:'BIG SISTER ANNOUNCEMENT POSTER'}),'02-pin-big-sister-poster.jpg');
+await go(p,'file://'+require('path').join(__dirname,'../humor-pins/pin.html')+'?'+q({t:'Snacks packed: 4.|Left the house: 9:02.|Snacks left at 9:06:|zero.',a:'cookie'}),'03-humor-snacks.jpg');
+p=await b.newPage({viewport:{width:1080,height:1350}});
+await go(p,R+'zoom.html?'+q({s:'psst,',t:'If you can read this,<br>you have my book.<br>Keep it. (Don\'t keep it.)'}),'04-zoomin-bookswap.jpg');
+await b.close()})();
