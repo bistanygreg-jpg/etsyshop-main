@@ -5,7 +5,7 @@
 **This pack replaces the calendars in wk-dec7, wk-dec14 and wk-dec21.** Those files keep the videos; the order and captions to use are here.
 
 ## Last week (Dec 21–27)
-HQ says "Mixtape not posted" on Dec 23, 24, 25, 26 and 27, and no post is logged since Nov 28. The Claude app's built-in browser isn't signed in to the Mixtape TikTok, and only the owner can sign in. No new views to rank. Best post on record is still **Burning a CD, 262 views** (Nov 29 read), so its closest match, `cd-burn`, goes first.
+HQ says "Mixtape not posted" on Dec 23, 24, 25, 26 and 27, and no post is logged since Nov 28. The Claude app's built-in browser isn't signed in to the Mixtape TikTok (seen Dec 25; only the owner can sign in), and the Dec 25–27 posting runs had no built-in browser at all. No new views to rank. Best post on record is still **Burning a CD, 262 views** (Nov 29 read), so its closest match, `cd-burn`, goes first.
 
 ## No new videos this week, on purpose
 **11 finished videos are waiting**, enough for this week plus 4 in reserve. Riff rechecked all 11 on Dec 27: every file opens, 1080x1920, 10–11 s, 2.2–4.4 MB, voice present, no Christmas, no products, and no near-identical neighbouring frames (threshold 0.1 on a 0–255 scale). Five stills of each were looked at.
