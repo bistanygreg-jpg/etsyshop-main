@@ -283,3 +283,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-27 Bob (Mack's run): published Winter Rules golf crewneck (4649665973); Santa off the Big Sister poster 4634962026 (Penny: text today); Etsy versions of worn-kit videos without "link in bio"; built Snack Distribution crewneck 6b315b5778a1624730027fa8 for Dec 30; Easter clues cover and PDFs rebuilt for Jan 4.
 - 2026-12-27 Shout (Mack's run, weekly plan): `social/wk-dec28-plan/` built, 4 new images, upload rows 7 to 9 added; nothing posted.
 - 2026-12-27 Reel (Mack's run): snack counter video for Sat Jan 2, 7 PM (`social/reels-v2/snackcrew/`, 8/8), waits for the Dec 30 listing number; Winter Rules row completed (4649665973).
+- 2026-12-27 Penny and Tally (Mack's daily run, second pass): no new orders; golf crewneck gate done; Big Sister poster text without Santa; Fine Art posters $27.99; 3 titles; AI box on 25 more (40 of 89); mugs and one eBay print still say Santa (Bob).

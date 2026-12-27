@@ -59,7 +59,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Dec 27 | After Bob publishes the golf crewneck: put its listing number in the `winterrules` row at the end of `social/TIKTOK_reels-v2_pack.md` and copy the row to `docs/muse-tasks.md` (Tue Dec 29, 7 PM) | Mack |
 | Dec 27 | Etsy videos must not end on "Link in bio": make an Etsy version of `love-letter-crew-worn.mp4` (4649044161 is live with that last screen) and of the kits for Dec 27 and 28 before they are uploaded | Bob |
 | Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
-| Dec 27 | Check the AI generator box on the other listings, up to 25 a day (Etsy editor > How It's Made; 4649044161 and 4648470200 are done) | Penny |
+| Dec 28 | Tick the AI generator box on the next 25 listings (40 of 89 done; order in `listings/ai-generator-box-progress.md`). 23 more on Dec 29, and Hundred Day Club after Jan 6 | Penny |
 | Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
 | Daily from Dec 27 until answered | Read Printify Help > My Requests (signed in on the Mac) for the answer about Fulfill Engine products on eBay. Then finish the two sweatshirts (`docs/team-run/ebay.md`), and check the title of the Big Brother one no longer says Santa. If there is no answer by Dec 30, tell the owner and plan another supplier for the Jan 1 crewnecks and quarter-zips. Never use Printify's chat: starting it accepts recording terms | Penny |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |

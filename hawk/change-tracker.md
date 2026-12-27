@@ -27,6 +27,12 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
+| Dec 27 | Big Sister poster: title, 4 tags and description year-round, no Santa; Holiday cleared, Room set to Kids (Penny) | 4634962026 | Etsy search (big sister announcement); our most viewed listing, 10 views in 7 days | |
+| Dec 27 | Fine Art option $24.99 to $27.99 (cost $18.73, floor $27.04); Matte and Semi Glossy stay $24.99 (Penny) | 4634962026, 4634958363 | Margin, not traffic | |
+| Dec 27 | New golf crewneck: shorter title, Graphic Sports & fitness, partner Monster Digital, AI box (Penny) | 4649665973 | Etsy search (funny golf sweatshirt men) | |
+| Dec 27 | Keyword-list titles rewritten (Penny); judge Jan 10 | 4626334094, 4620365797, 4627679915 | Etsy search (rest day shirt, funny mom sweatshirt, snow day shirt) | |
+| Dec 27 | "Christmas gift" taken out of the Mile Club description (Penny) | 4635454442 | Conversion | |
+| Dec 27 | Etsy "An AI generator" box ticked on 25 more; list in `listings/ai-generator-box-progress.md` (Penny) | 25 listings | Trust and Etsy rules; no traffic change expected | |
 | Planned from Dec 28 (Muse posts) | Social week Dec 28 to Jan 4: worn and scene photos, moment or joke first (Shout); not live yet | 4649665973, 4643554285, 4647798993, 4634962026 | Facebook, Instagram and Pinterest visits (2, 1, 0 in Dec 21 to 27) | |
 | Not live (tried Dec 23) | eBay: front-only Big Brother toddler sweatshirt, $37.99; Printify publish failed, so nothing to measure | none yet | none | |
 | Dec 26 | Big Brother tees: title, tags, description year-round, no Santa; Holiday cleared (Penny) | 4609447862, 4609448036 | Etsy search (promoted to big brother shirt) | |

@@ -1576,3 +1576,12 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Built `social/reels-v2/snackcrew/` for Sat Jan 2, 7 PM ("The snack department is closed.", 9.0 s, 8/8, Reach's Dec 27 promotion rec). Post only once the Snack crewneck is live at $28.99; the listing number is still to add.
 - Winter Rules row (Dec 29, 7 PM) completed with listing 4649665973. Love Letter pair video (Dec 28, 10 AM) checked, no change. Prices read in Printify: $28.99 on all.
 - No new 48-hour TikTok numbers from Milo.
+
+## Dec 27, 2026 (Penny and Tally, Mack's daily run, second pass)
+- **Orders:** none new on Etsy (0 open, 0 orders in the last 7 days) or eBay (only the known shipped tee). 1 new eBay view (27 in total). No reply yet from Printify support about the Fulfill Engine sweatshirts (request open).
+- **New golf crewneck 4649665973 checked:** prices, 13 tags and materials right; shorter title, Graphic, production partner and AI box added. One active listing, no duplicate draft. Etsy Ads are paused.
+- **Big Sister poster 4634962026:** text no longer names Santa, all 5 photos show the new print. Pin row 9 in `docs/uploads-2026-12-27.md` may go ahead.
+- **Fine Art posters** $24.99 to $27.99 on 4634962026 and 4634958363: the cost ($18.73) confirmed the floor.
+- Both mugs and the eBay Big Brother sweatshirt still say Santa on the print, so their text was left for Bob.
+- AI generator box: 40 of 89 done, list in `listings/ai-generator-box-progress.md`. Three titles rewritten; 7 listing edits in all.
+- **Open:** Love Letter crewneck's Etsy video still needs its upload; its photos 5 and 9 are the same size chart. One old draft, the Big Sister toddler sweatshirt, is still in Etsy drafts (known since Dec 25).
