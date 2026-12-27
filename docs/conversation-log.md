@@ -1536,3 +1536,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Etsy, Dec 21 to 27: 29 visits, 0 orders, 1 visit from Etsy search (0 in the Dec 26 read).
 - Bestseller read 100/100 on HQ. Easter clue printables: 14 of the first 20 are about a day old. Matching couples sweatshirts have 15 badges of 20, tooth fairy letters 11.
 - 15 Pinterest saves; no comments or messages.
+
+## Dec 27, 2026 (Archie, Mack's daily run)
+- Dropbox and the Metricool calendar are empty. The Dec 26 New Year's TikTok is confirmed (10:00 AM). Today's 10 AM Book Swap TikTok is not in Metricool at 1:30 PM: unconfirmed, not missed.
+- The Dec 26 Black Lab Mama posts do not show on Instagram or Facebook in Metricool. The Jan 1 Date Night post would repeat Dec 22 and 24, so Mack got a swap: Black Lab Mama in the Jan 1 slot.
+- Two more pins (Jan 2 and 3) are ready in `docs/uploads-2026-12-27.md`, so one Mac session covers three.
+- CLAUDE.md needed no change.

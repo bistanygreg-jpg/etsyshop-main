@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-12-25 (newest entries at the bottom).
+Last checked: 2026-12-27 (newest entries at the bottom).
 
 ## By product
 
@@ -373,3 +373,12 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - Never use `social/humor-pins/14-golf.jpg` or `14-golf-tiktok.mp4` until next December (Santa hat).
 - TikTok `nye-early` (Dec 26, 10 AM): not in Metricool at 1:30 PM ET. Metricool has lagged by a day before, so this is unconfirmed, not missed.
 - TikTok views in Metricool (posted, ET): Dec 18 7 PM 41, Dec 19 10 AM 67, Dec 19 7 PM 92, Dec 20 7 PM 68, Dec 21 10 AM 14, Dec 21 7 PM 24, Dec 22 10 AM 4, Dec 23 10 AM 2, Dec 23 7 PM 92, Dec 24 9 AM 1. All under 150.
+
+## Dec 27 (Archie)
+- Dropbox: `shirts-and-posters/` empty, no new files. Metricool Dec 24 to Jan 10: nothing scheduled.
+- **Confirmed:** TikTok `nye-early` went out Dec 26, 10:00 AM ET (0 views in Metricool so far; it lags). Pinterest Dec 26: the New Year's Eve pin and the Black Lab Mom pin are out.
+- **Not confirmed:** today's 10 AM TikTok (`bookswap`) is not in Metricool at 1:30 PM ET. Lag is likely, so nothing reposted. The 7 PM one (`morningwalk`) is not due yet.
+- **Meta, Dec 26 (read only):** Facebook shows the New Year's kit twice (12 PM and 7 PM), Instagram the ZOOM IN post. The two Black Lab Mama posts planned for 12 PM do not show on either network.
+- **Repeat caught:** the Jan 1 Date Night post repeats Instagram Dec 22 and Facebook Dec 24. Suggested to Mack: use the Jan 1 slot for the missed Black Lab Mama posts.
+- Winter Rules TikTok (Dec 29, 7 PM): contact sheet clean, no Christmas, price $28.99. Waits for the listing number.
+- Pins for Jan 2 (Love Letter Keeper tee) and Jan 3 (heron polo) checked and added to `docs/uploads-2026-12-27.md`.
