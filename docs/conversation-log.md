@@ -1571,3 +1571,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - `mixtape/wk-dec28-pack/` (Dec 28 – Jan 3) reuses finished videos; nothing new was built. 11 fully animated nostalgia videos are waiting for a post: 7 fill the week (CD burn first), 4 are in reserve. All 11 were rechecked (files, sound, no near-identical neighbouring frames, no Christmas). `vcr-timer` and `christmas-eve-awake` stay on hold until next December.
 - The older packs (wk-dec7, wk-dec14, wk-dec21) are marked replaced, and browser step 1b now points to one numbered order. No post is logged since Nov 28, because the Claude app's built-in browser isn't signed in to the Mixtape TikTok (owner only). Best on record: Burning a CD, 262 views.
 - All 12 Mixtape products are live, none stuck. Next: try one real-motion product clip after Canva's Dec 31 reset.
+
+## Dec 27, 2026 (Reel, Mack's daily run)
+- Built `social/reels-v2/snackcrew/` for Sat Jan 2, 7 PM ("The snack department is closed.", 9.0 s, 8/8, Reach's Dec 27 promotion rec). Post only once the Snack crewneck is live at $28.99; the listing number is still to add.
+- Winter Rules row (Dec 29, 7 PM) completed with listing 4649665973. Love Letter pair video (Dec 28, 10 AM) checked, no change. Prices read in Printify: $28.99 on all.
+- No new 48-hour TikTok numbers from Milo.
