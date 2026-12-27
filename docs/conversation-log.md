@@ -4,6 +4,15 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-27: Bob (Mack's 1:12 PM run)
+
+- **Published:** Winter Rules Society golf crewneck, https://www.etsy.com/listing/4649665973 ($28.99 / $32.99 / $34.99), today's one listing.
+- **Big Sister poster 4634962026:** Santa is off the print; prices unchanged. Penny changes the text (exact lines in `listings/printify/log.md`). The other poster, 4634958363, is the Nice List badge, so nothing to take off.
+- **Etsy videos:** the kit now makes an `-etsy.mp4` without "link in bio"; built for Love Letter Society, Winter Rules and Love Letter Keeper. Older kits already on Etsy still have the old ending.
+- **Built for Dec 30:** Department of Snack Distribution crewneck 6b315b5778a1624730027fa8, unpublished, with its worn kit.
+- **Easter clues (Jan 4):** new cover, and both PDFs rebuilt outside the repo with an A4 text overlap on clue 12 fixed.
+- **Uploads for the Mac:** `docs/uploads-2026-12-27.md`, rows 4 and 5.
+
 ## 2026-12-26: Penny and Tally (Mack's run)
 
 - **Done on Etsy (10 listings):** both Big Brother tees no longer name Santa in the text; Love Letter Society crewneck got a plainer title, Holiday, Graphic and production partner; Backyard Birding title; production partner on the last 6, so all 78 made-to-order listings have one. Text copied to Printify, nothing published.

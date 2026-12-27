@@ -1,4 +1,4 @@
-// Worn kit: builds an Etsy photo set (2000x2000) and a feel-first 9:16 video page
+// Worn kit: builds an Etsy photo set (2000x2000) and two feel-first 9:16 video pages (Etsy and social)
 // for one Printify product from its real on-model mockups.
 // Usage: node design/worn-kit/build.js <config.json> <asset_dir> <out_dir>
 // config: { name, kicker, feel:[line1,line2], back_line, close, palette:{ink,accent,bg}, colours:[{key,label}] }
@@ -55,7 +55,8 @@ const photos = {
   await b.close();
   // video page for social/motion/render.js (1080x1920)
   const cuts = cfg.colours.map((c, i) => `<img class="full cut" src="${A('model_' + c.key + '.jpg')}" style="animation:cut ${i === cfg.colours.length - 1 ? 1400 : 600}ms ${6600 + i * 600}ms forwards">`).join('');
-  const vid = `<!doctype html><html><head><meta charset="utf-8">${FONTS}<style>
+  // Two versions: Etsy (no "link in bio": the buyer is already on the listing) and social.
+  const page = cta => `<!doctype html><html><head><meta charset="utf-8">${FONTS}<style>
 *{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#fff;position:relative;font-family:'Barlow Condensed'}
 .s{position:absolute;inset:0;opacity:0;overflow:hidden}.full{position:absolute;top:240px;left:-310px;width:1700px;height:1700px;object-fit:cover}
 .k{font-weight:700;letter-spacing:.2em;text-transform:uppercase}.h{font-family:'Fraunces';font-weight:900;line-height:.95}.i{font-family:'Fraunces';font-style:italic;font-weight:600}
@@ -65,19 +66,20 @@ const photos = {
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 </style></head><body data-duration="11000">
 <div class="s" style="opacity:1;background:${P.ink};animation:on 2600ms forwards">
- <div style="position:absolute;left:0;right:0;top:640px;text-align:center"><div class="i" style="font-size:120px;color:#fff;animation:up 600ms 150ms both">${cfg.feel[0]}</div>
+ <div style="position:absolute;left:0;right:0;top:640px;text-align:center"><div class="i" style="font-size:${cfg.feelSize || 120}px;color:#fff;animation:up 600ms 150ms both">${cfg.feel[0]}</div>
  <div class="h" style="font-size:130px;color:${P.accentLight || '#FFD27A'};margin-top:30px;animation:up 600ms 1100ms both">${cfg.feel[1]}</div></div>
  <div class="k" style="position:absolute;left:0;right:0;top:1300px;text-align:center;font-size:44px;color:rgba(255,255,255,.7);animation:in 400ms 1500ms both">${cfg.kicker}</div></div>
 <div class="s" style="animation:on 2300ms 2500ms forwards"><img class="full" src="${A('model_' + first + '.jpg')}" style="animation:push 2300ms 2500ms both">
  <div style="position:absolute;left:0;right:0;top:90px;text-align:center"><div class="h" style="font-size:96px;color:${P.ink};animation:up 500ms 2700ms both">${cfg.name}</div></div></div>
-<div class="s" style="animation:on 1900ms 4700ms forwards;background:#fff"><img src="${A('back_' + first + '.jpg')}" style="position:absolute;left:-460px;top:160px;width:2000px;height:2000px;object-fit:cover;animation:push 1900ms 4700ms both">
+<div class="s" style="animation:on 1900ms 4700ms forwards;background:#fff"><img src="${A('back_' + first + '.jpg')}" style="position:absolute;left:-460px;top:${cfg.backTop || 160}px;width:2000px;height:2000px;object-fit:cover;animation:push 1900ms 4700ms both">
  <div style="position:absolute;left:0;right:0;top:90px;text-align:center" class="k"><span style="font-size:54px;color:${P.accent};animation:in 400ms 4900ms both;display:inline-block">${cfg.back_line}</span></div></div>
 <div class="s" style="animation:in 1ms 6600ms forwards">${cuts}
  <div style="position:absolute;left:0;right:0;top:90px;text-align:center" class="k"><span style="font-size:52px;color:${P.ink}">${cfg.fitLine || cfg.colours.length + ' colours · relaxed fit'}</span></div></div>
 <div class="s" style="animation:in 400ms 9000ms both;background:${P.ink}">
  <div style="position:absolute;left:80px;right:80px;top:720px;text-align:center"><div class="i" style="font-size:96px;color:#fff;line-height:1.15">${cfg.close}</div>
- <div class="k" style="font-size:48px;color:${P.accentLight || '#FFD27A'};margin-top:70px;display:inline-block;animation:pulse 800ms 9400ms infinite">Shop on Etsy · link in bio</div></div></div>
+ <div class="k" style="font-size:48px;color:${P.accentLight || '#FFD27A'};margin-top:70px;display:inline-block;animation:pulse 800ms 9400ms infinite">${cta}</div></div></div>
 </body></html>`;
-  fs.writeFileSync(path.join(outDir, 'video.html'), vid);
-  console.log('built', Object.keys(photos).length, 'photos + video.html');
+  fs.writeFileSync(path.join(outDir, 'video-etsy.html'), page(cfg.etsyClose || 'Made to order for you'));
+  fs.writeFileSync(path.join(outDir, 'video-social.html'), page('Shop on Etsy · link in bio'));
+  console.log('built', Object.keys(photos).length, 'photos + video-etsy.html + video-social.html');
 })();

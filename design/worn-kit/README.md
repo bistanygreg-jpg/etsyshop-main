@@ -8,13 +8,14 @@ Owner: "It's more about how you feel when you wear it than what exactly you're w
 3. `03-colours.jpg`: every colour, worn
 4. `04-detail.jpg`: a chest close-up and fit notes
 5. `05-size.jpg`: Printify's size chart
-6. `<slug>-worn.mp4`: a 9:16 feel-first video, 11 s: the feeling hook, the person wearing it, the back, a colour cycle, and an identity close. Use it as the Etsy listing video (Etsy plays it muted) and as a social post.
+6. `<slug>-etsy.mp4` (Etsy listing) and `<slug>-worn.mp4` (social only): a 9:16 feel-first video, 11 s: the feeling hook, the person wearing it, the back, a colour cycle, and an identity close. **Only `-etsy.mp4` goes on Etsy** (it closes on "Made to order for you"; Etsy plays it muted). `-worn.mp4` closes on "Shop on Etsy · link in bio" and never goes on Etsy (Dec 27). Look at the last frame before queueing.
 
 ## How to run
 ```
 python3 design/worn-kit/fetch.py <printify_id> design/worn-kit/<slug>.json <assets_dir>
 node design/worn-kit/build.js design/worn-kit/<slug>.json <assets_dir> <out_dir>
-node social/motion/render.js <out_dir>/video.html <out_dir>/<slug>-worn.mp4
+node social/motion/render.js "$PWD/<out_dir>/video-etsy.html" <out_dir>/<slug>-etsy.mp4
+node social/motion/render.js "$PWD/<out_dir>/video-social.html" <out_dir>/<slug>-worn.mp4
 ```
 Config: `name`, `kicker`, `feel` (2 short lines: the moment and the feeling), `back_line`, `close` (an identity line, never a price), `palette`, `colours`.
 

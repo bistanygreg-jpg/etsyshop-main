@@ -54,7 +54,7 @@ function card(x,y,w,h,i,blank){
  const [t,c,hide]=CLUES[i];
  el('div',{left:(x+.75)+'in',top:(y+.24)+'in',fontSize:'10pt'},i===0?'Egg hunt':'Egg hunt · clue','k');
  el('div',{left:(x+.75)+'in',top:(y+.44)+'in',fontWeight:900,fontSize:'19pt',color:'var(--ink)'},t);
- el('div',{left:(x+.28)+'in',top:(y+.95)+'in',width:(w-.4)+'in',fontSize:'11.5pt',lineHeight:1.38,fontWeight:600},c);
+ el('div',{left:(x+.28)+'in',top:(y+.95)+'in',width:(w-.4)+'in',fontSize:(size==='a4'?10.7:11.5)+'pt',lineHeight:1.38,fontWeight:600},c);
  el('div',{left:(x+.28)+'in',top:(y+h-.5)+'in',width:(w-.56)+'in',fontFamily:'Barlow Condensed',fontSize:'9pt',letterSpacing:'.1em',textTransform:'uppercase',color:'rgba(47,74,58,.6)'},i===0?'Grown-up: hand this one to your hunter':'Grown-up: hide this card '+CLUES[i-1][2]);
 }
 function grid(fn){const gx=.55,gy=1.05,gap=.22,cw=(W-1.1-gap)/2,ch=(H-gy-.7-2*gap)/3;for(let k=0;k<6;k++)fn(gx+(k%2)*(cw+gap),gy+Math.floor(k/2)*(ch+gap),cw,ch,k)}
@@ -65,7 +65,7 @@ if(pg===2){sprigs();el('div',{left:0,width:W+'in',top:'.42in',textAlign:'center'
   egg(x+.22,y+.2,.42,3,'#F2D78A');
   el('div',{left:(x+.75)+'in',top:(y+.24)+'in',fontSize:'10pt',color:'var(--butter)'},'The final clue','k');
   el('div',{left:(x+.75)+'in',top:(y+.44)+'in',fontWeight:900,fontSize:'19pt',color:'var(--paper)'},'Clue 12');
-  el('div',{left:(x+.28)+'in',top:(y+.98)+'in',width:(w-.56)+'in',fontSize:'11.5pt',lineHeight:1.38,fontWeight:600,color:'var(--paper)'},'You searched up high and searched down low.<br>You followed each clue, now off you go!<br>Hop along, don\'t be slow:<br>your basket\'s waiting…');
+  el('div',{left:(x+.28)+'in',top:(y+.95)+'in',width:(w-.4)+'in',whiteSpace:'nowrap',fontSize:(size==='a4'?10.4:10.8)+'pt',lineHeight:1.34,fontWeight:600,color:'var(--paper)'},'You looked up high, you looked down low.<br>You followed each clue, now off you go!<br>Hop along, don\'t be slow:<br>your basket\'s waiting…');
   const f=field('final',x+.28,y+2.0,w-.56,.36,{fs:14,align:1,val:'the laundry basket'});f.style.borderBottomColor='rgba(242,215,138,.8)';f.dataset.light=1;
   el('div',{left:(x+.28)+'in',top:(y+h-.5)+'in',width:(w-.56)+'in',fontFamily:'Barlow Condensed',fontSize:'9pt',letterSpacing:'.1em',textTransform:'uppercase',color:'rgba(251,246,236,.7)'},'Grown-up: hide this card near a clock');
  });foot()}
@@ -76,7 +76,7 @@ if(pg===4){sprigs();header('Egg hunt tracker','How many did you find?',.55,34);
  const cols=4,ew=1.05,gx=(W-cols*ew)/(cols+1);for(let i=0;i<12;i++){const c=i%cols,r=Math.floor(i/cols);const x=gx+c*(ew+gx),y=2.75+r*1.85;egg(x,y,ew,0,'#fff');el('div',{left:x+'in',top:(y+ew*1.28+.05)+'in',width:ew+'in',textAlign:'center',fontWeight:900,fontSize:'13pt'},String(i+1))}
  label('Eggs found',.8,H-2.15,2);field('found',2.0,H-2.22,1.1,.36,{fs:16,align:1});label('Best hiding spot',3.5,H-2.15,2);field('best',5.2,H-2.22,W-6.0,.36,{fs:12});
  label('Favorite treat',.8,H-1.55,2);field('treat',2.35,H-1.62,W-3.15,.36,{fs:12});foot()}
-if(pg===5){sprigs();
+if(pg===5){
  el('div',{left:'.6in',top:'.6in',width:(W-1.2)+'in',height:(H-1.3)+'in',border:'2px solid var(--ink)',borderRadius:'18px',background:'#fff'});
  el('div',{left:'.72in',top:'.72in',width:(W-1.44)+'in',height:(H-1.54)+'in',border:'1px dashed var(--rose)',borderRadius:'14px'});
  egg(W/2-.35,1.0,.7,1,'#F7E3E6');
