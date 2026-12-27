@@ -55,10 +55,16 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 27 | Publish the Winter Rules Society golf crewneck 6b2eb84fb91f20367a0615f2 as the one listing | Bob |
-| Dec 27 | After Bob publishes the golf crewneck: put its listing number in the `winterrules` row at the end of `social/TIKTOK_reels-v2_pack.md` and copy the row to `docs/muse-tasks.md` (Tue Dec 29, 7 PM) | Mack |
-| Dec 27 | Etsy videos must not end on "Link in bio": make an Etsy version of `love-letter-crew-worn.mp4` (4649044161 is live with that last screen) and of the kits for Dec 27 and 28 before they are uploaded | Bob |
 | Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
+| Dec 28 | After Bob publishes: put the Keeper listing number in Plan B of `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md` and in `docs/muse-tasks.md`. Do the same each day for Plans C (Dec 29), F and G (Dec 30, plus the snack TikTok row in `social/TIKTOK_reels-v2_pack.md`, copied to Muse's list for Sat Jan 2, 7 PM) and J (Dec 31) | Mack |
+| Dec 28 or 29 | Build the Kitchen Rules front-only crewneck for Jan 1 | Bob |
+| Dec 28 | Take Santa off the Big Sister and Big Brother mugs (4634961732, 4634961808) and the unpublished eBay Big Brother sweatshirt 6b2a727c4ba992c3f6088a1a, then Penny fixes the text. Check the Big Sister tees 4609447926 and 4615009470 too | Bob, Penny |
+| Dec 28 | Weigh the Dec 27 Marketplace Insights read: "valentine sweatshirt for couples" 7 searches in 30 days, "matching couple shirts" about 3k | Reach, Penny |
+| Dec 29 | Publish the Classroom Card kids tee 6b1b62489297a323bf0afb10 as the one listing, after a stock check | Bob |
+| Dec 30 | Publish the Snack Distribution crewneck 6b315b5778a1624730027fa8 as the one listing, after a stock check (S Maroon was out Dec 27) | Bob |
+| Dec 31 | Publish the Big Brother acorn crest toddler tee 6b2abec41902acb66406b9e2 as the one listing | Bob |
+| Jan 1 | Publish the Kitchen Rules front-only crewneck as the one listing, if built | Bob |
+| Jan 4 | List Easter Egg Hunt Clues (moved up from Jan 18 on Dec 27, Reach's evidence in `research/daily/2026-12-27.md`; one $0.20 fee). Files: `/mnt/project-files/bob/easter-clues/`, never the Dec 11 copies, never in the repo. Needs the Mac session for the upload | Bob, Penny, Mack |
 | Dec 28 | Tick the AI generator box on the next 25 listings (40 of 89 done; order in `listings/ai-generator-box-progress.md`). 23 more on Dec 29, and Hundred Day Club after Jan 6 | Penny |
 | Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
 | Daily from Dec 27 until answered | Read Printify Help > My Requests (signed in on the Mac) for the answer about Fulfill Engine products on eBay. Then finish the two sweatshirts (`docs/team-run/ebay.md`), and check the title of the Big Brother one no longer says Santa. If there is no answer by Dec 30, tell the owner and plan another supplier for the Jan 1 crewnecks and quarter-zips. Never use Printify's chat: starting it accepts recording terms | Penny |
@@ -68,13 +74,14 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Dec 31 | Final count against the $1,000 goal, and targets to propose for January | Hawk |
 | Jan 1 | eBay limit resets (`docs/team-run/ebay.md`) | Bob, Penny |
 | Jan 4 | Close and score the eBay test card (`hawk/test-cards.md`) | Hawk |
+| Jan 5 | List the Shoebox Parade Float Kit (`listings/shoebox-parade-float-kit.md`) as the one listing, if not already live. Needs the Mac session for the upload | Bob, Penny, Mack |
 | Jan 6 | Hundred Day Club: read version B's numbers, then score the card | Penny, Hawk |
 | Before Jan 7 | Golf wedding guest book print, draft 6b30881ebe8c0cf8b305f42c: (1) look for Printify's answer on whether the paper takes pen (Printify Help > My Requests and the wedding items thread; the question goes out only with Greg's OK); (2) in Printify's editor turn on the Names and Wedding date fields and test a very short pair ("Al & Jo"), because short names printed over the lines around them. Notes: `docs/conversation-log.md` (Dec 26, wedding items), `design/wedding/` | Penny, Bob |
 | Jan 7 | Publish the guest book print as the one listing, **only if both checks above passed**. If not, publish the coach poster 6b2b248e864e3d8c7b067925 today instead, and the guest book waits | Bob |
 | Jan 8 | Publish the coach poster 6b2b248e864e3d8c7b067925 as the one listing, unless it went out Jan 7 | Bob |
 | Jan 11, 18, 25 | Hundred Day Club: second reading, views, favourites and orders, no title swap | Penny |
-| Jan 11 | Tooth Fairy add-on listed; product ladder and brand edge posted | Bob, Reach |
-| Jan 18 | Gate 1 review; Easter Egg Hunt Clues listed | Hawk, Bob |
+| Jan 11 | Tooth Fairy add-on: put its 6 pages in the live kit, not a new listing (board rule, Dec 13); product ladder and brand edge posted | Bob, Reach |
+| Jan 18 | Gate 1 review | Hawk |
 | Feb 15 | Gate 2 review | Hawk |
 | Feb 22 | First Communion card listed | Bob |
 | Mar 22 | Gate 3 review | Hawk |

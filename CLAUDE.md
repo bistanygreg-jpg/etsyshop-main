@@ -24,7 +24,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 - **The owner set up a Board of Advisors** (minutes and the final 90-day plan: `docs/board/2026-12-13-first-meeting.md` on the Mac, section 10 for the plan). The board reviews how the new listings are doing on **Dec 20**.
 - **Loss limit:** lose at most **$60 in total until mid-March**, tools included. So no new ads, boosts, samples or subscriptions unless profit covers them and the owner approves. Hawk tracks profit from Dec 13 and flags it if the loss reaches $60.
-- **Keep listing** (no pause). Bob keeps the current queue order. After the queue, he designs for **new siblings and cousins, labs and golf** (follow what sells). **No new printables until one sells** (owner exception Dec 22: the Shoebox Parade Float Kit only, list Jan 5, `listings/shoebox-parade-float-kit.md`), but Easter clues (Jan 18) and First Communion (Feb 22) still get listed.
+- **Keep listing** (no pause). Bob keeps the current queue order. After the queue, he designs for **new siblings and cousins, labs and golf** (follow what sells). **No new printables until one sells** (owner exception Dec 22: the Shoebox Parade Float Kit only, list Jan 5, `listings/shoebox-parade-float-kit.md`), but Easter clues (Jan 4, moved up from Jan 18 on Dec 27) and First Communion (Feb 22) still get listed.
 - **Prices stay.** Etsy Search check (Dec 13): the listings are indexed but rank too low for broad phrases. Penny aims her daily edits at narrower phrases that can reach page 1 (check the real search page first), and re-checks the 6 searches in section 11 of the minutes for Dec 20.
 - **Targets through Dec 31 (owner, Dec 13):** Etsy $800 and 50 visits and views a day; eBay $200 and 50 views a day.
 - **First eBay sale, Dec 13:** Black Lab Mama tee, $38.99. Sales to date are $128.55.
@@ -73,7 +73,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Before any product, design, photo, listing, price or social work, read the library files for that job** (the README's table says which). Cite what you used on the HQ feed.
 - Reach's daily read (`research/daily/YYYY-MM-DD.md`, summary in `research/daily-pick.md`) gives 4 recs: **product** (Bob builds today, publishes tomorrow ahead of the queue), **design** (Bob), **images** (Bob; Penny queues photo order), **promotion** (Reel uses it next morning; Shout / Penny). The Tuesday weekly brief continues.
 - Patterns only: never copy another seller's design, photos or wording.
-- **2027 printables build order (Mack HQ feed, Dec 8):** tooth fairy add-on (list Jan 11), Easter Egg Hunt Clues (Jan 18), First Communion card (Feb 22). Classroom Valentines and the 100th Day kit were dropped from January.
+- **2027 printables build order (Mack HQ feed, Dec 8):** tooth fairy add-on (list Jan 11), Easter Egg Hunt Clues (Jan 4, was Jan 18), First Communion card (Feb 22). Classroom Valentines and the 100th Day kit were dropped from January.
 
 ## Full shop refresh (owner, Dec 9): Mac, from Dec 10
 
