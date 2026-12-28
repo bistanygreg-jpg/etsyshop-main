@@ -2,19 +2,22 @@
 
 **Not live. Nothing ordered. Needs the owner's yes before publishing.** Channels: eBay first, then Etsy (owner, Dec 28). Made and shipped by LookOurWay, one at a time, after a customer orders.
 
-## Prices (safe assumption: we pay LookOurWay's public price)
+## Prices (LookOurWay's reseller quote, Dec 28)
 
-| | Cost | eBay, no ads | eBay, 5% ad | Etsy |
-|---|---|---|---|---|
-| **5.5 ft + blower** | $121.09 | **$186.99** | $203.99 | **$174.99** |
-| Mini 2.5 ft + blower (second, later) | $78.97 | $121.99 | $132.99 | $113.99 |
+Quote, minimum 1: 5.5 ft set with blower $62.93; mini set with blower $38.18; Air Waver custom face $279.97, plus a required 18" blower ($162 standard, $184 weather resistant). Shipping, artwork and photo permission were asked and not answered.
 
-Cost = website price ($49.95 + $39.95; mini $34.95 + $15.95) + 8% sales tax + $24 shipping. LookOurWay's checkout quoted $17.62 to $22.16 to five US cities with the blower (Dec 28). Prices keep 20% after fees, shipping free to the buyer. A reseller discount adds profit or lets us lower the price.
+| | Cost | eBay, no ads | eBay, 5% ad | Etsy | Direct from LookOurWay, shipped |
+|---|---|---|---|---|---|
+| **5.5 ft + blower (list this one)** | $91.96 | **$141.99** | $154.99 | **$131.99** | about $110 |
+| Mini 2.5 ft + blower (hold) | $65.23 | $100.99 | $109.99 | $93.99 | about $71 |
+| Air Waver custom face + blower (pass) | $501+ | $768+ | $837+ | $717+ | about $580+ |
+
+Cost = quote + 8% sales tax + $24 shipping. LookOurWay's checkout quoted $17.62 to $22.16 to five US cities for the first two sizes with the blower; the Air Waver's 18" blower weighs far more, so its shipping is unknown and higher. Prices keep 20% after fees, shipping free to the buyer.
 
 ## Before it goes live
 1. Jeanna's yes to use the Mr. and Mrs. Claus photo (it shows real people).
 2. Whether cartoon artwork from a customer photo is free (the website offers a free mockup).
-3. The owner's OK on the price and on paying about $121 to LookOurWay before the marketplace pays out.
+3. The owner's OK on the price and on paying about $92 to LookOurWay before the marketplace pays out.
 4. eBay: a separate shipping policy, 15 business days handling (the shop's 7-day policy is too short). Check the monthly selling limit; it resets Jan 1.
 5. Etsy: an unedited photo of a real finished piece, permission included. Read Etsy's full image policy first. Set "designed by"/partner fields and name LookOurWay as production partner.
 6. Never write "Air Dancer", "AirDancers", "Air Waver" or "Sky Dancer" (their trademarks) without written permission.
