@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The New Year's Eve Kit (Milestone & Meaning)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Barlow+Condensed:wght@500;600;700&family=Yellowtail&display=swap');
+:root{
+  --pw:8.5in; --ph:11in;                 /* US Letter; render.js overrides for A4 */
+  --paper:#FBF6EC; --cream:#EBE2D1; --cran:#8D1B1B; --forest:#204D39; --gold:#B8862B; --ink:#3a2a22;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{margin:0}
+html,body{background:#d9d0bf}
+body{font-family:'Barlow Condensed',sans-serif;color:var(--ink)}
+.page{width:var(--pw);height:var(--ph);position:relative;background:var(--paper);overflow:hidden;page-break-after:always;break-after:page;margin:0 auto}
+.page:last-child{page-break-after:auto;break-after:auto}
+.frame{position:absolute;inset:26px;border:3px solid var(--cran);padding:6px}
+.frame>.inner{position:absolute;inset:6px;border:1px solid var(--gold);padding:34px 38px 30px;display:flex;flex-direction:column}
+.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:.3em;font-size:12px;color:var(--forest);text-align:center}
+h1{font-family:'Fraunces',serif;font-weight:900;font-variation-settings:'SOFT' 100,'WONK' 1;color:var(--cran);text-align:center;font-size:48px;line-height:1;letter-spacing:-.01em;margin-top:8px}
+.script{font-family:'Yellowtail',cursive;color:var(--forest);text-align:center;font-size:27px;line-height:1.1;margin-top:6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0 4px;color:var(--gold)}
+.orn i{display:block;height:1px;width:90px;background:var(--gold)}
+.orn svg{width:16px;height:16px;fill:var(--gold)}
+.how{font-size:14px;letter-spacing:.06em;text-align:center;color:var(--ink);margin:2px 0 10px;text-transform:uppercase;font-weight:600}
+.foot{margin-top:auto;text-align:center;font-weight:600;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#9a8a78;padding-top:8px}
+.lbl{font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:var(--cran)}
+.fld{display:block;background:rgba(32,77,57,.05);border-bottom:1.5px solid var(--forest);min-height:28px}
+.box{border:1.5px solid var(--forest);background:rgba(32,77,57,.04);border-radius:6px}
+/* page 1: labels */
+.labels{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:12px;margin-top:4px}
+.tag{border:1.5px dashed var(--forest);border-radius:12px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 8px 8px;text-align:center;background:#fffaf0}
+.tag .hole{position:absolute;top:7px;left:50%;width:12px;height:12px;margin-left:-6px;border:1.5px dashed var(--forest);border-radius:50%}
+.tag .open{font-weight:700;letter-spacing:.3em;font-size:10px;color:var(--forest);text-transform:uppercase}
+.tag .time{font-family:'Fraunces',serif;font-weight:900;font-variation-settings:'SOFT' 100,'WONK' 1;color:var(--cran);font-size:40px;line-height:1;margin:2px 0 6px}
+.tag .time.small{font-size:30px}
+.tag .sur{width:92%}
+.tag .sur small{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#8a7a68;text-align:left;font-weight:600}
+.tag .sur .fld{min-height:22px}
+/* page 2/3/5: forms */
+.form{flex:1;display:flex;flex-direction:column;gap:12px;margin-top:6px}
+.row{display:flex;gap:16px}
+.row>div{flex:1;display:flex;flex-direction:column;gap:4px}
+.grow{flex:1;display:flex;flex-direction:column;gap:4px;min-height:0}
+.grow .box{flex:1}
+.seal{position:absolute;right:46px;bottom:76px;width:112px;height:112px;border-radius:50%;border:2px solid var(--cran);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--cran);transform:rotate(-8deg);background:var(--paper)}
+.seal::before{content:"";position:absolute;inset:5px;border:1px solid var(--gold);border-radius:50%}
+.seal b{font-weight:700;font-size:10px;letter-spacing:.2em;text-transform:uppercase;line-height:1.35;display:block}
+.seal em{font-family:'Fraunces',serif;font-style:normal;font-weight:900;font-size:22px;display:block;line-height:1.05}
+/* page 4: bingo */
+.bingo{flex:1;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);gap:0;margin:6px 0 2px;border:2px solid var(--cran)}
+.sq{border:1px solid var(--forest);display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;font-weight:600;font-size:17px;line-height:1.1;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+.sq.free{background:var(--cran);color:var(--paper);font-family:'Fraunces',serif;font-weight:900;font-size:19px;letter-spacing:0;line-height:1}
+.sq.free svg{width:22px;height:22px;fill:var(--gold);display:block;margin:0 auto 4px}
+/* page 5 */
+.num{display:flex;align-items:flex-end;gap:12px}
+.num b{font-family:'Fraunces',serif;font-weight:900;color:var(--cran);font-size:26px;line-height:1;width:26px}
+.num .fld{flex:1}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.sig>div{display:flex;flex-direction:column;gap:3px}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: countdown bag labels -->
+<section class="page" id="p1">
+ <div class="frame"><div class="inner">
+  <div class="eyebrow">Milestone &amp; Meaning presents</div>
+  <h1>Countdown Bags</h1>
+  <div class="script">twelve little surprises, one for every hour</div>
+  <div class="orn"><i></i><svg viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg><i></i></div>
+  <div class="how">Type a surprise on each tag · print · cut · punch a hole · tie onto a bag</div>
+  <div class="labels" id="labels"></div>
+  <div class="foot">© Milestone &amp; Meaning · for personal use only</div>
+ </div></div>
+</section>
+
+<!-- PAGE 2: year in review -->
+<section class="page" id="p2">
+ <div class="frame"><div class="inner">
+  <div class="eyebrow">Milestone &amp; Meaning presents</div>
+  <h1>My 2026 in Review</h1>
+  <div class="script">the year, in my own words</div>
+  <div class="orn"><i></i><svg viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg><i></i></div>
+  <div class="form">
+   <div class="row">
+    <div style="flex:2"><span class="lbl">My name</span><span class="fld" data-field="yir_name"></span></div>
+    <div><span class="lbl">How old I am</span><span class="fld" data-field="yir_age"></span></div>
+   </div>
+   <div class="grow"><span class="lbl">My favorite memory this year</span><span class="box" data-field="yir_memory" data-multi="1"></span></div>
+   <div class="row">
+    <div><span class="lbl">Something new I learned</span><span class="fld" data-field="yir_learned"></span></div>
+    <div><span class="lbl">Something brave I did</span><span class="fld" data-field="yir_brave"></span></div>
+   </div>
+   <div class="row">
+    <div><span class="lbl">The funniest thing that happened</span><span class="fld" data-field="yir_funny"></span></div>
+    <div><span class="lbl">Someone who made my year</span><span class="fld" data-field="yir_person"></span></div>
+   </div>
+   <div class="row">
+    <div><span class="lbl">My favorite food</span><span class="fld" data-field="yir_food"></span></div>
+    <div><span class="lbl">My favorite book, show or game</span><span class="fld" data-field="yir_fav"></span></div>
+   </div>
+   <div class="row">
+    <div><span class="lbl">One word for my year</span><span class="fld" data-field="yir_word"></span></div>
+   </div>
+   <div class="grow"><span class="lbl">What I'm most excited about next year</span><span class="box" data-field="yir_next" data-multi="1"></span></div>
+  </div>
+  <div class="foot">© Milestone &amp; Meaning · for personal use only</div>
+ </div></div>
+</section>
+
+<!-- PAGE 3: time capsule -->
+<section class="page" id="p3">
+ <div class="frame"><div class="inner">
+  <div class="eyebrow">The 2027 time capsule</div>
+  <h1>Dear 2027 Me</h1>
+  <div class="script">a letter to open next New Year's Eve</div>
+  <div class="orn"><i></i><svg viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg><i></i></div>
+  <div class="form">
+   <div class="row">
+    <div><span class="lbl">Today's date</span><span class="fld" data-field="tc_date"></span></div>
+    <div><span class="lbl">I am this old</span><span class="fld" data-field="tc_age"></span></div>
+   </div>
+   <div class="row">
+    <div><span class="lbl">My favorite things right now</span><span class="fld" data-field="tc_faves"></span></div>
+    <div><span class="lbl">My best friend is</span><span class="fld" data-field="tc_friend"></span></div>
+   </div>
+   <div class="row">
+    <div><span class="lbl">Right now I'm really good at</span><span class="fld" data-field="tc_good"></span></div>
+    <div><span class="lbl">Next year I hope to</span><span class="fld" data-field="tc_hope"></span></div>
+   </div>
+   <div class="grow"><span class="lbl">My letter to next year's me</span><span class="box" data-field="tc_letter" data-multi="1"></span></div>
+   <div class="row" style="padding-right:130px">
+    <div><span class="lbl">Signed</span><span class="fld" data-field="tc_signed"></span></div>
+   </div>
+  </div>
+  <div class="foot">© Milestone &amp; Meaning · for personal use only</div>
+ </div></div>
+ <div class="seal"><div><b>Do not open<br>until</b><em>Dec 31<br>2027</em></div></div>
+</section>
+
+<!-- PAGE 4: bingo -->
+<section class="page" id="p4">
+ <div class="frame"><div class="inner">
+  <div class="eyebrow">Milestone &amp; Meaning presents</div>
+  <h1>Midnight Bingo</h1>
+  <div class="script">first one to a line shouts "Happy New Year!"</div>
+  <div class="orn"><i></i><svg viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg><i></i></div>
+  <div class="how">Mark a square when it happens · print one card for each player</div>
+  <div class="bingo" id="bingo"></div>
+  <div class="foot">© Milestone &amp; Meaning · for personal use only</div>
+ </div></div>
+</section>
+
+<!-- PAGE 5: family resolutions -->
+<section class="page" id="p5">
+ <div class="frame"><div class="inner">
+  <div class="eyebrow">Milestone &amp; Meaning presents</div>
+  <h1>Our Family Resolutions</h1>
+  <div class="script">five promises for 2027</div>
+  <div class="orn"><i></i><svg viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg><i></i></div>
+  <div class="form" style="justify-content:space-between">
+   <div class="row"><div><span class="lbl">Our family</span><span class="fld" data-field="fr_family"></span></div></div>
+   <div class="num"><b>1</b><span class="fld" data-field="fr_1"></span></div>
+   <div class="num"><b>2</b><span class="fld" data-field="fr_2"></span></div>
+   <div class="num"><b>3</b><span class="fld" data-field="fr_3"></span></div>
+   <div class="num"><b>4</b><span class="fld" data-field="fr_4"></span></div>
+   <div class="num"><b>5</b><span class="fld" data-field="fr_5"></span></div>
+   <div class="grow" style="flex:none;height:120px"><span class="lbl">Our midnight toast</span><span class="box" data-field="fr_toast" data-multi="1"></span></div>
+   <div class="sig">
+    <div><span class="lbl">Signed</span><span class="fld" data-field="fr_s1"></span></div>
+    <div><span class="lbl">Signed</span><span class="fld" data-field="fr_s2"></span></div>
+    <div><span class="lbl">Signed</span><span class="fld" data-field="fr_s3"></span></div>
+    <div><span class="lbl">Signed</span><span class="fld" data-field="fr_s4"></span></div>
+   </div>
+  </div>
+  <div class="foot">© Milestone &amp; Meaning · for personal use only</div>
+ </div></div>
+</section>
+
+<script>
+// Page 1: 12 hourly tags (1 PM to midnight), each with a fillable "surprise" line.
+const times=['1 PM','2 PM','3 PM','4 PM','5 PM','6 PM','7 PM','8 PM','9 PM','10 PM','11 PM','Midnight'];
+document.getElementById('labels').innerHTML=times.map((t,i)=>
+ `<div class="tag"><span class="hole"></span><span class="open">Open at</span><span class="time${t==='Midnight'?' small':''}">${t}</span>`+
+ `<div class="sur"><small>Surprise</small><span class="fld" data-field="tag_${i+1}"></span></div></div>`).join('');
+// Page 4: one fixed bingo card (24 squares + free centre). Plain moments, nothing to buy.
+const sq=['Someone yawns','Party hat','Clink glasses','"Happy New Year!"','Countdown from 10',
+ 'Confetti','"I\'m not tired"','Family hug','Balloon pop','Sparkling juice',
+ 'Midnight snack','Fireworks heard',null,'Someone falls asleep','Group photo',
+ 'Dancing','A resolution','"Is it midnight yet?"','Streamers','Favorite song',
+ 'A toast','A New Year wish','Pajamas on','Noisemaker','Countdown clock'];
+const star='<svg viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg>';
+document.getElementById('bingo').innerHTML=sq.map(s=>s===null?`<div class="sq free"><span>${star}Free<br>Square</span></div>`:`<div class="sq">${s}</div>`).join('');
+</script>
+</body>
+</html>
