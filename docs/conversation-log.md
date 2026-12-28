@@ -1662,3 +1662,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Big Brother acorn tee: changes to a large front print at $19.99 before Dec 31, unless the owner objects. Its two Jan 4 posts are on hold on Muse's list.
 - Milo: last result Dec 25. No sign it has read the list since. Three TikToks (Dec 27 twice, Dec 28 10 AM) are unconfirmed.
 - Open: the Jan 5 pin (`docs/uploads-2026-12-28.md` row 1), Mixtape sign-in, Printify support.
+
+## Dec 28, 2026 (Mack, 3:15 PM, Milo's files)
+- Milo was running all along; its results had not reached the repo. R-1226, R-1227, R-1228 and a social status landed at 3:08 PM. Muse's list is updated to match.
+- Reach is near zero: TikTok 0 to 1 views on the Dec 26 and 27 videos, Facebook 0 to 1 a post, Instagram 0 likes (Milo's read). Milo is asked to look for a TikTok notice or restriction.

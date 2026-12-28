@@ -71,6 +71,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Dec 30 | Front-only Big Brother sweatshirt 4645778550 has 4 Printify photos and no video: make a front-only photo set | Bob |
 | Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
 | Daily from Dec 27 until answered | Read Printify Help > My Requests (signed in on the Mac) for the answer about Fulfill Engine products on eBay. Then finish the two sweatshirts (`docs/team-run/ebay.md`), and check the title of the Big Brother one no longer says Santa. If there is no answer by Dec 30, tell the owner and plan another supplier for the Jan 1 crewnecks and quarter-zips. Never use Printify's chat: starting it accepts recording terms | Penny |
+| Dec 29 | Read Milo's R-1226, R-1227 and R-1228 (`research/muse/`, landed Dec 28 after the run): no new coach-gift askers, and winter teams buy late January to February. Weigh that for the coach poster's date and text. Milo writes that the owner moved it to Jan 5; our record of the owner's OK is Jan 7 and 8, so keep those unless the owner says otherwise | Reach |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
 | Dec 30 | Three one-line pitches for the shop | Reach |
 | Dec 30 | Hundred Day Club 4646399068: read version A's views, favourites and orders, then swap in version B (`listings/hundred-day-club.md`) | Penny |
