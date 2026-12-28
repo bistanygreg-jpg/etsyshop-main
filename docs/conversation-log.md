@@ -1685,3 +1685,5 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Santa off 4617297824, 4613415513, 4615009290 and 4615800114 (print, title, text, tags; prices unchanged), published from Printify and checked on Etsy. Originals and old photos: `/mnt/project-files/bob/santa-off-2026-12-28/`.
 - Acorn Big Brother tee reworked: large front art, plain back, $19.99 (cost $11.02), new photo pack. Goes live Dec 29 instead of Dec 31 (Dec 28's one listing was already used).
 - Four sibling pins built (`social/wk-dec28-siblings/`) for a second Pinterest slot at noon. Uploads: `docs/uploads-2026-12-29.md`.
+- Uploads done the same evening for 4618717339, 4617297824 and 4613415513. The four pins wait for the owner's yes.
+- Owner asked how old the 174 reviews on competitor listing 1805585043 are: Nov 11, 2024 to Dec 18, 2026; 6 from Sep to Dec 2026 against 69 in the same months of 2025; Jan and Feb brought 27 (2025) and 21 (2026).
