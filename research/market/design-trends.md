@@ -4,6 +4,10 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 28 | Big brother tees | Large centered BIG BROTHER in muted retro colors or blue; diggers, dump trucks, tractors | Shout read Dec 28 | Medium |
+| Dec 28 | Big sister sweatshirts | Embroidered BIG in floral or pink over a script 'sister'; custom name or year | Shout read Dec 28 | Medium |
+| Dec 28 | Coach gifts | Small basketball, COACH plus the name, on navy or green; tumblers and clipboards too | Shout read Dec 28 | Medium |
+| Dec 28 | Book club sweatshirts | Custom club name with an open book, embroidered; leopard varsity on brown | Shout read Dec 28 | Medium |
 | Dec 27 | Funny mom sweatshirts | One dry line or one animal; military green, sand, grey | Shout read Dec 27 | Medium |
 | Dec 27 | Pickleball sweatshirts | Script word with a small heart, retro stripes, small embroidered crossed paddles; cream, green, navy, grey | Shout read Dec 27 | Medium |
 | Dec 27 | Easter clue printables | A numbered promise, an age range and a story hook | Shout read Dec 27 | Medium |

@@ -4,6 +4,11 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 28 | Big brother toddler tops | $7.99-28.26, median $10.53 | Badged median $11.70; ours $26.99 is above 19 of 20 | Shout read Dec 28, Reach count | Medium |
+| Dec 28 | Big sister announcement | $7.34-29.89, median $13.95 | Badged $7.99-26.39; includes 2 digital items | Shout read Dec 28, Reach count | Medium |
+| Dec 28 | Basketball coach gifts | $7.47-34.99, median $23.21 | Badged median $19.99; our poster $34.99 is the top of the page | Shout read Dec 28, Reach count | Medium |
+| Dec 28 | Book club sweatshirts | $8.24-39.71, median $22.49 (ours left out) | Badged $8.24-32.99; ours $28.99 | Shout read Dec 28, Reach count | Medium |
+| Dec 28 | Scavenger hunt printables | $1.16-5.09, median $2.52 | Easter clues planned at $4.99 | Shout read Dec 28, Reach count | Medium |
 | Dec 27 | Matching couples sweatshirts | $9.00-34.97, median $21.62 | Badged $15.20-34.97; ours $28.99 each | Shout read Dec 27, Reach count | Medium |
 | Dec 27 | Pickleball sweatshirts, women | $10.32-43.00, median $24.49 | Badged $24.99 and $26.00; ours would be $28.99 | Shout read Dec 27, Reach count | Medium |
 | Dec 27 | Funny mom sweatshirts | $8.39-41.25, median $14.99 | Badged up to $23.78; $28.99 is above 19 of 20 | Shout read Dec 27, Reach count | Medium |

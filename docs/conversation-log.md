@@ -4,6 +4,14 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-28: Reach, daily market read (Mack's run)
+
+- **Couples wording:** "valentine sweatshirt for couples" gets 7 searches a month, so the Keeper crewneck, Keeper tee and Date Night Chair should lead with "matching couple" wording (exact titles in `research/daily/2026-12-28.md`). Etsy rates all of these phrases low for conversion, so no new couples items.
+- **Open days:** Jan 2 the Book Swap Society tee; Jan 3 the Egg Hunt kids tee reworked with a front print, or nothing.
+- **Coach poster is not ready:** it has no name field, and nobody has confirmed the paper takes a marker. Both must pass or Jan 8 stays empty.
+- Best fit today: big brother toddler shirts (8 badges of 20). The acorn tee needs its large back print in photo 1 before Dec 31.
+- No new Milo report (R-1228 and R-1227 have not arrived).
+
 ## 2026-12-28: Archie, content and calendar check (Mack's run)
 
 - **Jan 2, 7 PM TikTok:** only the `snackad` commercial is marked for it. `snackcrew` is a spare. Jan 4 to 6, 7 PM stay free for the three commercials waiting for the owner's go.

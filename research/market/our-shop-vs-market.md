@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 28 | Couples titles | Keeper crewneck led with a 7-search phrase | "Matching couple shirts" 3k | New titles on Keeper crewneck, Keeper tee, Date Night Chair; read views Jan 11 | Penny |
+| Dec 28 | Coach poster draft | No name field; marker on paper unconfirmed | Nearly all carry the coach's name | Add a name layer, pass both checks, or hold past Jan 8 | Bob / Penny |
+| Dec 28 | Big Brother acorn tee draft | Small badge in photo 1, large print on the back | Large lettering first | Back beside front as photo 1 before Dec 31 | Bob |
 | Dec 27 | Big Sister poster (most viewed, 10) | "Santa promoted me", Christmas title | Sibling results are year-round | Santa off art and text now; Fine Art option to $27.99 | Bob / Penny |
 | Dec 27 | Tooth Fairy kit | $4.99, highest of 20 | Median $2.70, 11 badged | Add the 6 finished add-on pages to the live kit; keep the price | Penny / Bob |
 | Dec 27 | Easter clues | Built, planned Jan 18 | 14 of 20 about a day old, no badges | List Mon Jan 4 (8 to 12 week window opens Jan 3) | Mack / Bob |

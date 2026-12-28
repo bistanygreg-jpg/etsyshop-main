@@ -4,6 +4,11 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 28 | Read phrases used: big brother shirt toddler · big sister announcement · coach gift basketball · scavenger hunt clues printable · book club sweatshirt | Etsy read | Shout read Dec 28 | High |
+| Dec 28 | Searches for Dec 29: matching couple shirts · gym rest day shirt · kids valentine shirt · embroidered big sister sweatshirt · coach gift with name | daily-pick.md | Reach | – |
+| Dec 28 | Check in Insights: matching couple sweatshirts · valentines gift for him · book club shirt | – | Reach | – |
+| Dec 28 | Couples titles: lead with "matching couple shirts" (3k), drop "valentine sweatshirt for couples" (7). 22 characters, so titles only; tags: "matching couples", "couples shirts". Say "sold separately" | Insights | Penny, Dec 27 | Medium |
+| Dec 28 | "Baby announcement sign" (11.9k, Typical) is 22 characters: tag "announcement sign" | Insights | Penny, Dec 27 | Medium |
 | Dec 27 | Read phrases used: pickleball sweatshirt women · funny mom sweatshirt · tooth fairy letter printable · easter egg hunt clues printable · matching couples sweatshirts | Etsy read | Shout read Dec 27 | High |
 | Dec 27 | Searches for Dec 28: big brother shirt toddler · big sister announcement · coach gift basketball · scavenger hunt clues printable · book club sweatshirt | daily-pick.md | Reach | – |
 | Dec 27 | Check in Insights: funny mom sweatshirt · tooth fairy letter · big sister announcement | – | Reach | – |

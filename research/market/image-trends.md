@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 28 | Big brother tees | Flat mockup on white with large front lettering. Ours (acorn tee) hides it on the back: lead with back beside front | Shout read Dec 28 (top 8-12) | Medium |
+| Dec 28 | Clue printables | Number of clues in a badge, age range, grid of cards | Shout read Dec 28 (top 8-12) | Medium |
 | Dec 27 | Tooth fairy printables | Miniature envelope, letter and receipt held in an open hand; pink or blue | Shout read Dec 27 (top 8-12) | Medium |
 | Dec 27 | Easter clue printables | The number of clues large on the cover; ours has it in small italics | Shout read Dec 27 (top 8-12) | Medium |
 | Dec 27 | Funny mom sweatshirts | Folded flat lay or on-model; many carry a shipping sticker (we do not copy that) | Shout read Dec 27 (top 8-12) | Medium |

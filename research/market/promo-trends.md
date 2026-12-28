@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 28 | TikTok | No New Year or Valentine tag in any top 3; mostly Christmas. Top Products page no longer opens | HQ (Shout) | Medium |
+| Dec 28 | Pinterest (ours) | 14 saves: 7 telling a big sister, 7 love letter keepsakes; 0 visits from Pinterest in 7 days | HQ (Shout) | High (small numbers) |
 | Dec 27 | Etsy | 80 of 99 results (ours left out) show a sale; Easter clues only 9 of 20. We don't copy it | Shout read Dec 27, Reach count | High |
 | Dec 27 | Pinterest (ours) | 15 saves: 10 Valentine traditions with kids, 5 first lost tooth; 0 visits from Pinterest in 7 days | HQ (Shout) | High (small numbers) |
 | Dec 25 | Etsy | 87 of 98 results (ours left out) show a sale; we don't copy it | Shout read Dec 25, Reach count | High |
