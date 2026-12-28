@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:#8D1B1B}
+.snow i{position:absolute;top:0;width:16px;height:16px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+.h{font-family:Fraunces;font-weight:800;color:#fff;text-align:center;line-height:1.02}
+.page{position:absolute;left:90px;width:900px;border-radius:8px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.page img{width:100%;display:block}
+@keyframes type{from{width:0}to{width:2.2em}}
+@keyframes printout{from{transform:translateY(-105%)}to{transform:translateY(0)}}
+</style></head>
+<body data-duration="10500">
+<div class="snow" id="snow"></div>
+<!-- S1 hook -->
+<div class="sc" style="animation:show 1900ms both">
+ <div class="h" style="position:absolute;top:260px;left:50px;right:50px;font-size:120px;animation:punch 600ms both">Letter from Santa,<br><i style="font-style:italic;color:#f3d38a">printable.</i></div>
+ <img src="../assets/nice-list-kit.png" style="position:absolute;top:700px;left:80px;width:920px;animation:up 500ms 200ms both, drift 3000ms 200ms ease-in-out infinite">
+</div>
+<div class="chip" style="opacity:0;animation:show 1600ms 200ms both">letter from santa printable</div>
+<!-- S2 1.8-3.3 type a name on the real page -->
+<div class="sc" style="animation:show 1600ms 1800ms both">
+ <div class="h" style="position:absolute;top:150px;left:0;right:0;font-size:96px;animation:up 400ms 1800ms both">Type their name.</div>
+ <div class="page" style="top:330px;animation:push 1600ms 1800ms linear both">
+  <img src="../assets/kindness.png">
+  <div style="position:absolute;left:372px;top:208px;height:52px;overflow:hidden;white-space:nowrap;font:700 50px/52px Caveat;color:#1d2b20;width:0;animation:type 700ms 2200ms steps(3) both">Ava</div>
+ </div>
+</div>
+<!-- S3 3.2-4.3 print -->
+<div class="sc" style="animation:show 1300ms 3200ms both">
+ <div class="h" style="position:absolute;top:150px;left:0;right:0;font-size:110px;animation:punch 500ms 3200ms both">Print. Done.</div>
+ <div style="position:absolute;top:330px;left:60px;right:60px;height:70px;background:#222;border-radius:18px;z-index:2"></div>
+ <div style="position:absolute;top:365px;left:110px;width:860px;height:1000px;overflow:hidden">
+  <div class="page" style="left:0;width:860px;top:0;animation:printout 900ms 3250ms ease-out both"><img src="../assets/kindness.png">
+   <div style="position:absolute;left:353px;top:198px;font:700 48px Caveat;color:#1d2b20">Ava</div></div>
+ </div>
+</div>
+<!-- S4 4.3-10.5 -->
+<div class="sc" style="animation:inLast 400ms 4300ms both">
+ <div class="h" style="position:absolute;top:180px;left:40px;right:40px;font-size:104px;animation:up 450ms 4300ms both">The Nice List Kit</div>
+ <img src="../assets/nice-list-kit.png" style="position:absolute;top:430px;left:80px;width:920px;animation:up 500ms 4450ms both, drift 3600ms 4450ms ease-in-out infinite">
+ <div style="position:absolute;top:1260px;left:0;right:0;text-align:center;font:600 50px Figtree;color:#fff;animation:up 400ms 4700ms both">Santa's letter · Nice List certificate<br>· kindness countdown · $6.99</div>
+ <div style="position:absolute;top:1400px;left:0;right:0;text-align:center;animation:up 400ms 4900ms both"><span class="cta" style="background:#fff;color:#8D1B1B">Link in bio</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<22;i++){s+=`<i style="left:${(i*97)%1060}px;animation-duration:${4200+(i%5)*700}ms;animation-delay:-${i*430}ms;transform:scale(${.5+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=[[100,1840,"Letter from Santa printable."],[1840,3230,"Type their name."],[3230,4270,"Print. Done."],[4270,10500,"Instant download · US Letter + A4"]];
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

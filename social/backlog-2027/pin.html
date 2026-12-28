@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Barlow+Condensed:wght@600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1000px;height:1500px;background:#F2E9DA;font-family:Fraunces;position:relative;overflow:hidden}
+.k{position:absolute;top:110px;left:70px;font-family:'Barlow Condensed';letter-spacing:6px;font-size:30px;color:#8D1B1B}
+h1{position:absolute;top:165px;left:70px;right:70px;font-weight:800;font-size:76px;line-height:1.06;color:#204D39;letter-spacing:-1px}
+.card{position:absolute;left:50px;right:50px;top:470px;height:830px;border-radius:24px;background:#E8DDC9;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.card img{max-width:96%;max-height:96%;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(60,40,20,.28))}
+.chip{position:absolute;right:86px;top:1185px;background:#8D1B1B;color:#fff;font-family:Poppins;font-weight:700;font-size:34px;padding:16px 30px;border-radius:40px}
+.chip b{color:#F2C96B}
+.f{position:absolute;bottom:58px;left:70px;right:70px;display:flex;justify-content:space-between;font-family:'Barlow Condensed';letter-spacing:3px;font-size:30px}
+.f span:first-child{color:#204D39}.f span:last-child{color:#8D1B1B;text-align:right}
+</style></head><body><div class="k" id="k"></div><h1 id="h"></h1><div class="card"><img id="i"></div><div class="chip" id="c"></div>
+<div class="f"><span>MILESTONE &amp; MEANING · ETSY</span><span id="r"></span></div>
+<script>const q=new URLSearchParams(location.search);k.textContent=q.get('k');h.textContent=q.get('h');i.src=q.get('i');c.innerHTML=q.get('c');r.textContent=q.get('r');</script></body></html>

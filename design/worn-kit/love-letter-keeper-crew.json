@@ -1,0 +1,47 @@
+{
+ "darkShirts": true,
+ "name": "Love Letter Keeper",
+ "kicker": "For the one who never threw one away",
+ "feel": [
+  "Some of us kept",
+  "every letter."
+ ],
+ "back_line": "Still in the shoebox",
+ "close": "For whoever kept<br>every single card.",
+ "blankLine": "Crewneck sweatshirt \u00b7 front print",
+ "coloursTitle": "Maroon, Forest Green or Navy",
+ "fitLine": "3 colors \u00b7 sizes S to 3XL",
+ "bullets": [
+  "One big, readable chest print",
+  "Gildan 18000 heavy blend fleece",
+  "Plain back",
+  "Unisex sizes S to 3XL",
+  "Made to order for you"
+ ],
+ "cameras": {
+  "model": 98505,
+  "back": 98502,
+  "front": 98502,
+  "size": 110127
+ },
+ "palette": {
+  "ink": "#5B1626",
+  "accent": "#A87420",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "maroon",
+   "label": "Maroon"
+  },
+  {
+   "key": "forest green",
+   "label": "Forest Green"
+  },
+  {
+   "key": "navy",
+   "label": "Navy"
+  }
+ ]
+}

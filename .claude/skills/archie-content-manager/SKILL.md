@@ -35,6 +35,10 @@ Read `CLAUDE.md` and `agents/Agent-roster.md` first. Follow the shared **Escalat
 5. **Memory upkeep:** after every working session, add a dated entry to `docs/conversation-log.md`, update the facts in `CLAUDE.md`, and update the roster's campaign log and open items.
 6. **Public-repo safety:** this repo is public. Before every commit, check for secrets, tokens, Dropbox upload or request links, personal documents, customer data, and personal photos or folders from the rest of the owner's Dropbox. Keep all of these out. If you find any, stop and remove them before committing.
 
+## Research library hygiene (owner, Dec 9)
+
+Keep `research/market/README.md`'s file list and "who reads what" table current, and flag on HQ if Reach's daily read or the library files haven't been updated for 2+ days.
+
 ## Handoffs
 
 - **From Bob:** product page renders and video. Archie files them and updates the inventory.

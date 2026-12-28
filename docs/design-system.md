@@ -91,6 +91,10 @@ Spacing:
    - Thumbnail test: legible and attractive at 300 px on the mockup?
    - Print-ready: tight crop, transparent, near-square, placed large (scale 0.85–1.0)?
 5. **Mockup check** on the real Printify mockup (front and back views).
+   **Cut-off check (Dec 24, required; 7 live shirts had a sliced print).** All three, for every new design and every art change, before publishing:
+   - `render.js` must not print `CLIPPED` (a word wider than its canvas is cut in the art file itself; widen the `viewBox`).
+   - `python3 design/apparel-kit/check_print_area.py <product_id>` must show no `CUT` on any size, front or back. Aim for a top margin of 2% of the area; fix `TIGHT` on shirts too (posters are full-bleed, so `TIGHT` or `CUT` is normal there).
+   - Look at the front and back mockup of every enabled colour, and read every word, the top and bottom lines first.
 6. Only then put it on an HQ card, with the score line ("Rubric 5/5/4/5/4/5").
 
 ## 8. Files

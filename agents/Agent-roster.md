@@ -12,6 +12,8 @@
 
 All seven agents run on autopilot as scheduled tasks; the times are in CLAUDE.md. Each agent also has a subagent file in `.claude/agents/<name>.md`, so it can run unattended (for example as a scheduled task).
 
+**Owner, Dec 22 2026: one scheduled run.** Mack's daily run in the Milestone and Meaning project (1:12 PM ET) starts every other agent. Order, days and job files: `docs/mack-daily-run.md`. No agent has its own schedule any more, in the cloud or on the Mac, and no one creates another one. Any older time, "workspace session" or separate run named below is history.
+
 ## Escalation policy (all agents)
 
 Every agent tries to solve a problem on its own before bringing it to the owner.
@@ -54,6 +56,20 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 22 | `SHOUT_cyber-week-motion_campaign.md` (social/wk-nov25-motion-pack): 3 reels (Nice List Kit, Hot Cocoa, Black Friday) + 2 pins, Nov 25–29; card `ap-shout-motion-nov25` | Hawk: hold rate, watch time, link taps, social and Pinterest visits Nov 23–29 |
 | Nov 29 | `SHOUT_wk-nov30_campaign.md` (social/wk-nov30-motion-pack): new "Promoted by Santa" reveal reel + 5 worn-kit TikToks, Dec 1–6, all scheduled in Metricool (ids 446736400–446736652); IG/FB copies for the Mac job. Hawk: TikTok views per post, Social/Direct visits, shirt orders before Dec 8 |
 | Dec 1 | `SHOUT_couples-party_campaign.md` (social/wk-dec1-couples): first AI-people video, couples party in the Mulled + No Nog crewnecks, Dec 2 6 PM TikTok/IG/FB (448731562). Hawk: shares, saves, crewneck visits |
+| Dec 6 | `SHOUT_wk-dec7_campaign.md` (social/wk-dec7-plan): week Dec 7–13. Last 2 Metricool December slots: Wish List pin Dec 11 (456751023) and reindeer food tags pin Dec 12 (456751052), so December is at 20/20. Reel briefs for Dec 8 (last-day reveal sweatshirt) and Dec 11–13 (Wish List, reindeer food, Mega Bundle A/B winner). Mac IG/FB: Dec 8 reveal cross-post, Dec 9 Black Lab Mama AI carousel (AI label), Dec 13 Wish List. Hawk: Pinterest outbound clicks on the new pins, IG saves on the AI carousel, Dec 8 sweatshirt orders. |
+| Dec 27 | `SHOUT_wk-dec28_campaign.md` (social/wk-dec28-plan): Dec 28 to Jan 4 rows for Muse (Winter Rules, Love Letter crewneck pair, Black Lab, Morning Walk, Snack, Book Swap ZOOM IN, Big Brother acorn) + 3 pins. Hawk: visits by network vs Dec 21 to 27, TikTok 48 h views |
+
+## Reel activity log
+
+| Date | What |
+|---|---|
+| Dec 4 | Created (owner-approved operating plan). First 3 videos to the 8-point standard: Battery tee, Nice List typing demo, golf gift; pack `social/TIKTOK_reels-v2_pack.md`. |
+| Dec 4 (first scheduled run) | Sat Dec 5 posts already built. Friday A/B pair: Mega Bundle "christmas eve box ideas", hook A "no Pinterest guilt" vs B "with their name on it" (`social/reels-v2/megabox-a`, `megabox-b`), gate 8/8, scheduled Wed Dec 9 + Thu Dec 10 at 10 AM. No Mixtape kit (Riff's week starts Sunday). |
+| Dec 5 | NYE kids kit TikTok (tonight 6 PM, the free slot) and Big Cousin toddler sweatshirt TikTok (Sun 10 AM), gate 8/8; CTA switched to "Find MilestoneAndMeaning on Etsy" on TikTok. No Mixtape kit (Riff's week starts Sunday). |
+| Dec 6 | Mega Bundle A/B re-rendered at $14.99 with the Etsy CTA (to-do t-reel-megabox-price-dec5 done). Built the sibling-announcement TikTok (Big Sister + Big Brother toddler sweatshirts) for Mon 10 AM, last shirt push before Dec 8, gate 8/8. |
+| Dec 7 | Built Tue Dec 8 10 AM TikTok "last day to order" (toddler reveal sweatshirts, gift-box reveal), gate 8/8; also the Dec 8 6 PM IG/FB Reel. No Mixtape kit (owner has no role). |
+| Dec 8 | Built Sat Dec 12 reindeer-food TikTok ahead (cb-2 voice, real tag crop), gate 8/8; Dec 9 Mega Bundle A already built. |
+- Dec 22, Reel: built ahead `nye-early` (Sat Dec 26, READY TO POST) and `hundredday` (Sun Jan 3, ON HOLD until the Etsy listing is live), both 8/8; Dec 23 was already scheduled.
 
 ## Archie activity log
 
@@ -83,6 +99,13 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-29 | Mac agent silent 3 days. Black Friday reel limited to Nov 29; Cyber Monday re-post of the Cyber Specials reel added for Nov 30. TikToks pre-scheduled earlier went out (79 and 84 views). Plan: Metricool backup from Dec 1. |
 | Nov 30 | Dropbox empty; Metricool Dec 1–6 (9 posts) clean; TikTok handle now @milestonemeaning, updated in CLAUDE.md and the Mac steps; Dec 1 TikTok publish is the connection check; Black Friday TikTok confirmed live |
 | Dec 1 | Dropbox empty; Metricool 10 posts Dec 1–14 clean; Black Lab + Cyber Monday TikToks confirmed; inventory adds couples video, Mixtape AI test, Seed Starting kit |
+| Dec 2 | Dropbox empty. **Dec 1 Metricool TikToks failed ("high spamming risk")**: 5 TikTok-only posts set to draft, TikTok taken off the couples post, 7-row native TikTok pack queued for the Mac (`social/wk-dec2-tiktok-native/`). Pins and FB/IG fine. |
+| Dec 3 | Dropbox empty. Dec 2 Metricool posts all out. **Mac Chrome signed out of Etsy/Pinterest/Meta since Dec 1**: 6 Big Cousin pins moved to Metricool (Dec 3–7); one batched owner sign-in to-do. |
+| Dec 4 | Dropbox empty; Metricool clean (Dec 3 pins out, 4 posts today). Mac signed in to Etsy/Meta again; TikTok blocked by app safety check; sign-in to-do trimmed. |
+| 2026-12-05 | Dropbox empty (ai-scenes, shirts-and-posters). Mac's Dec 4 catch-up worked: Battery TikTok live 6:20 PM, golf TikTok live 4:07 PM, Nice List TikTok + 3 days of Reels scheduled, NYE kit live (4632604539), Seed Starting photos uploaded. Added alt text to 7 pending pins (new ids). reels-v2 pack statuses updated; Sat 6 PM TikTok slot freed for Reel. |
+| 2026-12-06 | 4 Leonardo Black Lab Mama scenes reviewed: 3 approved (social/ai-scenes/black-lab-mama/), 1 rejected (cut lettering). Dec 5 pins out; calendar clean. 16 upload-queue rows marked done. Mega Bundle $14.99 recorded in CLAUDE.md; Reel to fix A/B on-screen price. |
+| Dec 7 | Daily check: Dropbox upload folder empty; Metricool clean (Dec 5–6 pins out, Dec 7–12 queued, Dec cap 20/20); Mac confirmed Dec 6 TikTok live and Dec 7 scheduled; Room Parent Etsy link 4633814277 recorded. |
+| Dec 8 | Daily check: Dropbox empty; Metricool clean (Dec 7 pin out, Dec 8–12 queued); flagged "packing it up" wording on the first-order post to Shout; Grandma POST.md got a no-duplicate check. |
 
 ## Reach activity log
 
@@ -103,6 +126,8 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-16 | Weekly check: $0, 100% behind the Nov 30 checkpoint; traffic is the gap (1 Etsy search visit in 30 days). Etsy fetch blocked (403), so used owner stats. Flagged Cyber Specials enrollment by Nov 20 and a New Year's printable to launch now. |
 | Nov 23 | Weekly check: Etsy 403; Printify 0 orders, 42 live; TikTok 653 of ~680 impressions (96%); $0 confirmed, 100% behind Nov 30; one change: TikTok first |
 | Nov 30 | Weekly check: $0 (checkpoint $200 missed); Cyber Monday 0 views; TikTok 413 views/week, Mixtape 2 violations; Etsy Search the gap; actions: Mac applies printable SEO, Shout+Bob push reveal + couples before Dec 8, Bob starts classroom Valentines |
+| Dec 7 | Weekly snapshot: $89.56 (first order); 84% behind the Dec 15 checkpoint; Complete Bundle found missing from Etsy; 3 actions to Penny/Mac, Mac, Shout/Reel. |
+| 2026-12-21 | Weekly check: $128.55 (no new orders), net ~-$21.79, 19 Etsy visits; test cards opened; announcement fix and stats read queued for the Mac. |
 
 ## Penny activity log
 
@@ -112,6 +137,8 @@ Batch several asks into one message. Don't send a drip of questions.
 | 2026-11-14 | Tag refresh (owner asked): 5 stale or weak tags swapped on 18 Printify products; tags pushed to Etsy for the 17 live ones. |
 | 2026-11-18 | Weekly check: all 37 Printify prices match the plan; Big Cousin kids tee AI note fixed; 3 over-long draft tags fixed; captions match prices; card `ap-penny-listings-nov18` (Cyber Specials, Nice List Kit ads, publish bundle + NYE kit). |
 | 2026-11-25 | Audited all 53 Printify products: every price clears the 20% floor, titles ≤140, AI line present; fixed 3 over-length Cookie Exchange tags. Queued the Field Trip and Snow Day worn kits (waiting until live) and the HOLIDAY20 printables-only sale (Dec 15–23) for the Mac agent. Captions match live prices. |
+| Dec 2 | Weekly check: all 62 products ≥20% margin; golf prints + 3 drafts got gift-search/WHO lines; captions match live prices; Thursday CYBER26-ended check queued. |
+| Dec 23 (eBay) | published the front-only Big Brother sweatshirt once from Printify's website; it failed ("Unexpected error occurred. Please contact support for help."). Not live, no copy on eBay. Needs Printify support. |
 
 ## Bob activity log
 
@@ -141,6 +168,47 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 29 | Published Sourdough Starter Club (4628361454); redesigned the Nice List adult tee, crewneck and youth sweatshirt (the Nice List line is done); new draft Mile Club 2027 (T27) with a worn kit; queue: Puzzle Night, Brunch, Mile Club |
 | Nov 30 | Published Puzzle Night (4629129483); Cookie Taster kids/toddler/youth sweatshirt redesigned; new draft Seed Starting Society (T26) + worn kit; queue: Brunch, Mile Club, Seed Starting |
 | Dec 1 | No publish (Mulled crewneck used the slot). Cookie Baker adult tee redesigned; new draft Snack Board Society (T28) 6b0f0f00d44f481a6a0c9de3 + worn kit; queue No Nog Dec 2 → Snack Board Dec 6 |
+| Dec 2 | Published No Nog Regrets (4630780243); Reindeer in Training + Cookie Crew kids tees redesigned; new draft Room Parent Committee (T31) 6b10606b683ba99dde0cca99 + worn kit, queued Dec 7 |
+| Dec 3 | Published Bottomless Brunch (4631586765); Coffee, Dinker and Hibernation Club redesigned (trend-v3); new draft Soup Season Society (T32) 6b11b209e81cbe88d202efc3 + worn kit, queued Dec 8 |
+| Dec 4 | Published Seed Starting Society (4632390908); Plants, Sideline Parent and 100 Days redesigned (trend-v3, trend shirts done); new draft Backyard Birding Society (T30) 6b1303876089914595015bd2 + worn kit, queued Dec 9; added T33–T34 for Reach |
+| Dec 5 | Published Snack Board Society (4633119849); redesign rollout complete (only the owner-chosen bold couples pair remains); new draft Morning Walk Club (T33) 6b14549ecb9da4b10d05def5 + worn kit, queued Dec 10 |
+| Dec 6 | Published Room Parent Committee; built the owner-priority personalized Big Sister toddler sweatshirt draft 6b15a62cd3cf4df8eb0e64e8 ($43.99); Mac job step 0c adds the Name + Year personalization layers and publishes |
+| Dec 7 | Published Soup Season Society (4634613494); built Thrift Haul Society draft 6b16f7a4bafafbd0540bb86b + worn kit; queue Mile Club Dec 8 → Thrift Haul Dec 11. |
+| Dec 8 | Published Mile Club 2027; built Love Letter Society (Valentine's) draft + worn kit; queued Dec 12. |
+
+- **Dec 11 (backlog sprint, owner ask):** 9 Printify drafts (retail19 + retail20: Book Swap, Kitchen Rules, Snack Distribution, Muddy Paws, Group Chat, Date Night, Hundred Day Club, Egg Hunt kids, Classroom Card kids held for owner OK), worn kits + photo packs; 3 fillable 2027 printables (Tooth Fairy Add-On, Easter Egg Hunt Clues, First Communion); humor pins batch 2 + TikToks; `SHOUT_backlog-2027_campaign.md` (Valentine's + printables launch pins; Hawk metrics: pin impressions, saves, outbound clicks at 7 days).
+
+- **Dec 11 (Archie):** Dropbox empty; Metricool clean; Dec 9–10 TikTok/IG out, FB Dec 10 1 of 2 (flagged to the Mac); inventory updated for the backlog sprint.
+
+- **Dec 11 (Reel):** built `nicelist-a` (A/B hook A, Wed Dec 16, 8/8); B = `nts-santaletter` (Dec 22). Dec 12 posts were already ready.
+
+- **Dec 11 (Bob run):** published Love Letter Society 4637999108; NYE kit 6 → 12 pages + photo 1 grid (Mac to swap files).
+
+- **Dec 12 (Archie):** calendar clean; CLAUDE.md synced (EARLY20, eBay live, boosts); cookie-note TikTok re-rendered at the $11.99 sale price; TikTok Dec 11 recheck Dec 13.
+
+- **Dec 12 (Reel):** built Mon Dec 14 `ninepm` TikTok (8/8); Dec 13 already ready.
+
+- **Dec 12 (Bob run):** published Love Letter Keeper 4638742319; Game Night Score Book printable built (Mac lists Dec 13); Love Letter pair photo queued.
+
+- **Dec 13 (Archie):** Dropbox/Metricool empty; TikTok Dec 11 confirmed; Dec 12 evening posts recheck Dec 14; inventory updated.
+
+- **Dec 13 (Reel):** built `cocoamenu` (Dec 17) and `nyefill` (Dec 20), both 8/8.
+
+- **Dec 13 (Bob run):** score book photo 2; Date Night Chair/Co-Chair pair (new 6b1ee0b3277d86d2dc0d5f15) + worn kits.
+
+- **Dec 13 (Shout weekly):** `SHOUT_wk-dec21_campaign.md` (Dec 21–27: Nothing-to-ship TikToks, Christmas Day thank-you, Dec 26 NYE pivot, ZOOM IN NYE); wk-dec14 plan updated (EARLY20 prices, built videos, eBay caption line, Love Letter pair replaces the thrift card). Hawk metrics: printable orders Dec 21–24, TikTok 48 h views, nicelist A/B, NYE views Dec 26–31.
+
+- Dec 14, Riff (weekly, fired Dec 13 4:19 PM, done Dec 14): built `mixtape/wk-dec14-pack/` with 4 nostalgia TikToks: toy catalog 1993 (Mon), game cartridge 1996 (Wed), VCR timer 1995 (Fri) and dial-up interrupted by the phone 1999 (Sun). All are fully animated, with af_nicole voice (Kokoro reinstalled), question endings, 10–11 s and about 3 MB each. Frame check: at most 1 near-identical frame in a row. No products. None of last week's 4 videos shows as posted on HQ (the Mac's browser was signed out), so Tue, Thu and Sat carry them, oldest first. Generator: `mixtape/tools/gen_dec14.py`. The Mac's job step for Mixtape is updated.
+
+- Dec 14, Archie (7:17 AM run, done at 12:55 PM): Dropbox `shirts-and-posters/` is empty. Nothing is in Metricool for Dec 14–21. Posting checks: Dec 12 shows TikTok 2 (132 views), Instagram 2 and Facebook 1; Dec 13 shows TikTok 2 (40 views), Instagram 1 and Facebook 0 so far (recheck Tuesday). Synced CLAUDE.md with the Dec 13–14 HQ decisions: a new section for the Board of Advisors and the 90-day plan ($60 loss limit to mid-March, keep listing, no new printables until one sells, prices kept, narrower search phrases), the Dec 31 targets, the first eBay sale and the Big Sister keepsake draft (don't publish it or edit it through the API).
+
+- Dec 14, Reel (9:37 AM run): Tuesday's 10 AM TikTok (salelaunch) was already built and gated 8/8, with no 6 PM slot. Built Reach's Dec 13 promo rec ahead: `social/reels-v2/scorebook/` (Game Night Score Book: score argument, then the printer, then the wager cards, $4.99), 12 s, cb-2 voice, still run 4, gate 8/8. It's ON HOLD in `social/TIKTOK_reels-v2_pack.md` until the listing is live. Low-resolution page previews are in `social/reels-v2/assets/gn-*.jpg`.
+
+- Dec 14, Reach (daily market read, 12:43 PM): `research/daily/2026-12-14.md`. No new Mac 100-product read today, so market rows carry over from Dec 13. Facts used: Etsy Search sent 0 of 70 visits in 7 days; family-role and lab items are what sells; the Big Sister keepsake went live. Recs: publish Group Chat Society from the queue; build a Big Brother keepsake draft to pair it (owner OK before publishing); keep the pair matched; Big Sister photo 1 = girl render; promo 'her name on the shirt'; HOLIDAY20 check. Library rows added to all 7 market files. Tomorrow's searches lean toward siblings, labs, golf and Galentine's.
+
+- Dec 14, Bob (1:13 PM run): published Group Chat Society https://www.etsy.com/listing/4640218575 (Reach pick). Built the Personalized Big Brother keepsake sweatshirt 6b203251ed8b2e259806b7ba, a draft that waits for the Mac's personalization check and the owner's OK (oak leaf + acorn, His name + Year text layers, $43.99, art `design/apparel-kit/keepsake-brother.html`; API text layers needed scale 0.275 / 0.16). Queued the girl on-model render as Big Sister keepsake photo 1 and the Group Chat Ivory hero as photo 1. CLAUDE.md updated (keepsake live, Group Chat link, Big Brother draft). No redesigns due.
+
+- Dec 14, Hawk (weekly, 7:43 PM): $128.55 from 2 orders (Etsy + eBay, checked in Printify), 23% of the $550 Dec 15 checkpoint. Net about -$13.79 (Etsy Ads Dec 8–14 and the Mega Bundle boost estimated at their caps; boosts and eBay costs added to the ledger). 70 Etsy visits, 0 from search. TikTok 807 views (was 376). Mixtape 0 posts. Top 3: Mac confirms HOLIDAY20 + clears the TODAY FIRST rows; Penny narrow-phrase edits; Mixtape posting. Updated Hawk-log, ledger, change-tracker 'Seen afterwards' (6 rows), HQ shop/ledger + goal.
 
 ## Open items from Hawk's pipeline (Nov 9)
 
@@ -158,3 +226,61 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 1. **Etsy Share & Save links** (Shop Manager → Marketing → Share & Save) for every listing. Sales from these earn a fee credit. Put them in the Instagram and TikTok bio links and the Pinterest pin links. The owner has to generate them, because Claude has no Etsy access.
 2. Listing links for the shirts and golf posters, so Pinterest pins can link straight to them.
 3. Real product photos of the shirts and posters.
+- 2026-12-08 Reach: brief 6, digital downloads deep dive (D19–D21), T36–T37, hand-offs to Penny (Complete Bundle copy), Bob (classroom Valentines), Shout (HOLIDAY20 printables push).
+- 2026-12-09 Shout: SHOUT_wk-dec14_campaign.md (HOLIDAY20 printables push, Dec 14–20). Metrics: sale orders, TikTok 48 h views, ZOOM IN shares, pin clicks.
+- 2026-12-09 Archie: calendar clean; Moments pin re-routed to Chrome; synced the 2027 printables build order (Valentines/100th Day dropped) into memory and research.
+- 2026-12-09 Reel: built ahead the Dec 15 HOLIDAY20 launch TikTok (salelaunch, cb-2, gate 8/8); Dec 10–12 were already built. No Reach promo rec yet (first daily read 12:43 PM).
+- 2026-12-09 Bob: published Backyard Birding Society; built the Complete Bundle first photo and Mega Bundle what's-included grid (Reach Dec 9 recs); Dec 10 slot goes to the Complete Bundle (Mac).
+- 2026-12-09 Penny: Complete Bundle copy ready for the Mac (Dec 10); 2 worn-kit rows queued; prices unchanged; captions match.
+- 2026-12-10 Archie: calendar clean; Dec 11 IG/FB Reel re-flagged for the Mac; model-photo-mix decision written into memory.
+- 2026-12-10 Reel: Fri Dec 11 already built; built ahead the Complete Bundle 'whole Christmas week' TikTok from Reach's promo rec (social/reels-v2/bundleweek/, gate 8/8), for Thu Dec 17 6 PM if the bundle is live and on sale.
+- 2026-12-10 Bob: no publish (bundle's day); fixed Big Sister toddler tee (front, back, $26.99, pack); Nice List Kit what's-included grid; built Love Letter Keeper (couples partner) + worn kit; queue Love Letter Society Dec 11, Keeper Dec 12.
+- 2026-12-19 Archie: first working run since Dec 14; calendar empty, Dec 17–19 posts confirmed; CLAUDE.md and inventory synced.
+- 2026-12-19 Reel: built Sun Dec 20 10 AM Morning Walk Club TikTok (social/reels-v2/morningwalk/, Reach Dec 19 promo rec, cb-2, gate 8/8), READY TO POST; nyefill held until the 12-page NYE files are live.
+- 2026-12-20 Archie: Dropbox empty, calendar empty, Dec 18–20 posts confirmed (TikTok 2, IG 4, FB 4, Pinterest 5); nothing to fix.
+- Dec 20, Reel: no new build needed (Dec 21–24 nts videos ready); Dec 26 NYE story + Valentine's pair post due on the Dec 25 build.
+- Dec 20, Bob: published Date Night Chair (4644907845); photo-1 rows queued; Co-Chair next (Dec 21).
+- Dec 21, Bob: published Date Night Co-Chair (4645616401); Hundred Day Club next (Dec 22).
+- 2026-12-20 Shout (weekly): built `social/wk-dec21-addendum/` (READY TO POST): Date Night pair IG Dec 22 + FB Dec 24, black lab valentine IG Dec 26, Morning Walk TikTok re-slotted Dec 27; Schedule-not-Share rule and HOLIDAY20 check added. Metricool still capped (Mac posts natively). Campaign file: `social/wk-dec21-addendum/SHOUT_wk-dec21-addendum_campaign.md`.
+- 2026-12-21 Archie: Dropbox empty, calendar empty; Dec 19–20 posts out (TikTok 3, IG 5, FB 4, Pinterest 4). Only miss: Dec 20 Morning Walk TikTok, already re-slotted Dec 27 by Shout. CLAUDE.md matches HQ.
+- Dec 21, Reel: no new build needed (Dec 22–24 already READY TO POST, 8/8); Reach Dec 20 promo rec queued for the Dec 25 build.
+- 2026-12-22 Archie: Dropbox and calendar empty; fixed NYE 12-page leftovers before the Dec 26-27 posts; synced CLAUDE.md; closed 2 setup to-dos. TikTok Dec 20-21 unconfirmed, recheck Dec 23.
+- Dec 22, Bob: published Hundred Day Club (4646399068); built the Big Brother acorn crest toddler tee draft + worn kit; Muddy Paws next (Dec 23).
+- 2026-12-22 Reach: brief 7 (deep dive D22–D24, owed Jan–Mar lineup, Milo first pass, Kit picked for email, 3 pitches). Hand-offs: Penny (Hundred Day title A; tooth fairy as update, not new listing), Shout (ads off Christmas items Dec 24), Bob (T39, front-only Big Sister, T43 cost check), Hawk (Ads figure), Mac (email form, Insights).
+- 2026-12-23 Shout (Mack's run, first pass): Dec 23 TikToks and pins confirmed queued; Dec 24 9 AM TikTok not scheduled (no file upload in this run); Etsy read 100/100 on HQ; 48 h TikTok 13 and 24 views; 1 reply, 4 compliments; one accidental repost, reported on HQ.
+- 2026-12-23 Archie: Dropbox and calendar empty; TikTok and pins for Dec 20-22 all confirmed; Metricool's December limit is used up, so Dec 24 9 AM TikTok needs a Mac upload; Milo's Big Sister AI video held (print mismatch); Hundred Day video released for Jan 3.
+- 2026-12-23 Reach: daily read (100 products); Book Swap front-only crewneck to Bob for Dec 24; Muddy Paws photo 1 must show the lab; first-frame payoff rule to Reel; Milo's Dec 21-22 reports logged, no new one.
+- 2026-12-23 Reach: Milo's R-1223 and X-1223 handled; test order now coach poster (earliest Jan 7), teammate poster (from Jan 21, planned April), rest wait for 3 askers.
+- 2026-12-24 Reach: daily read (morning run); Love Letter front-only crewneck to Bob for Dec 26, Classroom Card tee as fallback and Dec 27 pick; coach poster check; no Milo report yet.
+- 2026-12-24 Reach (1:12 PM run): Milo's R-1224 handled (room parents, PTA). 4 recs unchanged. Class-signed room parent poster parked until the coach poster readout; asker count corrected to 5 people; note on the Hundred Day card.
+- 2026-12-23 Bob: published Muddy Paws (4647009418); built the Book Swap crewneck draft + worn kit (Dec 24); front-beside-back photo queued; eBay sweatshirt still not live, Chrome steps written.
+- 2026-12-24 Penny (with Tally and Cora, 1:12 PM run): no new orders or messages; Big Sister toddler tee text fixed on Etsy; AI-photo line synced to 25 Printify descriptions, unpublished; eBay Black Lab Mama Ivory raised to 3 per size.
+- 2026-12-23 Penny: Hundred Day version A live 8:25 AM ET (Hawk: clock); Muddy Paws photo 1, title, tags; 2 more titles; Book Swap draft text; toddler sweatshirt price card on HQ; eBay sweatshirt blocked by Printify sign-in in Chrome.
+- 2026-12-23 Hawk: test cards completed (2 of 2 open). Hundred Day clock started Dec 23; Penny swaps to version B Dec 30; scored Jan 6; second reading Jan 11-24. eBay card closes Jan 4.
+- 2026-12-23 Reel: built bookswap (payoff line on frame 1, 8.0 s, gate 8/8), ON HOLD until the Book Swap crewneck is live; no other build while uploads are blocked.
+- 2026-12-23 Shout and Tally (Mack's run, second pass): 7 PM TikTok confirmed; upload queue checked against Etsy (15 stale rows closed, no edits needed, rest need a Mac upload); stats, Ads and fees read; no new orders on Etsy or eBay.
+- 2026-12-24 Bob (Mack's run, first job): 7 cut-off prints fixed and republished; packs and Grok scenes rebuilt; Etsy photo swaps queued for the Mac; cut-off check added. 4 tiny cut-offs left.
+- 2026-12-24 Shout, Tally and Cora (Mack's morning run, first pass): no new orders or messages; eBay tee shipped, tracking matches; NYE pins already scheduled for Dec 26-27; Etsy read 100/100; stats 10 visits; HOLIDAY20 ended, prices normal; Etsy Ads still on at $1 a day (reported).
+- 2026-12-24 Archie (Mack's morning run): Dropbox and calendar empty; no sale or late-Christmas captions left; replaced a wrong "12 pages" New Year's image in the Dec 27, 28 and 31 posts; CLAUDE.md synced (Big Sister front-only Dec 25, sale ended). TikTok Dec 23-24 unconfirmed.
+- 2026-12-24 Bob (Mack's morning run): published Book Swap crewneck (4647798993), today's one listing; 3 small cut-offs fixed and republished; front-only Big Sister sweatshirt ready for Dec 25; built Love Letter Society crewneck for Dec 26; photo rows queued.
+- 2026-12-24 Reel (Mack's morning run): Book Swap video released, Morning Walk rebuilt, Love Letter pair built (all 8/8, READY TO POST for Milo, Dec 27-28); no passing video for live-products TikTok rows 5, 11, 14, 18; 7 replaced, 16 skipped.
+- 2026-12-24 Shout, Penny and Tally (Mack's morning run, second pass): Etsy Ads paused on the owner's choice; both NYE pins already correct (6 pages); announcement fixed; boy photos moved last on 4609447926; prices right after the republish; 5 search edits; no new orders; upload list in `docs/uploads-2026-12-24.md`; production partner missing on most made-to-order listings.
+- 2026-12-25 Shout (Mack's run, first pass): 3 pins confirmed for Dec 26-27, none missing; Etsy read 100/100 for Reach; stats 17 visits, 0 orders, 0 from Etsy search; 10 Pinterest saves; Mixtape not posted.
+- 2026-12-25 Archie (Mack's run): Dropbox and calendar empty; Dec 26 to Jan 3 clean (no Christmas, no sale, 6 pages); replaced a repeated New Year's picture on Dec 31 and wrote a spare Dec 30 post; Dec 23-24 TikToks confirmed; R-1225 safe; 2 worn kits filed.
+- 2026-12-25 Reach (Mack's run): daily read; Winter Rules Society golf crewneck to Bob for Dec 27; Santa off the Big Cousin toddler tee (Bob, Penny); Love Letter photo 1 in Light Pink; New Year's Eve video for Dec 30; Milo's R-1225 handled, no change to tests.
+- 2026-12-25 Bob (Mack's run): published front-only Big Sister sweatshirt (4648470200, $29.99); built Winter Rules golf crewneck for Dec 27; Santa off the Big Cousin toddler tee (Penny: text today); Light Pink Love Letter photo ready; eBay Black Lab Mama slot 1 is the AI scene (Penny).
+- 2026-12-25 Reel (Mack's run): built `nye-today` for Wed Dec 30, 10 AM (New Year's kit, 9 s, 8/8); A/B hook pair is `nye-early` (Dec 26) vs `nye-today` (Dec 30).
+- 2026-12-25 Penny and Tally (Mack's run, second pass): Big Cousin toddler text fixed; expired Christmas line off 58 listings; production partner on 65 (71 of 77 done); new listing gate on 4648470200; NYE label note; no new orders. Open: 13 eBay photo-1 swaps need a session that can drag photos.
+- 2026-12-26 Shout (Mack's run, first pass): Dec 26 New Year's pin live, 2 pins scheduled; Santa hat taken off the Dec 28 golf humor image; 2 pin uploads listed for the Mac; Etsy read 100/100; stats 24 visits, 0 orders, 0 from Etsy search; 10 saves; Mixtape not posted.
+- 2026-12-26 Archie (Mack's run): Dropbox and calendar empty; every Dec 26 to Jan 3 image and video opened, all clean; 2 Christmas Mixtape videos put on hold; today's 10 AM TikTok unconfirmed in Metricool; Muse list changes sent to Mack.
+- 2026-12-26 Reach (Mack's run): daily read; Love Letter Keeper crewneck to Bob for Dec 28; Santa off the two Big Brother tees (Bob, Penny); pair photo; golf humor video for Dec 29, 7 PM; no Milo report today, R-1225 follow-ups handled.
+- 2026-12-26 Bob (Mack's run): published Love Letter Society crewneck (4649044161); Santa off both Big Brother tees (Penny: text today); built Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 for Dec 28 with pair photo; kids Big Brother photo pack rebuilt (upload).
+- 2026-12-26 Penny and Tally (Mack's run): Big Brother tees year-round text; production partner on all 78; Christmas line off 19 eBay listings; Love Letter crewneck gate; Keeper name clear for Dec 28; no new orders. eBay mockup back as photo 1 on all 13; all 19 eBay ads at 5%; AI box ticked on 2. Mack: replace the kids Big Brother video (still names Santa).
+- 2026-12-26 Reel (Mack's run): Winter Rules golf video for Tue Dec 29, 7 PM (`social/reels-v2/winterrules/`, 8/8); waits for the listing number.
+- 2026-12-27 Shout (Mack's run, first pass): NYE pin live, 2 pins scheduled; Dec 30 Black Lab pin listed for the Mac (title fixed); Etsy read 100/100; stats 29 visits, 0 orders, 1 from Etsy search; 15 saves; Mixtape not posted.
+- 2026-12-27 Archie (Mack's run): Dropbox and calendar empty; Dec 26 TikTok confirmed, today's 10 AM unconfirmed; Black Lab Mama not seen on Meta Dec 26, swap for the repeated Jan 1 Date Night post sent to Mack; Jan 2 and 3 pins added to the upload list.
+- 2026-12-27 Reach (Mack's run): daily read; Snack Distribution crewneck to Bob for Dec 30, slots Dec 29 to Jan 6 filled or marked open; Santa off the Big Sister poster (Bob, Penny); Easter clues recommended for Jan 4 instead of Jan 18; tooth fairy pages go into the live kit; snack humor video to Reel for Jan 2. No Milo report.
+- 2026-12-27 Bob (Mack's run): published Winter Rules golf crewneck (4649665973); Santa off the Big Sister poster 4634962026 (Penny: text today); Etsy versions of worn-kit videos without "link in bio"; built Snack Distribution crewneck 6b315b5778a1624730027fa8 for Dec 30; Easter clues cover and PDFs rebuilt for Jan 4.
+- 2026-12-27 Shout (Mack's run, weekly plan): `social/wk-dec28-plan/` built, 4 new images, upload rows 7 to 9 added; nothing posted.
+- 2026-12-27 Reel (Mack's run): snack counter video for Sat Jan 2, 7 PM (`social/reels-v2/snackcrew/`, 8/8), waits for the Dec 30 listing number; Winter Rules row completed (4649665973).
+- 2026-12-27 Penny and Tally (Mack's daily run, second pass): no new orders; golf crewneck gate done; Big Sister poster text without Santa; Fine Art posters $27.99; 3 titles; AI box on 25 more (40 of 89); mugs and one eBay print still say Santa (Bob).

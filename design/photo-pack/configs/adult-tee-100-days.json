@@ -1,0 +1,34 @@
+{
+ "name": "100 Days of Making Them Smarter tee",
+ "kicker": "Day 100, the teacher edition",
+ "feel": [
+  "One hundred days.",
+  "Still smiling."
+ ],
+ "moment": "For the teacher who got them all the way to day 100.",
+ "back_line": "Back: the 100th-day notice",
+ "audience": "the 100th-day teacher",
+ "details": [
+  "Classic Gildan 5000 cotton tee",
+  "Printed front and back",
+  "Unisex sizes S to 3XL",
+  "A gift from a room parent or the class"
+ ],
+ "size_note": "Unisex sizes S to 3XL. Size down for a closer fit.",
+ "order_line": "Made to order and printed just for you.",
+ "palette": {
+  "ink": "#204D39",
+  "accent": "#8D1B1B",
+  "bg": "#F3ECDD"
+ },
+ "cams": {
+  "front": 102005,
+  "back": 102006,
+  "model": 101996,
+  "size": 101998,
+  "extra": [
+   101994,
+   127735
+  ]
+ }
+}

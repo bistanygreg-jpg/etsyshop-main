@@ -76,11 +76,42 @@ Unbuilt and available to Bob: T19, T22, T28, T29, T30 (T26 built Nov 30, T27 Nov
 | T27 | ✅ Built Nov 29: Mile Club 2027 (6b0c6c2c4d4072425d0c1997) · **New Year reading or running goals**: "Mile Club" or "Page Club" badge with a yearly tally on the back | Comfort Colors tee | Jan | Resolution season, year-round identity |
 | T28 | ✅ Built Dec 1: Snack Board Society (6b0f0f00d44f481a6a0c9de3) · **Valentine's Galentines (friend group)**: "Snack Board Society" with a monoline cheese-board mark; back "Charcuterie, chisme, no plans after 9" | Comfort Colors tee | Jan–Feb | Friend-group gifting; added by Bob Nov 30 for Reach to vet |
 | T29 | **100th day of school (teachers)**: "100 Days Smarter Staff Room" badge with a pencil monoline; back tally of 100 marks | Comfort Colors tee | Jan–Feb | Teacher season after the holidays; added by Bob Nov 30 |
-| T30 | **Birdwatching**: "Backyard Bird Club" with a monoline chickadee on a branch; back "Coffee first · binoculars second" | Comfort Colors tee | Year-round, spring peak | Hobby identity, Mother's/Father's Day; added by Bob Nov 30 |
+| T30 | ✅ Built Dec 4: Backyard Birding Society (6b1303876089914595015bd2) · **Birdwatching**: "Backyard Bird Club" with a monoline chickadee on a branch; back "Coffee first · binoculars second" | Comfort Colors tee | Year-round, spring peak | Hobby identity, Mother's/Father's Day; added by Bob Nov 30 |
 
 ## Added by Reach, Dec 1 (unbuilt, IP-safe; phrase-checked by web search Dec 1, no exact-match shirts found)
 | ID | Idea | Product | Season | Why |
 |---|---|---|---|---|
-| T31 | **Room Parent Committee**: "Room Parent Committee" club badge with a monoline paper heart and glue stick; back "Class parties · sign-up sheets · extra napkins" | Comfort Colors tee | Jan–Feb (Valentine's class parties), then May (end of year) | Parent humour + the classroom Valentines printable audience; pairs in pins |
-| T32 | **Soup Season Society**: soup-pot monoline with steam; back "Members bring the bread" style line in our own words | Comfort Colors tee or crewneck | Jan–Feb | January cozy after Christmas items stop; "society" format is our house style. "Soup Season" shirts exist, so keep the full society name and original art |
+| T31 | ✅ Built Dec 2: Room Parent Committee (6b10606b683ba99dde0cca99) · **Room Parent Committee**: "Room Parent Committee" club badge with a monoline paper heart and glue stick; back "Class parties · sign-up sheets · extra napkins" | Comfort Colors tee | Jan–Feb (Valentine's class parties), then May (end of year) | Parent humour + the classroom Valentines printable audience; pairs in pins |
+| T32 | ✅ Built Dec 3: Soup Season Society (6b11b209e81cbe88d202efc3) · **Soup Season Society**: soup-pot monoline with steam; back "Members bring the bread" style line in our own words | Comfort Colors tee or crewneck | Jan–Feb | January cozy after Christmas items stop; "society" format is our house style. "Soup Season" shirts exist, so keep the full society name and original art |
 
+## Added by Bob, Dec 4 (for Reach to vet): fewer than 4 unbuilt left (T19, T22, T29)
+| ID | Idea | Product | Season | Why |
+|---|---|---|---|---|
+| T33 | ✅ Built Dec 5: Morning Walk Club (6b14549ecb9da4b10d05def5; "Morning Walk Club" phrase-checked Dec 5, no exact match) · **Morning Walk Club**: a monoline sneaker-and-sunrise badge; back "Steps before sunrise · podcast optional" | Comfort Colors tee | Jan (resolutions), year-round | New-year wellness without gym clichés; walking-group and mom gifts |
+| T34 | **(built Dec 7: 6b16f7a4bafafbd0540bb86b)** **Thrift Haul Society**: a monoline hanger-and-tag mark; back "Found it first · paid four dollars" | Comfort Colors tee | Year-round | Thrifting hobby identity; friend gifts. Phrase-check before building |
+
+
+
+Dec 7 (Bob): T34 built. Unbuilt left: T19 Dirt Therapy Society, T22 S'mores Supervisor, T29 100 Days Smarter Staff Room (overlaps the live 100 Days teacher tee). Reach: please add 2+ year-round or Valentine's ideas.
+
+| T35 | **(built Dec 8: 6b184911fd4da741e905ef9b)** **Love Letter Society** (Valentine's, then year-round): envelope-and-heart emblem; back "Written by hand · sealed with a heart … Members since February 14" | Comfort Colors tee | Jan–Feb | Added and built by Bob Dec 8; phrase check clear |
+
+Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100th-day / spring ideas (fewer than 4 unbuilt).
+| T36 | **(built: tee draft 6b1b62297e66e086610d8b18; crewneck 6b2bca8bee5b8991c10167b2, Dec 23)** **Book Swap Society** (Jan–Feb reading resolutions): an open-book-and-arrows monoline mark; back "Bring one · take one · tell no spoilers" | Comfort Colors tee | Jan–Mar, year-round | Readers' clubs and gift for friends; complements Chapter Chasers. Phrase-check before building |
+| T37 | **Classroom Card Committee** (Valentine's, kids) kids tee: envelope-and-pencil badge; back "Signed every card · forgot nobody" | Kids tee | late Jan–Feb 14 | Original wording; pairs with the classroom Valentine printable (D19). Phrase-check before building |
+| T38 | **(built Dec 10: 6b1aeca58bc9ba6e370a8b1c)** **Love Letter Keeper** (couples partner to T35): envelope emblem; back "The other half of the society · KEPT EVERY letter · In a shoebox since the first one" | Comfort Colors tee | Jan–Feb | Reach daily pick Dec 10 (Valentine's = top January search; couples sets); phrase check clear |
+
+## Dec 22 (Bob)
+- T7 (big sibling, no holiday): **built Dec 22 for Big Brother** as the acorn crest toddler tee (6b2abec41902acb66406b9e2, unpublished). Unbuilt ideas, all to phrase-check before building (Reach: please rank):
+- T39 **Big Sister acorn crest** (matching pair to T7, same one-ink style), year-round.
+- T40 **Big Cousin acorn crest**, year-round.
+- T41 **Black lab dad** golf or porch tee using the master engraving, for Father's Day.
+- T42 **Golf grandpa** tee with an original flag-and-acorn crest, Father's Day.
+
+## Dec 22 (Reach rank of unbuilt ideas)
+1. T39 Big Sister acorn crest · 2. T43 (below) · 3. T42 golf grandpa (build by April) · 4. T19 Dirt Therapy Society (spring) · 5. T40 Big Cousin acorn crest · 6. T41 black lab dad (hold to May; it would compete with Muddy Paws) · 7. T22 S'mores Supervisor (summer) · 8. T29 (overlaps the live 100 Days teacher tee)
+
+| ID | Idea | Product | Season | Why |
+|---|---|---|---|---|
+| T43 | **One-thread embroidered sibling sweatshirt**: original crest, "Big Brother" / "Big Sister", no Santa | Toddler/youth sweatshirt (cost check first) | Year-round | Embroidery leads the big-brother search (Mac read Dec 22) |
+| T44 | **(built Dec 24: 6b2d30683f838ad54408f1ed)** **Love Letter Society crewneck**, front print only: envelope, LOVE LETTER society, "Members since February 14" | Gildan 18000 | Jan–Feb | Reach pick Dec 24, for Dec 26. No Keeper crewneck until this one gets a favorite or an order |

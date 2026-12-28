@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:#F3ECDD}
+.snow i{position:absolute;top:0;width:14px;height:14px;border-radius:50%;background:#C9A24A;opacity:.35;animation:fall linear infinite}
+.h{font-family:Fraunces;font-weight:800;color:#204D39;text-align:center;line-height:1.02}
+.ph{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(40,30,20,.25);background:#fff}
+.ph img{width:100%;display:block}
+.stamp{position:absolute;left:190px;top:1000px;width:700px;padding:34px 0;border:14px solid #8D1B1B;border-radius:24px;text-align:center;font:700 120px/1 'Barlow Condensed';letter-spacing:10px;color:#8D1B1B;rotate:-8deg;z-index:3}
+.stamp small{display:block;font:700 44px/1.2 'Barlow Condensed';letter-spacing:8px;margin-top:10px}
+@keyframes thump{0%{transform:scale(2.4);opacity:0}55%{transform:scale(.92);opacity:1}75%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes rise{from{transform:translateY(420px) scale(.6);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+@keyframes away{to{transform:translate(400px,-300px) rotate(20deg);opacity:0}}
+</style></head>
+<body data-duration="11000">
+<div class="snow" id="snow"></div>
+<div class="chip" style="opacity:0;animation:show 3900ms 100ms both;background:#204D39;color:#fff">sibling announcement</div>
+<!-- S1 0-4.1 -->
+<div class="sc" style="animation:show 4100ms both">
+ <div class="h" style="position:absolute;top:270px;left:30px;right:30px;font-size:84px;color:#8D1B1B;animation:up 450ms both">Sibling announcement:</div>
+ <div class="h" style="position:absolute;top:400px;left:30px;right:30px;font-size:116px;animation:punch 600ms 150ms both"><i style="font-style:italic">Santa makes it<br>official.</i></div>
+ <div class="stamp" style="animation:thump 450ms 700ms both, away 500ms 2300ms ease-in both">PROMOTED<small>BY SANTA · 2027</small></div>
+ <div class="ph" style="left:300px;top:760px;width:480px;animation:rise 700ms 2500ms both"><img src="../assets/sis-front.jpg"></div>
+</div>
+<!-- S2 4.1-7.2 -->
+<div class="sc" style="animation:show 3100ms 4100ms both">
+ <div class="h" style="position:absolute;top:200px;left:30px;right:30px;font-size:104px;animation:up 400ms 4100ms both">Big sister.<br><i style="font-style:italic;color:#8D1B1B">Big brother.</i></div>
+ <div class="ph" style="left:70px;top:520px;width:560px;animation:left 450ms 4150ms both, push 3100ms 4150ms linear both"><img src="../assets/sis-girl.jpg"></div>
+ <div class="ph" style="left:560px;top:700px;width:450px;animation:up 450ms 5300ms both"><img src="../assets/bro-boy.jpg"></div>
+</div>
+<!-- S3 7.2-11 -->
+<div class="sc" style="animation:inLast 400ms 7200ms both">
+ <div class="h" style="position:absolute;top:190px;left:30px;right:30px;font-size:92px;animation:up 400ms 7200ms both">Promoted by Santa</div>
+ <div class="ph" style="left:70px;top:400px;width:450px;animation:left 450ms 7250ms both, drift 3200ms 7700ms ease-in-out infinite"><img src="../assets/sis-front.jpg"></div>
+ <div class="ph" style="left:560px;top:430px;width:450px;animation:up 450ms 7450ms both, drift 3400ms 7900ms ease-in-out infinite"><img src="../assets/bro-front.jpg"></div>
+ <div style="position:absolute;top:1230px;left:0;right:0;text-align:center;font:600 46px/1.3 Figtree;color:#3b2a20;animation:up 400ms 7600ms both">Printed front &amp; back · toddler 2T–7T · $40.99<br><b style="font-weight:800;color:#8D1B1B">Order by Dec 8 for Christmas</b></div>
+ <div style="position:absolute;top:1360px;left:0;right:0;text-align:center;animation:up 400ms 7800ms both"><span class="cta" style="background:#204D39;color:#fff;font-size:52px">Find MilestoneAndMeaning on Etsy</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<18;i++){s+=`<i style="left:${(i*97)%1060}px;animation-duration:${4200+(i%5)*700}ms;animation-delay:-${i*430}ms;transform:scale(${.5+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=[[100,4100,"Sibling announcement: Santa makes the promotion official."],[4130,7200,"Big sister. Big brother. Front and back."],[7260,11000,"Order by Dec 8 for Christmas"]];
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

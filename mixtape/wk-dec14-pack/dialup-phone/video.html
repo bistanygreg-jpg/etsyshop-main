@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Monoton&family=Space+Mono:wght@700&family=Figtree:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0b0714;font-family:Figtree}
+:root{--pink:#FF3C8E;--cyan:#2EE6D6;--yel:#FFC93C}
+.cam{position:absolute;inset:-40px;animation:cam 6000ms ease-in-out infinite alternate}
+@keyframes cam{from{transform:scale(1) rotate(-.6deg) translate(0,0)}to{transform:scale(1.05) rotate(.6deg) translate(-14px,10px)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes spinr{from{transform:rotate(360deg)}to{transform:rotate(0)}}
+@keyframes show{0%{opacity:0}6%{opacity:1}94%{opacity:1}100%{opacity:0}}
+@keyframes inl{from{opacity:0}to{opacity:1}}
+@keyframes outl{from{opacity:1}to{opacity:0}}
+@keyframes dim{from{opacity:0}to{opacity:.72}}
+@keyframes punch{0%{transform:scale(1.5);opacity:0}35%{transform:scale(.96);opacity:1}55%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes up{from{transform:translateY(120px);opacity:0}to{transform:none;opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-30px,20px)}50%{transform:translate(20px,-30px)}75%{transform:translate(-10px,-20px)}100%{transform:translate(0,0)}}
+@keyframes scan{from{background-position:0 0}to{background-position:0 120px}}
+.hook{position:absolute;left:60px;right:60px;top:210px;text-align:center;font-family:Bungee;font-size:84px;line-height:1.05;color:#fff;text-shadow:5px 5px 0 var(--pink),10px 10px 0 rgba(46,230,214,.7);z-index:6}
+.chip{position:absolute;top:110px;left:50%;transform:translateX(-50%);font-family:'Space Mono';font-size:36px;color:var(--yel);z-index:6;white-space:nowrap}
+.cap{position:absolute;left:60px;right:60px;bottom:240px;text-align:center;opacity:0;z-index:8}
+.cap span{display:inline-block;background:rgba(11,7,20,.88);color:#fff;font:800 54px/1.15 Figtree;padding:14px 26px;border-radius:16px;border:3px solid var(--cyan)}
+.endq{position:absolute;left:50px;right:50px;top:520px;text-align:center;z-index:7;opacity:0}
+.endq .q{font-family:Bungee;font-size:78px;line-height:1.05;color:var(--yel);text-shadow:5px 5px 0 var(--pink)}
+.endq .n1{font-family:Monoton;font-size:96px;color:#ff74b4;text-shadow:0 0 12px #ff3c8e,0 0 40px #ff3c8e;margin-top:40px}
+.endq .n2{font-family:Monoton;font-size:70px;color:#7ffcf0;text-shadow:0 0 12px #2ee6d6,0 0 40px #2ee6d6}
+.grain{position:absolute;inset:-60px;z-index:20;pointer-events:none;opacity:.14;animation:gr 900ms steps(4) infinite;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.scan{position:absolute;inset:0;z-index:19;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);animation:scan 1500ms linear infinite}
+.vig{position:absolute;inset:0;z-index:18;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+.ai{position:absolute;left:40px;bottom:40px;z-index:21;font-family:'Space Mono';font-size:24px;color:rgba(255,255,255,.75)}
+</style></head><body data-duration="10000">
+<div class="cam"><style>@keyframes eq{from{height:30px}to{height:200px}}
+@keyframes dl{0%{width:4%}55%{width:52%}100%{width:52%}}
+@keyframes red{0%,54%{background:#2EE6D6}56%,100%{background:#ff2a3c}}
+@keyframes lift{0%,50%{transform:translateY(0) rotate(0)}60%{transform:translateY(-120px) rotate(-18deg)}100%{transform:translateY(-140px) rotate(-14deg)}}
+@keyframes ring{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes pct{from{transform:translateY(0)}to{transform:translateY(-100%)}}</style>
+<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#1c2c3c,#0b0714 70%)"></div>
+<div style="position:absolute;left:120px;top:560px;width:840px;height:230px;display:flex;align-items:flex-end;gap:14px"><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 300ms 0ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 353ms 40ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 406ms 80ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 459ms 120ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 512ms 160ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 565ms 200ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 618ms 240ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 671ms 280ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 724ms 320ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 777ms 360ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 830ms 400ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 883ms 440ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 936ms 480ms ease-in-out infinite alternate"></div><div style="width:46px;background:#2EE6D6;border-radius:6px;animation:eq 989ms 520ms ease-in-out infinite alternate"></div></div>
+<div style="position:absolute;left:120px;top:830px;font-family:'Space Mono';font-size:40px;color:#FFC93C">Downloading song.mp3 · 28.8k</div>
+<div style="position:absolute;left:120px;right:120px;top:900px;height:60px;border:4px solid #fff;border-radius:10px;overflow:hidden"><div style="height:100%;animation:dl 10000ms linear both,red 10000ms linear both"></div></div>
+<div style="position:absolute;left:120px;top:980px;font-family:'Space Mono';font-size:40px;color:#fff;animation:jit 300ms steps(2) infinite">Time left: <span style="display:inline-block;height:1.15em;overflow:hidden;vertical-align:top"><span style="display:block;animation:pct 10000ms steps(8) both"><span style="display:block;height:1.15em">47 min</span><span style="display:block;height:1.15em">46 min</span><span style="display:block;height:1.15em">44 min</span><span style="display:block;height:1.15em">43 min</span><span style="display:block;height:1.15em">41 min</span><span style="display:block;height:1.15em">40 min</span><span style="display:block;height:1.15em">?? min</span><span style="display:block;height:1.15em">?? min</span></span></span></div>
+<style>@keyframes jit{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}</style>
+<div style="position:absolute;left:330px;top:1130px;width:420px;height:380px">
+ <div style="position:absolute;left:0;right:0;bottom:0;height:200px;background:#e9e2d4;border-radius:40px 40px 20px 20px;border:6px solid #b8ad98"></div>
+ <div style="position:absolute;left:20px;right:20px;top:80px;height:110px;background:#f6efe2;border-radius:60px;border:6px solid #b8ad98;animation:lift 10000ms ease-in-out both,ring 240ms linear infinite"></div>
+ <svg style="position:absolute;left:60px;top:220px" width="300" height="120"><path d="M10 10 C 80 120, 160 -20, 290 100" fill="none" stroke="#b8ad98" stroke-width="10" stroke-dasharray="20 10" style="animation:cord 600ms linear infinite"/></svg>
+<style>@keyframes cord{to{stroke-dashoffset:-60}}</style></div></div>
+<div class="chip">90s nostalgia</div>
+<div class="hook" style="animation:punch 600ms both, outl 250ms 6120ms forwards">1999.<br>HALFWAY THROUGH<br>THE DOWNLOAD</div>
+<div class="cap" style="animation:show 3830ms 100ms both"><span>1999. Halfway through the download.</span></div>
+<div class="cap" style="animation:show 2190ms 3930ms both"><span>Then somebody picks up the phone.</span></div>
+<div class="cap" style="animation:show 3880ms 6120ms both"><span>Who always cut you off?</span></div>
+<div style="position:absolute;inset:0;background:#0b0714;opacity:0;z-index:5;animation:dim 400ms 6120ms both"></div>
+<div class="endq" style="animation:inl 300ms 6120ms both"><div class="q" style="animation:pulse 900ms 6120ms ease-in-out infinite">WHO ALWAYS<br>CUT YOU OFF? 👇</div><div class="n1">MIXTAPE</div><div class="n2">MERCANTILE</div></div>
+<div class="vig"></div><div class="scan"></div><div class="grain"></div>
+<div class="ai">AI voice</div>
+</body></html>

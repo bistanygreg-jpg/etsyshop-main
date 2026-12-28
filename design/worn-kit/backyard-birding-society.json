@@ -1,0 +1,12 @@
+{
+ "name": "Backyard Birding Society",
+ "kicker": "For the one who knows every bird at the feeder",
+ "feel": [
+  "Coffee first.",
+  "Binoculars second."
+ ],
+ "back_line": "Coffee first · binoculars second",
+ "close": "Feeders full<br>by 7 a.m.",
+ "palette": {"ink": "#2F4A63", "accent": "#B8862F", "accentLight": "#FFD27A", "bg": "#F3ECDD"},
+ "colours": [{"key": "ivory", "label": "Ivory"}, {"key": "bay", "label": "Bay"}, {"key": "butter", "label": "Butter"}, {"key": "blossom", "label": "Blossom"}]
+}

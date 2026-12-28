@@ -13,8 +13,10 @@ h1{font-weight:800;font-size:66px;line-height:1.06;letter-spacing:-.01em}
 </style></head><body>
 <div class="top"><div class="kick" id="k"></div><h1 id="h"></h1></div>
 <div class="img"><img id="i"></div>
-<div class="foot"><span>Milestone &amp; Meaning · Etsy</span><b>Order by Dec 8 for Christmas</b></div>
+<div class="foot"><span>Milestone &amp; Meaning · Etsy</span><b id="f">Order by Dec 8 for Christmas</b></div>
 <script>
 const q=new URLSearchParams(location.search);
 k.textContent=q.get('k');h.textContent=q.get('h');i.src=q.get('i');
+if(q.get('f')) f.textContent=q.get('f');
+if(q.get('fit')){ i.style.objectFit=q.get('fit'); document.querySelector('.img').style.background=q.get('bg')||'#EBE2D1'; }
 </script></body></html>

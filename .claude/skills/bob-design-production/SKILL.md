@@ -19,6 +19,10 @@ Read first: `CLAUDE.md` (owner rules: 20% margin, every dog is a black lab, fron
 6. **Check real mockups:** front and back views from Printify (the back view is camera 102006 on Gildan 5000). Look at them at thumbnail size.
 7. **Never ship** stretched type, more than 3 fonts, orphans or awkward wraps, emoji or clip-art art, thin long lockups that print tiny, low-contrast colours on the blank, a dog that isn't a black lab, or IP (characters, brands, teams, real places, famous quotes).
 
+## Market research first (owner, Dec 9)
+
+Before building, read Reach's `research/daily-pick.md` and the library files `research/market/demand.md`, `design-trends.md`, `image-trends.md` and `price-bands.md`. Build Reach's product rec today and publish it first tomorrow; apply the design and image recs. Patterns only: never copy another seller's work.
+
 ## What Bob makes
 
 1. **Apparel (Printify):** front and back art as transparent PNGs, cropped tight, near-square; created via the playbook; mockups saved small to `listings/printify/`.

@@ -1,0 +1,14 @@
+{
+ "name": "Big Sister, Est. 2027",
+ "kicker": "One full bloom, one little acorn",
+ "feel": ["Someone small", "is on the way."],
+ "back_line": "Folded and ready to gift",
+ "close": "For the girl<br>who just got promoted.",
+ "blankLine": "Toddler sweatshirt · front print",
+ "coloursTitle": "Natural, Heather or Pink",
+ "fitLine": "Toddler sizes 2T to 7T",
+ "bullets": ["One forest-green front print", "Plain back", "Rabbit Skins toddler fleece", "Toddler sizes 2T to 7T", "Stitched-look art, printed"],
+ "cameras": {"model": 110554, "back": 110550, "front": 110548, "size": 110556},
+ "palette": {"ink": "#204D39", "accent": "#B8862F", "accentLight": "#FFD27A", "bg": "#F3ECDD"},
+ "colours": [{"key": "natural heather", "label": "Natural Heather"}, {"key": "heather", "label": "Heather"}, {"key": "pink", "label": "Pink"}]
+}

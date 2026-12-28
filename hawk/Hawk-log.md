@@ -251,3 +251,146 @@ No failed Metricool posts (the queue resumes Dec 1). Watch Dec 1 10 AM: the firs
 1. **Mac agent:** apply the printable title and tag changes (`listings/seo-pass-2026-12-01.md`) at the next run, then the remaining photo-pack rows.
 2. **Shout + Bob:** before Dec 8, drive the family-reveal shirts and the couples pair with the AI party photo or video (owner OK'd AI people for social, labeled).
 3. **Bob:** start the classroom Valentines printable (digital, no shipping cutoff, launches into its 6–10-week window).
+
+## Week ending Mon Dec 7, 2026 (Hawk, run Dec 7, 7:43 PM ET)
+
+**Goal progress: $89.56 of $1,000 (first order, Dec 6). Next checkpoint $550 by Dec 15: 16% there, 84% behind.** Printify: 1 order (6b14fddf3a463ef3990e5e8d, Big Cousin + Big Sister toddler sweatshirts, in production, Printify cost $64.18). Reviews: 0. Etsy stats: no Monday read this week (the Mac's built-in browser was signed out of Etsy); latest reads Dec 3 (29 visits in 7 days, 0 orders, Etsy search 0, social 9) and Dec 4 (30 visits, 61 views). Visits this week: **?**
+
+**What changed:**
+- Listings added: Seed Starting (Dec 4), Snack Board (Dec 5), Room Parent (Dec 6), Soup Season (Dec 7); NYE kids kit live Dec 4. Etsy now shows 67 active listings (Mac, Dec 7). Printify: 68 products, 57 on Etsy.
+- **Complete Christmas Printables Bundle ($19.99) is NOT on Etsy** (Mac checked Dec 7: not in active, draft or inactive). CLAUDE.md said "live (owner confirmed Dec 2)"; corrected.
+- Price changes: Mega Bundle shows $14.99 on Etsy (seen Dec 5, owner OK'd).
+
+**Social, Nov 30–Dec 7 (Metricool):**
+
+| Network | Posts | Views/impressions | Notes |
+|---|---|---|---|
+| TikTok @milestonemeaning | 7 | 376 | NYE kit 88, golf 80, POV reveal 69, Battery 57, Nice List 54, Cyber Monday 18, Big Cousin (Dec 6) 10 so far |
+| Instagram | 9 | 238 | Black Lab 94, Snow Day 62, POV reveal 38 (13 interactions, best engagement) |
+| Facebook | 11 | ~29 | Battery reel 21; most reels 0 |
+| Pinterest | 17 pins | 0 reported | Metricool shows 0 impressions for every pin, likely a reporting gap: **?** until the Mac reads Pinterest analytics |
+| Mixtape TikTok | 0 | – | On hold all week; 4 nostalgia posts start Dec 7 from the built-in browser (signed out Dec 7) |
+
+No failed Metricool posts. Stale drafts (Big Cousin pins Dec 4–7, TikTok drafts Dec 2–6) never published; already noted by Archie.
+
+**Diagnosis:** the one sale came from the most-viewed listing (Big Cousin toddler sweatshirt, 22 views in the Dec 3 read). Printables are nearly invisible on Etsy (1 view on the Christmas Eve box that week) but do well on TikTok (NYE 88, Nice List 54). After Dec 8 only printables can sell for Christmas, so they need every channel, and the $19.99 top-of-ladder bundle doesn't exist.
+
+| Listing | Price | Sales signal | Reviews | Photos | Video | Action |
+|---|---|---|---|---|---|---|
+| Big Cousin + Big Sister toddler sweatshirts | $40.99 | **1 order (first sale)** | 0 | photo packs | yes | **Celebrate.** Bob: personalized Big Sister pilot is the follow-up (Mac step 0c pending) |
+| Christmas Eve Mega Bundle 4609141967 | $14.99 | 0 sales, ~4 weeks | 0 | lifestyle first | ? | Keep pushing: A/B TikToks Dec 9–10, pins nightly, ads from Dec 8 |
+| Nice List Kit 4609111971 | $6.99 | 0 sales | 0 | lifestyle first | ? | Same; HOLIDAY20 Dec 15–23 |
+| Wish List 4609242348 | $3.99 | 0 sales | 0 | ? | ? | First pin Dec 11, Moments story video Dec 11 |
+| NYE kids kit 4632604539 | $5.99 | 0 sales, 3 days | 0 | yes | ? | Keep; NYE TikTok was our top video (88) |
+| **Complete Printables Bundle** | $19.99 | **not listed** | – | – | – | **Launch now** (Penny copy + Mac creates it from the 5 existing digital files) |
+| Golf prints (4) | $29.99–44.99 | 0 sales, 28 days | 0 | Printify | no | Review Dec 9 at 30 days: keep through Christmas (TikTok 80 views), retire decision in January |
+| Family-reveal shirts (16) | $20.99–41.99 | 1 order total | 0 | packs | some | Shipping cutoff Dec 8; after that leave live, no new pushes until spring announcements |
+| Comfort Colors trend tees (17) | $28.99 | 0 sales, all < 30 days | 0 | worn kits | yes | Keep; year-round |
+
+**Top 3 actions:**
+1. **Penny + Mac agent:** list the Complete Christmas Printables Bundle ($19.99). Penny writes the copy by her Wed run; the Mac creates the listing in Shop Manager from the 5 existing digital files (Mega Bundle, Elf Letters, Countdown, Scavenger Hunt, Wish List). It counts as that day's 1 new listing, so Bob skips publishing that day.
+2. **Mac agent:** Monday Etsy stats read (missed) at the next run, in Chrome; and outreach comments must carry no links (2 Instagram comments on Dec 7 had links, against the compliment rules).
+3. **Shout + Reel:** printables-only from Dec 9; lean on what TikTok rewards (NYE 88, golf 80): moment-first videos with a clear use (countdown bags, Santa letter typed).
+
+## Week ending Mon Dec 14, 2026 (Hawk, run Dec 14, 7:43 PM ET)
+
+**Goal progress: $128.55 of $1,000.** That's 2 orders: Etsy $89.56 on Dec 6 and eBay $38.99 on Dec 13. **Checkpoint $550 by Dec 15: 23% there, 77% behind.** Next checkpoint: $900 by Dec 24 (14% there). Reviews: 0.
+
+**Money (in / out / net): $128.55 in / ~$142.34 out / ~−$13.79 net.** Estimates are marked in `hawk/ledger.md`. The Claude subscription isn't counted. The board's loss limit is $60 to mid-March.
+
+**Orders (Printify, checked Dec 14):**
+- Etsy order 6b14fddf: fulfilled.
+- eBay order 6b1f7b39 (Black Lab Mama): in production. Its Printify cost is $23.84.
+- Mixtape TikTok Shop: 0 orders.
+
+**Etsy stats:** 70 visits in 7 days, **0 from Etsy Search** (Mack, Dec 14). The previous weeks were 48 (Dec 12 read), 67 (Dec 13) and about 29 (Dec 3), so visits are up roughly 2.4x in two weeks, all from outside search.
+
+**Listings added this week:** Complete Christmas Printables Bundle (Dec 10), Love Letter Society (Dec 11), Love Letter Keeper (Dec 12), Big Sister keepsake (Dec 14, owner's OK) and Group Chat Society (Dec 14). The Game Night Score Book is still not listed (the Mac needs a login).
+- About 78 active on Etsy (76 in the Dec 13 audit, plus 2) and 12 on eBay.
+- 87 products in the Printify Etsy store.
+
+**Price changes:** EARLY20 ran Dec 11–14 (printables 20% off). HOLIDAY20 is due Dec 15–23 and still needs confirming on Etsy.
+
+**Social, Dec 8–14 (Metricool, content counts):**
+
+| Network | Posts | Views | Notes |
+|---|---|---|---|
+| TikTok @milestonemeaning | 12 videos (Dec 14 not counted yet) | **807** (was 376) | Dec 8: 344; Dec 12: 132; Dec 10: 130 |
+| Instagram | 21 (feed + reels) | – | Black Lab Mama boost ($4.89) and Mega Bundle Reel boost (≤$8) ran this week |
+| Facebook | 18 | – | – |
+| Pinterest | own scheduler, 13 pins Dec 12–23 | ? | Metricool doesn't report it |
+| Mixtape TikTok | **0 confirmed** | – | The built-in browser was signed out all week; the wk-dec7 videos are carried into wk-dec14 |
+
+No failed Metricool posts. The 4 TikTok replies: 3 were sent and the 4th hit a captcha (not worked around).
+
+| Listing | Price | Sales signal | Reviews | Photos | Video | Action |
+|---|---|---|---|---|---|---|
+| Big Cousin + Big Sister toddler sweatshirts | $40.99 | 1 order (Dec 6) | 0 | photo packs | yes | Keep; siblings are what sells (board) |
+| Black Lab Mama tee (Etsy + eBay) | $28.99 / $38.99 | **1 eBay order (Dec 13)** | 0 | worn kit | yes | **Celebrate.** Bob: more labs after the queue (board plan) |
+| Big Sister keepsake 4639971342 | $43.99 | live Dec 14 | 0 | girl photo 1 queued | no | Mac: girl photo 1; Big Brother pair draft waits for the owner |
+| Mega Bundle 4609141967 | $14.99 ($11.99 on sale) | 0 sales, 5 weeks | 0 | lifestyle first | ? | Keep pushing to Dec 24 (last-minute window); ads + boost ran |
+| Complete Printables Bundle 4636963603 | $19.99 ($15.99) | 0 sales, 4 days | 0 | 6 + video | yes | Keep; HOLIDAY20 headliner |
+| Nice List Kit / Wish List / NYE kit | $6.99 / $3.99 / $5.99 | 0 sales | 0 | yes | ? | NYE 12-page file swap still waiting on the Mac |
+| Golf prints (4) | $29.99–44.99 | 0 sales, 35 days | 0 | Printify | no | 30+ days, 0 sales: keep to Christmas (on eBay too), Fix or Retire call in January (Penny) |
+| Comfort Colors trend tees (~20) | $28.99 | 0 sales | 0 | worn kits | yes | Keep; Etsy search 0 is the gap (Penny's narrow phrases) |
+| Game Night Score Book | $4.99 | **not listed** | – | 2 photos ready | video ready | **Launch now** (Mac, waiting on login) |
+
+**Top 3 actions:**
+1. **Mac agent (upload queue, TODAY FIRST):** confirm HOLIDAY20 shows on the printables today; it's the only thing that can sell for Christmas now. Then list the score book, swap in the NYE 12-page files and set the Big Sister girl photo 1.
+2. **Penny:** narrow-phrase edits on the top 10 printables (last-minute SEO doc, Dec 15–24). Etsy search is 0 of 70 visits.
+3. **Riff / Mac:** Mixtape has had 0 posts in 3 weeks. The Mac posts from the signed-in built-in browser (wk-dec14 pack, with wk-dec7 carried over).
+
+## Week ending Mon Dec 21, 2026 (Hawk, run Dec 21, about 8:45 PM ET)
+
+**Goal progress: $128.55 of $1,000, no new orders since Dec 13. Next checkpoint $900 by Dec 24: 14% there, 86% behind.** $900 and $1,000 are not reachable. Reviews: none known (not re-read this week).
+
+**Money (in / out / net): $128.55 in / ~$150.34 out / ~-$21.79 net.** New since Dec 14 are two estimates: Etsy Ads Dec 15-21 ($7.00, the budget cap) and 5 listing fees ($1.00). About $38 of room is left under the board's $60 loss limit. Claude subscription not included.
+
+**Orders (Printify, checked Dec 21):** Etsy store: only Dec 6 (fulfilled). eBay: only Dec 13, still "in production" with no tracking after 8 days (Printify's estimate was Dec 21-23). TikTok Shop: 0.
+
+**Etsy stats:** no full Mac read on HQ since Dec 14. A Mac-side check quoted on HQ card `ap-toddler-price-dec21` gives **19 visits and 0 orders for Dec 15-21** (70 the week to Dec 14) and $81.98 Etsy revenue for Dec 1-21 (the Dec 6 order without shipping). Etsy Search: about 2 visits in 7 days (Penny). Traffic split, views and Ads spend: **?** (read row queued).
+
+**What changed:**
+- Listings added: Morning Walk Club (Dec 18), Thrift Haul (Dec 19), Date Night Chair (Dec 20), Co-Chair (Dec 21), front-only Big Brother toddler sweatshirt $29.99 (Dec 21, 4645778550). About 83 active on Etsy (estimate: 78 on Dec 14 + 5) and 19 on eBay (Printify).
+- eBay: embroidered Marsh Heron polo live Dec 18.
+- No sign the Game Night Score Book was listed.
+- Price changes to existing listings: none seen. HOLIDAY20 confirmed live (Shout, Dec 21); ends Dec 23.
+- **The Mac job is mostly only posting.** Its Dec 21 run skipped the upload queue, shop refresh and Monday stats, so rows from Dec 11-21 are still open.
+
+**Social, Dec 15-21 (Metricool, all formats; Dec 21 posts not counted yet):**
+
+| Network | Published | Views/impressions | Notes |
+|---|---|---|---|
+| TikTok @milestonemeaning | 9 videos | **369** (807 the week before, 12 videos) | Matching shirts 91, ornaments 74, cocoa menu 66; 18 interactions |
+| Instagram | 9 reels, 3 images | 24 reported on reels | Cocoa reel 13 |
+| Facebook | 3 reels, 8 images | 25 reported | - |
+| Pinterest | 17 pins | 3 reported | - |
+| Mixtape TikTok | 0 confirmed | - | No result lines on HQ (4th week) |
+
+No failed Metricool posts. The Dec 20 Morning Walk TikTok was missed and is re-slotted to Dec 27.
+
+| Listing | Price | Sales signal | Reviews | Photos | Video | Action |
+|---|---|---|---|---|---|---|
+| Reveal toddler sweatshirts (front + back) | $40.99 | 1 order (Dec 6) | 0 | packs | yes | **Fix:** Penny's price proposal (owner asked for one); watch the $29.99 front-only test |
+| Front-only Big Brother toddler sweatshirt 4645778550 | $29.99 | live Dec 21 | 0 | no on-person photo | no | Keep; compare views with $40.99 on Jan 4 |
+| Black Lab Mama (Etsy + eBay) | $28.99 / $38.99 | 1 eBay order | 0 | worn kit | yes | Keep; Black Lab Dad is Bob's next lab idea |
+| Printables (Mega, Complete, Nice List, Wish List, others) | $3.99-19.99 (20% off to Dec 23) | 0 orders | 0 | yes | some | 30+ days with 0 sales on the older ones. Keep through Dec 24, then Penny retitles to the next season (NYE, tooth fairy) |
+| Christmas-only shirts (Nice List, Cookie, Reindeer) | $20.99-41.99 | 0 orders | 0 | packs | some | Season passed for delivery. Never unpublished by agents; shop refresh pivots them |
+| Golf prints (4) | $29.99-44.99 | 0 sales, 42 days | 0 | Printify | no | **Penny: Fix or Retire proposal in early January** |
+| Comfort Colors trend tees | $28.99 | 0 Etsy orders | 0 | worn kits | yes | Keep; year-round |
+| Valentine's set (Love Letter x2, Date Night x2, Group Chat) | $28.99 | 0, all new | 0 | pair photo and worn heroes still queued | some | Mac: clear photo rows before Dec 26 |
+| Big Sister keepsake 4639971342 | $43.99 | 0 | 0 | girl photo queued | no | Mac: photo 1 |
+| NYE kids kit 4632604539 | $5.99 | 0 | 0 | yes | ? | Keep (6 pages); NYE posts from Dec 26 |
+
+**No "launch now" item:** Valentine's (8 weeks out) is covered, and Easter clues are built for Jan 18.
+
+**Top 3 actions:**
+1. **Mac agent (today):** replace the shop announcement, which still advertises the Nov 18 launch sale, with the HOLIDAY20 instant-download line (queued).
+2. **Penny (Dec 22):** post the two Hundred Day Club title versions before Bob publishes, then the toddler sweatshirt price proposal.
+3. **Mac agent:** full Etsy stats and Ads read, then the Love Letter pair and Morning Walk photo rows before Dec 26.
+
+### Monday digest (growth plan task 5, first one)
+- **Numbers:** as above.
+- **Decisions this week (owner):** Hundred Day Club test, free email tool, broader outreach, front-only sweatshirt at $29.99.
+- **Tests open:** 2 of 2 (`hawk/test-cards.md`).
+- **Needs a veto:** the pass and kill lines on the two test cards are proposed by Hawk. They stand unless changed.

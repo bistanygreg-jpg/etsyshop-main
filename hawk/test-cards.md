@@ -1,0 +1,52 @@
+# Test cards (Hawk keeps these; max 2 open; growth plan, Dec 21)
+
+Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "proposed" are Hawk's and stand unless the owner changes them. A kill line means stop working on it; it never means deleting or unpublishing.
+
+## Card template
+- **Who it is for / Hypothesis / Cost cap / Pass line / Kill rule / 14-day clock / Result**
+
+**Open now (Dec 23): 2 of 2.** No new test starts until one closes: eBay on Jan 4, parent vs teacher on Jan 6.
+
+## Open 1: Parent vs teacher (Hundred Day Club, 6b1b661bf39fa301ca05f625)
+- **Who:** busy parents vs classroom teachers.
+- **Hypothesis:** one of the two title and opening-line versions draws more views and favourites.
+- **Method (proposed):** one listing can show only one title at a time, so run version A for 7 days, then version B for 7 days. Season timing differs between the two weeks, so read the result as a hint.
+- **Cost cap:** $0 beyond the $0.20 listing fee.
+- **Pass (proposed):** 1 order, or 15 views and 2 favourites in a version's 7 days.
+- **Kill (proposed):** under 5 views across the 14 days.
+- **Clock (set by Hawk, Dec 23):** 14 days, started **Wed Dec 23, 2026, 8:25 AM ET**.
+  - **Version A (parents):** Dec 23 to Dec 30. **Penny reads the numbers first, then swaps in version B on Wed Dec 30.**
+  - **Version B (teachers):** Dec 30 to Jan 6. Penny reads the numbers on **Wed Jan 6**; Hawk scores the card the same day.
+- **Who reads what:** Penny reads this listing's views, favourites and orders in Etsy on Dec 30 (before the swap) and Jan 6, and posts them on HQ. Tally reports any order. Hawk scores against the lines above and reports at Gate 1 (Jan 18). A number nobody read is "not read", never 0.
+- **Keep the same until Jan 6:** tags, price, photos and the rest of the text. The queued first photo and video go up today (Dec 23) or wait until after the Jan 6 read.
+- **Start point (Penny):** 0 views on Dec 22 and 0 on Dec 23 before the change.
+- **Known limits:** version A runs over Christmas week and version B as school returns. A Hundred Day video is planned for Jan 3, inside version B's week, so note social visits separately.
+- **Note (Reach, Dec 24, from Milo's R-1224):** nobody was found asking for a 100th-day shirt. The 3 askers were teachers who wanted easy activities. So this card tests our own guess, not a stated request. Nothing in the test changes.
+- **Second reading (a hint only), Jan 11 to 24:** Reach's regional research puts 100th-day searches in this window and suggested starting the clock on Jan 11. The owner's plan starts it now, so the clock stays. Penny reads views, favourites and orders on Jan 11 (start point), Jan 18 and Jan 25, on whichever title is live, with no swap. It doesn't change the Jan 6 result or the lines; Hawk uses the Jan 18 numbers at Gate 1.
+- **Result:** open, version A running. https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`.
+
+## Open 2: eBay as a wider audience
+- **Who:** eBay gift shoppers.
+- **Hypothesis:** eBay brings orders without added spend (5% ad fee only on a sale).
+- **Baseline (Dec 18, 30 days):** 4,093 impressions, 50 views, 1 sale.
+- **Cost cap:** $0 up front.
+- **Pass (proposed):** 1 more order. **Kill (proposed):** 0 orders and under 50 views, so no more new eBay work until reviewed.
+- **Clock:** Dec 21 to Jan 4 (14 days). The growth plan's own gate is Feb 15.
+- **Who reads what:** the eBay step reads Seller Hub traffic (impressions, views, sales) on Mon Dec 28 and Mon Jan 4 (`docs/team-run/ebay.md`). Tally reports orders. Hawk scores on Jan 4.
+- **Known limit:** photo 1 changed to a person wearing the product on 13 listings on Dec 22, so a rise may come from the photos.
+- **Result:** open. No new eBay order as of Dec 23 (Tally); the only sale is the Dec 13 one in the baseline.
+
+## Waiting for a slot
+- **Exception to the 2-test limit (Greg, Dec 26: "Why not both"):** the guest book print and the coach poster both run in January next to the Shoebox Parade Float Kit, so 3 tests are open at once. This one time only; the limit stays 2 for everything else. The wedding thread told Greg it read his words this way; if he corrects it, follow him.
+- **Golf wedding guest book print** (6b30881ebe8c0cf8b305f42c, $39.99 / $49.99): Jan 7, only if Printify confirms the paper takes pen and the name fields pass a very-short-names test. **Hawk proposes pass and kill lines before Jan 7.** Known limit: our 4 golf prints had no sales as of Dec 21.
+- **Shoebox Parade Float Kit** (owner approved Dec 22; opens the day it is listed, planned Jan 5, after the eBay card closes Jan 4).
+  - **Who:** Louisiana parents with a school float due before Mardi Gras (Feb 9, 2027).
+  - **Hypothesis:** a complete fillable kit gets orders where only one direct Etsy match exists.
+  - **Cost cap:** $0 beyond the $0.20 fee. **Pass:** 1 order by Feb 10. **Stop (told to the owner):** no order by Feb 10, so no more work on it. It stays listed.
+  - **Hint to read on day 14:** views and favourites. If it passes, retitle for San Antonio parade season in mid-March (Fiesta is Apr 15-25).
+- Coach audience (Soccer Award printable), proposed by Mack Dec 21 for the Jan 18 review.
+- **Dec 22 validation batch** (owner ask), 10 products and 3 held printables. Reordered by Reach Dec 23 after Milo's buyer check, under the rule "at least 3 different buyers asking earns a slot, fewer waits". Pass and kill lines are unchanged. Full order: `products/validation/2026-12-22/README.md`.
+  1. **Sign-the-jersey coach poster** (3 askers): **Jan 8** (Jan 7 if the guest book print isn't ready), after parent vs teacher is scored Jan 6. The float kit has the Jan 5 slot.
+  2. **Sign-the-jersey teammate poster** (3 askers): slot from Jan 21 at the earliest; season window Apr to May.
+  - **Correction (Dec 24):** one person is in both lists, so 5 different people in all. Coach gifts were asked for in March, May and October, so a January run is off season; read a weak result with that in mind.
+  - **Waits for 3 askers:** the front-only Big Sister sweatshirt (was proposed for Jan 5; 0 found, but closed groups weren't read) and every other item in the batch.

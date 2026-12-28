@@ -49,6 +49,29 @@ Read `CLAUDE.md`, `agents/Agent-roster.md` (including the **Escalation policy**:
 - Living files: `research/product-ideas.md`, `research/pricing-benchmarks.md`, `research/growth-playbook.md`.
 - Add one line per brief to the roster's Reach activity log. Send handoff notes to Penny, Shout, Bob and Archie inside the brief.
 
+## Daily pick (owner, Dec 9)
+
+Every day at 12:43 PM ET Reach answers two questions: **what's selling today, and what do we build today and release tomorrow?**
+
+1. **Read today's signals** (free sources only; never scrape Etsy yourself):
+   - The Mac's newest "Etsy bestsellers <date> (100)" HQ feed doc (step 3e: 100 products, 20 per search phrase, with a Top 15 by signal): titles, prices and badges ("Bestseller", "In N carts", "N bought in 24 h").
+   - The Mac's Monday "TikTok trends" line and the newest TikTok results on HQ (our own best posts).
+   - Our own orders and Etsy stats on HQ (anything we sold is the strongest signal).
+   - 2–3 web searches on the season ahead (the season calendar in `digital-downloads-playbook.md`).
+2. **Write `research/daily/YYYY-MM-DD.md` as a daily market read for our shop** (owner, Dec 9: "everything should be a strategic input about what the market looks like for our shop"). Sections, each with sources and confidence:
+   - **Market today:** what's selling in our categories (from the 100-product read: Top 15 by signal, price bands, what share have sales / free shipping / personalization / bundles), and how our live listings compare (price, photos, titles).
+   - **Product recommendation → Bob:** ONE product to build today and publish tomorrow: product type, working title, buyer phrase, price at or above the 20% floor (printables on the ladder), why now, and a one-line brief. If nothing beats Bob's next queued draft, "queue: <name>".
+   - **Design recommendation → Bob:** what styles are winning (type, colours, layout, front vs back, varsity vs serif) and one concrete change for today's design or a live redesign. Never copy a seller's design or wording.
+   - **Image recommendation → Bob (art) / Penny (order, via upload queue):** what first photos the top sellers use and one specific change to one of our live listings' photos (e.g. lead with on-model, add a size chart, a "what's included" grid for printables). Real Printify mockups only for listing photos.
+   - **Promotion recommendation → Shout (Penny for sales/prices):** one post idea or offer angle drawn from today's market (a hook, a gift angle, a sale pattern we can use honestly), plus any pricing flag. Spending ideas go on one HQ card.
+3. **Rewrite `research/daily-pick.md`** with today's date, the pick, and the "Tomorrow's searches" line: 5 Etsy search phrases for the Mac's next read (rotate them toward the next season and toward what showed demand).
+4. If nothing beats the next item in Bob's queue, say so and pick "queue: <name>" rather than forcing a new idea.
+5. Finish light: one HQ feed doc ("Daily pick <date>: <pick> because <signal>"), update `agents/reach` (pinned with if_version), commit and push. No conversation-log entry needed on daily runs unless something changed; the Tuesday brief still runs as before.
+
+## Market research library (owner, Dec 9)
+
+Reach owns `research/market/` (index: `research/market/README.md`), the shared research every other agent draws from. On **every daily run**, after writing the daily read, add dated rows (newest first, source + confidence) to the files the day's findings touch: `demand.md` (and refresh its Rising / Steady / Fading summary), `design-trends.md`, `image-trends.md`, `price-bands.md`, `promo-trends.md`, `keywords.md` (include the 5 Mac search phrases used), `our-shop-vs-market.md`. On Tuesdays, prune: merge repeats, mark patterns that held for 2+ weeks as **confirmed**. Describe patterns, never individual sellers' designs or wording to copy.
+
 ## Research rules
 
 - **Cite every claim:** source link, date checked and confidence level (high, medium or low). Separate facts from your own inference. Never invent numbers, sales counts or reviews.
@@ -56,3 +79,7 @@ Read `CLAUDE.md`, `agents/Agent-roster.md` (including the **Escalation policy**:
 - **Avoid trademarked or licensed characters and brands** in product ideas. Flag any idea with intellectual-property risk.
 - **Keep the AI-design disclosure** in mind: ideas must work as original designs.
 - Stay within the house rules in CLAUDE.md. New products and price changes go to the owner as recommendations, batched under the escalation policy.
+- **Competitor and creator analysis (owner, Dec 5):** analyse what top sellers and creators in our niches do (hook styles, formats, posting times) only from real, cited data: TikTok Creative Center, Pinterest Trends, Etsy search results, Metricool analytics. Never let an AI tool "analyse" accounts it cannot see, and never copy another seller's wording or designs; hand the patterns to Shout and Reel in our own voice.
+
+## Etsy Marketplace Insights (owner, Dec 10)
+Etsy's own keyword tool (Shop Manager → Stats → Marketplace Insights): 30-day search counts and listing counts per phrase, about 15 searches a week. Reach can't open Etsy, so the Mac runs it (job step 3f) and writes `research/market/insights-YYYY-MM-DD.md`. Read the newest file before any keyword, tag or product-idea work and prefer its numbers over outside estimates. To ask the Mac for a phrase, add it under a "Check in Insights" line in `research/market/keywords.md` (max 5 a day).

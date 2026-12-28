@@ -1,0 +1,16 @@
+{
+ "darkShirts": true,
+ "name": "Department of Snack Distribution",
+ "kicker": "For the parent with the snacks",
+ "feel": ["The snack department", "is closed."],
+ "feelSize": 104,
+ "back_line": "No refunds on crumbs",
+ "close": "For the parent who<br>always has one more.",
+ "blankLine": "Crewneck sweatshirt · front print",
+ "coloursTitle": "Military Green, Navy or Maroon",
+ "fitLine": "3 colors · sizes S to 3XL",
+ "bullets": ["One big, readable chest print", "Gildan 18000 heavy blend fleece", "Plain back", "Unisex sizes S to 3XL", "Made to order for you"],
+ "cameras": {"model": 98504, "back": 98502, "front": 98502, "size": 110127},
+ "palette": {"ink": "#3B4630", "accent": "#A87420", "accentLight": "#FFD27A", "bg": "#F3ECDD"},
+ "colours": [{"key": "military green", "label": "Military Green"}, {"key": "navy", "label": "Navy"}, {"key": "maroon", "label": "Maroon"}]
+}

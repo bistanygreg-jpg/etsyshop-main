@@ -17,6 +17,7 @@ Then add a row to `listings/etsy-upload-queue.md`. The Mac agent uploads the vid
 | Kids tee (bp 157) | 105377 | 105378 | none found | none |
 | Comfort Colors 1717 (bp 706) | 98445 | 98446 | 98448 woman front | 110132 |
 | Gildan 5000 (bp 6) | 102005 | 102006 | 101994 man front, 101990 man back, 101996 two women (best for women's roles) | 101998 |
+| Toddler tee (bp 580 / provider 39) | 99201 | 99202 (plain back) | 99203 is a **boy** model (don't use on Big Sister) | 118963 |
 | Youth sweatshirt (bp 1256) | 101396 | 120166? | not found yet (the camera range is wide and renders time out; retry) | – |
 
 ## Story photos for reveal listings (`story.py`, Nov 27, owner: "get creative")
@@ -27,7 +28,18 @@ The real shirt shown in the reveal moment, with no faked people:
 
 Configs are in `story-configs/`. Build them for every family-reveal listing: Grandma, Grandpa, Aunt, Uncle, and Big Brother/Sister/Cousin.
 
+## Front-only shirts
+Set `"front_only": true` and `cams.plain_back` in the config: slide 03 shows a second colour and slide 04 reads "Printed on the front" with the plain back, so the pack never claims a back print the shirt doesn't have (Dec 9).
+
+## Model-photo mix (owner, Dec 9)
+**Model-photo mix (owner decision, Dec 9; recorded by Archie Dec 10 from Mack's HQ line because the Mac's commit couldn't push):** Etsy adult listings lead with **Printify's real on-model shot**, then a chest close-up and the back. Print-checked AI lifestyle scenes (e.g. Grandma, Black Lab Mama) may fill photo slots **2–6, never first**, and the description then carries one line saying some lifestyle photos were made with AI tools. Keep at least 3 real Printify renders. Social: rotate Printify model shots and AI scenes weekly, with 1+ worn pin a week. First listings done Dec 9: Room Parent, Black Lab Mama, Grandma crewneck (republish these with images:false).
+
 ## Rules
+- **Mix model photos (owner, Dec 9: "keep things fresh by mixing it up").** Every shirt listing carries a mix of (a) Printify's real on-model shot for the blank (table above) and (b) print-checked AI scenes of the shirt being worn (`social/ai-scenes/`, e.g. Grandma, Black Lab Mama).
+  - Photo 1 for adult listings with young-adult buyers: the Printify on-model shot, paired with a zoomed chest-print close-up and the back.
+  - AI scenes go in slots 2–6, never first, and only after Archie's print check passes (wording, fonts, hands, every dog a black lab). Add to the description: "Some lifestyle photos were made with AI tools; the printed design is shown exactly as it prints." Keep at least 3 real Printify renders in every listing.
+  - Grandma/Grandpa listings: older-looking AI scenes are the model shots (Printify's young models still never go on them).
+  - Rotate which model photo leads every couple of weeks so the listing looks fresh; log each swap in `hawk/change-tracker.md`.
 - **Models must fit the buyer (owner, Nov 27).** Printify's on-model shots show young adults, so never use them for Grandma or Grandpa listings ("these women are not grandma aged"). Use product-only shots instead: Gildan 102004 chair, 127735 flat lay, 102003 hanger, 102001 folded. Kids' models are fine on kids' sizes.
 - Honest dates only ("Order by Dec 8 for Christmas delivery in the US" until Dec 8, then switch `order_line`).
 - Rebuild a pack when its art changes. Once a pack is uploaded, Printify republishes use `images: false`.

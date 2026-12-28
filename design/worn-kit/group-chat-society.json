@@ -1,0 +1,34 @@
+{
+ "name": "Group Chat Society",
+ "kicker": "Muted but never left",
+ "feel": [
+  "200 messages before breakfast.",
+  "Still your favorite people."
+ ],
+ "back_line": "Replying soon \u00b7 since forever",
+ "close": "For the friends<br>in your phone and your heart.",
+ "palette": {
+  "ink": "#5E2A45",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

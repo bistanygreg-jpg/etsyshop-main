@@ -1,0 +1,34 @@
+{
+ "name": "Love Letter Society",
+ "kicker": "For the one who still writes notes",
+ "feel": [
+  "Written by hand.",
+  "Sealed with a heart."
+ ],
+ "back_line": "Written by hand \u00b7 sealed with a heart",
+ "close": "Members since<br>February 14.",
+ "palette": {
+  "ink": "#8D1B1B",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

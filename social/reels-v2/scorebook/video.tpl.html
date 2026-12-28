@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:radial-gradient(circle at 50% 35%,#5a2230 0%,#2a0f17 72%)}
+.h{font-family:Fraunces;font-weight:800;color:#fff;text-align:center;line-height:1.04;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.dice i{position:absolute;top:0;width:44px;height:44px;border-radius:10px;background:#FBF6EC;opacity:.22;animation:fall linear infinite}
+@keyframes feed{0%{transform:translateY(240px)}100%{transform:translateY(-330px)}}
+@keyframes hum{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes type{from{width:0}to{width:var(--w)}}
+@keyframes fan{0%{transform:rotate(0) translateY(60px);opacity:0}100%{transform:rotate(var(--r)) translateY(0);opacity:1}}
+@keyframes tally{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes roll{0%{transform:rotate(0) translateX(0)}100%{transform:rotate(720deg) translateX(0)}}
+.ph{position:absolute}.ph img{width:100%;display:block;filter:drop-shadow(0 26px 30px rgba(0,0,0,.45))}
+.sc2{position:absolute;font:800 58px Figtree;color:#5a2230;background:#FBF6EC;border-radius:10px;white-space:nowrap;overflow:hidden;padding:0 10px}
+</style></head>
+<body data-duration="12000">
+<div class="dice" id="dice"></div>
+<div class="chip" style="opacity:0;animation:show 8200ms 100ms both;background:#C9A24A;color:#2a0f17">game night ideas</div>
+<!-- S1 0-3.0: the argument -->
+<div class="sc" style="animation:show 3000ms both">
+ <div class="h" style="position:absolute;top:240px;left:40px;right:40px;font-size:92px;animation:punch 600ms both">Who's <i style="font-style:italic;color:#FFD27A">actually</i><br>winning game night?</div>
+ <div class="ph" style="left:160px;top:520px;width:760px;animation:up 500ms 100ms both, drift 2600ms 600ms ease-in-out infinite"><img src="../assets/gn-cardnight.jpg" style="border-radius:10px"></div>
+ <div class="sc2" style="left:330px;top:760px;--w:330px;animation:type 700ms 400ms steps(8) both">Me: 340</div>
+ <div class="sc2" style="left:330px;top:850px;--w:360px;animation:type 700ms 1300ms steps(9) both">You: 285</div>
+ <div style="position:absolute;left:720px;top:770px;font-size:120px;animation:roll 900ms 1900ms ease-out both">🎲</div>
+</div>
+<!-- S2 3.0-5.8: printer -->
+<div class="sc" style="animation:show 2800ms 3000ms both">
+ <div class="h" style="position:absolute;top:240px;left:40px;right:40px;font-size:88px;animation:up 400ms 3000ms both">A fresh scorecard<br><i style="font-style:italic;color:#FFD27A">every game night</i></div>
+ <div style="position:absolute;left:190px;top:820px;width:700px;height:620px;animation:hum 300ms linear infinite">
+  <div style="position:absolute;left:110px;top:0;width:480px;height:600px;overflow:hidden">
+   <div style="position:absolute;left:20px;top:200px;width:440px;animation:feed 2600ms 3100ms linear both"><img src="../assets/gn-cardnight.jpg" style="width:100%;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.4)"></div>
+  </div>
+  <div style="position:absolute;left:0;top:360px;width:700px;height:260px;border-radius:40px;background:linear-gradient(#e9e4dc,#bdb5a8);box-shadow:0 30px 50px rgba(0,0,0,.45)"></div>
+  <div style="position:absolute;left:90px;top:330px;width:520px;height:40px;border-radius:12px;background:#2b2b2b"></div>
+  <div style="position:absolute;left:560px;top:450px;width:24px;height:24px;border-radius:50%;background:#6fe08a;animation:blink 600ms infinite"></div>
+ </div>
+</div>
+<!-- S3 5.8-8.3: wager cards -->
+<div class="sc" style="animation:show 2500ms 5800ms both">
+ <div class="h" style="position:absolute;top:240px;left:40px;right:40px;font-size:92px;animation:punch 500ms 5800ms both">Loser does the dishes.<br><i style="font-style:italic;color:#FFD27A">It's in writing.</i></div>
+ <div class="ph" style="left:140px;top:600px;width:800px;--r:-4deg;animation:fan 500ms 5900ms both"><img src="../assets/gn-wagers.jpg" style="border-radius:10px;animation:drift 2200ms 6400ms ease-in-out infinite"></div>
+</div>
+<!-- S4 8.3-12: product -->
+<div class="sc" style="animation:inLast 400ms 8100ms both">
+ <div style="position:absolute;inset:0;background:rgba(42,15,23,.55)"></div>
+ <div class="h" style="position:absolute;top:200px;left:40px;right:40px;font-size:80px;animation:up 400ms 8100ms both">Game Night Score Book</div>
+ <div class="ph" style="left:250px;top:340px;width:580px;animation:up 450ms 8200ms both, drift 3200ms 8600ms ease-in-out infinite"><img src="../assets/gn-cover.jpg" style="border-radius:8px"></div>
+ <div style="position:absolute;top:1130px;left:0;right:0;text-align:center;font:800 72px Figtree;color:#FFD27A;animation:up 400ms 8400ms both">$4.99</div>
+ <div style="position:absolute;top:1220px;left:0;right:0;text-align:center;font:600 44px Figtree;color:#fff;animation:up 400ms 8500ms both">10 fillable pages · instant download</div>
+ <div style="position:absolute;top:1330px;left:0;right:0;text-align:center;animation:up 400ms 8700ms both"><span class="cta" style="background:#C9A24A;color:#2a0f17;font-size:52px">Find MilestoneAndMeaning on Etsy</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<18;i++){s+=`<i style="left:${(i*131)%1040}px;animation-duration:${5200+(i%5)*700}ms;animation-delay:-${i*410}ms;transform:scale(${.5+(i%3)*.3}) rotate(${i*23}deg)"></i>`}document.getElementById('dice').innerHTML=s;
+const C=__CAPS__;
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

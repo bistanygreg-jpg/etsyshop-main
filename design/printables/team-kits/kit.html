@@ -1,0 +1,107 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Team printables, Dec 22 2026: U6-U8 soccer and basketball award packs, and the Team Manager Starter Kit.
+     ?doc=soccer|basketball|manager&size=letter|a4. Elements with .f become PDF fields; fields that share a data-name fill together. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,500..700&family=Barlow+Condensed:wght@500;600;700&family=Graduate&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1F3A5F;--acc:#B0782A;--soft:#EEF2F6;--line:#B9C4D1}
+*{margin:0;box-sizing:border-box}body{background:#fff;color:var(--ink);font-family:'Barlow Condensed'}
+.page{position:relative;width:var(--W);height:var(--H);overflow:hidden;page-break-after:always;break-after:page}
+.pad{position:absolute;inset:.55in .6in .6in;display:flex;flex-direction:column}
+.k{font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-size:11.5pt}
+h1{font-family:Fraunces;font-weight:850;font-variation-settings:'opsz' 48;font-size:31pt;line-height:1.02;letter-spacing:-.01em}
+.sub{font-family:Fraunces;font-weight:500;font-variation-settings:'opsz' 14;font-size:11.5pt;line-height:1.4;margin-top:.07in;color:var(--ink);opacity:.86}
+.foot{position:absolute;left:0;right:0;bottom:.28in;text-align:center;font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:#7b8896}
+.row{display:flex;gap:.14in;align-items:flex-end}.lab{font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:9.5pt;color:var(--acc);display:block;margin-bottom:.02in}
+.f{display:block;height:.3in;border-bottom:1.3px solid var(--line)}.f.box{border:1.3px solid var(--line);border-radius:6px}.f.ck{width:.2in;height:.2in;border:1.6px solid var(--ink);border-radius:3px;flex:none}
+.grow{flex:1;min-width:0}
+table{width:100%;border-collapse:collapse}th{background:var(--ink);color:#fff;font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:9.5pt;text-align:left;padding:.055in .07in}td{border:1px solid var(--line);padding:0 .04in}td .f{border:0;height:100%}
+tr:nth-child(odd) td{background:var(--soft)}
+.fill{flex:1;min-height:0}.cert{position:absolute;left:0;width:var(--W);height:calc(var(--H)/2)}
+.cb{position:absolute;inset:.36in .5in;border:3px solid var(--ink)}.cb:after{content:'';position:absolute;inset:5px;border:1.2px solid var(--acc)}
+.cut{position:absolute;left:.25in;right:.25in;top:calc(var(--H)/2);border-top:1px dashed #aab4bf}
+.ctr{text-align:center}
+.card{border:1.3px solid var(--line);border-radius:9px;padding:.11in .15in}
+.chk{display:flex;gap:.1in;align-items:center;font-size:12.5pt;font-weight:500;line-height:1.15}
+h2{font-family:Fraunces;font-weight:800;font-variation-settings:'opsz' 30;font-size:14pt;margin-bottom:.05in}
+.msg{font-family:Fraunces;font-variation-settings:'opsz' 12;font-size:10.6pt;line-height:1.38;color:#22354c}
+</style></head><body><script>
+const q=new URLSearchParams(location.search),doc=q.get('doc')||'soccer',size=q.get('size')||'letter';
+const W=size==='a4'?8.27:8.5,H=size==='a4'?11.69:11;document.documentElement.style.setProperty('--W',W+'in');document.documentElement.style.setProperty('--H',H+'in');
+document.write(`<style>@page{size:${W}in ${H}in;margin:0}</style>`);
+const A=a=>Object.entries(a).map(([k,v])=>`data-${k}="${String(v).replace(/"/g,'&quot;')}"`).join(' ');
+const f=(name,o={},st='',cls='')=>`<span class="f ${cls}" style="${st}" ${A({name,...o})}></span>`;
+const tn=()=>doc==='manager'&&document.querySelectorAll('.page').length?f('team',{fs:11,al:2,bold:1,ac:1,tip:'Team'},'position:absolute;right:0;top:-.03in;width:2.6in;height:.25in;border:0'):'';
+const ck=n=>`<span class="f ck" data-name="${n}" data-t="check"></span>`;
+const lf=(l,name,fl=1,o={})=>`<div style="flex:${fl};min-width:0"><span class="lab">${l}</span>${f(name,o)}</div>`;
+const page=(b,foot)=>document.write(`<section class="page">${b}<div class="foot">${foot}</div></section>`);
+const head=(k,t,s)=>`<div class="k">${k}</div><h1>${t}</h1>${s?`<div class="sub">${s}</div>`:''}`;
+const ball={soccer:'<svg viewBox="-50 -50 100 100"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><circle r="44"/><path d="M0 -17 L16 -5 L10 14 H-10 L-16 -5 Z" fill="currentColor"/><path d="M0 -17 V-32 M16 -5 L31 -11 M10 14 L19 27 M-10 14 L-19 27 M-16 -5 L-31 -11 M0 -32 L-15 -41 M0 -32 L15 -41 M31 -11 L34 -28 M31 -11 L43 4 M19 27 L35 26 M19 27 L9 42 M-19 27 L-35 26 M-19 27 L-9 42 M-31 -11 L-34 -28 M-31 -11 L-43 4"/></g></svg>',
+ basketball:'<svg viewBox="-50 -50 100 100"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle r="44"/><path d="M-44 0 H44 M0 -44 V44 M-31 -31 C-8 -14 -8 14 -31 31 M31 -31 C8 -14 8 14 31 31"/></g></svg>'};
+const AW={soccer:[
+ ['Close Control','kept the ball right at their feet, even in a crowd'],['Pass Finder','looked up and found a teammate'],
+ ['Ball Winner','chased it down, won it and brought it back'],['Brave Goalkeeper','got behind the ball and kept their eyes open'],
+ ['Laces Strike','hit the ball with their laces, and meant it'],['Space Spotter','ran to where the ball was going next'],
+ ['Quick Turn','changed direction and left the crowd behind'],['Throw-In Expert','two hands, both feet down, every time'],
+ ['First Touch','stopped a fast ball and kept it close'],['Never Stopped Running','gave the last minute as much as the first']],
+basketball:[
+ ['Eyes-Up Dribbler','kept the ball bouncing and looked where to go'],['Pass Finder','spotted an open teammate and got it there'],
+ ['Steady Shooter','bent their knees, aimed and followed through'],['Rebound Grabber','went up with two hands and held on tight'],
+ ['Strong Stance','stayed low and stayed with their player'],['Pivot Pro','kept one foot planted and found a way out'],
+ ['Both-Hands Brave','used the other hand, even when it felt strange'],['Fast Break','turned a stop into a sprint'],
+ ['Space Spotter','moved to the open spot and got ready'],['Never Stopped Hustling','gave the last minute as much as the first']]};
+const CH=[['Great Teammate','cheered the loudest when someone else did well'],['Good Listener','heard it once and tried it right away'],
+ ['Practiced the Hard Part','kept working on the thing that wasn’t easy yet'],['First to Help Up','stopped to check on a player who fell down']];
+if(doc!=='manager'){
+ const S=doc==='soccer'?'Soccer':'Basketball',foot=`Milestone &amp; Meaning · ${S} skill awards · personal and team use`;
+ if(doc==='basketball'){document.documentElement.style.setProperty('--ink','#5A2A1A');document.documentElement.style.setProperty('--acc','#B5561F');document.documentElement.style.setProperty('--soft','#F8F1EA');document.documentElement.style.setProperty('--line','#D8C5B5')}
+ const aw=[...AW[doc],...CH];
+ page(`<div class="pad"><div style="position:absolute;right:0;top:0;width:.85in;color:var(--acc)">${ball[doc]}</div>${head('Start here · ages 5 to 8','The team sheet','Type each player’s name next to what they did. Their certificate fills itself in.')}
+ <div class="row" style="margin:.16in 0 .16in">${lf('Team','team',1.4)}${lf('Coach','coach',1.4)}${lf('Season','season',1)}${lf('Date','date',.8)}</div>
+ <table class="fill" style="height:1px"><tr style="height:.28in"><th style="width:.45in">Page</th><th style="width:43%">What they did</th><th>Player</th></tr>${aw.map((a,i)=>`<tr><td class="ctr" style="font-weight:700;font-size:12pt">${2+(i>>1)}</td><td style="padding:.02in .08in"><b style="font-size:12.5pt">${a[0]}</b><br><span style="font-size:10pt;color:#5b6876">${a[1]}</span></td><td>${f('p'+(i+1),{fs:14})}</td></tr>`).join('')}</table>
+ <div class="sub" style="font-size:10.5pt;margin-top:.12in">More players, or a moment that isn’t on the list? Page 9 has two blank awards to write yourself. Print page 9 as often as you need.</div></div>`,foot);
+ const cert=(i,t,d,blank)=>`<div class="cb"></div><div style="position:absolute;inset:.7in .85in .55in;display:flex;flex-direction:column;align-items:center;text-align:center">
+  <div class="k" style="font-size:12pt">${f('team',{fs:13,al:1,bold:1,ac:1},'width:4.6in;height:.27in;border:0')}</div>
+  <div style="font-family:Graduate;font-size:${blank?0:t.length>19?28:36}pt;line-height:1.1;margin-top:.12in;-webkit-text-stroke:.7px var(--ink)">${blank?'':t.toUpperCase()}</div>${blank?f('bt'+i,{fs:24,al:1,bold:1,tip:'Award name'},'width:5.6in;height:.52in'):''}
+  <div class="k" style="margin-top:.2in;font-size:12pt;color:var(--ink)">awarded to</div>
+  ${f(blank?'bp'+i:'p'+i,{fs:32,al:1,serif:1,tip:'Player'},'margin-top:.06in;width:5.6in;height:.64in;border-bottom:2px solid var(--acc)')}
+  ${blank?`<div class="sub" style="margin-top:.13in;font-size:14pt">who</div>${f('bd'+i,{fs:17,al:1,serif:1,tip:'What they did'},'width:5.9in;height:.42in')}`:`<div class="sub" style="font-style:italic;font-weight:600;font-size:19pt;margin-top:.24in;text-wrap:balance;max-width:5.8in;color:var(--ink)">who ${d}.</div>`}
+  <div class="row" style="position:absolute;left:0;right:0;bottom:0;align-items:flex-end"><div class="grow">${f('coach',{fs:12,al:1,tip:'Coach'},'height:.27in')}<span class="lab" style="margin-top:.03in">Coach</span></div><div style="width:.72in;color:var(--acc);margin:0 .25in">${ball[doc]}</div><div class="grow">${f('season',{fs:12,al:1,tip:'Season'},'height:.27in')}<span class="lab" style="margin-top:.03in">Season</span></div></div></div>`;
+ for(let i=0;i<14;i+=2)page(`<div class="cert" style="top:0">${cert(i+1,...aw[i])}</div><div class="cut"></div><div class="cert" style="top:calc(var(--H)/2)">${cert(i+2,...aw[i+1])}</div>`,'');
+ page(`<div class="cert" style="top:0">${cert(1,'','',1)}</div><div class="cut"></div><div class="cert" style="top:calc(var(--H)/2)">${cert(2,'','',1)}</div>`,'');
+ const tags=doc==='soccer'?['First Goal','First Assist','Big Save','Brave Tackle','Great Teammate','Never Gave Up','Practice Star','Team Cheer']:['First Basket','First Assist','Big Rebound','Big Stop','Great Teammate','Never Gave Up','Practice Star','Team Cheer'];
+ page(`<div class="pad">${tn()}${head('Collect them all season','Backpack tags','Print on cardstock, cut on the solid line, punch the hole and tie one on after practice.')}
+ <div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:.2in .2in;margin-top:.2in">${tags.map((t,i)=>`<div style="border:2px solid var(--ink);border-radius:.32in .32in .12in .12in;text-align:center;padding:.16in .08in .12in;display:flex;flex-direction:column;align-items:center;background:${i%2?'var(--soft)':'#fff'}"><div style="width:.24in;height:.24in;border:1.5px dashed var(--ink);border-radius:50%"></div><div style="width:1in;color:var(--acc);margin:.18in 0 .16in">${ball[doc]}</div><div style="font-family:Graduate;font-size:17pt;line-height:1.12;-webkit-text-stroke:.5px var(--ink)">${t.toUpperCase().replace(' ','<br>')}</div><div style="flex:1;display:flex;flex-direction:column;justify-content:center;width:100%">${f('tagw'+i,{ml:1,al:1,tip:'What happened'},'height:.62in')}<span class="lab" style="margin-top:.02in">What happened</span></div><div style="width:100%">${f('tag'+i,{fs:12,al:1,tip:'Player'},'height:.27in')}<span class="lab" style="margin-top:.02in">Player</span>${f('tagd'+i,{fs:11,al:1,tip:'Date'},'height:.25in')}<span class="lab" style="margin-top:.02in">Date</span></div></div>`).join('')}</div></div>`,foot);
+}else{
+ document.documentElement.style.setProperty('--ink','#204D39');document.documentElement.style.setProperty('--soft','#F1F5F0');document.documentElement.style.setProperty('--line','#BACABF');
+ const foot='Milestone &amp; Meaning · Team Manager Starter Kit · personal and team use',N=14;
+ const list=(p,a)=>a.map((t,i)=>`<div class="chk">${ck(p+i)}<span>${t}</span></div>`).join('');
+ const G='display:flex;flex-direction:column;justify-content:space-evenly;flex:1';
+ page(`<div class="pad">${tn()}${head('You said yes. Here’s the plan.','Your first 30 days','Work down the list. Type your team name once and it appears on every page.')}
+ <div class="row" style="margin:.16in 0 .1in">${lf('Team','team',1.4)}${lf('Season','season',1)}${lf('Age group','age',.7)}</div><div class="row" style="margin-bottom:.18in">${lf('Head coach','coach')}${lf('Coach’s phone','coachph')}${lf('Team manager','mgr')}${lf('Your phone','mgrph')}</div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:.18in">${[['Week 1: ask',['Ask the coach what they want off their plate','Get the roster and parent contacts','Find out how the club sends schedule changes','Agree who handles forms, fees and uniforms']],['Week 2: tell',['Send the welcome message (page 7)','Set up one group chat, with one rule: team news only','Share the practice and game schedule','Ask about allergies before anyone buys a snack']],['Week 3: share the load',['Open the snack and helper sign-up','Find one backup person for you','Pick a rain-day plan and tell everyone','Save field addresses and parking notes']],['Week 4: get ahead',['Check who hasn’t signed up, and ask them directly','Start the coach gift fund early','Print the game-day checklist','Ask the coach: what should I stop doing?']]].map((c,i)=>`<div class="card" style="display:flex;flex-direction:column"><h2>${c[0]}</h2><div style="${G}">${list('w'+i+'_',c[1])}</div></div>`).join('')}</div>
+ <div style="margin-top:.16in"><span class="lab">Notes from the coach</span>${f('notes',{ml:1},'height:.95in','box')}</div></div>`,foot);
+ page(`<div class="pad">${tn()}${head('Who does what','One page to agree with the coach','Tick one name per job before the season starts. Nobody has to guess later.')}
+ <table class="fill" style="margin-top:.18in;height:1px"><tr style="height:.3in"><th>Job</th><th style="width:.95in;text-align:center">Coach</th><th style="width:.95in;text-align:center">Manager</th><th style="width:2.3in">Someone else</th></tr>${['Practice plans and playing time','Answering questions about playing time','Schedule changes to parents','Roster, forms and player cards','Uniform sizes and numbers','Snack and helper sign-up','Weather calls','Telling everyone about the weather call','Referee or facility contact','First-aid kit and ice','Tournament sign-in','Photos (and asking who is OK with them)','Team money and receipts','End-of-season party','Coach gifts'].map((t,i)=>`<tr><td style="padding:0 .1in;font-size:13pt;font-weight:600">${t}</td><td><div style="display:flex;justify-content:center">${ck('jc'+i)}</div></td><td><div style="display:flex;justify-content:center">${ck('jm'+i)}</div></td><td>${f('jo'+i,{fs:11})}</td></tr>`).join('')}</table></div>`,foot);
+ const tbl=(cols,n,row)=>`<table class="fill" style="margin-top:.16in;height:1px"><tr style="height:.3in">${cols.map(c=>`<th style="${c[1]?'width:'+c[1]:''}">${c[0]}</th>`).join('')}</tr>${Array.from({length:n},(_,i)=>`<tr>${row(i).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table>`;
+ const cc=n=>`<div style="display:flex;justify-content:center">${ck(n)}</div>`;
+ page(`<div class="pad">${tn()}${head('Roster','Everyone, on one page','Type each player once. Their name fills in on the snack and gift pages too.')}${tbl([['#','.42in'],['Player','2in'],['Parent or guardian','1.7in'],['Phone','1.15in'],['Allergies or notes']],N,i=>[f('num'+i,{fs:11,al:1}),f('pl'+i,{fs:12}),f('par'+i,{fs:11}),f('ph'+i,{fs:11}),f('al'+i,{fs:10})])}
+ <div class="sub" style="font-size:10.5pt">This page holds families’ private details. Share it with coaches only, and shred it when the season ends.</div></div>`,foot);
+ page(`<div class="pad">${tn()}${head('Schedule','Games and practices')}${tbl([['Date','.85in'],['Arrive','.7in'],['Start','.7in'],['Opponent or practice','1.9in'],['Field and parking'],['Shirt','.75in']],16,i=>[f('sd'+i,{fs:11}),f('sa'+i,{fs:11}),f('ss'+i,{fs:11}),f('so'+i,{fs:11}),f('sf'+i,{fs:10}),f('sc'+i,{fs:10})])}</div>`,foot);
+ page(`<div class="pad">${tn()}${head('Snacks and helpers','One family, one turn','Names come from the roster. Add a date and a job, then post it where everyone can see it.')}${tbl([['Player’s family','2in'],['Snack date','1.1in'],['Helper job'],['Helper date','1.1in'],['Sent reminder','1.05in']],N,i=>[f('pl'+i,{fs:12}),f('nd'+i,{fs:11}),f('nj'+i,{fs:11}),f('nh'+i,{fs:11}),cc('nr'+i)])}
+ <div class="sub" style="font-size:10.5pt"><b>Helper jobs to hand out:</b> bring ice, first-aid bag, set up goals or chairs, scorebook, photos, equipment bag home, clean-up.</div></div>`,foot);
+ page(`<div class="pad">${tn()}${head('Coach gift fund','Simple, private, no chasing','Keep this page to yourself. Any amount counts, and nobody needs to see who gave what.')}
+ <div class="row" style="margin-top:.14in">${lf('Gift for','gfor',1.2)}${lf('Idea','gidea',1.8)}${lf('Suggested amount','gamt',.9)}${lf('Needed by','gby',.8)}</div>${tbl([['Player’s family','2.1in'],['Given','.95in'],['Received','.85in'],['Signed the card','1.1in'],['A line about the coach']],N,i=>[f('pl'+i,{fs:12}),f('gg'+i,{fs:11}),cc('gr'+i),cc('gs'+i),f('gl'+i,{fs:10})])}
+ <div class="row" style="margin-top:.12in">${lf('Total in','gti')}${lf('Total spent','gts')}${lf('Left over goes to','gtl',2)}</div><div class="sub" style="font-size:10.5pt"><b>Don’t forget the assistant coaches.</b> They know every name too.</div></div>`,foot);
+ const M=[['Welcome','Hi everyone! I’m [name], the team manager for [team]. I’ll send schedules, reminders and any changes here. Please reply with your player’s name, two contact numbers and any allergies. First practice is [day] at [time], [place]. Questions about playing time go to Coach [name]. Everything else, ask me.'],
+ ['Snack sign-up','Snack and helper turns are open. It’s one turn per family: [link]. We have [allergy] on the team, so please skip [food]. If your date stops working, swap with another family and let me know.'],
+ ['Rain day','We’re waiting on the field. You’ll hear from me by [time], either way. If you don’t see a message, we’re playing.'],
+ ['Game day','Tomorrow: [opponent] at [place]. Arrive [time], start [time]. Wear [color]. Bring water and shin guards or indoor shoes. Snack: [family]. Parking is [note].'],
+ ['Coach gift','We’re putting together a thank-you for Coach [name] and our assistants. If you’d like to join in, [amount] is suggested, and any amount or just a signature is great. Please send it to me by [date].'],
+ ['One gentle nudge','Hi [name], just checking you saw this one. I need a yes or no by [day] so I can finish the list. Either answer is fine!'],
+ ['Thank you','That’s the season! Thank you for the rides, the snacks and the cheering. Special thanks to Coach [name] and to [names]. Party details: [day, time, place].']];
+ page(`<div class="pad">${tn()}${head('Copy, fill in, send','Messages, already written','Select the text, paste it into your group chat and swap in the parts in [brackets].')}<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;margin-top:.16in">${M.map(m=>`<div class="card"><h2 style="font-size:13pt;margin-bottom:.02in">${m[0]}</h2><div class="msg">${m[1]}</div></div>`).join('')}</div></div>`,foot);
+ page(`<div class="pad">${tn()}${head('Print one per event','Game and tournament day')}<div class="row" style="margin:.14in 0 .16in">${lf('Event','ev',1.6)}${lf('Date','evd',.8)}${lf('Address','eva',1.8)}${lf('Check-in','evc',.7)}</div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:.18in">${[['The bag',['Roster and player cards','First-aid kit and ice packs','Spare shirt, socks and hair ties','Phone charger','Pens, tape and a permanent marker']],['The sideline',['Water and shade','Folding chairs or a mat','Trash bags','Sunscreen, bug spray or blankets','Snack, checked for allergies']],['Before the first game',['Check in and get the game times','Send the parking spot and field number','Find the restrooms and the first-aid tent','Tell players where to meet between games']],['Before you leave',['Count the balls and the players','Check under every chair','Thank the coach and one helper by name','Send tomorrow’s time tonight']]].map((c,i)=>`<div class="card" style="display:flex;flex-direction:column"><h2>${c[0]}</h2><div style="${G}">${list('t'+i+'_',c[1])}</div></div>`).join('')}</div>
+ <table style="margin-top:.16in;height:1.5in"><tr style="height:.28in"><th style="width:.9in">Time</th><th style="width:1in">Field</th><th>Opponent</th><th style="width:1.6in">Meet at</th><th style="width:.9in">Score</th></tr>${[0,1,2,3].map(i=>`<tr>${['t','f','o','m','s'].map(k=>`<td>${f('gm'+k+i,{fs:11})}</td>`).join('')}</tr>`).join('')}</table></div>`,foot);
+}
+</script></body></html>

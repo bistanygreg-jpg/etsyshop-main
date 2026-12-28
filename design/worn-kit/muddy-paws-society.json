@@ -1,0 +1,34 @@
+{
+ "name": "Muddy Paws Society",
+ "kicker": "Black lab chapter",
+ "feel": [
+  "Every puddle is a pool.",
+  "Towel by the door. Always."
+ ],
+ "back_line": "Black lab chapter \u00b7 est. at the back door",
+ "close": "For black lab people<br>and their towels.",
+ "palette": {
+  "ink": "#204D39",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

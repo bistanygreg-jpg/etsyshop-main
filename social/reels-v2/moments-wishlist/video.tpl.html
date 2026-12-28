@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:radial-gradient(ellipse at 50% 40%,#FBF3E2,#EADBC0 80%)}
+.snow i{position:absolute;top:0;width:12px;height:12px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+.h{font-family:Fraunces;font-weight:800;color:#204D39;text-align:center;line-height:1.04}
+.paper{position:absolute;left:170px;top:640px;width:740px;height:880px;background:#FFFDF7;border-radius:10px;box-shadow:0 30px 60px rgba(80,50,20,.25);transform:rotate(-3deg);background-image:repeating-linear-gradient(#fffdf7 0 78px,#cfe0ea 78px 80px);overflow:hidden}
+.paper:before{content:"";position:absolute;left:90px;top:0;bottom:0;width:3px;background:#e9b3b3}
+.w{position:absolute;left:120px;font:700 64px/1 Caveat;color:#2b3a67;white-space:nowrap;clip-path:inset(0 100% 0 0)}
+@keyframes write{to{clip-path:inset(0 0 0 0)}}
+.pencil{position:absolute;width:24px;height:300px;background:linear-gradient(90deg,#f2b632,#ffd76a 50%,#e0a21f);border-radius:4px;transform-origin:50% 100%;rotate:35deg;z-index:5}
+.pencil:after{content:"";position:absolute;bottom:-40px;left:0;border-left:12px solid transparent;border-right:12px solid transparent;border-top:40px solid #f1d9b0}
+@keyframes pen{0%{transform:translate(0,0)}25%{transform:translate(120px,8px)}50%{transform:translate(260px,-4px)}75%{transform:translate(380px,6px)}100%{transform:translate(460px,0)}}
+@keyframes glow{0%,100%{opacity:.25}50%{opacity:.5}}
+@keyframes shrink{to{transform:rotate(-8deg) scale(.42) translate(-420px,-1200px);opacity:.0}}
+.frame{position:absolute;left:240px;top:620px;width:600px;height:760px;border:18px solid #C9A24A;border-radius:12px;background:#FFFDF7;box-shadow:0 30px 60px rgba(80,50,20,.3)}
+.ph{position:absolute}
+.ph img{width:100%;display:block;border-radius:6px;filter:drop-shadow(0 26px 30px rgba(60,40,20,.3))}
+</style></head>
+<body data-duration="11500">
+<div class="snow" id="snow"></div>
+<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,rgba(255,214,140,.6),transparent 60%);animation:glow 2600ms ease-in-out infinite"></div>
+<div class="chip" style="opacity:0;animation:show 5400ms 100ms both;background:#204D39;color:#fff">christmas wish list printable</div>
+<!-- S1+S2 0-5.6: the list being written -->
+<div class="sc" style="animation:show 5600ms both">
+ <div class="h" style="position:absolute;top:250px;left:40px;right:40px;font-size:92px;animation:punch 600ms both">POV: the last year<br><i style="font-style:italic;color:#8D1B1B">she writes to Santa.</i></div>
+ <div class="h" style="position:absolute;top:480px;left:40px;right:40px;font-size:60px;font-weight:800;color:#8D1B1B;opacity:0;animation:up 400ms 3200ms both"><i style="font-style:italic">You just don't know it yet.</i></div>
+ <div style="position:absolute;inset:0;animation:push 5600ms linear both;transform-origin:540px 1100px">
+  <div class="paper">
+   <div class="w" style="top:40px;font-size:76px;animation:write 900ms 300ms steps(14) both">Dear Santa,</div>
+   <div class="w" style="top:200px;animation:write 900ms 1300ms steps(14) both">1. a red sled</div>
+   <div class="w" style="top:280px;animation:write 1000ms 2300ms steps(16) both">2. snow on Christmas</div>
+   <div class="w" style="top:360px;animation:write 1100ms 3400ms steps(18) both">3. a puppy (please)</div>
+   <div class="w" style="top:440px;animation:write 1200ms 4500ms steps(20) both">4. you to stay longer</div>
+   <div class="w" style="top:600px;font-size:70px;animation:write 600ms 5000ms steps(8) both">love, Ava</div>
+  </div>
+  <div class="pencil" style="left:330px;top:540px;animation:pen 1100ms 300ms ease-in-out infinite alternate"></div>
+ </div>
+</div>
+<!-- S3 5.6-7.6: keep it -->
+<div class="sc" style="animation:show 2000ms 5600ms both">
+ <div class="h" style="position:absolute;top:300px;left:40px;right:40px;font-size:118px;animation:punch 600ms 5600ms both">So keep<br><i style="font-style:italic;color:#8D1B1B">the list.</i></div>
+ <div class="frame" style="animation:up 500ms 5700ms both, drift 2400ms 6000ms ease-in-out infinite">
+  <div style="position:absolute;left:60px;top:60px;font:700 64px/1.25 Caveat;color:#2b3a67">Dear Santa,<br>1. a red sled<br>2. snow on Christmas<br>3. a puppy (please)<br>4. you to stay longer<br><br>love, Ava</div>
+  <div style="position:absolute;right:30px;bottom:24px;font:800 40px 'Barlow Condensed',Figtree;letter-spacing:6px;color:#C9A24A">2026</div>
+ </div>
+</div>
+<!-- S4 7.6-11.5: the product -->
+<div class="sc" style="animation:inLast 400ms 7600ms both">
+ <div class="h" style="position:absolute;top:170px;left:40px;right:40px;font-size:84px;animation:up 400ms 7600ms both">Kids' Christmas<br><i style="font-style:italic;color:#8D1B1B">Wish List</i></div>
+ <div class="ph" style="left:250px;top:430px;width:580px;rotate:-3deg;animation:up 450ms 7650ms both, drift 3200ms 8100ms ease-in-out infinite"><img src="../assets/wishlist-page.jpg"></div>
+ <div style="position:absolute;top:1200px;left:0;right:0;text-align:center;font:600 46px/1.3 Figtree;color:#3b2a20;animation:up 400ms 7900ms both">Wish list · draw-your-wishes · "Received!" cards<br><b style="font-weight:800;color:#8D1B1B">$3.99 · instant download</b></div>
+ <div style="position:absolute;top:1360px;left:0;right:0;text-align:center;animation:up 400ms 8100ms both"><span class="cta" style="background:#204D39;color:#fff;font-size:52px">Find MilestoneAndMeaning on Etsy</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<22;i++){s+=`<i style="left:${(i*89)%1060}px;animation-duration:${4600+(i%5)*700}ms;animation-delay:-${i*390}ms;transform:scale(${.5+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=__CAPS__;
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

@@ -1,0 +1,34 @@
+{
+ "name": "Hundred Day Club",
+ "kicker": "Faculty chapter",
+ "feel": [
+  "Day 100.",
+  "You counted every one."
+ ],
+ "back_line": "100 tally marks \u00b7 counted every one",
+ "close": "For the teachers<br>who made it to 100.",
+ "palette": {
+  "ink": "#204D39",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

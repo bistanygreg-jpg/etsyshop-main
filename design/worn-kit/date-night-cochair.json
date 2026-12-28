@@ -1,0 +1,34 @@
+{
+ "name": "Date Night Committee \u00b7 Co-Chair",
+ "kicker": "The other half",
+ "feel": [
+  "Pajamas by eight.",
+  "Non-negotiable."
+ ],
+ "back_line": "Pajamas by eight \u00b7 Co-chair \u00b7 takeout counts",
+ "close": "Half of a pair.<br>The chair wears the other.",
+ "palette": {
+  "ink": "#8D1B1B",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

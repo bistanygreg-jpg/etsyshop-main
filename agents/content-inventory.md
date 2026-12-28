@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-11-11.
+Last checked: 2026-12-27 (newest entries at the bottom).
 
 ## By product
 
@@ -286,3 +286,99 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Metricool Dec 1–14:** 10 posts, all PENDING and clean (AI flags on, true prices, Dec 8 cutoff). The Dec 1 10 AM "last day" post is accurate: CYBER26 ends at midnight tonight. December count: 10 posts (16 network posts). The Canva AI allowance is used up until Dec 31, so new videos come from our own pipeline.
 - **Went out (TikTok):** Black Lab Mama catch-up (Nov 29, 48 views), Cyber Monday (Nov 30, 5 views so far). Nothing missing.
 - **Watch today:** at 10 AM, the first Metricool TikTok under @milestonemeaning.
+
+## Dec 6 (Archie): AI scenes, Black Lab Mama
+- `social/ai-scenes/black-lab-mama/`: 3 approved Leonardo scenes (01-walk-back, 02-rug-front, 04-hand-front), print-checked against Printify 6b0247b031af62c93600c220. 03-garden-back rejected (lettering cut), kept only in Dropbox `ai-scenes/`. Social use only, AI label + caption line. Shout can now make an IG/FB carousel or Reel for Black Lab Mama (Etsy 4622869328).
+
+## Dec 9 (Archie)
+- Dropbox `shirts-and-posters/`: still empty; nothing new to file.
+- New since Dec 8: `social/wk-dec14-plan/` (ZOOM IN printer image, 2 Moments pins, 2 HOLIDAY20 sale pins, pin template, week plan), `research/market/` library (7 files + README).
+- Gift-guide cards ready but not yet posted: `design/gift-guide/card-soup.jpg`, `card-thrift.jpg` (scheduled in wk-dec14 plan Dec 16 and Dec 20).
+
+## Dec 10 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- New: `social/humor-pins/` (8 humor pins + 8 humor TikToks, gate 8/8), `listings/photo-pack/` cc-tee-rest-day, adult-tee-100-days, toddler-tee-big-sister (held), `social/celebrations/first-sale/` gong video (internal).
+- Live last night (Dec 9): cookie humor post on TikTok, IG Reel, FB and Pinterest (links on HQ).
+
+## Dec 11 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- Metricool Dec 11–25: 2 pending pins (Wish List Dec 11 8:30 PM, reindeer food tags Dec 12 8:30 PM), clean.
+- Went out: TikTok Dec 9 (1, cookie humor, 100 views) and Dec 10 (2, 76 views); IG Dec 10: 2. FB Dec 10: 1 of 2 planned (Mac to check the elf humor FB post).
+- New since Dec 10 (backlog sprint): 9 Printify drafts (`retail19.html`, `retail20.html`) with worn kits (`listings/worn-kit/` book-swap-society, kitchen-rules-committee, snack-distribution, muddy-paws-society, group-chat-society, date-night-committee, hundred-day-club) and photo packs (`listings/photo-pack/kids-tee-egg-hunt`, `kids-tee-classroom-card`); 2027 printables sources `design/printables/{egg-hunt,tooth-addon,first-communion}/` + first photos in `listings/images/` (PDFs not committed); `social/humor-pins/` 09–16 + `tiktok/10–16` (Dec 17–28); `social/backlog-2027/` 6 launch pins; `social/reels-v2/nts-*` 4 "Nothing to ship" TikToks (Dec 21–24); `listings/last-minute-seo-2026-12.md`.
+
+## Dec 12 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- Metricool Dec 12–26: 1 pending pin (reindeer food tags, tonight 8:30 PM), clean. The Wish List pin (Dec 11) published.
+- Went out: IG Dec 11: 3, FB Dec 10: 3 / Dec 11: 2 (the Dec 10 FB gap was reporting lag). TikTok Dec 11 not yet in Metricool: the Mac scheduled the Moments story (2 PM catch-up) and golf joke (7 PM) late on Dec 11; recheck Dec 13 before reposting anything.
+- Fixed: `social/reels-v2/cookienote/` re-rendered for EARLY20 ($11.99), caption updated.
+
+## Dec 13 (Archie)
+- Dropbox `shirts-and-posters/`: still empty.
+- Metricool Dec 13–27: nothing scheduled (Pinterest runs through Pinterest's own scheduler: 12 Santa/NYE pins Dec 12–23).
+- Went out: TikTok Dec 11 = 2 (Moments + golf joke; yesterday's gap was lag), Dec 12 = 1 of 2 so far (reindeer; box joke 7 PM not in Metricool yet); IG Dec 12 = 1 of 2, FB Dec 12 = 1 of 2 (evening posts usually show up a day late). Recheck Dec 14.
+- New since Dec 12: `listings/images/love-letter-pair.jpg` (+ `src/pair.html`, back renders), `design/printables/game-night/` (score book source; PDFs not committed), `listings/game-night-score-book.md`, first photo, `social/reels-v2/ninepm/` (Mon Dec 14 TikTok).
+
+## Dec 19 (Archie)
+- Dropbox `shirts-and-posters/`: still empty. `ai-scenes/` holds the 4 Black Lab Mama scenes from Dec 5 (already filed). Nothing new.
+- Metricool Dec 19–Jan 2: nothing scheduled (Mac posts natively in Meta Business Suite / TikTok Studio; Pinterest uses its own scheduler).
+- Went out Dec 17–19 per Metricool analytics: TikTok 3, Facebook 3, Instagram 3 posts. No gaps found.
+- Open: Sun Dec 20 TikTok `nyefill` held by Shout because the NYE listing 4632604539 is still the 6-page kit (12-page files not swapped yet; Mac job). Reel and Bob runs report no repo access since Dec 15 (this Archie run worked).
+- New listings: Thrift Haul Society 4644253946 (Dec 19), Morning Walk Club 4643554285. eBay: Marsh Heron polo live; 15 stitched drafts waiting for Jan 1.
+
+## Dec 20 (Archie)
+- Dropbox: shirts-and-posters/ empty; ai-scenes/ unchanged (4 black lab scenes, Dec 5). No new uploads.
+- Metricool Dec 20–Jan 3: nothing scheduled (Mac posts natively; Pinterest has its own scheduler).
+- Posts Dec 18–20: TikTok 2 (reindeer food Dec 19 13 views, bundle week Dec 18 42 views), IG 4 reels, FB 3 + 1 image, Pinterest 5 pins. Dec 20 10 AM Morning Walk TikTok is due later today (Mac, READY TO POST). nyefill still held for the 12-page NYE swap.
+
+## Dec 21 (Archie)
+- Dropbox: shirts-and-posters/ empty; nothing new anywhere.
+- Metricool Dec 21–Jan 4: nothing scheduled (Mac posts natively; Pinterest has its own scheduler).
+- Posts Dec 19–20 went out: TikTok 3 (reindeer food 41, cocoa menu 66, matching-shirts 91 views), IG 5 (reels + Love Letter image), FB 4, Pinterest 4 pins (all Dec 19; none seen Dec 20). **Gap:** the Sun Dec 20 10 AM Morning Walk Club TikTok never posted; Shout already re-slotted it to Sun Dec 27 7 PM (`wk-dec21-addendum`), so no change needed. nyefill stays dropped (NYE kit stays 6 pages, owner Dec 20).
+- Mon Dec 21 10 AM `nts-megabox` is READY TO POST for the Mac; recheck Dec 22.
+
+## Dec 22 (Archie)
+- Dropbox: shirts-and-posters/ empty; no new files (newest are the Dec 5 black lab AI scenes). Nothing new for Shout or Bob.
+- Metricool Dec 22 – Jan 12: nothing scheduled (Mac posts natively).
+- Posts: IG and FB for Dec 20–21 are out; the Pinterest public feed shows 4 pins on Dec 21 ET evening, so pins are fine (Metricool lags). TikTok Dec 20 7 PM and Dec 21 (10 AM, 7 PM) are not in Metricool yet: unconfirmed, not reposted; recheck Dec 23.
+- Fixed NYE "12 pages" leftovers (kit is 6 pages): wk-dec21-plan captions, pin title and nyefill rows; reels pack; Mac upload-queue row cancelled; note on `listings/nye-kids-kit.md`.
+
+## Dec 23 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new files anywhere (newest are the Dec 5 black lab scenes).
+- Metricool Dec 23 to Jan 6: nothing scheduled. **December limit reached** (the Dec 12 pin failed with "You have reached your Metricool account limit"), so it is not a fallback before January.
+- Posts Dec 20 to 22 confirmed. TikTok: Dec 20 7 PM (68 views), Dec 21 10 AM (13) and 7 PM (24), Dec 22 10 AM (1 so far; Metricool lags). Pinterest: 4 pins on Dec 21 and 4 on Dec 22 (ET evenings). No gaps.
+- **Open:** TikTok Dec 24 9 AM `nts-christmaseve` needs a file upload from the Mac. No pin is planned for Dec 24, by design (wk-dec21 plan).
+- New assets: `listings/worn-kit/big-brother-oak/` (5 photos + video; draft product 6b2abec41902acb66406b9e2, so promote only once it is live). `social/ai-scenes/big-sister/` (AI video from Milo, 8 s): **on hold**, sleeve print on the wrong arm and wrong year colour.
+- Released: `social/reels-v2/hundredday/` for Sun Jan 3, 10 AM (the listing is live).
+
+## Dec 24 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new files anywhere (newest are the Dec 5 black lab scenes).
+- Metricool Dec 24 to Jan 14: nothing scheduled.
+- Posts: Dec 22 10 AM TikTok and both Dec 23 pins (8:08 and 8:32 PM ET) confirmed. **Not confirmed:** TikTok Dec 23 10 AM and 7 PM and Dec 24 9 AM; Metricool shows none yet and it has lagged by a day before. Milo to confirm; nothing reposted.
+- Captions dated Dec 24 to Jan 5: none names HOLIDAY20 or a sale price. No Christmas product post after Dec 25.
+- **Wrong image caught:** `nye-whats-included.jpg` and `listings/images/nye-kids-kit_whats-included.jpg` say "12 printable pages" and show hats and crowns; the kit has 6 pages. New: `social/wk-dec20-live-products/nye-whats-included-6pages.jpg` (1350x1350) and `nye-pin-6pages.jpg` (1000x1500), made from the real 6-page listing photos. Packs, plans and Muse's list now use them.
+- New assets: `listings/worn-kit/book-swap-crew/` (Book Swap crewneck, promote only once live); corrected back photos and videos for `listings/photo-pack/cc-tee-rest-day/`, `listings/worn-kit/puzzle-night-society/` and `listings/worn-kit/backyard-birding-society/`; `social/ai-scenes/grok-2026-12/` (65 people-wearing-it scenes for 20+ shirts, index in its README; Hundred Day Club's 3 are for social only until Jan 6). Shout can use these scenes for January posts, AI label on.
+
+## Dec 25 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new files anywhere (newest are the Dec 5 black lab scenes).
+- Metricool Dec 23 to Jan 8: nothing scheduled.
+- Posts: the three open TikToks went out as planned: Dec 23 10 AM (2 views), Dec 23 7 PM (92), Dec 24 9 AM (1 so far). Facebook and Instagram for Dec 22 to 24 are out too. Pinterest: one untitled pin on Dec 24 evening, probably a save; none of ours was planned.
+- Dec 26 to Jan 3, all packs: no Christmas product post, no sale named, no "12 pages", hats or crowns in any row or caption. `nye-early` checked at 6 points in the video: 6 pages, $5.99.
+- **Repeat caught:** `nye-zoomin.jpg` (Dec 31) is the same file as `01-zoomin-nye.jpg` (Dec 26). Dec 31 now uses `listings/nye-kit-photos/03.jpg` ("Type their name. Print. Done."). `listings/nye-kit-photos/01` to `04` all show the real 6 pages and are safe for posts.
+- **New assets:** `listings/worn-kit/big-sister-bloom/` (front-only Big Sister toddler sweatshirt, $29.99) and `listings/worn-kit/love-letter-crew/` (Love Letter Society crewneck, planned Dec 26). Each has 5 photos at 2000x2000 (00, 01, 03, 04, 05; no 02 because the back is plain) and an 11 s video, 1080x1920. Real Printify renders, girl model only on Big Sister. Both products are plain-backed. Promote each only once it is live. The Mac uploads are queued.
+
+## Dec 26 (Archie)
+- Dropbox: `shirts-and-posters/` empty, no new files. Metricool Dec 24 to Jan 16: nothing scheduled.
+- **Every image and video dated Dec 26 to Jan 3 opened** (Meta, Pinterest, TikTok): no Christmas, Santa or sale in any picture, video or caption; New Year's kit 6 pages, $5.99. `social/humor-pins/14-golf-nohat.jpg` is clean.
+- **Caught in Mixtape:** the catch-up rule could still have posted `vcr-timer` (holiday special, date 12/24) and `christmas-eve-awake`. Both are on hold until next December. `catalog-circle` lost its Christmas hashtag. Safe to post: `catalog-circle`, `cartridge-blow`, `dialup-phone`, `tape-pencil`, `vhs-rewind`, `snow-day`, `cd-burn`.
+- Never use `social/humor-pins/14-golf.jpg` or `14-golf-tiktok.mp4` until next December (Santa hat).
+- TikTok `nye-early` (Dec 26, 10 AM): not in Metricool at 1:30 PM ET. Metricool has lagged by a day before, so this is unconfirmed, not missed.
+- TikTok views in Metricool (posted, ET): Dec 18 7 PM 41, Dec 19 10 AM 67, Dec 19 7 PM 92, Dec 20 7 PM 68, Dec 21 10 AM 14, Dec 21 7 PM 24, Dec 22 10 AM 4, Dec 23 10 AM 2, Dec 23 7 PM 92, Dec 24 9 AM 1. All under 150.
+
+## Dec 27 (Archie)
+- Dropbox: `shirts-and-posters/` empty, no new files. Metricool Dec 24 to Jan 10: nothing scheduled.
+- **Confirmed:** TikTok `nye-early` went out Dec 26, 10:00 AM ET (0 views in Metricool so far; it lags). Pinterest Dec 26: the New Year's Eve pin and the Black Lab Mom pin are out.
+- **Not confirmed:** today's 10 AM TikTok (`bookswap`) is not in Metricool at 1:30 PM ET. Lag is likely, so nothing reposted. The 7 PM one (`morningwalk`) is not due yet.
+- **Meta, Dec 26 (read only):** Facebook shows the New Year's kit twice (12 PM and 7 PM), Instagram the ZOOM IN post. The two Black Lab Mama posts planned for 12 PM do not show on either network.
+- **Repeat caught:** the Jan 1 Date Night post repeats Instagram Dec 22 and Facebook Dec 24. Suggested to Mack: use the Jan 1 slot for the missed Black Lab Mama posts.
+- Winter Rules TikTok (Dec 29, 7 PM): contact sheet clean, no Christmas, price $28.99. Waits for the listing number.
+- Pins for Jan 2 (Love Letter Keeper tee) and Jan 3 (heron polo) checked and added to `docs/uploads-2026-12-27.md`.

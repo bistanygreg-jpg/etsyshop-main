@@ -1,0 +1,49 @@
+# Keywords and title patterns
+
+> Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
+
+| Date | Phrase / pattern | Where seen | Source | Confidence |
+|---|---|---|---|---|
+| Dec 27 | Read phrases used: pickleball sweatshirt women · funny mom sweatshirt · tooth fairy letter printable · easter egg hunt clues printable · matching couples sweatshirts | Etsy read | Shout read Dec 27 | High |
+| Dec 27 | Searches for Dec 28: big brother shirt toddler · big sister announcement · coach gift basketball · scavenger hunt clues printable · book club sweatshirt | daily-pick.md | Reach | – |
+| Dec 27 | Check in Insights: funny mom sweatshirt · tooth fairy letter · big sister announcement | – | Reach | – |
+| Dec 27 | Easter: put "scavenger hunt clues" early (183 searches, High) beside "easter egg hunt clues" (177, Very low) | Insights | Penny, Dec 24 | Medium |
+| Dec 26 | Read phrases used: funny golf sweatshirt · valentine sweatshirt for couples · teacher valentine shirt · promoted to big brother shirt · easter shirt for kids | Etsy read | Shout read Dec 26 | High |
+| Dec 26 | Searches for Dec 27: pickleball sweatshirt women · funny mom sweatshirt · tooth fairy letter printable · easter egg hunt clues printable · matching couples sweatshirts | daily-pick.md | Reach | – |
+| Dec 26 | Check in Insights: valentine sweatshirt for couples · matching couples sweatshirts · promoted to big brother | – | Reach | – |
+| Dec 26 | "Golf gift for dad" had 14 badges Dec 25, "funny golf sweatshirt" none Dec 26: use gift wording too | Two reads, one day each | Shout reads Dec 25-26 | Low-medium |
+| Dec 25 | Read phrases used: valentines day sweatshirt women · galentines day shirts · kids valentine shirt · golf gift for dad · big cousin toddler shirt | Etsy read | Shout read Dec 25 | High |
+| Dec 25 | Searches for Dec 26: funny golf sweatshirt · valentine sweatshirt for couples · teacher valentine shirt · promoted to big brother shirt · easter shirt for kids | daily-pick.md | Reach | – |
+| Dec 25 | Check in Insights: funny golf sweatshirt · golf gift for dad · promoted to big cousin | – | Reach | – |
+| Dec 25 | "Promoted to big cousin" and "Est 2027" on badged listings; ours say Santa | Etsy read | Shout read Dec 25 | Medium |
+| Dec 24 | Read phrases used: book club shirt · soccer coach gift from team · big sister toddler sweatshirt · black lab mom shirt · matching date night shirts couples | Etsy read | Shout read Dec 24 | High |
+| Dec 24 | Searches for Dec 25: valentines day sweatshirt women · galentines day shirts · kids valentine shirt · golf gift for dad · big cousin toddler shirt | daily-pick.md | Reach | – |
+| Dec 24 | "Sweatshirt" wording showed more badges than "shirt" for book club (13 vs 4) | Two reads, one day each | Shout reads Dec 23-24 | Low-medium |
+| Dec 23 | Read phrases used: black lab dad shirt · classroom valentine kids shirt · book club sweatshirt · matching valentine sweatshirts couples · embroidered big brother sweatshirt | Etsy read | Shout read Dec 23 | High |
+| Dec 23 | Searches for Dec 24: book club shirt · soccer coach gift from team · big sister toddler sweatshirt · black lab mom shirt · matching date night shirts couples | daily-pick.md | Reach | – |
+| Dec 23 | Title words on badged listings: "embroidered", "custom", "book club", "puzzle", "initial" | Etsy read | Shout read Dec 23 | Medium |
+| Dec 22 | Read phrases used (per the Dec 21 list; the summary names 5 searches): valentines gift for husband shirt · teacher 100th day of school shirt · galentines day sweatshirt · funny dog mom valentines shirt · big brother sweatshirt personalized | Mac read | HQ (Shout) | Medium |
+| Dec 22 | Mac searches for Dec 23: black lab dad shirt · classroom valentine kids shirt · book club sweatshirt · matching valentine sweatshirts couples · embroidered big brother sweatshirt | daily-pick.md | Reach | – |
+| Dec 22 | "Social club" wording in Galentine sweatshirt titles; "embroidered" in big-brother titles | Mac read | Mac read Dec 22 | Medium |
+| Dec 21 | Mac searches for Dec 22: valentines gift for husband shirt · teacher 100th day of school shirt · galentines day sweatshirt · funny dog mom valentines shirt · big brother sweatshirt personalized | daily-pick.md | Reach | – |
+| Dec 20 | Mac searches for Dec 21: matching couples valentine shirts · galentines social club sweatshirt · black lab dog mom valentine · personalized big sister sweatshirt · 100th day of school teacher shirt | daily-pick.md | Reach | – |
+| Dec 19 | Mac searches for Dec 20 (carried over, not run Dec 19): valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
+| Dec 18 | Mac searches for Dec 19: valentines shirt for couples · galentines day sweatshirt · black lab valentine · big brother announcement shirt · new years eve kids printable | daily-pick.md | Reach | – |
+| Dec 18 | Narrow phrases work first: Etsy Search 2 visits after Penny's narrow-phrase title edits | Our stats | HQ (Penny) | Medium (small numbers) |
+| Dec 15 | Mac searches for Dec 16: personalized big sister sweatshirt · big brother announcement shirt · black lab mom gift · golf gift for dad · walking club shirt (Dec 15 set carried over; 'galentines day gift' swapped for 'walking club shirt') | daily-pick.md | Reach | – |
+| Dec 15 | Year in title for sibling items ('Big Brother 2027', 'Est. 2027') | Sibling listing titles | Web search (snippets) | Low–medium |
+| Dec 15 (pruned) | Removed the Dec 11/12 'Mac searches for' rows: identical to the Dec 12/13 'Read phrases used' rows | – | Reach | – |
+| Dec 14 | Mac searches for Dec 15: personalized big sister sweatshirt · big brother announcement shirt · black lab mom gift · golf gift for dad · galentines day gift | daily-pick.md | Reach | – |
+| Dec 13 | Mac searches for Dec 14: game night printable · galentines day gift box · valentines day shirt women · new years eve party games printable · anniversary gift for him | daily-pick.md | Reach | – |
+| Dec 13 | Read phrases used: couples game night · valentines day gift for her · galentines day shirt · new year 2027 shirt · kindergarten valentine card printable | Mac 100-product read | Mac | High |
+| Dec 12 | Read phrases used: new years eve kids printable · valentines day gift for him · couples valentine shirt · galentines gift · 100th day of school shirt | Mac 100-product read | Mac | High |
+| Dec 11 | "nye countdown for kids", "new years eve kids party pack", "time capsule for kids" | Competing listing titles | Web search | Medium |
+| Dec 10 | Lead titles/pins with the exact item, not the category: "santa cookie note printable", "reindeer food tags printable", "christmas eve box labels" | Saturated generics (Marmalead) | Reach | Medium |
+| Dec 10 | Mac searches set for Dec 11: valentines day gift for her · matching couple shirts · christmas eve box labels printable · new year 2027 shirt · tooth fairy letter printable | daily-pick.md | Reach | – |
+| Dec 9 | Mac searches set for Dec 10: christmas eve box printable · last minute christmas printable · tooth fairy printable · easter egg hunt clues printable · comfort colors graphic tee women | daily-pick.md | Reach | – |
+| Dec 1 | Google sends more visits than Etsy search: write titles and first lines the way parents search | Our stats | Owner PDF (D16) | Medium |
+
+TikTok search keywords: `social/keyword-library.md` (Reach, Tuesdays).
+
+## Check in Insights (Reach, Dec 22; for the Mac, max 5 a day)
+first communion card (assistant coach gift and easter egg hunt clues: done, `insights-2026-12-24.md`)

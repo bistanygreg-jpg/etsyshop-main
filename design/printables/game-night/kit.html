@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3A1F28;--rose:#8D1B1B;--butter:#F2D78A;--sage:#C9A24A;--paper:#FBF6EC;--gold:#C9A24A}
+*{margin:0;box-sizing:border-box}
+html,body{background:var(--paper)}
+.page{position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Fraunces',serif}
+.k{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+h1{font-weight:900;color:var(--ink);line-height:.95;letter-spacing:-.01em}
+.f{position:absolute;border-bottom:1.5px dashed rgba(58,31,40,.35)}
+.f.box{border:1.5px dashed rgba(58,31,40,.35);border-radius:10px}
+.lab{font-family:'Barlow Condensed';font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11pt;color:var(--ink);position:absolute}
+.foot{position:absolute;left:0;right:0;bottom:.3in;text-align:center;font-family:'Barlow Condensed';font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(58,31,40,.55)}
+</style></head><body><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search);const size=q.get('size')||'letter';const pg=+q.get('page')||1;
+const W=size==='a4'?8.27:8.5, H=size==='a4'?11.69:11;
+const root=document.getElementById('root');
+const P=document.createElement('div');P.className='page';P.style.width=W+'in';P.style.height=H+'in';root.appendChild(P);
+const IN=96;
+function el(tag,css,html,cls){const e=document.createElement(tag);if(cls)e.className=cls;Object.assign(e.style,{position:'absolute'},css||{});if(html!=null)e.innerHTML=html;P.appendChild(e);return e}
+function field(name,x,y,w,h,opt={}){const e=el('div',{left:x+'in',top:y+'in',width:w+'in',height:h+'in'},null,'f'+(opt.box?' box':''));e.dataset.name=name;e.dataset.fs=opt.fs||12;e.dataset.ml=opt.ml?1:0;e.dataset.val=opt.val||'';e.dataset.align=opt.align||0;return e}
+function label(t,x,y,w){return el('div',{left:x+'in',top:y+'in',width:(w||4)+'in'},t,'lab')}
+function header(kicker,title,y,sz){el('div',{left:0,width:W+'in',top:y+'in',textAlign:'center',fontSize:'12pt'},kicker,'k');
+ el('h1',{left:'.5in',width:(W-1)+'in',top:(y+.28)+'in',textAlign:'center',fontSize:(sz||40)+'pt'},title)}
+function foot(){el('div',{position:'absolute'},'Milestone &amp; Meaning · Game Night Score Book · personal use only','foot')}
+// monoline egg (optionally striped / dotted)
+
+function frame(){el('div',{left:'.4in',top:'.4in',width:(W-.8)+'in',height:(H-.8)+'in',border:'2.5px solid var(--ink)',borderRadius:'10px'});el('div',{left:'.52in',top:'.52in',width:(W-1.04)+'in',height:(H-1.04)+'in',border:'1.2px solid #C9A24A',borderRadius:'6px'})}
+function dice(x,y,w,r){el('div',{left:x+'in',top:y+'in',width:w+'in',height:w+'in',transform:`rotate(${r||0}deg)`},`<svg viewBox="0 0 60 60" width="100%" height="100%"><rect x="3" y="3" width="54" height="54" rx="10" fill="#fff" stroke="#3A1F28" stroke-width="3"/>${[[18,18],[42,18],[30,30],[18,42],[42,42]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="4.5" fill="#8D1B1B"/>`).join('')}</svg>`)}
+function heart(x,y,w){el('div',{left:x+'in',top:y+'in',width:w+'in',height:w+'in'},`<svg viewBox="0 0 40 40" width="100%" height="100%"><path d="M20 35 C6 25 2 18 2 12 C2 6 7 2 12 2 C16 2 19 5 20 8 C21 5 24 2 28 2 C33 2 38 6 38 12 C38 18 34 25 20 35Z" fill="#C9A24A"/></svg>`)}
+function players(y,n){label('Player 1',.9,y,1.2);field('p1'+n,1.85,y-.07,2.4,.32,{fs:13,align:1});label('Player 2',W/2+.2,y,1.2);field('p2'+n,W/2+1.15,y-.07,2.4,.32,{fs:13,align:1})}
+function table(y,rows,cols,widths,heads,prefix,rh){let x=.9;const tw=W-1.8;heads.forEach((h,j)=>{el('div',{left:x+'in',top:y+'in',width:(widths[j]*tw)+'in',textAlign:'center',fontSize:'10pt'},h,'k');x+=widths[j]*tw});
+ for(let r=0;r<rows;r++){let x2=.9;const yy=y+.32+r*rh;el('div',{left:'.9in',top:(yy+rh-.02)+'in',width:tw+'in',height:'1px',background:'rgba(58,31,40,.15)'});widths.forEach((wd,j)=>{if(j===0&&cols[0]==='#'){el('div',{left:x2+'in',top:(yy+.05)+'in',width:(wd*tw)+'in',textAlign:'center',fontWeight:800,fontSize:'12pt'},String(r+1))}else field(prefix+r+'_'+j,x2+.05,yy+.02,wd*tw-.1,rh-.08,{fs:11,align:1});x2+=wd*tw})}}
+if(pg===1){frame();dice(W/2-1.1,1.0,.9,-12);heart(W/2-.25,1.25,.5);dice(W/2+.35,1.0,.9,10);
+ el('div',{left:0,width:W+'in',top:'2.35in',textAlign:'center',fontSize:'13pt'},'Official record of','k');
+ el('h1',{left:'.8in',width:(W-1.6)+'in',top:'2.7in',textAlign:'center',fontSize:'54pt'},'Our Game Night<br>Score Book');
+ el('div',{left:0,width:W+'in',top:'4.85in',textAlign:'center',fontStyle:'italic',fontSize:'17pt'},'Our games. Our rules. Somebody keeps receipts.');
+ players(5.75,'c');label('Keeping score since',2.2,6.55,2.2);field('since',4.2,6.48,2.2,.32,{fs:13,align:1});
+ label('House rules',.9,7.25,3);field('rules',.9,7.5,W-1.8,2.1,{fs:0,ml:1,box:1,val:'1. No phones at the table.\n2. Loser does the dishes.\n3. Rematches are always allowed.'});foot()}
+if(pg===2){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.75in',textAlign:'center',fontSize:'34pt'},'Card Night');
+ label('Game',.9,1.55,1);field('game',1.6,1.48,2.6,.3,{fs:12});label('Date',W/2+.6,1.55,.8);field('date',W/2+1.2,1.48,W/2-2.1,.3,{fs:12,align:1});players(2.05,'a');
+ table(2.55,15,['#','',''],[.14,.43,.43],['Round','Player 1','Player 2'],'cr',.44);
+ label('Total',.9,H-1.55,1);field('t1',.9+.14*(W-1.8),H-1.62,.43*(W-1.8)-.1,.36,{fs:15,align:1});field('t2',.9+.57*(W-1.8),H-1.62,.43*(W-1.8)-.1,.36,{fs:15,align:1});foot()}
+if(pg===3){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.75in',textAlign:'center',fontSize:'34pt'},'Board Game Log');
+ el('div',{left:0,width:W+'in',top:'1.45in',textAlign:'center',fontStyle:'italic',fontSize:'12pt'},'Every game, every winner, every "that doesn\'t count."');
+ table(2.0,14,['','','',''],[.2,.3,.2,.3],['Date','Game','Winner','Best moment'],'bg',.52);foot()}
+if(pg===4){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.75in',textAlign:'center',fontSize:'34pt'},'Mini Golf Card');
+ label('Course',.9,1.55,1);field('course',1.75,1.48,2.6,.3,{fs:12});label('Date',W/2+.6,1.55,.8);field('date',W/2+1.2,1.48,W/2-2.1,.3,{fs:12,align:1});players(2.05,'g');
+ table(2.55,18,['#','','',''],[.14,.3,.26,.3],['Hole','Player 1','Par','Player 2'],'mg',.38);
+ label('Total',.9,H-1.4,1);field('gt1',.9+.14*(W-1.8),H-1.47,.3*(W-1.8)-.1,.34,{fs:14,align:1});field('gt2',.9+.7*(W-1.8),H-1.47,.3*(W-1.8)-.1,.34,{fs:14,align:1});foot()}
+if(pg===5){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.75in',textAlign:'center',fontSize:'34pt'},'Season Standings');
+ el('div',{left:0,width:W+'in',top:'1.45in',textAlign:'center',fontStyle:'italic',fontSize:'12pt'},'Tally the wins each month. Bragging rights reset never.');
+ players(2.0,'s');table(2.5,12,['','',''],[.3,.35,.35],['Month','Player 1 wins','Player 2 wins'],'st',.5);
+ el('div',{left:'.9in',top:'2.82in',width:(.3*(W-1.8))+'in'},['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].map((m,i)=>`<div style="height:.5in;font:700 13pt 'Barlow Condensed';letter-spacing:.12em;color:#3A1F28;padding-top:.1in">${m.toUpperCase()}</div>`).join(''));
+ label('Champion of the year',.9,H-1.45,3);field('champ',3.2,H-1.52,W-4.1,.34,{fs:14,align:1});foot()}
+if(pg===6){el('div',{left:0,width:W+'in',top:'.4in',textAlign:'center',fontSize:'11pt'},'Wager cards · cut them out, shuffle, loser draws one','k');
+ const V=['Loser does the dishes','Loser picks up takeout','Winner picks the movie','Loser makes breakfast','Winner gets the good blanket','Loser gives the back rub','Winner picks the next game','Loser plans the next date'];
+ const cw=(W-1.1-.2)/2,ch=(H-1.0-.6-3*.18)/4;V.forEach((v,i)=>{const x=.55+(i%2)*(cw+.2),y=.8+Math.floor(i/2)*(ch+.18);
+  el('div',{left:x+'in',top:y+'in',width:cw+'in',height:ch+'in',background:i%2?'#3A1F28':'#fff',border:'2px solid #3A1F28',borderRadius:'14px'});
+  el('div',{left:x+'in',width:cw+'in',top:(y+.3)+'in',textAlign:'center',fontSize:'9.5pt',color:'#C9A24A'},'The stakes','k');
+  el('div',{left:(x+.3)+'in',top:(y+.75)+'in',width:(cw-.6)+'in',textAlign:'center',fontWeight:900,fontSize:'21pt',lineHeight:1.15,color:i%2?'#F3ECDD':'#3A1F28'},v);
+  el('div',{left:x+'in',width:cw+'in',top:(y+ch-.42)+'in',textAlign:'center',fontStyle:'italic',fontSize:'10pt',color:i%2?'#F3ECDD':'#3A1F28'},'No take-backs.')});foot()}
+if(pg===7){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.75in',textAlign:'center',fontSize:'34pt'},'20 Game Night Ideas');
+ const I=['Best of 5 at any card game','Build a blanket fort, play inside it','Trivia night: write 10 questions each','Charades, movie titles only','Two-player puzzle race','Dice game by candlelight','Draw-and-guess on scrap paper','Rematch of the last game you lost','Make up a game, name it, play it','Paper airplane distance contest','Hide-and-seek for one snack','Rock, paper, scissors championship','Guess the song from 3 seconds','Balloon keep-up, no hands','Who knows who better: 10 questions','Cook-off: whoever wins picks dessert','Spelling bee with the hardest words','Backyard bowling with water bottles','Tic-tac-toe best of 21','Play the oldest game in your closet'];
+ I.forEach((t,i)=>{const c=i%2,r=Math.floor(i/2),x=.95+c*((W-1.9)/2),y=1.7+r*.84;el('div',{left:x+'in',top:y+'in',width:'.4in',height:'.4in',border:'2px solid #3A1F28',borderRadius:'6px'});el('div',{left:(x+.55)+'in',top:(y+.02)+'in',width:((W-1.9)/2-.7)+'in',fontSize:'12pt',fontWeight:600,lineHeight:1.2},t)});foot()}
+if(pg===8){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.75in',textAlign:'center',fontSize:'34pt'},'Our Year in Games');
+ let y=1.75;[['Most played game','most',.34],['Biggest comeback','comeback',.6],['Most suspicious win','sus',.6],['Sore loser moment (be honest)','sore',.6],['Game we will never play again','never',.34],['New favorite','fav',.34],['Final score for the year','final',.34]].forEach(([t,n,h])=>{label(t,.9,y,5);field(n,.9,y+.24,W-1.8,h,{fs:12,ml:h>.5,box:h>.5});y+=h+.5});foot()}
+if(pg===9){frame();[[.9,.9],[W-1.6,.9],[.9,H-1.7],[W-1.6,H-1.7]].forEach(([x,y],i)=>dice(x,y,.7,(i%2?12:-12)));
+ el('div',{left:0,width:W+'in',top:'2.3in',textAlign:'center',fontSize:'13pt'},'Official certificate','k');
+ el('h1',{left:'.8in',width:(W-1.6)+'in',top:'2.7in',textAlign:'center',fontSize:'52pt'},'Game Night<br>Champion');
+ el('div',{left:0,width:W+'in',top:'4.85in',textAlign:'center',fontStyle:'italic',fontSize:'15pt'},'This certifies that');
+ field('champ',1.3,5.3,W-2.6,.6,{fs:28,align:1});
+ el('div',{left:'1.2in',top:'6.2in',width:(W-2.4)+'in',textAlign:'center',fontSize:'13.5pt',lineHeight:1.5},'won fair and square (mostly), and is entitled to<br>bragging rights until the next rematch.');
+ label('Game',1.5,7.55,1);field('game',2.2,7.48,W-3.7,.32,{fs:13,align:1});
+ label('Date',1.5,8.15,1);field('date',2.2,8.08,2.2,.32,{fs:12,align:1});label('Witnessed by',W/2+.1,8.15,1.5);field('wit',W/2+1.45,8.08,W/2-2.95,.32,{fs:12,align:1});foot()}
+if(pg===10){frame();el('h1',{left:'.8in',width:(W-1.6)+'in',top:'.9in',textAlign:'center',fontSize:'34pt'},'How to use your score book');
+ const t=[['Type','Open the PDF in free Adobe Acrobat Reader. Click any dashed line and type your names, games and scores. The 8 wager cards are ready to cut out: shuffle them and let the loser draw one.'],['Print','Print on regular paper or cardstock at 100% / actual size. Every page comes in US Letter and A4. Print extra score pages as you need them.'],['Play','Keep the book by the games shelf. Fill in the season standings each month and the year-in-games page on New Year\'s Eve.']];
+ let y=2.3;t.forEach(([h,b],i)=>{el('div',{left:'1.0in',top:y+'in',width:'.6in',height:'.6in',borderRadius:'50%',background:'#3A1F28',color:'#C9A24A',fontWeight:900,fontSize:'20pt',display:'flex',alignItems:'center',justifyContent:'center'},i+1);el('div',{left:'1.85in',top:(y-.02)+'in',fontWeight:800,fontSize:'17pt'},h);el('div',{left:'1.85in',top:(y+.38)+'in',width:(W-2.8)+'in',fontSize:'11.5pt',lineHeight:1.45},b);y+=1.6});
+ el('div',{left:'.9in',width:(W-1.8)+'in',top:(H-2.1)+'in',textAlign:'center',fontSize:'10pt',lineHeight:1.5,color:'rgba(58,31,40,.75)'},'For personal use only. Please don\'t resell or share the files.<br>This is a digital download: nothing will be shipped.<br>Questions? Message us on Etsy: MilestoneAndMeaning.')}
+</script></body></html>

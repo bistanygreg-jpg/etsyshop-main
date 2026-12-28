@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,600&family=Figtree:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+body{background:radial-gradient(circle at 50% 30%,#2a4a3a 0%,#17301f 75%)}
+.h{font-family:Fraunces;font-weight:800;color:#fff;text-align:center;line-height:1.04;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.snow i{position:absolute;top:0;width:12px;height:12px;border-radius:50%;background:#fff;opacity:.75;animation:fall linear infinite}
+.cal{position:absolute;left:90px;right:90px;top:760px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cal div{background:#FBF6EC;border-radius:18px;height:190px;display:grid;place-items:center;font:800 70px Figtree;color:#8D1B1B;box-shadow:0 14px 30px rgba(0,0,0,.35);opacity:0}
+.cal div small{display:block;font:600 26px Figtree;color:#204D39;text-align:center}
+@keyframes flip{0%{opacity:0;transform:rotateX(90deg)}100%{opacity:1;transform:rotateX(0)}}
+@keyframes wob{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.list{position:absolute;left:110px;right:110px;top:640px}
+.list div{display:flex;align-items:center;gap:26px;margin:0 0 30px;font:800 58px Figtree;color:#fff;opacity:0}
+.list b{flex:none;width:78px;height:78px;border-radius:50%;background:#C9A24A;color:#17301f;display:grid;place-items:center;font-size:48px}
+.ph{position:absolute}.ph img{width:100%;display:block;border-radius:16px;filter:drop-shadow(0 26px 30px rgba(0,0,0,.4))}
+.strike{position:relative;color:#d9cfbd}.strike:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:7px;background:#E8566C;transform:rotate(-6deg)}
+</style></head>
+<body data-duration="12000">
+<div class="snow" id="snow"></div>
+<div class="chip" style="opacity:0;animation:show 8000ms 100ms both;background:#C9A24A;color:#17301f">christmas eve box ideas</div>
+<!-- S1 0-3.3 hook -->
+<div class="sc" style="animation:show 3300ms both">
+ <div class="h" style="position:absolute;top:270px;left:40px;right:40px;font-size:100px;animation:punch 600ms both">All of Christmas week.<br><i style="font-style:italic;color:#FFD27A;font-size:86px">One download.</i></div>
+ <div class="cal"><div style="animation:flip 350ms 400ms both, wob 1200ms 800ms ease-in-out infinite">18<small>Dec</small></div><div style="animation:flip 350ms 650ms both, wob 1200ms 1050ms ease-in-out infinite">19<small>Dec</small></div><div style="animation:flip 350ms 900ms both, wob 1200ms 1300ms ease-in-out infinite">20<small>Dec</small></div><div style="animation:flip 350ms 1150ms both, wob 1200ms 1550ms ease-in-out infinite">21<small>Dec</small></div><div style="animation:flip 350ms 1400ms both, wob 1200ms 1800ms ease-in-out infinite">22<small>Dec</small></div><div style="animation:flip 350ms 1650ms both, wob 1200ms 2050ms ease-in-out infinite">23<small>Dec</small></div><div style="animation:flip 350ms 1900ms both, wob 1200ms 2300ms ease-in-out infinite">24<small>Dec</small></div><div style="animation:flip 350ms 2150ms both, wob 1200ms 2550ms ease-in-out infinite">25<small>Dec</small></div></div>
+</div>
+<!-- S2 3.3-8.0 the five kits -->
+<div class="sc" style="animation:show 4700ms 3300ms both">
+ <div class="h" style="position:absolute;top:250px;left:40px;right:40px;font-size:86px;animation:up 400ms 3300ms both">5 printable kits<br><i style="font-style:italic;color:#FFD27A">in one bundle</i></div>
+ <div class="list"><div style="animation:left 380ms 3700ms both"><b>✓</b>Christmas Eve box</div><div style="animation:left 380ms 4400ms both"><b>✓</b>Elf letters</div><div style="animation:left 380ms 5100ms both"><b>✓</b>Countdown</div><div style="animation:left 380ms 5800ms both"><b>✓</b>Scavenger hunt</div><div style="animation:left 380ms 6500ms both"><b>✓</b>Wish list</div></div>
+</div>
+<!-- S3 8.0-12 product + price -->
+<div class="sc" style="animation:inLast 400ms 8000ms both">
+ <div style="position:absolute;inset:0;background:rgba(15,32,22,.45)"></div>
+ <div class="ph" style="left:90px;top:200px;width:900px;animation:up 450ms 8100ms both, drift 3000ms 8500ms ease-in-out infinite"><img src="../assets/complete-bundle.jpg"></div>
+ <div style="position:absolute;top:1000px;left:0;right:0;text-align:center;font:800 76px Figtree;color:#fff;animation:up 400ms 8300ms both"><span class="strike">$19.99</span> <span style="color:#FFD27A">$15.99</span></div>
+ <div style="position:absolute;top:1105px;left:0;right:0;text-align:center;font:600 44px Figtree;color:#fff;animation:up 400ms 8400ms both">20% off printables · through Dec 23<br>Instant download · print at home</div>
+ <div style="position:absolute;top:1280px;left:0;right:0;text-align:center;animation:up 400ms 8600ms both"><span class="cta" style="background:#C9A24A;color:#17301f;font-size:52px">Find MilestoneAndMeaning on Etsy</span></div>
+</div>
+<div id="caps"></div>
+<script>
+let s='';for(let i=0;i<32;i++){s+=`<i style="left:${(i*83)%1060}px;animation-duration:${3600+(i%5)*600}ms;animation-delay:-${i*290}ms;transform:scale(${.4+(i%3)*.3})"></i>`}document.getElementById('snow').innerHTML=s;
+const C=__CAPS__;
+document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${z-a}ms ${a}ms both"><span>${t}</span></div>`).join('');
+</script></body></html>

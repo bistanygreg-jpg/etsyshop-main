@@ -1,0 +1,34 @@
+{
+ "name": "Morning Walk Club",
+ "kicker": "For the one who's out the door before the coffee's done",
+ "feel": [
+  "Steps before sunrise.",
+  "Podcast optional."
+ ],
+ "back_line": "Steps before sunrise \u00b7 podcast optional",
+ "close": "Members since<br>January 1.",
+ "palette": {
+  "ink": "#1F4E5A",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}

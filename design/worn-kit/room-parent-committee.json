@@ -1,0 +1,34 @@
+{
+ "name": "Room Parent Committee",
+ "kicker": "For the parent who runs the class parties",
+ "feel": [
+  "Signed up before",
+  "reading the whole email."
+ ],
+ "back_line": "Class parties \u00b7 sign-up sheets \u00b7 extra napkins",
+ "close": "For the parent with<br>the sign-up sheet.",
+ "palette": {
+  "ink": "#7A2340",
+  "accent": "#B8862F",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "ivory",
+   "label": "Ivory"
+  },
+  {
+   "key": "bay",
+   "label": "Bay"
+  },
+  {
+   "key": "butter",
+   "label": "Butter"
+  },
+  {
+   "key": "blossom",
+   "label": "Blossom"
+  }
+ ]
+}
