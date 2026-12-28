@@ -1670,3 +1670,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 28, 2026 (Mack, 3:30 PM, TikTok views)
 - Milo: all four videos since Dec 26 are public with no restriction, at 0 or 1 view. Milo's reading: humor works, product-first doesn't.
 - Metricool, Dec 14 to 26: 8 humor videos (7 PM) averaged 52 views, 10 product videos (10 AM) 19. But product videos drew 50 to 250 from Dec 5 to 9, and the Dec 27 7 PM Morning Walk joke got 0, so something besides topic may have changed. Test set for Dec 30, and Milo compares upload settings.
+
+## Dec 28, 2026 (Mack, 4:45 PM, Printify's reply)
+- Printify support answered the pen question: Matte Vertical Posters (blueprint 282) are uncoated and take permanent markers and archival pens without smudging or bleeding. That clears one of two checks for the wedding guest book print and the coach poster; the name fields still need turning on and testing in Printify's editor before Jan 7.
+- No answer yet on the two Fulfill Engine sweatshirts for eBay (request still open, nothing added). The Dec 30 deadline for a second supplier stands.
