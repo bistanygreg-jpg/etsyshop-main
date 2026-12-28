@@ -49,6 +49,8 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 - **Upskills (Dec 4):** **Reel** (new, daily 9:37 AM) builds every video. **Riff** builds Mixtape to the same standard: 7 agent-posted posts a week, real motion only (**owner, Dec 7: no accountable role for the owner**, so no phone kits; products sit on the profile's Shop tab, and the Mac tags a product only where TikTok's web tools allow it). **Hawk** adds TikTok hold rate and watch time, with kill (<150 views at 48 h) and scale (>500 → 3 variations) rules. **Reach** refreshes the keyword library every Tuesday. **Shout** plans and captions; Reel makes the videos.
 - **Owner commands in this workspace:** "status", "catch me up", "Run <agent> now".
 
+**Owner, Dec 28 2026: free fixes only, and sibling listings only through Jan 11.** No paid ads (he can't afford them). Dec 29 to Jan 11, the daily Etsy slot takes only big or little brother, sister and cousin items (dates in `docs/mack-daily-run.md`, which beats every older listing date below). The Big Cousin toddler sweatshirt 4618717339 is **front print only at $29.99** since Dec 28 (cost $19.89; "Promoted to Big Cousin, Est. 2027", no Santa). The review request to our first Etsy buyer went out Dec 28: never send a second one.
+
 ## Sales channels (owner, Dec 9)
 
 - **eBay is live (Dec 11, owner's OK):** 12 products through Printify's eBay store (4 golf prints, Black Lab Mama, 7 family and teacher designs), free US shipping, no returns, 5% promoted-listing ads (fee only on sale). Orders reach Printify automatically and go to production after 1 h (Dec 26; was 24 h). No printables on eBay. Listing links are in `products/ebay/LISTINGS.md` on the Mac.

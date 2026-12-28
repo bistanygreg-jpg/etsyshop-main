@@ -1674,3 +1674,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 28, 2026 (Mack, 4:45 PM, Printify's reply)
 - Printify support answered the pen question: Matte Vertical Posters (blueprint 282) are uncoated and take permanent markers and archival pens without smudging or bleeding. That clears one of two checks for the wedding guest book print and the coach poster; the name fields still need turning on and testing in Printify's editor before Jan 7.
 - No answer yet on the two Fulfill Engine sweatshirts for eBay (request still open, nothing added). The Dec 30 deadline for a second supplier stands.
+
+## Dec 28, 2026 (owner thread "Get the shop more orders", 5:35 to 6:10 PM)
+- Owner asked if orders are low because we don't pay for views, and what competition we have; no money for ads. Read live: Etsy Nov 29 to Dec 28 had 157 visits, 1 order, 0 favorites; Etsy Search 3, social 47, Etsy Ads 8. Ads screen, Nov 28 to Dec 28: 20 clicks, $5.78, 1 order ($81.98). eBay, 7 days: 5 views.
+- Etsy search "big sister sweatshirt toddler", signed out: the first 24 results cost about $7 to $30, most of them embroidered; ours is $40.99, printed, 0 reviews. A best seller there has 174 reviews on the item and 56.5k shop sales.
+- Owner: "Go for it" to three changes. (1) Review request sent to the first Etsy buyer. (2) Big Cousin toddler sweatshirt 4618717339 changed. (3) Sibling listings only, Dec 29 to Jan 11.
+- Open: photos and video for 4618717339 (`docs/uploads-2026-12-29.md`).

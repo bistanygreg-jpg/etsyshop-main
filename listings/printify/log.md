@@ -376,3 +376,8 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - **Photos after the new prints:** none of the 6 listings has a photo that says Santa. **Three videos still do:** 4609447926, 4615009470, 4617297514 (rows 4 to 6 of `docs/uploads-2026-12-28.md`).
 - **For Bob:** the front-only Big Brother sweatshirt 4645778550 now has only 4 Printify photos and no video. It needs a new front-only photo set; the pack of 4617297514 shows a back print, so don't use it. Penny took the "lifestyle photos were made with AI tools" line off, because no such photo is left; put it back if one is added. Both Big Brother sweatshirts say they match our youth sweatshirt, which still says Santa (4615009290).
 - **Name check, Kitchen Rules Committee (Jan 1): clear.** One Etsy search, 68 titles read: none uses "committee", "seven feet" or "no exceptions". "Kitchen Rules Apply" and "Kitchen Rules" shirts are common, so keep "committee" readable in photo 1.
+
+## Dec 28, 2026, evening: Big Cousin toddler sweatshirt, front print only (owner's OK)
+- 6af9f6a8536c7c3c520f2ee7 / Etsy 4618717339: back print removed, front is now `fam-bigcousin-front.png` (the toddler tee's art, x 0.5, y 0.4, scale 0.85). $40.99 to **$29.99** on all 15 variants; cost $28.10 to $19.89 (floor $28.70). No cut on any size; all 3 colours looked at.
+- Title, description and 13 tags without Santa or Christmas, published from Printify, so both match. On Etsy: Holiday cleared, old Santa video removed. Checked on the public page.
+- Originals (product JSON, 14 old photos, old video): `/mnt/project-files/bob/cousin-front-only-2026-12-28/`. New pack: `listings/photo-pack/toddler-sweatshirt-big-cousin-front/`. After it is uploaded, republish with `images: false`.

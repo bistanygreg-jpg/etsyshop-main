@@ -1,0 +1,37 @@
+{
+ "name": "Big Cousin toddler sweatshirt",
+ "kicker": "The big news",
+ "feel": [
+  "News worth",
+  "wearing."
+ ],
+ "moment": "It’s official: a new cousin is on the way.",
+ "back_line": "Front: Promoted to Big Cousin · plain back",
+ "audience": "the newest big cousin",
+ "details": [
+  "Soft Rabbit Skins fleece crewneck",
+  "Printed on the front, plain back",
+  "Toddler sizes 2T to 7T",
+  "A keepsake for the photo album"
+ ],
+ "size_note": "Toddler sizes 2T to 7T. Between sizes? Size up so it lasts the season.",
+ "order_line": "Made to order, then shipped from the US.",
+ "palette": {
+  "ink": "#204D39",
+  "accent": "#8D1B1B",
+  "bg": "#F3ECDD"
+ },
+ "cams": {
+  "front": 110548,
+  "back": 110549,
+  "model": 110554,
+  "size": 110556,
+  "extra": [
+   110552,
+   110555,
+   110550
+  ],
+  "plain_back": 110549
+ },
+ "front_only": true
+}

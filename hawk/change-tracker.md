@@ -189,3 +189,5 @@
 | Dec 28 | Titles now open with "Matching Couple Shirts" (Penny, Reach's read); Date Night Co-Chair and the Society tee stay as they are to compare | 4638742319, 4644907845 | Etsy search (matching couple shirts); read views Jan 11 | |
 | Dec 28 | Tag "february 14 gift" to "valentines day gift" (Penny) | 4649044161 | Etsy search; Jan 11 | |
 | Dec 28 | New listing gate: Holiday Valentine's Day, Graphic, production partner and AI box (Penny) | 4650424994 | Etsy search filters | |
+| Dec 28 | Big Cousin toddler sweatshirt: back print and Santa off, $40.99 to $29.99, new title, text and tags, Holiday cleared, old video off (owner's OK) | 4618717339 | Etsy search (big cousin sweatshirt), conversion; judge Jan 11 | |
+| Dec 28 | Review request sent to the first Etsy buyer (owner's OK) | shop | Reviews (0 today), conversion | |
