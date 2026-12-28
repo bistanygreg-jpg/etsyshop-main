@@ -1680,3 +1680,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Etsy search "big sister sweatshirt toddler", signed out: the first 24 results cost about $7 to $30, most of them embroidered; ours is $40.99, printed, 0 reviews. A best seller there has 174 reviews on the item and 56.5k shop sales.
 - Owner: "Go for it" to three changes. (1) Review request sent to the first Etsy buyer. (2) Big Cousin toddler sweatshirt 4618717339 changed. (3) Sibling listings only, Dec 29 to Jan 11.
 - Open: photos and video for 4618717339 (`docs/uploads-2026-12-29.md`).
+
+**Later, 6:03 PM on.** Owner: "It's not urgent enough for me" and "We should be pushing orders down people throats". So the week's sibling work moved to tonight:
+- Santa off 4617297824, 4613415513, 4615009290 and 4615800114 (print, title, text, tags; prices unchanged), published from Printify and checked on Etsy. Originals and old photos: `/mnt/project-files/bob/santa-off-2026-12-28/`.
+- Acorn Big Brother tee reworked: large front art, plain back, $19.99 (cost $11.02), new photo pack. Goes live Dec 29 instead of Dec 31 (Dec 28's one listing was already used).
+- Four sibling pins built (`social/wk-dec28-siblings/`) for a second Pinterest slot at noon. Uploads: `docs/uploads-2026-12-29.md`.

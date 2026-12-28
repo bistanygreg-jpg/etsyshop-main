@@ -381,3 +381,7 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - 6af9f6a8536c7c3c520f2ee7 / Etsy 4618717339: back print removed, front is now `fam-bigcousin-front.png` (the toddler tee's art, x 0.5, y 0.4, scale 0.85). $40.99 to **$29.99** on all 15 variants; cost $28.10 to $19.89 (floor $28.70). No cut on any size; all 3 colours looked at.
 - Title, description and 13 tags without Santa or Christmas, published from Printify, so both match. On Etsy: Holiday cleared, old Santa video removed. Checked on the public page.
 - Originals (product JSON, 14 old photos, old video): `/mnt/project-files/bob/cousin-front-only-2026-12-28/`. New pack: `listings/photo-pack/toddler-sweatshirt-big-cousin-front/`. After it is uploaded, republish with `images: false`.
+
+## Dec 28, 2026, evening: Santa off four sibling listings, acorn tee reworked
+- Fronts and backs now the `fam-` art: 6af7539aa332cec9310c808c, 6af0cee97a7a4ea34b0b0fe3, 6af35f88fa34d65eed0a34b3, 6af4b0ac2860e15a5b003c73. Prices and costs unchanged. No cuts on any size.
+- 6b2abec41902acb66406b9e2: `bigbrother_oak_bb_back.png` on the front (x 0.5, y 0.46, scale 0.76), back empty, $26.99 to $19.99, cost $11.02 (floor $16.03). Still a draft; publish Dec 29.

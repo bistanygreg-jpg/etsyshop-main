@@ -191,3 +191,4 @@
 | Dec 28 | New listing gate: Holiday Valentine's Day, Graphic, production partner and AI box (Penny) | 4650424994 | Etsy search filters | |
 | Dec 28 | Big Cousin toddler sweatshirt: back print and Santa off, $40.99 to $29.99, new title, text and tags, Holiday cleared, old video off (owner's OK) | 4618717339 | Etsy search (big cousin sweatshirt), conversion; judge Jan 11 | |
 | Dec 28 | Review request sent to the first Etsy buyer (owner's OK) | shop | Reviews (0 today), conversion | |
+| Dec 28 | Santa off print, title, text and tags; prices unchanged (owner: "not urgent enough", moved up from Dec 30) | 4617297824, 4613415513, 4615009290, 4615800114 | Etsy search (promoted to big sister / brother / cousin), conversion; judge Jan 11 | |
