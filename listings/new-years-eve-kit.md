@@ -5,7 +5,7 @@ Price **$5.99** (owner approved Nov 17; 5 distinct parts). Digital, instant down
 **Title** (118/140):
 New Year's Eve Kids Printable Kit, Countdown Bags, Midnight Bingo, 2027 Time Capsule, Family Resolutions, Fillable PDF
 
-**13 tags:** new years eve kids · nye printable kids · new year countdown · countdown bag tags · new years bingo · 2027 time capsule · year in review kids · family resolutions · new years eve party · kids new year activity · new years printable · fillable pdf · instant download
+**13 tags:** new years eve kids · nye printable kids · new year countdown · countdown bag tags · new years bingo · 2027 time capsule · year in review kids · family resolutions · new years eve party · kids new year games · new years printable · fillable pdf · instant download
 
 **Description:**
 > Everything for a kids' New Year's Eve in one printable kit: 12 countdown bag tags (1 PM to midnight), midnight bingo, a "My 2026 in Review" page, a "Dear 2027 Me" time capsule letter and a family resolutions page.
