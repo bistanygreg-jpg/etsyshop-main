@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-12-27 (newest entries at the bottom).
+Last checked: 2026-12-28 (newest entries at the bottom).
 
 ## By product
 
@@ -382,3 +382,13 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Repeat caught:** the Jan 1 Date Night post repeats Instagram Dec 22 and Facebook Dec 24. Suggested to Mack: use the Jan 1 slot for the missed Black Lab Mama posts.
 - Winter Rules TikTok (Dec 29, 7 PM): contact sheet clean, no Christmas, price $28.99. Waits for the listing number.
 - Pins for Jan 2 (Love Letter Keeper tee) and Jan 3 (heron polo) checked and added to `docs/uploads-2026-12-27.md`.
+
+## Dec 28 (Archie)
+- Dropbox: `shirts-and-posters/` empty; no new folders. Metricool Dec 26 to Jan 18: nothing scheduled.
+- **Posts seen in Metricool:** Pinterest: both New Year's Eve pins (Dec 26 and 27, 9 AM) and Black Lab Mama (Dec 26, 8 PM). Facebook and Instagram Dec 27 (Group Chat, Black Lab Dad) are out. The Dec 26 Black Lab Mama posts are still not there, so the Jan 1 row stands.
+- **TikTok not confirmed:** Dec 27 10 AM (`bookswap`), Dec 27 7 PM (`morningwalk`), Dec 28 10 AM (`loveletters`). The two from Dec 27 may be lag or missed; Milo checks first and reposts only if missing. `nye-early` (Dec 26) still reads 0 views after 48 h; that may be lag, so no verdict on the hook yet.
+- **Jan 2, 7 PM TikTok: one video, `social/reels-v2/snackad/`.** `snackcrew` is a spare. Contact sheet checked: print text right, $28.99, no Christmas. It waits for the listing number (Dec 30).
+- **Held:** Jan 4 to 6, 7 PM TikTok, for three commercials that wait for the owner's go.
+- **Next pin:** Jan 5, `love-letter_desk.jpg` (print text checked against the real back render), ready in `docs/uploads-2026-12-28.md`.
+- **To redo:** Easter pin (old pages; listing now Jan 4) and Tooth Fairy pin (no separate listing any more).
+- New worn kits: `winter-rules-crew/` (live), `love-letter-keeper-crew/` (due Dec 28), `snack-crew/` (due Dec 30). Promote the last two only once live; `-etsy.mp4` for Etsy, `-worn.mp4` for social.

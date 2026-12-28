@@ -309,8 +309,12 @@ Mack: Bob lists Printify 6b315b5778a1624730027fa8 on Wed Dec 30. Put the listing
 
 **Gate, snackad:** 1 she lifts the coffee, line on screen from the start ✓ · 2 moment first; the print shows at 5.9 s, later than the 3 to 4 s rule ✗ (the joke needs the bowl first) · 3 cb-2 voice, captions ✓ · 4 "funny mom sweatshirt" on screen at 0 s and first in the caption, spoken only in the last line ✗ · 5 no freeze of 0.7 s or more ✓ · 6 13.4 s and no loop ✗ · 7 one next step: Etsy ✓ · 8 AI lines, price as in Printify, no sale ✓. **5/8, posted on the owner's OK** as a test of a filmed-style ad. Read at 48 h, Mon Jan 4, 7 PM, against the cartoon videos.
 
-**Spare, not scheduled (snackcrew):**
+**Spare, NOT for Jan 2 (snackcrew):** do not post it on Sat Jan 2; `snackad` has that slot (checked by Archie, Dec 28).
 
 - 9.0 s, cover `snackcrew-cover.jpg`, contact sheet `snackcrew-contact.jpg`, source `snackcrew/build.py`. A small hand slides an empty bowl, cup and lunch box across a snack counter; the shutter opens on the sweatshirt and drops shut again for the loop. Sweatshirts (Military Green, Maroon) are real Printify renders.
 
-**Gate, snackcrew:** 1 "The snack department is closed." readable, bowl sliding and sign swinging from frame 1 ✓ · 2 the empty bowl first, sweatshirt from 1.9 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "funny mom sweatshirt" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 7 frames (0.23 s) ✓ · 6 9.0 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no sale ✓ → **8/8**. All 270 frames viewed. Read at 48 h, Mon Jan 4, 7 PM.
+**Gate, snackcrew:** 1 "The snack department is closed." readable, bowl sliding and sign swinging from frame 1 ✓ · 2 the empty bowl first, sweatshirt from 1.9 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "funny mom sweatshirt" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 7 frames (0.23 s) ✓ · 6 9.0 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no sale ✓ → **8/8**. All 270 frames viewed.
+
+## Slots held: Mon Jan 4, Tue Jan 5 and Wed Jan 6, 7 PM
+
+Left free for three commercials (Black Lab Mama, Love Letter, Winter Rules) that wait for the owner's go. Schedule nothing there, these included, until that go is written in this file.

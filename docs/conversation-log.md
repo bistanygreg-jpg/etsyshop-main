@@ -4,6 +4,14 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-28: Archie, content and calendar check (Mack's run)
+
+- **Jan 2, 7 PM TikTok:** only the `snackad` commercial is marked for it. `snackcrew` is a spare. Jan 4 to 6, 7 PM stay free for the three commercials waiting for the owner's go.
+- **Posts:** pins of Dec 26 and 27 are out. The Dec 27 TikToks (10 AM, 7 PM) and today's 10 AM one do not show in Metricool yet; Milo to confirm, nothing reposted.
+- **Pin for Jan 5** is written, `docs/uploads-2026-12-28.md`, and waits for the owner's yes.
+- **Easter pin** needs new page images before Jan 6 (Bob); the Tooth Fairy pin needs new wording before Jan 11 (Shout).
+- Dropbox and Metricool: nothing new, nothing scheduled.
+
 ## 2026-12-28: Snack crewneck commercial (owner thread)
 
 - Owner asked for a video that looks like a real commercial. Built `social/reels-v2/snackad/` (13.4 s) from three Grok clips the owner made with our prompts, plus the real print, the cb-2 voice and music. Owner: "Love it".
