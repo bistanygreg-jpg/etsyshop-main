@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "historyId": "4400582b-f791-45a4-9864-dae55e3f6c06",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "assets/hero.jpg": {
+      "hash": "382173e6bf9bb90313e5724c22d5e75e991f15688f66bf5a853ba6a68bda1445",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/38/382173e6bf9bb90313e5724c22d5e75e991f15688f66bf5a853ba6a68bda1445"
+    },
+    "assets/inside.jpg": {
+      "hash": "f4fee78c3e4f4d52a4163cb6275f939882fa2fb73e1e422d6d8f3becc6399456",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/f4/f4fee78c3e4f4d52a4163cb6275f939882fa2fb73e1e422d6d8f3becc6399456"
+    },
+    "assets/page1.jpg": {
+      "hash": "ee04fc8bf0640a8a9fc81606764bed567e56c8db9b18459aade91511798f876b",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/ee/ee04fc8bf0640a8a9fc81606764bed567e56c8db9b18459aade91511798f876b"
+    },
+    "assets/page3.jpg": {
+      "hash": "5098c6dea73505d06656aa6a3745957ced7d04bb3ef5260a5c26f4da3f24889f",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/50/5098c6dea73505d06656aa6a3745957ced7d04bb3ef5260a5c26f4da3f24889f"
+    },
+    "assets/page4.jpg": {
+      "hash": "8734c49ee149fbe070042d2e443425fc9c988f175df7cad4996a3ad79174264f",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/87/8734c49ee149fbe070042d2e443425fc9c988f175df7cad4996a3ad79174264f"
+    },
+    "assets/page6.jpg": {
+      "hash": "0c856abf4ba663e7db9b5195627f8d1af2176101484a24153bda6f7645ee1873",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/0c/0c856abf4ba663e7db9b5195627f8d1af2176101484a24153bda6f7645ee1873"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "98bb46fb0a62d2ab6a1eca4fd46c8755706f54ac2cb8737b0d2de01c1bdf5a1a",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/98/98bb46fb0a62d2ab6a1eca4fd46c8755706f54ac2cb8737b0d2de01c1bdf5a1a"
+    },
+    "meta.json": {
+      "hash": "ad53bbe0a199be1830f17be9c926449095f7b75551a2dd40889e4891708a0ccf",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/ad/ad53bbe0a199be1830f17be9c926449095f7b75551a2dd40889e4891708a0ccf"
+    },
+    "package.json": {
+      "hash": "519a4f542dcd32677c20a8b18a7d6e1d7dc9d402efca777a1ce0986558839558",
+      "content": "/root/.cache/hyperframes/history/4400582b-f791-45a4-9864-dae55e3f6c06/blobs/51/519a4f542dcd32677c20a8b18a7d6e1d7dc9d402efca777a1ce0986558839558"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "a63c376a-90dd-49ed-9d0d-b5c004dd72d3"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "a63c376a-90dd-49ed-9d0d-b5c004dd72d3",
+        "scope": "project",
+        "report": "/home/user/etsyshop-main/videos/tooth-social/.hyperframes/artifacts/checks/a63c376a-90dd-49ed-9d0d-b5c004dd72d3.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798420230612,
+        "contentHash": "6d56cc0ccb1bc7a15857b1ac1b8dcbd3271a586aa524664111b67cfebb271d9c",
+        "revision": null,
+        "inputFingerprint": "a9728b456be6ed0ce5eeba42f87c20c643e22a1fc363bdc2849bb4f91cfca312",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "89984219-ed0b-4423-9163-c38a7bff0b99",
+      "completedAt": 1798420332085,
+      "output": "/home/user/etsyshop-main/videos/tooth-fairy-add-on-pack-social-1080x1920.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
