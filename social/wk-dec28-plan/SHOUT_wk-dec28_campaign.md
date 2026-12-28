@@ -52,9 +52,9 @@ The course is closed. The rug is open. ⛳ The Winter Rules Society crewneck, fo
 https://www.etsy.com/listing/4649665973
 AI design tools were used in creating this design.
 
-### B. Love Letter crewneck pair (only if the Keeper is live, due Dec 28) | Instagram Tue Dec 29, 7:00 PM | Facebook Mon Jan 4, 12:00 PM
+### B. Love Letter crewneck pair (both live) | Instagram Tue Dec 29, 7:00 PM | Facebook Mon Jan 4, 12:00 PM
 Images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/love-letter-keeper-crew/00-pair.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/love-letter-keeper-crew/01-worn-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/love-letter-crew/01-worn-hero.jpg
-Check: Etsy 4649044161 and the Keeper crewneck both show $28.99.
+Check: Etsy 4649044161 and 4650424994 both show $28.99.
 
 **Instagram:**
 One wrote the letters. One kept every single one. 💌
@@ -66,7 +66,7 @@ AI design tools were used in creating this design.
 **Facebook:**
 Every couple has one who writes the notes and one who still has them in a shoebox. 💌 Love Letter Society and Love Letter Keeper crewnecks, sold separately, made to order, from $28.99 each.
 Society: https://www.etsy.com/listing/4649044161
-Keeper: https://www.etsy.com/listing/[NUMBER]
+Keeper: https://www.etsy.com/listing/4650424994
 AI design tools were used in creating this design.
 
 ### C. Classroom Card kids tee (Etsy due Dec 29) | Facebook Wed Dec 30, 12:00 PM
@@ -145,6 +145,8 @@ Zoom in 🔍
 Send this to the friend who has had your book since spring. The Book Swap Society crewneck is for both of you: one big front print, made to order, from $28.99.
 https://www.etsy.com/listing/4647798993
 AI design tools were used in creating this design.
+
+**ON HOLD since Dec 28: the tee changes to a large front print, plain back, $19.99 before it goes live Dec 31. Don't use the text or images below until they are updated (due Dec 30).**
 
 ### J. Big Brother acorn crest toddler tee (only if live, due Dec 31) | Instagram Mon Jan 4, 12:00 PM | Facebook Mon Jan 4, 7:00 PM
 Images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/big-brother-oak/01-worn-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/big-brother-oak/02-back.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/big-brother-oak/03-colours.jpg

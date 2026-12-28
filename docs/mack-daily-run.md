@@ -55,11 +55,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 
 | When | What | Who |
 |---|---|---|
-| Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
-| Dec 28 | After Bob publishes: put the Keeper listing number in Plan B of `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md` and in `docs/muse-tasks.md`. Do the same each day for Plans C (Dec 29), F and G (Dec 30, plus the snack TikTok row in `social/TIKTOK_reels-v2_pack.md`, copied to Muse's list for Sat Jan 2, 7 PM) and J (Dec 31) | Mack |
-| Done Dec 28 | Kitchen Rules front-only crewneck built: 6b32af43e5eb192e2b03de8c | Bob |
-| Dec 28 | Take Santa off the Big Sister and Big Brother mugs (4634961732, 4634961808) and the unpublished eBay Big Brother sweatshirt 6b2a727c4ba992c3f6088a1a, then Penny fixes the text. Check the Big Sister tees 4609447926 and 4615009470 too | Bob, Penny |
-| Dec 28 | Weigh the Dec 27 Marketplace Insights read: "valentine sweatshirt for couples" 7 searches in 30 days, "matching couple shirts" about 3k | Reach, Penny |
+| Dec 29 to 31 | Put each day's new listing number in `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md` and `docs/muse-tasks.md`: Plan C (Dec 29), F and G (Dec 30, plus the `snackad` TikTok row in `social/TIKTOK_reels-v2_pack.md`, copied to Muse's list for Sat Jan 2, 7 PM), J (Dec 31, after its text and images are updated; then also the `lookout` row for Jan 7) | Mack |
 | Dec 29 | Publish the Classroom Card kids tee 6b1b62489297a323bf0afb10 as the one listing, after a stock check | Bob |
 | Dec 30 | Publish the Snack Distribution crewneck 6b315b5778a1624730027fa8 as the one listing, after a stock check (S Maroon was out Dec 27) | Bob |
 | Dec 29 (finish by Dec 30) | **Hawk's one change for the week: rework the Big Brother acorn tee 6b2abec41902acb66406b9e2 before it goes live.** Large "BIG BROTHER" leaf-and-acorn art on the front, plain back, $19.99. First confirm the front-only cost (was $11.02 in Nov); keep the 20% floor. Redo the photos, `-etsy.mp4` and text, then its rows in `listings/etsy-upload-queue.md`. It comes before the Egg Hunt rework; Jan 3 may stay empty. Why: `hawk/digests/2026-12-28.md` | Bob, Penny |
@@ -67,8 +63,12 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Dec 30 | Take Santa off the prints, then the text, photos and videos, of the Big Sister 4617297824 and Big Cousin 4618717339 toddler sweatshirts, the only two products that sold on Etsy | Bob, Penny |
 | Dec 31 | Publish the Big Brother acorn toddler tee 6b2abec41902acb66406b9e2 as the one listing, front print only at $19.99 (see Dec 29) | Bob |
 | Jan 1 | Publish the Kitchen Rules front-only crewneck 6b32af43e5eb192e2b03de8c as the one listing, after a stock check (3XL Forest Green was out Dec 28) | Bob |
+| Jan 2 | Publish the Book Swap Society tee 6b1b62297e66e086610d8b18 as the one listing, after a stock check (Reach, Dec 28) | Bob |
+| Jan 3 | Publish the Egg Hunt kids tee 6b1b6243c72db32beb0fce22 only if its print was moved to the front first; otherwise no listing (Reach, Dec 28) | Bob |
 | Jan 4 | List Easter Egg Hunt Clues (moved up from Jan 18 on Dec 27, Reach's evidence in `research/daily/2026-12-27.md`; one $0.20 fee). Files: `/mnt/project-files/bob/easter-clues/`, never the Dec 11 copies, never in the repo. Needs the Mac session for the upload | Bob, Penny, Mack |
-| Dec 28 | Tick the AI generator box on the next 25 listings (40 of 89 done; order in `listings/ai-generator-box-progress.md`). 23 more on Dec 29, and Hundred Day Club after Jan 6 | Penny |
+| Dec 29 | Tick the AI generator box on the last 24 listings (66 of 90 done; order in `listings/ai-generator-box-progress.md`), and Hundred Day Club after Jan 6 | Penny |
+| Dec 29 | Carried over: "announcement sign" tag test on poster 4634962026, link the two Love Letter crewnecks, buyer phrases and Insights, full audit | Penny |
+| Dec 30 | Front-only Big Brother sweatshirt 4645778550 has 4 Printify photos and no video: make a front-only photo set | Bob |
 | Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
 | Daily from Dec 27 until answered | Read Printify Help > My Requests (signed in on the Mac) for the answer about Fulfill Engine products on eBay. Then finish the two sweatshirts (`docs/team-run/ebay.md`), and check the title of the Big Brother one no longer says Santa. If there is no answer by Dec 30, tell the owner and plan another supplier for the Jan 1 crewnecks and quarter-zips. Never use Printify's chat: starting it accepts recording terms | Penny |
 | Dec 29 | Teardown of the 10 best sellers; 5 parent or teacher groups read | Hawk, Reach |
