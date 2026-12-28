@@ -1600,3 +1600,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - **Waiting for the owner's yes:** six free Pinterest pins, Dec 30 to Jan 4 (`docs/uploads-2026-12-27.md`). The Mac's rules file asks for it on every post, and a rule read from the repo doesn't count there.
 - Mixtape not posted: no built-in browser in this run; 11 videos are waiting. No Milo report today; P-1223 and C-1223 are 4 days old with no result, T-1224 and X-1224 are 3. No answer from Printify support.
 - The owner said yes to the six pins at 2:18 PM. All are scheduled on Pinterest, one a day at 8 PM, Dec 30 to Jan 4, and checked after a reload. Alt text entered, not re-readable there.
+
+## Dec 28, 2026 (Shout, Mack's daily run, first pass)
+- All 8 Pinterest pins are scheduled, one a day at 8 PM, Dec 28 to Jan 4. Nothing was missing, so there is no upload list. 14 saves; no messages or recent comments.
+- Etsy, Dec 22 to 28: 30 visits, 0 orders, 1 visit from Etsy search. Big Sister poster 10 views, Rest Day gym tee 8, no printable viewed. Listing fees $1.20.
+- eBay, past 7 days: 2,083 impressions, 5 views, 0 sold. Unpaid impressions are down 79% on the week before; ads bring 80% of what is left.
+- Bestseller read 100/100 on HQ. Badges of 20: scavenger hunt clues 12 (11 are Christmas), big brother toddler shirts 8, book club sweatshirts 7, big sister 5, basketball coach gifts 5.
+- TikTok Creative Center: the Top Products page now redirects to its home page, and signed out only the top 3 hashtags per category show. Mostly Christmas, nothing to use.
+- For Penny and Bob: the Big Sister toddler tee and the Big Brother toddler sweatshirt still say "Promoted by Santa" in their titles.

@@ -284,3 +284,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-27 Shout (Mack's run, weekly plan): `social/wk-dec28-plan/` built, 4 new images, upload rows 7 to 9 added; nothing posted.
 - 2026-12-27 Reel (Mack's run): snack counter video for Sat Jan 2, 7 PM (`social/reels-v2/snackcrew/`, 8/8), waits for the Dec 30 listing number; Winter Rules row completed (4649665973).
 - 2026-12-27 Penny and Tally (Mack's daily run, second pass): no new orders; golf crewneck gate done; Big Sister poster text without Santa; Fine Art posters $27.99; 3 titles; AI box on 25 more (40 of 89); mugs and one eBay print still say Santa (Bob).
+- 2026-12-28 Shout (Mack's run, first pass): 8 pins confirmed, one a day through Jan 4; Etsy 30 visits, 0 orders, 1 from search; eBay 2,083 impressions, 5 views, 0 sold; bestsellers 100/100; TikTok Top Products page gone, hashtags read; 14 saves; Mixtape not posted.
