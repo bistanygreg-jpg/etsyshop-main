@@ -128,6 +128,7 @@ Batch several asks into one message. Don't send a drip of questions.
 | Nov 30 | Weekly check: $0 (checkpoint $200 missed); Cyber Monday 0 views; TikTok 413 views/week, Mixtape 2 violations; Etsy Search the gap; actions: Mac applies printable SEO, Shout+Bob push reveal + couples before Dec 8, Bob starts classroom Valentines |
 | Dec 7 | Weekly snapshot: $89.56 (first order); 84% behind the Dec 15 checkpoint; Complete Bundle found missing from Etsy; 3 actions to Penny/Mac, Mac, Shout/Reel. |
 | 2026-12-21 | Weekly check: $128.55 (no new orders), net ~-$21.79, 19 Etsy visits; test cards opened; announcement fix and stats read queued for the Mac. |
+| 2026-12-28 | Weekly check: $128.55 (no new orders), net ~-$14.53, 30 Etsy visits, 1 from search; one change: acorn tee front print only at $19.99 (Bob, Penny); digest `hawk/digests/2026-12-28.md`. |
 
 ## Penny activity log
 

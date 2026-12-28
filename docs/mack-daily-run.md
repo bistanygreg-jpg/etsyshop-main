@@ -62,7 +62,10 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Dec 28 | Weigh the Dec 27 Marketplace Insights read: "valentine sweatshirt for couples" 7 searches in 30 days, "matching couple shirts" about 3k | Reach, Penny |
 | Dec 29 | Publish the Classroom Card kids tee 6b1b62489297a323bf0afb10 as the one listing, after a stock check | Bob |
 | Dec 30 | Publish the Snack Distribution crewneck 6b315b5778a1624730027fa8 as the one listing, after a stock check (S Maroon was out Dec 27) | Bob |
-| Dec 31 | Publish the Big Brother acorn crest toddler tee 6b2abec41902acb66406b9e2 as the one listing | Bob |
+| Dec 29 (finish by Dec 30) | **Hawk's one change for the week: rework the Big Brother acorn tee 6b2abec41902acb66406b9e2 before it goes live.** Large "BIG BROTHER" leaf-and-acorn art on the front, plain back, $19.99. First confirm the front-only cost (was $11.02 in Nov); keep the 20% floor. Redo the photos, `-etsy.mp4` and text, then its rows in `listings/etsy-upload-queue.md`. It comes before the Egg Hunt rework; Jan 3 may stay empty. Why: `hawk/digests/2026-12-28.md` | Bob, Penny |
+| Dec 30 | Acorn tee: update what still says $26.99 or shows the back print: Plan J in `social/wk-dec28-plan/`, two rows in `docs/muse-tasks.md`, and the Jan 7 video and its row in `social/TIKTOK_reels-v2_pack.md` | Shout, Reel, Mack |
+| Dec 30 | Take Santa off the prints, then the text, photos and videos, of the Big Sister 4617297824 and Big Cousin 4618717339 toddler sweatshirts, the only two products that sold on Etsy | Bob, Penny |
+| Dec 31 | Publish the Big Brother acorn toddler tee 6b2abec41902acb66406b9e2 as the one listing, front print only at $19.99 (see Dec 29) | Bob |
 | Jan 1 | Publish the Kitchen Rules front-only crewneck 6b32af43e5eb192e2b03de8c as the one listing, after a stock check (3XL Forest Green was out Dec 28) | Bob |
 | Jan 4 | List Easter Egg Hunt Clues (moved up from Jan 18 on Dec 27, Reach's evidence in `research/daily/2026-12-27.md`; one $0.20 fee). Files: `/mnt/project-files/bob/easter-clues/`, never the Dec 11 copies, never in the repo. Needs the Mac session for the upload | Bob, Penny, Mack |
 | Dec 28 | Tick the AI generator box on the next 25 listings (40 of 89 done; order in `listings/ai-generator-box-progress.md`). 23 more on Dec 29, and Hundred Day Club after Jan 6 | Penny |

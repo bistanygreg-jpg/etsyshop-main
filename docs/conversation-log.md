@@ -1647,3 +1647,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - AI box: 66 of 90 done, 24 left.
 - **Carried to Dec 29:** one tag test on the Big Sister poster ("announcement sign"); link the two Love Letter crewnecks to each other; buyer phrases and Insights; the full audit.
 - **Open:** `CLAUDE.md` still says not to republish the two Big Brother tees and the poster with text. That hold is over (`listings/printify/log.md`). Penny did not edit `CLAUDE.md`, because an agent's request is not enough to change it.
+
+## Dec 28, 2026 (Hawk, weekly check in Mack's daily run)
+- $128.55 of $1,000, no new orders; 30 Etsy visits, 1 from search. Net about -$14.53 (was about -$21.79; real Etsy fees replaced estimates).
+- One change: the Big Brother acorn tee goes live Dec 31 with its large art on the front, a plain back and $19.99, instead of $26.99 with the art on the back. Dates added to `docs/mack-daily-run.md`.
+- Next: Santa off the two toddler sweatshirts that sold (4617297824, 4618717339), which still say Christmas.
+- Both test cards stay open. The eBay view counts of Dec 18 and Dec 28 don't fit together; check before Jan 4.
+- Digest: `hawk/digests/2026-12-28.md`. Teardown is due Dec 29.

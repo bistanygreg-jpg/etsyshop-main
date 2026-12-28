@@ -57,6 +57,31 @@ No new orders since Dec 13. Lines up to Dec 14 are unchanged (table below); adde
 
 Etsy Ads end Dec 23 (about $2 more at most).
 
+## As of Mon Dec 28, 2026 (Hawk)
+
+Rebuilt from Etsy's own December fee read, which replaces the capped ad estimates. No new orders since Dec 13.
+
+| | Item | Amount | Basis |
+|---|---|---|---|
+| In | Etsy order Dec 6 | $89.56 | Confirmed |
+| In | eBay order Dec 13 | $38.99 | Confirmed (in transit; payout held until delivery) |
+| Out | Printify, both orders | $88.02 | Confirmed ($64.18 + $23.84) |
+| Out | Etsy transaction + processing fees, December | $8.89 | Confirmed ($5.81 + $3.08) |
+| Out | eBay fees | $6.13 | Confirmed; any ad fee not shown yet |
+| Out | Etsy listing fees, December | $6.80 | Confirmed |
+| Out | Etsy listing fees, November | ~$11.60 | Estimate: about 58 x $0.20 (90 listings + 2 renewals, less December's 34) |
+| Out | Etsy Ads, December | $4.65 | Confirmed; paused since Dec 24 |
+| Out | Etsy Ads, November | ~$4.10 | Read to Nov 29; Nov 30 could add at most $0.24 |
+| Out | Instagram boost, Black Lab Mama | $4.89 | Confirmed |
+| Out | Instagram boost, Mega Bundle Reel | ~$8.00 | Estimate = the approved cap |
+| Out | Pinterest Ads test | ? | Not read; never confirmed switched on, counted as $0 |
+| Out | Claude subscription | not counted | Owner to give the monthly amount |
+| | **Total in** | **$128.55** | |
+| | **Total out** | **~$143.08** | |
+| | **Net since launch** | **~-$14.53** | Was ~-$21.79; the gain is corrected estimates, not sales |
+
+**Loss limit, counted from Dec 13:** at most about -$6.43 ($38.99 in; out $29.97 eBay order, ~$2.80 for 14 listings, up to $4.65 ads, up to $8.00 boost). Limit $60.
+
 ## Weekly update (Hawk, Mondays)
 1. Add each new order to Money in (Etsy amount excl. tax) and its Printify cost (`GET /v1/shops/29591075/orders.json`, `total_price` + `total_shipping`, in cents).
 2. Etsy fees: use the Mac's read of Shop Manager → Finances → Payment account (fees and taxes) when available; otherwise the estimate formula above.

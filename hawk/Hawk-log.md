@@ -394,3 +394,49 @@ No failed Metricool posts. The Dec 20 Morning Walk TikTok was missed and is re-s
 - **Decisions this week (owner):** Hundred Day Club test, free email tool, broader outreach, front-only sweatshirt at $29.99.
 - **Tests open:** 2 of 2 (`hawk/test-cards.md`).
 - **Needs a veto:** the pass and kill lines on the two test cards are proposed by Hawk. They stand unless changed.
+
+## Week ending Mon Dec 28, 2026 (Hawk, in Mack's run)
+
+**Goal progress: $128.55 of $1,000 (13%), 87% behind with 3 days left. Not reachable.** Checkpoint $900 by Dec 24 missed. Final count Dec 31. Reviews: not read.
+
+**Money (in / out / net): $128.55 / ~$143.08 / ~-$14.53.** Etsy's real December fees replaced capped estimates. Since Dec 13: at most about -$6.43 against the $60 limit. Claude subscription not included.
+
+**Orders (Printify, checked today):** Etsy: only Dec 6 (delivered). eBay: only Dec 13 (in transit). Mixtape TikTok Shop: 0.
+
+**Etsy Dec 22-28:** 30 visits (19 the week before), 35 views, 0 orders, 0 favorites. Search 1 (about 2 the week before): **search did not move.** Live: about 90 on Etsy (Penny's count) and 19 on eBay (Printify).
+
+**eBay, 7 days:** 2,083 impressions (down 42.9%), 5 views, 0 sold; ads bring 80% of impressions.
+
+**Price changes:** HOLIDAY20 ended Dec 23, no printable orders. Fine Art poster option $24.99 to $27.99.
+
+**Social, Dec 22-28 (Metricool; blank means not reported, not zero):**
+
+| Network | Published | Views / impressions | Notes |
+|---|---|---|---|
+| TikTok @milestonemeaning | 6 videos (one is Dec 21, 7 PM ET) | 125 (369 the week before) | Best: Santa's shift 93, average watch 3.5 s of 10 s. All under 150 |
+| Pinterest | 18 pins | 124 | 1 interaction; 0 Etsy visits |
+| Facebook | 8 images or albums, 3 reels | 9 reported | 2 Etsy visits |
+| Instagram | 3 images or carousels, 5 reels | 5 reported | 0 Etsy visits |
+| Mixtape TikTok | 0 logged | - | Browser sign-in still missing |
+
+Not confirmed in Metricool: TikToks of Dec 27 (both) and Dec 28, 10 AM (Archie has them; Milo to confirm). No TikTok results from Milo. Kill rule: none of the 6 hooks is reused, except the Dec 26 New Year's one, which shows 0 views and may be lag.
+
+| Listing | Price | Sales signal | Reviews | Photos | Video | Action |
+|---|---|---|---|---|---|---|
+| Big Brother acorn tee (draft, Dec 31) | $26.99 | best market fit: 8 badges of 20 | - | ready, must be redone | ready, must be redone | **THE ONE CHANGE:** large art on the front, plain back, $19.99 (Bob, Penny) |
+| Big Sister 4617297824 and Big Cousin 4618717339 toddler sweatshirts | $40.99 | our only Etsy order | ? | yes | yes | **Fix:** still say Santa and Christmas (Bob, Penny) |
+| Big Sister poster 4634962026 | $24.99 | 10 views, 0 favorites | ? | 5 | ? | Keep; new text only since Dec 27, judge Jan 10 |
+| Rest Day gym tee 4626334094 | $28.99 | 8 views, 0 favorites | ? | yes | yes | Bob checks photo 1 before the January pin |
+| Book Swap, Winter Rules, Muddy Paws | $28.99 | 2-3 views each | ? | yes | yes | Keep, all new |
+| Front-only Big Brother sweatshirt 4645778550 | $29.99 | no views listed | ? | 4 only | none | Bob: front-only photo set |
+| Christmas printables and shirts | $3.99-41.99 | 0 views | ? | yes | some | Season passed: leave alone until October (note only) |
+| Golf prints (4) | $29.99-44.99 | 0 sales, about 7 weeks | ? | Printify | no | Penny: Fix or Retire note in early January |
+| NYE kids kit 4632604539 | $5.99 | 0 views | ? | yes | ? | Pins run to Dec 31, then leave until next December |
+
+**Five with no views for Penny's tags and titles:** Trail Snack 4624014260, Night Shift 4624014130, Sourdough 4628361454, Mile Club 4635454442, Seed Starting 4632390908.
+
+**Not done (Chrome in use elsewhere):** first-photo sizes, shipping charges, reply times.
+
+**Top 3:** (1) Bob and Penny: acorn tee front-only at $19.99 for Dec 31. (2) Bob, then Penny: Santa off the two toddler sweatshirts that sold. (3) Mack: replace the three videos that still show Santa.
+
+Digest: `hawk/digests/2026-12-28.md`.

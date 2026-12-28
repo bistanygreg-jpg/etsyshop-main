@@ -23,6 +23,7 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Known limits:** version A runs over Christmas week and version B as school returns. A Hundred Day video is planned for Jan 3, inside version B's week, so note social visits separately.
 - **Note (Reach, Dec 24, from Milo's R-1224):** nobody was found asking for a 100th-day shirt. The 3 askers were teachers who wanted easy activities. So this card tests our own guess, not a stated request. Nothing in the test changes.
 - **Second reading (a hint only), Jan 11 to 24:** Reach's regional research puts 100th-day searches in this window and suggested starting the clock on Jan 11. The owner's plan starts it now, so the clock stays. Penny reads views, favourites and orders on Jan 11 (start point), Jan 18 and Jan 25, on whichever title is live, with no swap. It doesn't change the Jan 6 result or the lines; Hawk uses the Jan 18 numbers at Gate 1.
+- **Dec 28 (Hawk, not a score):** not among the listings viewed on Etsy Dec 22-28. Penny's Dec 30 read is the one that counts.
 - **Result:** open, version A running. https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`.
 
 ## Open 2: eBay as a wider audience
@@ -34,7 +35,8 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Clock:** Dec 21 to Jan 4 (14 days). The growth plan's own gate is Feb 15.
 - **Who reads what:** the eBay step reads Seller Hub traffic (impressions, views, sales) on Mon Dec 28 and Mon Jan 4 (`docs/team-run/ebay.md`). Tally reports orders. Hawk scores on Jan 4.
 - **Known limit:** photo 1 changed to a person wearing the product on 13 listings on Dec 22, so a rise may come from the photos.
-- **Result:** open. No new eBay order as of Dec 23 (Tally); the only sale is the Dec 13 one in the baseline.
+- **Dec 28 (Hawk, not a score):** past 7 days 2,083 impressions, 5 views, 0 sold; past 30 days 6,790 impressions, 24 views, 1 sold (the baseline sale). **Check before scoring:** the baseline says 50 views in the 30 days to Dec 18, and today's overlapping 30 days show 24, so the two reads may count views differently. Penny notes the exact Seller Hub report and field used on Jan 4. The photo-1 change of Dec 22 was reversed on Dec 26.
+- **Result:** open. No new eBay order as of Dec 28; earlier: no new eBay order as of Dec 23 (Tally); the only sale is the Dec 13 one in the baseline.
 
 ## Waiting for a slot
 - **Exception to the 2-test limit (Greg, Dec 26: "Why not both"):** the guest book print and the coach poster both run in January next to the Shoebox Parade Float Kit, so 3 tests are open at once. This one time only; the limit stays 2 for everything else. The wedding thread told Greg it read his words this way; if he corrects it, follow him.

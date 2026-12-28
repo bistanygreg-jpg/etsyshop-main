@@ -27,7 +27,7 @@
 
 | Date live | Change | Listings | Should move | Seen afterwards (Hawk) |
 |---|---|---|---|---|
-| Dec 27 | Big Sister poster: title, 4 tags and description year-round, no Santa; Holiday cleared, Room set to Kids (Penny) | 4634962026 | Etsy search (big sister announcement); our most viewed listing, 10 views in 7 days | |
+| Dec 27 | Big Sister poster: title, 4 tags and description year-round, no Santa; Holiday cleared, Room set to Kids (Penny) | 4634962026 | Etsy search (big sister announcement); our most viewed listing, 10 views in 7 days | 10 views Dec 22-28, 0 favorites, still our most viewed; too early to judge the new text |
 | Dec 27 | Fine Art option $24.99 to $27.99 (cost $18.73, floor $27.04); Matte and Semi Glossy stay $24.99 (Penny) | 4634962026, 4634958363 | Margin, not traffic | |
 | Dec 27 | New golf crewneck: shorter title, Graphic Sports & fitness, partner Monster Digital, AI box (Penny) | 4649665973 | Etsy search (funny golf sweatshirt men) | |
 | Dec 27 | Keyword-list titles rewritten (Penny); judge Jan 10 | 4626334094, 4620365797, 4627679915 | Etsy search (rest day shirt, funny mom sweatshirt, snow day shirt) | |
@@ -147,43 +147,44 @@
 | Dec 21–27 (planned, Shout) | Date Night pair carousel (IG Dec 22, FB Dec 24) and black lab valentine IG (Dec 26) from `social/wk-dec21-addendum/` | 4644907845, 4622869328 | Social (IG/FB) visits; saves and shares at 48 h | |
 | Dec 21 | Date Night Committee Co-Chair published (full flags); worn hero queued as photo 1 | 4645616401 | Etsy search (Valentine's), conversion | |
 | Dec 21 | Front-only Big Brother toddler sweatshirt at $29.99 (price test vs $40.99 front + back) | 4645778550 | Etsy search clicks, orders | |
-| Dec 22 | Hundred Day Club published (teacher-worded title; parent-vs-teacher test waits on Penny's version A); worn hero queued as photo 1 | 4646399068 | Etsy search (100th day), views, favorites | |
-| Dec 23 | Muddy Paws Society tee published ($28.99-$33.99, black lab); photo 1 should become front beside back, queued | 4647009418 | Etsy search (black lab shirt), views, favorites | |
+| Dec 22 | Hundred Day Club published (teacher-worded title; parent-vs-teacher test waits on Penny's version A); worn hero queued as photo 1 | 4646399068 | Etsy search (100th day), views, favorites | Dec 28: no views listed Dec 22-28; scored Jan 6 |
+| Dec 23 | Muddy Paws Society tee published ($28.99-$33.99, black lab); photo 1 should become front beside back, queued | 4647009418 | Etsy search (black lab shirt), views, favorites | Dec 28: 2 views, 0 favorites |
 | Dec 23, 8:25 AM ET | Hundred Day Club: title and opening set to test version A (parents); was teacher-worded. Version B in `listings/hundred-day-club.md` | 4646399068 | Views, favorites, orders per version (parent vs teacher) | |
 | Dec 23 | Muddy Paws: Ivory back view (black lab) moved to photo 1, short title, 2 repeated tags swapped, Graphic = Animal | 4647009418 | Etsy search, clicks (judge Jan 6) | |
 | Dec 23 | Sideline Parent crewneck: short title and opening for someone buying for a spouse, Christmas wording out, 1 tag swapped | 4623257914 | Etsy search, clicks (judge Jan 6) | |
 | Dec 23 | Snack Board Society: short title and opening (girls' night, Galentine's) | 4633119849 | Etsy search, clicks (judge Jan 6) | |
-| Dec 24, 10:03 AM ET | Etsy Ads paused (owner's choice; the Dec 8 to 23 window is over). Last 30 days: 1,913 views, 22 clicks, 1 order, $7.13. December: 18 clicks, $4.65. Offsite Ads untouched | all | Etsy Ads visits go to 0 (they were 0 in the last 7 days) | |
+| Dec 24, 10:03 AM ET | Etsy Ads paused (owner's choice; the Dec 8 to 23 window is over). Last 30 days: 1,913 views, 22 clicks, 1 order, $7.13. December: 18 clicks, $4.65. Offsite Ads untouched | all | Etsy Ads visits go to 0 (they were 0 in the last 7 days) | Dec 28: 0 ad visits; total visits still rose, 19 to 30 |
 | Dec 24 | Shop announcement: ended sale removed, now the plain non-sale line | shop | Trust, conversion | |
 | Dec 24 | Short titles (old ones were keyword lists): Black Lab Mama, Chapter Chasers, Night Shift. Titles copied to Printify, not published | 4622869328, 4625581199, 4624014130 | Etsy search, clicks (judge Jan 7) | |
 | Dec 24 | Graphic filled in: Book Swap = Literary, Snack Board = Food & drink | 4647798993, 4633119849 | Etsy search filters | |
 | Dec 24 | Big Sister toddler tee: 3 photos of a boy moved from photos 2-4 to the end | 4609447926 | Conversion | |
 | Dec 24 | Cut-off back prints fixed on Rest Day, Puzzle Night, Backyard Birding (Etsy back photos and videos still show the old print until the Mac swaps them) | 4626334094, 4629129483, 4636331279 | Conversion, returns; not a traffic change | |
-| Dec 24 | Published Book Swap Society crewneck, front print only (Reach pick); on-model photo 1 queued for upload | 4647798993 | Etsy search (book club sweatshirt) | |
+| Dec 24 | Published Book Swap Society crewneck, front print only (Reach pick); on-model photo 1 queued for upload | 4647798993 | Etsy search (book club sweatshirt) | Dec 28: 3 views, 0 favorites, 0 orders |
 | Dec 24 | Small print cut-offs fixed on Big Sister toddler tee, Lights Tour, Aunt tee | 4609447926, 4624782705, 4617288781 | Conversion; not a traffic change | |
 | Dec 24 | Cut-off top of front print fixed on I Mulled It Over, No Nog Regrets, Cookie Baker, Cookie Taster toddler; republished with new Printify photos | 4629385526, 4630780243, 4618724776, 4617288887 | Conversion; not a traffic change | |
 | Dec 24 | Big Sister toddler tee: title, opening line and print bullets now name the real print ("Promoted by Santa"), matching the other reveal listings | 4609447926 | Etsy search (old phrase "Santa promoted me to Big Sister" left the title); conversion, fewer wrong expectations | |
 | Dec 24 | AI-photo line copied into Printify descriptions for 25 listings, not published (Etsy already had it). Any later republish uses `images: false` | 23 Dec 24 AI-scene listings, 4622869328, 4623248557 | None; keeps Etsy text safe on a republish | |
 | Dec 24 | eBay: Ivory raised from 1 to 3 in all 6 sizes; price, free shipping and 5% ad unchanged | eBay 860226208915 (Black Lab Mama) | Conversion from the Dec 26 Pinterest pin | |
-| Dec 25 | Published front-only Big Sister toddler sweatshirt, $29.99 (compare with its pair 4645778550 at the Jan 18 review) | 4648470200 | Etsy search clicks, orders | |
-| Dec 25 | Santa taken off the print, front and back ("Promoted to Big Cousin, Est. 2027"); price unchanged; text to follow (Penny) | 4614211984 | Etsy search (promoted to big cousin), year-round views | |
+| Dec 25 | Published front-only Big Sister toddler sweatshirt, $29.99 (compare with its pair 4645778550 at the Jan 18 review) | 4648470200 | Etsy search clicks, orders | Dec 28: 1 view |
+| Dec 25 | Santa taken off the print, front and back ("Promoted to Big Cousin, Est. 2027"); price unchanged; text to follow (Penny) | 4614211984 | Etsy search (promoted to big cousin), year-round views | Dec 28: 2 views, 0 favorites |
 | Dec 25 | Big Cousin toddler tee: title, description, 4 tags now match the new print (no Santa or Christmas), Holiday cleared, SwiftPOD set | 4614211984 | Etsy search (promoted to big cousin); judge Jan 8 | |
 | Dec 25 | Expired Christmas delivery line removed from 58 made-to-order descriptions (56 in bulk, plus Big Cousin toddler tee and Personalized Big Sister) | all listings that had it | Conversion; not a traffic change | |
 | Dec 25 | Production partner set on 65 listings (`listings/production-partner-progress.md`) | 71 of 77 made-to-order now show one | None expected; disclosure | |
 | Dec 25 | New listing gate: keyword-list title shortened to "Big Sister Sweatshirt for Toddlers: Est. 2027 Flower Crewneck, Pregnancy Announcement"; tag big sister gift swapped for new baby on the way | 4648470200 | Etsy search clicks; judge Jan 8 | |
 | Dec 25 | NYE kit description: the party-hats sample label can be typed over, hats not included | 4632604539 | Conversion | |
-| Dec 26 | Published Love Letter Society crewneck, $28.99 | 4649044161 | Etsy search (valentine sweatshirt), favorites | |
+| Dec 26 | Published Love Letter Society crewneck, $28.99 | 4649044161 | Etsy search (valentine sweatshirt), favorites | Dec 28: 1 view |
 | Dec 26 | Santa taken off the print, front and back ("Promoted to Big Brother, Est. 2027"); prices unchanged; text to follow (Penny) | 4609447862, 4609448036 | Etsy search (promoted to big brother), year-round views | |
 | Dec 26 | eBay handling time cut from 15 to 7 business days (policy #101267; owner's OK). Black Lab Mama delivery date went from Jan 14-26 to Jan 7-13 | all 19 eBay listings | eBay conversion; recheck against real Printify times mid-January | |
 | Dec 26 | Etsy processing schedule set to Monday-Friday with no holidays (was every day and every holiday; owner's OK) | all made-to-order Etsy listings | On-time shipping and accurate dates; not a traffic change | |
 | Dec 26 | Printify: orders go to production after 1 hour (was 24) and Order Routing on, exact matches only, max $2.00 extra per item (owner's OK) | Etsy and eBay stores | Faster delivery; watch cost per order for a rerouted item | |
-| Dec 27 | Published Winter Rules Society golf crewneck, front print only, $28.99 | 4649665973 | Etsy search (golf sweatshirt men, golf gift for dad) | |
+| Dec 27 | Published Winter Rules Society golf crewneck, front print only, $28.99 | 4649665973 | Etsy search (golf sweatshirt men, golf gift for dad) | Dec 28: 2 views |
 | Dec 27 | Santa taken off the print ("Promoted to Big Sister, Arriving 2027", with a flower); prices unchanged; text to follow (Penny) | 4634962026 | Etsy search (big sister announcement), year-round views on our most viewed listing | |
 | Dec 28 | Published Love Letter Keeper crewneck, front print only, $28.99 | 4650424994 | Etsy search (matching couple sweatshirt), favorites | |
 | Dec 28 | Santa taken off the prints ("Promoted to Big Sister / Big Brother, Est. or Arriving 2027"); prices unchanged; text to follow (Penny) | 4609447926, 4615009470, 4634961732, 4634961808, 4617297514, 4645778550 | Etsy search (promoted to big sister / big brother), year-round views | |
-| Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
+| Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | Reversed Dec 26; eBay Dec 21-28: 5 views, 0 sold |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |
+| Dec 28 (Shout, Etsy Dec 22-28, Dec 28 part day) | 30 | 35 | 0 | $0 | 1 | 6 (app and pages) | 0 visits (paused); December $4.65 | IG 0 / FB 2 / Pin 0 / TikTok not listed (125 TikTok views in Metricool) | 11 | Big Sister poster (10 views) |
 | Dec 28 | Titles, text and tags without Santa or Christmas ("Promoted to Big Sister / Big Brother"); Holiday cleared (Penny) | 4609447926, 4615009470, 4634961732, 4634961808, 4617297514, 4645778550 | Etsy search (promoted to big sister / big brother); judge Jan 11 | |
 | Dec 28 | Titles now open with "Matching Couple Shirts" (Penny, Reach's read); Date Night Co-Chair and the Society tee stay as they are to compare | 4638742319, 4644907845 | Etsy search (matching couple shirts); read views Jan 11 | |
 | Dec 28 | Tag "february 14 gift" to "valentines day gift" (Penny) | 4649044161 | Etsy search; Jan 11 | |
