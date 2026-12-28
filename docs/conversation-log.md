@@ -4,6 +4,11 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-28: Reel, daily video (Mack's run)
+
+- **Built:** `social/reels-v2/lookout/`, Big Brother acorn tee, 9.2 s, 8/8, for Thu Jan 7, 7 PM. Posts only once the listing is live at $26.99 (due Dec 31); the row in `social/TIKTOK_reels-v2_pack.md` waits for its number.
+- **Left alone:** Jan 2 (`snackad`) and the held slots Jan 4 to 6. The Dec 26 New Year's video reads 0 views at 48 h in Metricool, possibly lag, so its hook is not judged.
+
 ## 2026-12-28: Bob, daily run (Mack's run)
 
 - **Published:** Love Letter Keeper crewneck, https://www.etsy.com/listing/4650424994, the day's one listing.

@@ -318,3 +318,16 @@ Mack: Bob lists Printify 6b315b5778a1624730027fa8 on Wed Dec 30. Put the listing
 ## Slots held: Mon Jan 4, Tue Jan 5 and Wed Jan 6, 7 PM
 
 Left free for three commercials (Black Lab Mama, Love Letter, Winter Rules) that wait for the owner's go. Schedule nothing there, these included, until that go is written in this file.
+
+## Dec 28 build (Reel): Big Brother acorn tee for Thu Jan 7, 7 PM, READY TO POST only once the listing is live at $26.99
+
+Mack: Bob lists Printify 6b2abec41902acb66406b9e2 on Thu Dec 31. Put the listing number in place of `[NUMBER]`, check $26.99, then copy this row into the TikTok table in `docs/muse-tasks.md`. A row that still says `[NUMBER]` is not posted. TikTok @milestonemeaning only, Milo posts, AI-generated label on. Reach's Dec 28 promotion rec, Shout's idea.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Thu Jan 7, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/lookout/lookout-tiktok.mp4 | Big brother announcement: he's on lookout duty. 🌰 Baby sightings so far: 0. Watermelons: 1. The Big Brother toddler tee, acorn crest on the front, oak leaf and acorn on the back, 2T to 5T, made to order, $26.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bigbrother #bigbrotherannouncement #pregnancyannouncement #toddlermom #bigbrothershirt | Post only once the listing is live at $26.99: Etsy listing [NUMBER, live Dec 31] shows $26.99. If not, don't post |
+
+- 9.2 s, cover `lookout-cover.jpg`, contact sheet `lookout-contact.jpg`, source `lookout/build.py`. A toddler's paper-tube binoculars scan the living room, drop to show the tee's back print, then find a bundle in the crib: a watermelon in a knit hat. The tees (Athletic Heather, back and front) are today's Printify renders with the fixed chest crest.
+
+**Gate, lookout:** 1 "He's on lookout duty." readable, view panning from frame 1 ✓ · 2 the lookout first, tee from about 2 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "big brother announcement" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 no near-still run longer than 1 frame ✓ · 6 9.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no Christmas, no sale ✓ → **8/8**. All 276 frames viewed on a frame sheet.
+**Read at 48 h:** Sat Jan 9, 7 PM, views and average watch time from Milo.
