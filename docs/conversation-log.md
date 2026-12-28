@@ -1666,3 +1666,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 28, 2026 (Mack, 3:15 PM, Milo's files)
 - Milo was running all along; its results had not reached the repo. R-1226, R-1227, R-1228 and a social status landed at 3:08 PM. Muse's list is updated to match.
 - Reach is near zero: TikTok 0 to 1 views on the Dec 26 and 27 videos, Facebook 0 to 1 a post, Instagram 0 likes (Milo's read). Milo is asked to look for a TikTok notice or restriction.
+
+## Dec 28, 2026 (Mack, 3:30 PM, TikTok views)
+- Milo: all four videos since Dec 26 are public with no restriction, at 0 or 1 view. Milo's reading: humor works, product-first doesn't.
+- Metricool, Dec 14 to 26: 8 humor videos (7 PM) averaged 52 views, 10 product videos (10 AM) 19. But product videos drew 50 to 250 from Dec 5 to 9, and the Dec 27 7 PM Morning Walk joke got 0, so something besides topic may have changed. Test set for Dec 30, and Milo compares upload settings.
