@@ -1654,3 +1654,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Next: Santa off the two toddler sweatshirts that sold (4617297824, 4618717339), which still say Christmas.
 - Both test cards stay open. The eBay view counts of Dec 18 and Dec 28 don't fit together; check before Jan 4.
 - Digest: `hawk/digests/2026-12-28.md`. Teardown is due Dec 29.
+
+## Dec 28, 2026 (Mack, 1:12 PM daily run)
+- All daily and Monday steps ran. 0 new orders; $128.55 of $1,000; 30 visits in 7 days (Dec 22 to 28), 1 from Etsy search.
+- From the Mac, each checked after a reload: the Keeper crewneck 4650424994 got 6 photos and its video; the Big Sister tees 4609447926 and 4615009470 and the Big Brother sweatshirt 4617297514 got new photos and videos without Santa (old videos saved on the Mac); the Love Letter crewneck 4649044161 got the pair photo in slot 2.
+- The new text of the nine changed sibling listings is in Printify (read through the API, none names Santa), so the "never republish" notes for them are gone from CLAUDE.md.
+- Big Brother acorn tee: changes to a large front print at $19.99 before Dec 31, unless the owner objects. Its two Jan 4 posts are on hold on Muse's list.
+- Milo: last result Dec 25. No sign it has read the list since. Three TikToks (Dec 27 twice, Dec 28 10 AM) are unconfirmed.
+- Open: the Jan 5 pin (`docs/uploads-2026-12-28.md` row 1), Mixtape sign-in, Printify support.
