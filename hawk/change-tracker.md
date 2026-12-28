@@ -179,6 +179,8 @@
 | Dec 26 | Printify: orders go to production after 1 hour (was 24) and Order Routing on, exact matches only, max $2.00 extra per item (owner's OK) | Etsy and eBay stores | Faster delivery; watch cost per order for a rerouted item | |
 | Dec 27 | Published Winter Rules Society golf crewneck, front print only, $28.99 | 4649665973 | Etsy search (golf sweatshirt men, golf gift for dad) | |
 | Dec 27 | Santa taken off the print ("Promoted to Big Sister, Arriving 2027", with a flower); prices unchanged; text to follow (Penny) | 4634962026 | Etsy search (big sister announcement), year-round views on our most viewed listing | |
+| Dec 28 | Published Love Letter Keeper crewneck, front print only, $28.99 | 4650424994 | Etsy search (matching couple sweatshirt), favorites | |
+| Dec 28 | Santa taken off the prints ("Promoted to Big Sister / Big Brother, Est. or Arriving 2027"); prices unchanged; text to follow (Penny) | 4609447926, 4615009470, 4634961732, 4634961808, 4617297514, 4645778550 | Etsy search (promoted to big sister / big brother), year-round views | |
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |

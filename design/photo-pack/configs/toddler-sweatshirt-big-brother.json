@@ -1,12 +1,12 @@
 {
  "name": "Big Brother toddler sweatshirt",
- "kicker": "The reveal, Christmas morning",
+ "kicker": "The reveal, any day of the year",
  "feel": [
-  "The present they",
-  "open last."
+  "Let him",
+  "tell the family."
  ],
- "moment": "Santa made it official: a new baby is on the way.",
- "back_line": "Front: Promoted by Santa \u00b7 back: promotion approved",
+ "moment": "He walks in, and the whole room reads the news.",
+ "back_line": "Back: the official notice",
  "audience": "the newest big brother",
  "details": [
   "Soft Rabbit Skins fleece crewneck",
@@ -14,8 +14,8 @@
   "Toddler sizes 2T to 7T",
   "A keepsake for the photo album"
  ],
- "size_note": "Toddler sizes 2T to 7T. Between sizes? Size up so it lasts the season.",
- "order_line": "Order by Dec 8 for Christmas delivery in the US.",
+ "size_note": "Toddler sizes 2T to 7T. Between sizes? Size up so it lasts.",
+ "order_line": "Printed after you order, then shipped to you.",
  "palette": {
   "ink": "#204D39",
   "accent": "#8D1B1B",
@@ -24,11 +24,10 @@
  "cams": {
   "front": 110548,
   "back": 110549,
-  "model": 110554,
+  "model": 110552,
   "size": 110556,
   "extra": [
-   110552,
-   110555,
+   110553,
    110550
   ]
  }

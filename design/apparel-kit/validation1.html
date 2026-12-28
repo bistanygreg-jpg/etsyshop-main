@@ -84,7 +84,7 @@ function poster(id,r,bg,ink,acc,top,big,foot,chest){const W=1800,H=Math.round(W*
  +`<text x="500" y="250" text-anchor="middle" class="g" font-size="84" letter-spacing="8" fill="${ink}" stroke="${ink}" stroke-width="2">${chest}</text></g>`
  +T(900,jy+js+78,'i',76,ink,foot))}
 for(const [s,r] of [['18x24',4/3],['24x36',1.5]]){
- poster('coach_'+s,r,'#F3EBDB',NAVY,GOLD,'SIGNED BY THE WHOLE TEAM','Thank you, Coach','We were listening the whole time.','COACH');
+ poster('coach_'+s,r,'#F3EBDB',NAVY,GOLD,'SIGNED BY THE WHOLE TEAM','Thank you, Coach','We were listening the whole time.','');
  poster('team_'+s,r,'#EDE6D6',FOREST,GOLD,'SIGNED BY THE WHOLE TEAM','Always on our team','Wherever you play next.','TEAMMATE');}
 document.fonts.ready.then(()=>{document.querySelectorAll('[data-w]').forEach(t=>{const w=+t.dataset.w,s=+t.getAttribute('font-size');const b=t.getBBox().width;const k=Math.min(1,w/b);t.setAttribute('font-size',s*k);t.setAttribute('letter-spacing',(+t.getAttribute('letter-spacing'))*k)})});
 </script></body></html>

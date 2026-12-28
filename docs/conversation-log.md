@@ -4,6 +4,14 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-28: Bob, daily run (Mack's run)
+
+- **Published:** Love Letter Keeper crewneck, https://www.etsy.com/listing/4650424994, the day's one listing.
+- **Santa off** the Big Sister toddler and kids tees, both sibling mugs and both Big Brother toddler sweatshirts (two still said Santa, not one). Prices unchanged. The unpublished eBay Big Brother sweatshirt got the same print and text; not published.
+- **Built:** Kitchen Rules pickleball crewneck draft for Jan 1, with worn kit. Acorn tee for Dec 31: photo 1 now shows the back beside the front, and the chest crest no longer has "EST. 2027" running into its ring. Coach poster: "Coach's name" is a text layer; Printify's editor check on the Mac is open.
+- **Handed on:** Penny, exact text per listing in `listings/printify/log.md`; Mac uploads in `docs/uploads-2026-12-28.md`, rows 2 to 6.
+- **Tomorrow:** Classroom Card kids tee, everything in stock.
+
 ## 2026-12-28: Reach, daily market read (Mack's run)
 
 - **Couples wording:** "valentine sweatshirt for couples" gets 7 searches a month, so the Keeper crewneck, Keeper tee and Date Night Chair should lead with "matching couple" wording (exact titles in `research/daily/2026-12-28.md`). Etsy rates all of these phrases low for conversion, so no new couples items.

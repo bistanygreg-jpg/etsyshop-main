@@ -57,13 +57,13 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 |---|---|---|
 | Dec 28 | Publish the Love Letter Keeper crewneck 6b30093d0fefbf347206c1c0 as the one listing, after a stock check | Bob |
 | Dec 28 | After Bob publishes: put the Keeper listing number in Plan B of `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md` and in `docs/muse-tasks.md`. Do the same each day for Plans C (Dec 29), F and G (Dec 30, plus the snack TikTok row in `social/TIKTOK_reels-v2_pack.md`, copied to Muse's list for Sat Jan 2, 7 PM) and J (Dec 31) | Mack |
-| Dec 28 or 29 | Build the Kitchen Rules front-only crewneck for Jan 1 | Bob |
+| Done Dec 28 | Kitchen Rules front-only crewneck built: 6b32af43e5eb192e2b03de8c | Bob |
 | Dec 28 | Take Santa off the Big Sister and Big Brother mugs (4634961732, 4634961808) and the unpublished eBay Big Brother sweatshirt 6b2a727c4ba992c3f6088a1a, then Penny fixes the text. Check the Big Sister tees 4609447926 and 4615009470 too | Bob, Penny |
 | Dec 28 | Weigh the Dec 27 Marketplace Insights read: "valentine sweatshirt for couples" 7 searches in 30 days, "matching couple shirts" about 3k | Reach, Penny |
 | Dec 29 | Publish the Classroom Card kids tee 6b1b62489297a323bf0afb10 as the one listing, after a stock check | Bob |
 | Dec 30 | Publish the Snack Distribution crewneck 6b315b5778a1624730027fa8 as the one listing, after a stock check (S Maroon was out Dec 27) | Bob |
 | Dec 31 | Publish the Big Brother acorn crest toddler tee 6b2abec41902acb66406b9e2 as the one listing | Bob |
-| Jan 1 | Publish the Kitchen Rules front-only crewneck as the one listing, if built | Bob |
+| Jan 1 | Publish the Kitchen Rules front-only crewneck 6b32af43e5eb192e2b03de8c as the one listing, after a stock check (3XL Forest Green was out Dec 28) | Bob |
 | Jan 4 | List Easter Egg Hunt Clues (moved up from Jan 18 on Dec 27, Reach's evidence in `research/daily/2026-12-27.md`; one $0.20 fee). Files: `/mnt/project-files/bob/easter-clues/`, never the Dec 11 copies, never in the repo. Needs the Mac session for the upload | Bob, Penny, Mack |
 | Dec 28 | Tick the AI generator box on the next 25 listings (40 of 89 done; order in `listings/ai-generator-box-progress.md`). 23 more on Dec 29, and Hundred Day Club after Jan 6 | Penny |
 | Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
@@ -77,6 +77,7 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Jan 5 | List the Shoebox Parade Float Kit (`listings/shoebox-parade-float-kit.md`) as the one listing, if not already live. Needs the Mac session for the upload | Bob, Penny, Mack |
 | Jan 6 | Hundred Day Club: read version B's numbers, then score the card | Penny, Hawk |
 | Before Jan 7 | Golf wedding guest book print, draft 6b30881ebe8c0cf8b305f42c: (1) look for Printify's answer on whether the paper takes pen (Printify Help > My Requests and the wedding items thread; the question goes out only with Greg's OK); (2) in Printify's editor turn on the Names and Wedding date fields and test a very short pair ("Al & Jo"), because short names printed over the lines around them. Notes: `docs/conversation-log.md` (Dec 26, wedding items), `design/wedding/` | Penny, Bob |
+| Before Jan 7, same Mac session as the guest book | Coach poster draft 6b2b248e864e3d8c7b067925: in Printify's editor turn personalization on for the "Coach's name" text layer (both sizes), and test "Coach Al" and a long name. A bare short name prints huge, so the field must ask for "Coach + name". If this or the marker question is open on Jan 8, leave the day empty (Reach) | Penny, Bob |
 | Jan 7 | Publish the guest book print as the one listing, **only if both checks above passed**. If not, publish the coach poster 6b2b248e864e3d8c7b067925 today instead, and the guest book waits | Bob |
 | Jan 8 | Publish the coach poster 6b2b248e864e3d8c7b067925 as the one listing, unless it went out Jan 7 | Bob |
 | Jan 11, 18, 25 | Hundred Day Club: second reading, views, favourites and orders, no title swap | Penny |

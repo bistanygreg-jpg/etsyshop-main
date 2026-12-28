@@ -1,0 +1,48 @@
+{
+ "darkShirts": true,
+ "name": "Kitchen Rules Committee",
+ "kicker": "For the one who calls the line",
+ "feel": [
+  "Seven feet.",
+  "No exceptions."
+ ],
+ "feelSize": 104,
+ "back_line": "Meetings held at the net",
+ "close": "For whoever<br>calls the kitchen.",
+ "blankLine": "Crewneck sweatshirt · front print",
+ "coloursTitle": "Forest Green, Navy or Dark Heather",
+ "fitLine": "3 colors · sizes S to 3XL",
+ "bullets": [
+  "One big, readable chest print",
+  "Gildan 18000 heavy blend fleece",
+  "Plain back",
+  "Unisex sizes S to 3XL",
+  "Made to order for you"
+ ],
+ "cameras": {
+  "model": 98504,
+  "back": 98502,
+  "front": 98502,
+  "size": 110127
+ },
+ "palette": {
+  "ink": "#1F4A36",
+  "accent": "#A87420",
+  "accentLight": "#FFD27A",
+  "bg": "#F3ECDD"
+ },
+ "colours": [
+  {
+   "key": "forest green",
+   "label": "Forest Green"
+  },
+  {
+   "key": "navy",
+   "label": "Navy"
+  },
+  {
+   "key": "dark heather",
+   "label": "Dark Heather"
+  }
+ ]
+}
