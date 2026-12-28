@@ -4,6 +4,8 @@ Runs in step 11 of Mack's run, in Claude in Chrome. It replaces the Mac's `docs/
 
 **Limits:** at most 10 listing edits a day, counting the shop refresh (step 1c of `docs/shout-chrome-posting.md`). Never touch price, sales, ads, renewals or new listings. Write "n/a" for a number Etsy doesn't show.
 
+**Focus, Dec 29 to Jan 11 (after the owner's SEO question, Dec 28):** use the day's title and tag edits on the big or little sister, brother and cousin listings first. Type the phrase into Etsy search before you use it and pick narrow ones where small shops show on page 1. After 14 days, read that listing's Etsy search visits: if there are none, give it a different main phrase; if there are some, leave the title alone. Don't touch a title again inside its 14 days (the four changed Dec 28 and 4618717339 are next due Jan 11), or we can't tell what worked. Etsy search brought only 3 visits from Nov 29 to Dec 28, so this is the number to move.
+
 ## Every day (Penny)
 
 1. **Stats line.** Shop Manager > Stats: visits today, visits and orders for the last 7 days, and visits from Etsy search, social, direct and ads. Add one row to `hawk/seo-log.md`.
