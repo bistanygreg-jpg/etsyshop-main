@@ -184,3 +184,7 @@
 | Dec 22 | eBay: person-wearing-it photo moved to photo 1 (Shout) | 13 eBay listings | eBay search impressions, click-through (compare Jan 5) | |
 | Dec 14 | 70 | ? | 0 Etsy | $0 | 0 | ? | ? | ? | ? | ? |
 | Dec 21 (Mac-side read quoted on HQ; partial) | 19 | ? | 0 | $0 (Dec 15-21) | ~2 (Penny) | ? | ? (spend not read) | TikTok 369 views / IG reels 24 / FB 25 / Pin 3 (Metricool views, not Etsy visits) | ? | ? |
+| Dec 28 | Titles, text and tags without Santa or Christmas ("Promoted to Big Sister / Big Brother"); Holiday cleared (Penny) | 4609447926, 4615009470, 4634961732, 4634961808, 4617297514, 4645778550 | Etsy search (promoted to big sister / big brother); judge Jan 11 | |
+| Dec 28 | Titles now open with "Matching Couple Shirts" (Penny, Reach's read); Date Night Co-Chair and the Society tee stay as they are to compare | 4638742319, 4644907845 | Etsy search (matching couple shirts); read views Jan 11 | |
+| Dec 28 | Tag "february 14 gift" to "valentines day gift" (Penny) | 4649044161 | Etsy search; Jan 11 | |
+| Dec 28 | New listing gate: Holiday Valentine's Day, Graphic, production partner and AI box (Penny) | 4650424994 | Etsy search filters | |

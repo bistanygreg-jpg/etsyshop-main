@@ -1637,3 +1637,13 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Bestseller read 100/100 on HQ. Badges of 20: scavenger hunt clues 12 (11 are Christmas), big brother toddler shirts 8, book club sweatshirts 7, big sister 5, basketball coach gifts 5.
 - TikTok Creative Center: the Top Products page now redirects to its home page, and signed out only the top 3 hashtags per category show. Mostly Christmas, nothing to use.
 - For Penny and Bob: the Big Sister toddler tee and the Big Brother toddler sweatshirt still say "Promoted by Santa" in their titles.
+
+## Dec 28, 2026 (Penny and Tally, Mack's daily run, second pass)
+- **Orders:** none new on Etsy (0 open) or eBay (only the known tee, shipped, carrier scan Dec 23).
+- **Santa off the text of 6 listings** (4609447926, 4615009470, 4634961732, 4634961808, 4617297514, 4645778550): title, text, tags, Holiday cleared, checked after saving, same text saved in Printify. The two Big Brother tees and the Big Sister poster already matched.
+- No photo on the 6 says Santa. The videos on 4609447926, 4615009470 and 4617297514 still do, until today's Mac uploads.
+- **Keeper crewneck 4650424994:** prices, 13 tags and materials right; Holiday, Graphic, partner and AI box added; one listing, no duplicate.
+- Reach's changes: new titles on 4638742319 and 4644907845, tag on 4649044161. That makes 10 listing edits, the day's limit.
+- AI box: 66 of 90 done, 24 left.
+- **Carried to Dec 29:** one tag test on the Big Sister poster ("announcement sign"); link the two Love Letter crewnecks to each other; buyer phrases and Insights; the full audit.
+- **Open:** `CLAUDE.md` still says not to republish the two Big Brother tees and the poster with text. That hold is over (`listings/printify/log.md`). Penny did not edit `CLAUDE.md`, because an agent's request is not enough to change it.
