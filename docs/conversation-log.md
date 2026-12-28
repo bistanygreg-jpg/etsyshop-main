@@ -4,6 +4,13 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-28: Snack crewneck commercial (owner thread)
+
+- Owner asked for a video that looks like a real commercial. Built `social/reels-v2/snackad/` (13.4 s) from three Grok clips he made with our prompts, plus the real print, the cb-2 voice and music. Owner: "Love it".
+- It replaces the cartoon `snackcrew` video on TikTok, Sat Jan 2, 7 PM. It still waits for the Dec 30 listing number and $28.99. Nothing posted.
+- **What worked:** ask Grok for a blank garment, place the real print file on the still, then animate that still. The lettering stayed right in every still checked.
+- Compared the Video Creation Skills plugin with our own pipeline on the same script: ours stays the default for TikTok.
+
 ## 2026-12-27: Shout, weekly plan Dec 28 to Jan 4 (Mack's 1:12 PM run)
 
 - **Plan:** `social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md`, with exact rows and captions for Muse. Most of the week was already planned; this swaps two rows (Love Letter crewneck pair on Dec 29, Black Lab Mama on Jan 1) and adds Winter Rules, Morning Walk, Snack crewneck, a Book Swap ZOOM IN and the Big Brother acorn tee.
