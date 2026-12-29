@@ -1738,3 +1738,12 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Photo-timing line on 6 sibling sweatshirts, the Love Letter crewnecks linked to each other, "announcement sign" on the Big Sister poster, AI box on 23 more (90 of 91).
 - Insights: "promoted to big cousin", "big cousin shirt" and two more cousin phrases have Etsy's top conversion label and fewer listings. "State float project" peaks in April and May, small.
 - Open: the kids tees point to a size chart that isn't in the photos (Bob). Full audit moved to Dec 30.
+
+## Dec 29, 2026 (Mack, early run at 9:58 AM, asked for by the owner)
+- All Tuesday steps ran. 0 new orders; $128.55 of $1,000; 34 Etsy visits in 7 days, 1 from Etsy search.
+- Live: Big Brother acorn tee 4651075880, $19.99. Owner's yes: the 6 sibling tees are front print only, toddler $19.99, kids $16.99. New photos and videos are on all 7 and on sweatshirt 4645778550, checked after a reload.
+- Built: Big Sister flower tee for Dec 30, humor TikTok for Dec 30, 7 PM, `lookout` rebuilt for Jan 7.
+- Milo: R-1229 done, P-1229 partly. The task list did not open for Milo (a safety check on the fetch), and Instagram is signed out there.
+- Owner's yes to a two-week TikTok test, 3 a day: `social/tiktok-3-a-day-test.md`.
+- Printify billing name and city corrected on Dec 28 with the owner's yes.
+- Open: size chart photo for the 3 kids tees (Bob, then upload), Printify request on eBay (tell the owner Dec 30), Mixtape sign-in.

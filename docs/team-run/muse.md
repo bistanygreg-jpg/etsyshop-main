@@ -13,7 +13,7 @@ What we do is keep Muse's list, `docs/muse-tasks.md`, correct, with posts at lea
    - Shout's Sunday plan and the campaign files under `social/`
    - what Bob published, if it is live and has photos
    - what Hawk or the run log says worked
-   - for TikTok: every video Reel marked READY TO POST in the current `social/TIKTOK_*` pack, at most 2 a day, with the full video link and the exact caption in the row. Leave out anything on hold, and check the price the video shows against the live listing.
+   - for TikTok: every video Reel marked READY TO POST in the current `social/TIKTOK_*` pack, at most 2 a day (3 a day during the owner's test, `social/tiktok-3-a-day-test.md`), with the full video link and the exact caption in the row. Leave out anything on hold, and check the price the video shows against the live listing.
 4. Every row needs the date, time, network, product, image path in this repo, and where the exact caption is. Check that the image exists, the listing is live, and the price matches `CLAUDE.md`. No Christmas products after Dec 25.
 5. If nothing new is ready, add an "Ideas for Muse" row with the product and the angle, so Muse drafts it for the owner's OK.
 6. Update the **"Research (Milo)"** section from Reach's report in this run: tomorrow's subject, plus at most 2 follow-up questions Reach wants answered. Keep the standing rules there. Ideas Reach has parked or rejected go on its "Don't re-pitch" line, so Milo stops re-pitching them.

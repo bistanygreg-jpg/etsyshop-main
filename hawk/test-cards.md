@@ -39,6 +39,7 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Result:** open. No new eBay order as of Dec 28; earlier: no new eBay order as of Dec 23 (Tally); the only sale is the Dec 13 one in the baseline.
 
 ## Waiting for a slot
+- **TikTok, 3 a day (owner's yes, Dec 29; runs next to the others at the owner's wish):** planned Jan 4 to 17, after Milo's T-1229 answer. Lines and baseline: `social/tiktok-3-a-day-test.md`. Hawk scores Jan 11 and Jan 20.
 - **Exception to the 2-test limit (Greg, Dec 26: "Why not both"):** the guest book print and the coach poster both run in January next to the Shoebox Parade Float Kit, so 3 tests are open at once. This one time only; the limit stays 2 for everything else. The wedding thread told Greg it read his words this way; if he corrects it, follow him.
 - **Golf wedding guest book print** (6b30881ebe8c0cf8b305f42c, $39.99 / $49.99): Jan 14 (moved from Jan 7 on Dec 28), only if Printify confirms the paper takes pen and the name fields pass a very-short-names test. **Hawk proposes pass and kill lines before Jan 7.** Known limit: our 4 golf prints had no sales as of Dec 21.
 - **Shoebox Parade Float Kit** (owner approved Dec 22; opens the day it is listed, planned Jan 12 (moved from Jan 5 on Dec 28: sibling listings only through Jan 11, owner)).
