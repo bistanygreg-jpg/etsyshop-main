@@ -33,3 +33,4 @@ Owner ask, Dec 22, 2026: find the questions people ask in different US regions a
 - Trends scores are relative, not search counts. Small states can rank high by chance.
 - An Etsy page read shows about 8 results.
 - Reddit is blocked for our tools. Do not work around it. Private groups are not read.
+- Dec 29: Etsy `/market/` pages refused the fetch tool too. Don't work around it: mark supply "check" and ask Penny for one Insights search.
