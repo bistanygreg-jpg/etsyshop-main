@@ -1695,3 +1695,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - 10:41 PM: the shop's first two Etsy reviews arrived, 5 stars each, on 4617297824 and 4618717339 (seen on the public pages; shipping scored 4). The buyer's photo shows children, so never save it in this repo or use it on social, pins or listing photos without the buyer's yes. The shirts in it have the old Santa wording.
 - 10:49 PM: thank-you sent to that buyer, asking to share the photo (owner: "Yes. Send away"). The buyer wrote that they liked seeing real product images instead of AI-only ones: keep Printify's product photos, not AI scenes, on the sibling listings.
 - 11:00 PM: owner said "Lock it in": no AI scenes on sibling listings, recorded in `CLAUDE.md`, `docs/mack-daily-run.md` and `design/photo-pack/README.md`.
+
+## Dec 29, 2026 (Shout, Mack's run, first pass, 10:00 AM)
+- Pinterest: 10 scheduled pins checked against the lists (8 PM daily Dec 29 to Jan 4; noon Dec 30, Dec 31, Jan 2), none doubled. 12 saves, no messages, no warnings.
+- Etsy dashboard: yesterday 20 views, 6 visits; last 7 days 61 views, 34 visits, 0 orders.
+- Sibling prices on Etsy (first 20 organic, ours left out): embroidered big sister sweatshirts median about $25; toddler big brother sweatshirts $17.90 (ours $29.99); big sister shirts $12.40 (ours $26.99, the highest of the 20). Full read: HQ feed `2026-12-29-shout-bestsellers`.
+- Some Instagram posts (link-in-bio captions, hashtags) also show as pins on our Pinterest profile, probably from the Instagram link. Not in the scheduled list, so not checked there.
