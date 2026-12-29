@@ -1688,3 +1688,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Uploads done the same evening for 4618717339, 4617297824 and 4613415513. The four pins wait for the owner's yes.
 - Owner asked how old the 174 reviews on competitor listing 1805585043 are: Nov 11, 2024 to Dec 18, 2026; 6 from Sep to Dec 2026 against 69 in the same months of 2025; Jan and Feb brought 27 (2025) and 21 (2026).
 - Owner asked whether we keep refreshing SEO. We do: Penny's daily upkeep, up to 10 edits a day (`docs/team-run/etsy-search.md`). Added a sibling-first focus and a 14-day "no search visits, new phrase" rule. First pin moved to tonight ("Why not now").
+
+## Dec 28, 2026 (owner thread "Make commercials for our products", 8:30 PM)
+- Owner: "Go" on three 11-second commercials for TikTok at 7 PM: Black Lab Mama tee (Mon Jan 4), Winter Rules crewneck (Tue Jan 5), Love Letter crewneck (Wed Jan 6). Rows added to Milo's TikTok table and `social/TIKTOK_reels-v2_pack.md`; videos in `social/reels-v2/labad`, `golfad` and `letterad`.
+- The lab ad opens on the owner's new clip of the muddy lab sitting. The first walking shot was dropped because its paw prints didn't match the dog's steps.
