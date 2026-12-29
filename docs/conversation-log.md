@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-29: Custom face tube people, pair and group mock-ups
+
+- Owner chose eBay and Etsy only (eBay first, no Facebook Marketplace). Research and drafts only: nothing is listed, ordered or paid for.
+- Owner liked all of the pair and group ideas, so all 11 were drawn as cartoon mock-ups with made-up faces: `design/tube-people/mockups/` (rebuild with `python3 design/tube-people/build.py`).
+- Working prices for a pair of 5.5 ft tubes: $257.99 on eBay, $240.99 on Etsy, only if the supplier's cartoon art is free. Still open: that art cost, and the owner's OK to list.
+
 ## 2026-12-27: Custom-face tube people priced (owner's ask)
 
 - **Answer: not now.** A custom mini (2.5 ft) lands at about $73 and needs $104.99 for our 20% margin; buyers can get it from the maker for $73. Full-size custom face lands at about $502. Details: `research/custom-face-tube-people-2026-12-27.md`.
