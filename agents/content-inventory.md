@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-12-28 (newest entries at the bottom).
+Last checked: 2026-12-29 (newest entries at the bottom).
 
 ## By product
 
@@ -392,3 +392,12 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Next pin:** Jan 5, `love-letter_desk.jpg` (print text checked against the real back render), ready in `docs/uploads-2026-12-28.md`.
 - **To redo:** Easter pin (old pages; listing now Jan 4) and Tooth Fairy pin (no separate listing any more).
 - New worn kits: `winter-rules-crew/` (live), `love-letter-keeper-crew/` (due Dec 28), `snack-crew/` (due Dec 30). Promote the last two only once live; `-etsy.mp4` for Etsy, `-worn.mp4` for social.
+
+## Dec 29 (Archie)
+- Dropbox: nothing new (newest file Dec 5); `shirts-and-posters/` still empty. Metricool Dec 27 to Jan 12: nothing scheduled.
+- **Went out Dec 27 and 28 (Metricool):** Pinterest: NYE kit, big sister flower sweatshirt, golf print. Facebook: Group Chat, NYE kit, golf humor. Instagram: Black Lab Dad, NYE kit, Winter Rules.
+- **Golf humor, Facebook Dec 28:** the caption that ran ("Dad's resolution lasted one round") is not the one in `social/humor-pins/HUMOR_pins_job.md`. Harmless. The picture was not checked.
+- **TikTok:** Metricool shows only the Dec 26 video. Milo's read is the one to use (all public, 0 or 1 view).
+- **Ready today:** Big Brother acorn tee pack, `listings/photo-pack/toddler-tee-big-brother-oak/` (10 photos, video). Hero checked: large front print, on-model, no AI scene. Don't use `listings/worn-kit/big-brother-oak/`.
+- **On hold until live:** `snack-crew/` and `snackad` (Jan 17), `kitchen-crew/` (Jan 18). `lookout` needs its back-print shot rebuilt.
+- **Gaps:** no TikTok for Sat Jan 2, 7 PM (snack video held). No pins after Jan 5. The Easter pin needs new images before Jan 16.

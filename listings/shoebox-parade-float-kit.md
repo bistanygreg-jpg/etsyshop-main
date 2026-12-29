@@ -1,6 +1,6 @@
 # Shoebox Parade Float Kit (printable, fillable): listing copy
 
-**Owner approved Dec 22, 2026:** one exception to "no new printables until one sells". **List Tue Jan 5, 2027; no later than Jan 10.** It takes that day's one listing slot ($0.20).
+**Owner approved Dec 22, 2026:** one exception to "no new printables until one sells". **List Tue Jan 12, 2027 (moved from Jan 5 by the sibling block, owner, Dec 28).** It takes that day's one listing slot ($0.20).
 **Price:** $4.99 (direct match $4.73, Christmas float kit $4.61, read Dec 22). **Type:** digital download, quantity 999. **Files:** `Shoebox-Parade-Float-Kit-US-Letter.pdf` and `Shoebox-Parade-Float-Kit-A4.pdf` (sellable, never in this repo; in the project's shared folder and the Mac's project-export folder). Source: `design/printables/shoebox-float/` (`python3 build.py <outdir>`, then the three `float3d.js` renders, then `node photos.js <outdir> <photo dir>`; commands are at the top of each file).
 **Photos in order:** `listings/shoebox-float-photos/01.jpg` to `06.jpg` (redesigned Dec 22; photos 1, 3 and 4 are digital renders made from the kit pages and say so).
 **Wording limits:** no krewe names. No "Fiesta San Antonio", Fiesta logo or medal wording. "Fiesta colors" is not used either.

@@ -1,6 +1,6 @@
 # Easter Egg Hunt Clues (printable, fillable): listing copy (Penny, Dec 11 backlog sprint)
 
-**Price:** $4.99 (single printables run ~$2–4, kits $3–9; ours has 6 pages incl. blank clues, tracker, bunny note and certificate). **Type:** digital download, quantity 999. **List:** Mon Jan 4, 2027 (moved up from Jan 18, Mack Dec 27). **Files:** `Easter-Egg-Hunt-Clues-US-Letter.pdf` and `Easter-Egg-Hunt-Clues-A4.pdf` (sellable, never in this repo; rebuilt Dec 27 with a clue 12 fix, in `/mnt/project-files/bob/easter-clues/`; do not use the Dec 11 copies). Source: `design/printables/egg-hunt/` (`python3 build.py <outdir>`). **First photo:** `listings/images/easter-egg-hunt-clues_first-photo.jpg`.
+**Price:** $4.99 (single printables run ~$2–4, kits $3–9; ours has 6 pages incl. blank clues, tracker, bunny note and certificate). **Type:** digital download, quantity 999. **List:** Sat Jan 16, 2027 (moved from Jan 4 by the sibling block, owner, Dec 28). **Files:** `Easter-Egg-Hunt-Clues-US-Letter.pdf` and `Easter-Egg-Hunt-Clues-A4.pdf` (sellable, never in this repo; rebuilt Dec 27 with a clue 12 fix, in `/mnt/project-files/bob/easter-clues/`; do not use the Dec 11 copies). Source: `design/printables/egg-hunt/` (`python3 build.py <outdir>`). **First photo:** `listings/images/easter-egg-hunt-clues_first-photo.jpg`.
 Cross-sell: Egg Hunt Committee kids tee (Printify draft 6b1b6243c72db32beb0fce22).
 
 ## Title (126 chars)

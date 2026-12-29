@@ -305,6 +305,8 @@ Mack: Bob lists Printify 6b315b5778a1624730027fa8 on Wed Dec 30. Put the listing
 |---|---|---|---|
 | Sat Jan 2, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/snackad/snackad-tiktok.mp4 | Funny mom sweatshirt for anyone who just wanted one hot coffee. ☕ The snack department is closed, and there are no refunds on crumbs. The Department of Snack Distribution crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people and voice. #momhumor #momlife #toddlermom #funnymomsweatshirt #momtok | Only once the listing is live at $28.99: Etsy listing [NUMBER, live Dec 30] shows $28.99. If not, don't post |
 
+**ON HOLD (Dec 29): the crewneck now goes live Jan 17, so nothing posts Jan 2. New date after it is live.**
+
 **Changed Dec 28 (owner: "Love it"):** the row above now posts the new commercial, `snackad/snackad-tiktok.mp4` (13.4 s, cover `snackad-cover.jpg`, notes in `snackad/README.md`), not the cartoon. Everything else in this section still applies: listing number, $28.99, Milo posts, AI-generated label on.
 
 **Gate, snackad:** 1 she lifts the coffee, line on screen from the start ✓ · 2 moment first; the print shows at 5.9 s, later than the 3 to 4 s rule ✗ (the joke needs the bowl first) · 3 cb-2 voice, captions ✓ · 4 "funny mom sweatshirt" on screen at 0 s and first in the caption, spoken only in the last line ✗ · 5 no freeze of 0.7 s or more ✓ · 6 13.4 s and no loop ✗ · 7 one next step: Etsy ✓ · 8 AI lines, price as in Printify, no sale ✓. **5/8, posted on the owner's OK** as a test of a filmed-style ad. Read at 48 h, Mon Jan 4, 7 PM, against the cartoon videos.

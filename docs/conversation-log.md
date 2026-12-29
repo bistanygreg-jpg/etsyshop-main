@@ -1701,3 +1701,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Etsy dashboard: yesterday 20 views, 6 visits; last 7 days 61 views, 34 visits, 0 orders.
 - Sibling prices on Etsy (first 20 organic, ours left out): embroidered big sister sweatshirts median about $25; toddler big brother sweatshirts $17.90 (ours $29.99); big sister shirts $12.40 (ours $26.99, the highest of the 20). Full read: HQ feed `2026-12-29-shout-bestsellers`.
 - Some Instagram posts (link-in-bio captions, hashtags) also show as pins on our Pinterest profile, probably from the Instagram link. Not in the scheduled list, so not checked there.
+
+## Dec 29, 2026 (Archie, Mack's run)
+- `CLAUDE.md` now matches `docs/mack-daily-run.md`: acorn tee Dec 29 ($19.99, front print), float kit Jan 12, Classroom Card Jan 13, Easter clues Jan 16, Snack crewneck Jan 17, Kitchen Rules Jan 18, Book Swap tee Jan 19, Egg Hunt tee Jan 20. The old "publish in January" notes for the Date Night pair and Hundred Day Club are gone; both are live.
+- Same dates fixed in `listings/etsy-upload-queue.md`, `listings/easter-egg-hunt-clues.md` and `listings/shoebox-parade-float-kit.md`. The Jan 2 snack video in `social/TIKTOK_reels-v2_pack.md` is on hold.
+- Posts of Dec 27 and 28 went out on Pinterest, Facebook and Instagram. Dropbox and the Metricool calendar have nothing new.
