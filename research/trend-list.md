@@ -117,7 +117,7 @@ Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100t
 | T44 | **(built Dec 24: 6b2d30683f838ad54408f1ed)** **Love Letter Society crewneck**, front print only: envelope, LOVE LETTER society, "Members since February 14" | Gildan 18000 | Jan–Feb | Reach pick Dec 24, for Dec 26. No Keeper crewneck until this one gets a favorite or an order |
 
 ## Dec 29 (Reach)
-Unbuilt, best first: T39 Big Sister flower tee (Bob, today) · T45 · T40 Big Cousin tee · T46 · T42 golf grandpa (by April) · T19 Dirt Therapy Society (spring) · T41 black lab dad (May) · T22 S'mores Supervisor (summer).
+Unbuilt, best first: ~~T39 Big Sister flower tee~~ (built Dec 29, 6b33d136dc7b484d1d09a120) · T45 · T40 Big Cousin tee · T46 · T42 golf grandpa (by April) · T19 Dirt Therapy Society (spring) · T41 black lab dad (May) · T22 S'mores Supervisor (summer).
 
 | ID | Idea | Product | Season | Why |
 |---|---|---|---|---|

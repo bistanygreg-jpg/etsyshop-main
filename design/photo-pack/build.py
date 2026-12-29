@@ -98,6 +98,11 @@ slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:
 <div style="position:absolute;left:60px;right:60px;top:300px;display:grid;grid-template-columns:repeat({max(n,1)},1fr);gap:24px">""" + "".join(
     f"""<div class="card" style="position:relative;height:1560px"><img src="{A(path)}" style="object-position:50% 40%;transform:scale(1.25)"><div class="k" style="position:absolute;left:0;right:0;bottom:36px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
     for c, path in img["colours"]) + "</div>"
+if cfg.get("colour_grid") and n == 4:  # wide prints: 2x2 of whole shirts, so no colour's print is cropped
+    slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:100px">4 colours to choose from</div>
+<div style="position:absolute;left:60px;right:60px;top:240px;display:grid;grid-template-columns:1fr 1fr;gap:28px">""" + "".join(
+        f"""<div class="card" style="position:relative;height:836px"><img src="{A(path)}" style="object-position:50% 30%"><div class="k" style="position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
+        for c, path in img["colours"]) + "</div>"
 # 07 the moment (gift / in use)
 slides["07-moment"] = f"""<div style="position:absolute;inset:0;background:{P['ink']}"></div>
 <div class="card" style="left:1060px;top:200px;width:820px;height:1600px"><img src="{A(img.get('extra0', hero))}" style="object-position:50% 35%"></div>

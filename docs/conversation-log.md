@@ -1713,3 +1713,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Spare suppliers for eBay: Dimona Tee for the crewneck ($19.98, 3XL $68.99), Printify Choice for a quarter-zip (cost not shown). No other toddler crewneck in the catalog.
 - Weekly brief 8: `research/2026-12-29_weekly-brief.md`, with the 10-best-sellers teardown, five open groups and the three pitches. Milo's R-1226 to R-1229, T-1224 and P-1229 handled; the coach poster stays Jan 15.
 - Use-case finder, first run (school and classroom): `research/regional/2026-12-29.md`. Best find: "state float project", searched late March to May, strongest in California; the float kit fits with new wording. Google Trends worked in Chrome; Etsy market pages refused the fetch tool, so supply there is unchecked.
+
+## Dec 29, 2026 (Bob, Mack's run)
+- Published the Big Brother acorn toddler tee: https://www.etsy.com/listing/4651075880 ($19.99, front print only). The one listing of the day.
+- Built the matching Big Sister flower tee for Dec 30 (6b33d136dc7b484d1d09a120, $19.99, unpublished) with photos and video. Printify has no girl model for this shirt, so the photos show the shirt only.
+- Built the front-only photo set for the Big Brother toddler sweatshirt 4645778550. Two upload rows are open in `docs/uploads-2026-12-29.md` (5 and 6).
+- Costs without a back print: toddler tee $11.02, kids tee $7.36. No live tee was changed.

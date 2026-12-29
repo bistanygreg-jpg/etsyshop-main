@@ -194,3 +194,4 @@
 | Dec 28 | Santa off print, title, text and tags; prices unchanged (owner: "not urgent enough", moved up from Dec 30) | 4617297824, 4613415513, 4615009290, 4615800114 | Etsy search (promoted to big sister / brother / cousin), conversion; judge Jan 11 | |
 | Dec 28 | Four sibling pins with Etsy links: one live Dec 28, then noon ET Dec 30, Dec 31 and Jan 2 (owner's yes) | 4648470200, 4618717339, 4645778550, 4617297824 | Pinterest visits (0 in the last 30 days); read Jan 11 | |
 | Dec 28 (evening) | First two Etsy reviews, both 5 stars (shipping 4), a few hours after the review request | 4617297824, 4618717339 | Conversion on the sibling listings; read Jan 11 | |
+| Dec 29 | New listing: Big Brother acorn toddler tee, large front print, plain back, $19.99, "2T to 5T" in the first line | 4651075880 | Etsy search (big brother shirt toddler); views, favorites, orders Jan 11 and 18 | |
