@@ -402,3 +402,7 @@ Phrase-checked Dec 11, no exact matches. Suggested publish slots: Group Chat and
 - API note: to remove a print, leave its placeholder out. An empty `images` list is refused (error 8150).
 - New packs, `listings/photo-pack/<name>-front/`, are rows 7 to 12 of `docs/uploads-2026-12-29.md`. The old packs without `-front` show the back print: don't use them. Kids tees have no Printify size chart photo; their text says "check the size chart in the photos" (Penny).
 - New cameras found for the kids tee: 108626 girl, 109406 flat front (`design/photo-pack/README.md`).
+
+## Dec 29, 2026 (Penny, second pass): text only, Etsy and Printify match
+- Description, published with description only: 6af7539aa332cec9310c808c, 6b29a82057aea9a39806bfc4, 6b2b248af9de63237b0db7e0, 6af9f6a8536c7c3c520f2ee7, 6af35f88fa34d65eed0a34b3, 6af4b0ac2860e15a5b003c73, 6b2d30683f838ad54408f1ed, 6b30093d0fefbf347206c1c0. Title, tags and description: 6b2abec41902acb66406b9e2. Tags only: 6b176995bf0682d7a00a59ae. Prints, variants and prices compared before and after: unchanged. Originals: `/mnt/project-files/penny/2026-12-29/`.
+- Titles, tags and descriptions of 17 sibling and Valentine listings compared with Etsy before the edits: all the same.

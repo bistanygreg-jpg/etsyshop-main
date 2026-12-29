@@ -26,6 +26,8 @@ WHAT'S INSIDE (13 pages, 47 paper pieces, US Letter and A4, fillable PDF):
 • One-evening plan with six steps and 12 theme ideas
 • "About my float" card for class
 
+Also works for a state float project or a book parade: use the color-your-own sign, band and skirt, plus the wheels.
+
 HOW IT WORKS: open the PDF in free Adobe Acrobat Reader, click a dashed line and type, then print at 100%. You can also print it blank and write by hand. Cardstock works best.
 
 GOOD TO KNOW

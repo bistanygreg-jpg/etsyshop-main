@@ -1729,3 +1729,12 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 29, 2026 (Bob, Mack's run, second job)
 - The owner chose "Yes, front print only" for 6 sibling tees. All six are live without the back print: toddler $19.99 (cost $11.02), kids $16.99 (cost $7.36). Checked on Etsy.
 - New photos and videos are built; until rows 7 to 12 of `docs/uploads-2026-12-29.md` are uploaded, the listings still show the old back print.
+
+## Dec 29, 2026 (Penny and Tally, Mack's run, second pass)
+- No new orders on Etsy or eBay. Etsy, last 7 days: 34 visits, 1 from search, 0 orders.
+- Acorn tee 4651075880 finished: production partner, AI box, Graphic, shorter title. The shop has no sections, so it has none, like the others.
+- The 6 front-only tees: text and tags clean, but 4613415513 still had Christmas in its Holiday field. So did three sweatshirts (4617297824, 4615009290, 4615800114). All four cleared.
+- The page addresses still say "santa" on the front-only tees. The acorn tee's address also kept its old wording after today's title change, so an address doesn't follow a new title right away.
+- Photo-timing line on 6 sibling sweatshirts, the Love Letter crewnecks linked to each other, "announcement sign" on the Big Sister poster, AI box on 23 more (90 of 91).
+- Insights: "promoted to big cousin", "big cousin shirt" and two more cousin phrases have Etsy's top conversion label and fewer listings. "State float project" peaks in April and May, small.
+- Open: the kids tees point to a size chart that isn't in the photos (Bob). Full audit moved to Dec 30.

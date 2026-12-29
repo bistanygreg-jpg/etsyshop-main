@@ -68,10 +68,11 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Jan 19 | Moved from Jan 2. Publish the Book Swap Society tee 6b1b62297e66e086610d8b18 as the one listing, after a stock check (Reach, Dec 28) | Bob |
 | Jan 20 | Moved from Jan 3. Publish the Egg Hunt kids tee 6b1b6243c72db32beb0fce22 only if its print was moved to the front first; otherwise no listing (Reach, Dec 28) | Bob |
 | Jan 16 | Moved from Jan 4. List Easter Egg Hunt Clues (moved up from Jan 18 on Dec 27, Reach's evidence in `research/daily/2026-12-27.md`; one $0.20 fee). Files: `/mnt/project-files/bob/easter-clues/`, never the Dec 11 copies, never in the repo. Needs the Mac session for the upload | Bob, Penny, Mack |
-| Dec 29 | Tick the AI generator box on the last 24 listings (66 of 90 done; order in `listings/ai-generator-box-progress.md`), and Hundred Day Club after Jan 6 | Penny |
-| Dec 29 | Carried over: "announcement sign" tag test on poster 4634962026, link the two Love Letter crewnecks, buyer phrases and Insights, full audit | Penny |
+| After Jan 6 | Tick the AI generator box on Hundred Day Club 4646399068, the only one left (90 of 91 done Dec 29) | Penny |
+| Dec 30 | Full listing audit (moved from Dec 29), and the photo-timing line on the last two sibling sweatshirts, 4617297514 and 4639971342. Change 4639971342 in the Etsy editor, with its Printify text to match; never touch its print areas. The rest of the Dec 29 list is done | Penny |
+| Before the next sibling photo upload | **The three kids tees say "check the size chart in the photos", but their size photo has no measurements** (only "XS to XL, between sizes? size up"). Bob: make a real chart photo from the shirt maker's sizes (Gildan 5000B) for 4609448036, 4615009470 and 4613415513 | Bob, Mack |
 | Dec 29 (done) | Photos and videos are live on 4645778550, 4651075880 and the 6 front-only sibling tees. Printify republishes of these use `images: false` | Mack |
-| Dec 29 | Recheck the delivery date shown on Black Lab Mama 4622869328 (it read Dec 31-Jan 7 after the Dec 26 shipping change) | Penny |
+| Dec 29 (done) | Black Lab Mama 4622869328 shows Jan 4 to 13 | Penny |
 | Daily from Dec 27 until answered | Read Printify Help > My Requests (signed in on the Mac) for the answer about Fulfill Engine products on eBay. Then finish the two sweatshirts (`docs/team-run/ebay.md`), and check the title of the Big Brother one no longer says Santa. If there is no answer by Dec 30, tell the owner and plan another supplier for the Jan 1 crewnecks and quarter-zips. Never use Printify's chat: starting it accepts recording terms | Penny |
 | Dec 30 | Hundred Day Club 4646399068: read version A's views, favourites and orders, then swap in version B (`listings/hundred-day-club.md`) | Penny |
 | Dec 31 | Final count against the $1,000 goal, and targets to propose for January | Hawk |
