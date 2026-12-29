@@ -1694,3 +1694,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - The lab ad opens on the owner's new clip of the muddy lab sitting. The first walking shot was dropped because its paw prints didn't match the dog's steps.
 - 10:41 PM: the shop's first two Etsy reviews arrived, 5 stars each, on 4617297824 and 4618717339 (seen on the public pages; shipping scored 4). The buyer's photo shows children, so never save it in this repo or use it on social, pins or listing photos without the buyer's yes. The shirts in it have the old Santa wording.
 - 10:49 PM: thank-you sent to that buyer, asking to share the photo (owner: "Yes. Send away"). The buyer wrote that they liked seeing real product images instead of AI-only ones: keep Printify's product photos, not AI scenes, on the sibling listings.
+- 11:00 PM: owner said "Lock it in": no AI scenes on sibling listings, recorded in `CLAUDE.md`, `docs/mack-daily-run.md` and `design/photo-pack/README.md`.
