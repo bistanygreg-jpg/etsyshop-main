@@ -315,9 +315,19 @@ Mack: Bob lists Printify 6b315b5778a1624730027fa8 on Wed Dec 30. Put the listing
 
 **Gate, snackcrew:** 1 "The snack department is closed." readable, bowl sliding and sign swinging from frame 1 ✓ · 2 the empty bowl first, sweatshirt from 1.9 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "funny mom sweatshirt" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 7 frames (0.23 s) ✓ · 6 9.0 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no sale ✓ → **8/8**. All 270 frames viewed.
 
-## Slots held: Mon Jan 4, Tue Jan 5 and Wed Jan 6, 7 PM
+## Dec 28 build: three commercials for Mon Jan 4, Tue Jan 5 and Wed Jan 6, 7 PM, READY TO POST
 
-Left free for three commercials (Black Lab Mama, Love Letter, Winter Rules) that wait for the owner's go. Schedule nothing there, these included, until that go is written in this file.
+Owner, Dec 28: "Go". All three listings are live at $28.99 in Printify (checked Dec 28). The rows are already in the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, Milo posts, AI-generated label on. These are videos of live products, so the sibling-only rule for new Etsy listings doesn't affect them.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Mon Jan 4, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/labad/labad-tiktok.mp4 | Black lab mom gift, for the one who just mopped. 🐾 Muddy paws, full heart. The Black Lab Mama tee, big print on the back, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people, dog and voice. #blacklab #blacklabmom #labradorretriever #dogmom #dogmomgift | Etsy listing 4622869328 shows $28.99. If not, don't post |
+| Tue Jan 5, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/golfad/golfad-tiktok.mp4 | Golf gift for dad, the one with no off season. ⛳ The course is closed. The living room isn't. The Winter Rules Society crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people and voice. #golf #golfhumor #golfdad #golfgifts #golfsweatshirt | Etsy listing 4649665973 shows $28.99. If not, don't post |
+| Wed Jan 6, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/letterad/letterad-tiktok.mp4 | Valentine sweatshirt for the one who still writes it down. 💌 Everyone else sends a heart emoji. The Love Letter Society crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people and voice. #valentinesday #valentinesweatshirt #loveletters #galentines #valentinesgift | Etsy listing 4649044161 shows $28.99. If not, don't post |
+
+- About 11 s each. Covers `<name>-cover.jpg`, contact sheets `<name>-contact.jpg`, how they were made: `labad/README.md`.
+
+**Gate, all three:** 1 action and the search phrase on screen from the start ✓ · 2 moment first, product by 3.3 to 3.5 s ✓ · 3 cb-2 voice, captions ✓ · 4 search phrase on screen at 0 s, spoken first and first in the caption ✓ · 5 no freeze of 0.7 s or more ✓ · 6 10.9 to 11.2 s, but the end card doesn't lead back into the first frame ✗ · 7 one next step: Etsy ✓ · 8 AI lines, price as in Printify, no sale ✓ → **7/8 each**. Checked in still frames and sound levels only; posted on the owner's "Go". Read each at 48 h against `snackad` and the cartoon videos.
 
 ## Dec 28 build (Reel): Big Brother acorn tee for Thu Jan 7, 7 PM, READY TO POST only once the listing is live at $26.99
 
