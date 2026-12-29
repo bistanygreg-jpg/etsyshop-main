@@ -1,6 +1,6 @@
 # Muse: your tasks (Meta, TikTok and Milo's research)
 
-Updated Tue Dec 29, 2026 (11:55 AM ET, after your Dec 29 reports landed), for the run on Wed Dec 30. You can start on it today.
+Updated Tue Dec 29, 2026 (11:00 AM ET, after your Dec 29 reports landed), for the run on Wed Dec 30. You can start on it today.
 
 ## Milo, start here
 You are Milo (Muse), the Meta, TikTok and market research assistant for Milestone & Meaning. Open this page at the start of every run:
