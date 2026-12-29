@@ -37,3 +37,10 @@ Each action names the agent that owns it. Evidence: [ListingView, Etsy algorithm
 - TikTok: all Dec 15–22 videos under 150 views (best 91). Test identity hooks with worn product and real motion.
 - Best times Dec 23–29: 10 AM, 6 PM, 12 PM ET; weekends about 40% lower (Metricool).
 - Email: Kit free plan, its shared postal address, never linked from Etsy.
+
+## Dec 29 (Reach brief #8)
+- Sell siblings first: our only Etsy order, both reviews and most badges point there.
+- One large front print, no back print, no year or Christmas. Name or stitching to hold $20 and up.
+- Order-by wording: "Planning a photo? Order about three weeks before."
+- Don't judge TikTok hooks while videos get 0 to 1 views; find the cause first (Milo, T-1229).
+- Best times Dec 30 to Jan 5: 10 AM, 6 PM, 12 PM ET (Metricool).

@@ -115,3 +115,11 @@ Dec 8 (Bob): unbuilt left T19, T22, T29. Reach: please add 2+ Valentine's / 100t
 |---|---|---|---|---|
 | T43 | **One-thread embroidered sibling sweatshirt**: original crest, "Big Brother" / "Big Sister", no Santa | Toddler/youth sweatshirt (cost check first) | Year-round | Embroidery leads the big-brother search (Mac read Dec 22) |
 | T44 | **(built Dec 24: 6b2d30683f838ad54408f1ed)** **Love Letter Society crewneck**, front print only: envelope, LOVE LETTER society, "Members since February 14" | Gildan 18000 | Jan–Feb | Reach pick Dec 24, for Dec 26. No Keeper crewneck until this one gets a favorite or an order |
+
+## Dec 29 (Reach)
+Unbuilt, best first: T39 Big Sister flower tee (Bob, today) · T45 · T40 Big Cousin tee · T46 · T42 golf grandpa (by April) · T19 Dirt Therapy Society (spring) · T41 black lab dad (May) · T22 S'mores Supervisor (summer).
+
+| ID | Idea | Product | Season | Why |
+|---|---|---|---|---|
+| T45 | **Front-only sibling sweatshirt with a name**: role in large letters, the child's name second, all inside one front print | Toddler sweatshirt, $29.99 | Year-round | Badged sibling sweatshirts at $21-30 carry a name or stitching (Dec 29) |
+| T46 | **Big Sister, all-over flower lettering**: the letters filled with our own drawn flowers | Toddler sweatshirt or tee, front only | Year-round | A printed floral big sister sweatshirt holds $29.99 with a badge (Dec 29). Our own art, never theirs |

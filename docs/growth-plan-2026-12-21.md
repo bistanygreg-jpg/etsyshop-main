@@ -24,10 +24,10 @@ We launched on many fronts at once (printables, shirts, golf, eBay, Mixtape) and
 |---|---|---|---|---|
 | 1 | Mac | Post Etsy baseline since Dec 10 (views, visits, favorites, orders, traffic sources incl. the Dec 10 social split) via step 3 | Hawk has it | GO, Dec 21 |
 | 2 | Hawk | Test card template + log the parent-vs-teacher test and the eBay test on it; max 2 open | Cards posted | GO, Dec 23 |
-| 3 | Hawk | Teardown of the 10 best sellers in the lead niche (price, bundle contents, image count, thumbnail, title pattern; price history and review-date velocity). Use Reach's daily 100-product read, `research/market/` | Posted to HQ | GO, Dec 29 |
-| 4 | Reach | Three NSFAG pitches | Posted | GO, Dec 30 |
+| 3 | Hawk | Teardown of the 10 best sellers in the lead niche (price, bundle contents, image count, thumbnail, title pattern; price history and review-date velocity). Use Reach's daily 100-product read, `research/market/` | Posted to HQ | **Done Dec 29** (Reach, `research/2026-12-29_weekly-brief.md` section 3; photo counts, price history and review dates not readable) |
+| 4 | Reach | Three NSFAG pitches | Posted | **Done Dec 29** (weekly brief section 10) |
 | 5 | Hawk | Monday digest: numbers, decisions made, tests open, anything needing a veto (about 15 min for the owner). Adds to `hawk/change-tracker.md` | First digest Dec 21 | GO, every Monday |
-| 6 | Reach | Reaction-based validation: after the teardown, list 5 parent or teacher groups that allow posts and read their price points and questions (read only) | Sheet posted | GO, Dec 29 |
+| 6 | Reach | Reaction-based validation: after the teardown, list 5 parent or teacher groups that allow posts and read their price points and questions (read only) | Sheet posted | **Done Dec 29** (weekly brief section 4) |
 | 7 | Reach | Propose the shop's "unfair advantage" and face/voice of the brand | Posted | GO, Jan 11 |
 | 8 | Reach | Product ladder with prices inside the current range | Posted | GO, Jan 11 |
 | 9 | Hawk | Gate 1 review (below) | Recommendation posted | GO, Jan 18 |

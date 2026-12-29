@@ -1706,3 +1706,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - `CLAUDE.md` now matches `docs/mack-daily-run.md`: acorn tee Dec 29 ($19.99, front print), float kit Jan 12, Classroom Card Jan 13, Easter clues Jan 16, Snack crewneck Jan 17, Kitchen Rules Jan 18, Book Swap tee Jan 19, Egg Hunt tee Jan 20. The old "publish in January" notes for the Date Night pair and Hundred Day Club are gone; both are live.
 - Same dates fixed in `listings/etsy-upload-queue.md`, `listings/easter-egg-hunt-clues.md` and `listings/shoebox-parade-float-kit.md`. The Jan 2 snack video in `social/TIKTOK_reels-v2_pack.md` is on hold.
 - Posts of Dec 27 and 28 went out on Pinterest, Facebook and Instagram. Dropbox and the Metricool calendar have nothing new.
+
+## Dec 29, 2026 (Reach, Mack's run): daily read and weekly brief
+- Daily read: `research/daily/2026-12-29.md`. Acorn tee today, matching Big Sister flower tee for Dec 30 ($19.99), then front-only sweatshirts with a name ($29.99). `research/daily-pick.md` now has the sibling-block dates.
+- Price view: keep $29.99 on sweatshirts (lowest allowed $28.99). Dropping the back print on 6 live sibling tees allows $19.99 toddler and $16.99 kids and earns more per shirt. Recommended; waits for the owner's yes.
+- Spare suppliers for eBay: Dimona Tee for the crewneck ($19.98, 3XL $68.99), Printify Choice for a quarter-zip (cost not shown). No other toddler crewneck in the catalog.
+- Weekly brief 8: `research/2026-12-29_weekly-brief.md`, with the 10-best-sellers teardown, five open groups and the three pitches. Milo's R-1226 to R-1229, T-1224 and P-1229 handled; the coach poster stays Jan 15.

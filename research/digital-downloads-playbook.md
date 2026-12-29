@@ -36,6 +36,7 @@
 | D22 | **HOLIDAY20 and 10 live printables brought no Etsy order** (Dec 15–22), on about 15–19 visits a week. The limit is traffic, not price. (HQ, Dec 22) | High for the fact, medium for the cause | Don't add sales; get found. | Penny / Shout |
 | D23 | **Etsy Ads shows 1 order, $81.98, on $7.40** (Nov 22–Dec 22), matching our only Etsy order. (Ads screen, Dec 22) | Medium (one order) | Keep the small existing budget on in-season items; no increase. | Shout / Hawk |
 | D24 | **Easter clues $2–6, Communion thank-you sets $6–8, tooth fairy files $1–7, leprechaun letters $2.46–4.99**; free versions are common for all. (Web search, Dec 22) | Low–medium | Keep $4.99 Easter and Communion; skip St. Patrick's. | Penny |
+| D25 | **The float kit can serve a second season:** "state float project" is searched late March to May, strongest in California. (Google Trends, Dec 29) | Medium on timing, low on size | One line in the text now; new wording in mid-March. | Penny |
 
 Sources:
 - [Printify: sell digital downloads](https://printify.com/blog/how-to-sell-digital-downloads-on-etsy/)
@@ -56,7 +57,7 @@ Sources:
    - New Year's Eve for kids: peak Dec 20–31; list by Dec 5
    - Valentine's classroom cards: peak late Jan–Feb 13; list by Jan 5
    - 100th day of school: peak mid–late Jan to Feb; list by Jan 5
-   - Easter hunt clues: list by Jan 18 (Easter is Sun Mar 28, 2027)
+   - Easter hunt clues: list by Jan 16 (Easter is Sun Mar 28, 2027)
    - Tooth Fairy: evergreen
 3. **Competitor read, top 5 per product, from web search results only.** Etsy pages are bot-protected, so never scrape them. Record:
    - price
@@ -81,3 +82,4 @@ Sources:
 | Dec 1 | Owner's Etsy action plan (PDF) | Google, not Etsy search, is where our visits come from; the 2 most-viewed listings were both Big Cousin. | Yes: copy rewritten for Google and AI search on all 46 shirts and 3 printables (Dec 1). |
 | Dec 8 | Our own HQ data | The approved $19.99 Complete Bundle was still not on Etsy 3 weeks after approval (Mac check Dec 7). | Lesson: every approved product gets a named owner for the final listing click and a date. Now the Mac's queue item. |
 | Dec 22 | Our own repo | The Dec 15 one-off (January–March lineup) was never written, and nothing flagged it. | Lesson: check one-off items at each weekly brief. |
+| Dec 29 | Our own numbers | No printable was viewed Dec 22-28, the week after the sale ended. | Yes: printables wait for their season; siblings lead until Jan 11. |

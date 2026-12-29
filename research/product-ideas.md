@@ -60,3 +60,12 @@ NYE kids kit: rebuild Dec 3 if the PDF isn't found by Dec 2.
 | One-thread embroidered sibling sweatshirt (T43) | cost check first | Embroidery leads the big-brother search (Mac, Dec 22) | Medium demand, margin unknown |
 
 Printables: no new ones until one sells (board, Dec 13); Easter (Jan 18) and Communion (Feb 22) excepted. Coach and team ideas are scored in the Dec 22 brief, full check by Jan 11. Correction: Easter 2027 is Mar 28, not Apr 4.
+
+## Dec 29 (Reach brief #8)
+| Idea | Price | Why | Confidence |
+|---|---|---|---|
+| Big Sister flower toddler tee (T39, front print only) | $19.99 | Pair for the acorn tee; Dec 30 | Medium |
+| Front-only sibling sweatshirts with a name (T45) | $29.99 | Badged ones at $21-30 have a name or stitching | Medium; confirm cost |
+| Big Cousin tee, front print only (T40) | $19.99 | Year-round cousin wording carries the badges | Medium-low |
+
+Parked: 12 to 18 month sibling sizes (Google completes "big brother shirt" with "18 months"; one parent thread asks for a 12-month size), first birthday outfits, team fundraiser pages.

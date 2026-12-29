@@ -43,3 +43,8 @@
 - Tooth fairy files $1–7. Easter clue sets $2–6, one at $10. Communion thank-you $6–8, invitations $7.50.
 - Leprechaun letters $2.46–4.99. Birthday interview $1–3.
 - Team planner $4.63; coach kit $4.99; award sets $4.40–10; assistant coach shirts $19.99–29.79.
+
+## Dec 29: toddler siblings (Shout's Etsy reads Dec 28-29; costs from Printify)
+- Big brother toddler sweatshirts: median $17.90 ($6.98-30.52). Embroidered big sister sweatshirts: median $25.35, badged $20.99-29.99. Big sister toddler shirts: median $12.40.
+- Printed best sellers cost $8 to $11; stitched or knit ones $18 to $28.
+- Ours: toddler tee $18.14 front and back, $11.02 front only; sweatshirt $28.10 with a second print, $19.89 front only. **The second print costs more than it earns.**

@@ -78,3 +78,10 @@ Rules for P1 (owner, Dec 6): **new listing only, never edit the live Big Sister/
 | 1 | Big Sister acorn crest toddler tee (T39) | $26.99 | pairs with 6b2abec41902acb66406b9e2 |
 | 2 | Front-only Big Sister toddler sweatshirt | $29.99 | pairs with 4645778550 |
 | 3 | Embroidered one-thread sibling sweatshirt (T43) | TBD | check cost and 20% floor first; no sample |
+
+## Reach, Dec 29 (replaces the Dec 22 order; sibling items only through Jan 11)
+| Order | Item | Price | Note |
+|---|---|---|---|
+| 1 | Big Sister flower toddler tee (T39), front print only, no year | $19.99 | pairs with 6b2abec41902acb66406b9e2; publish Dec 30 |
+| 2 | Front-only sweatshirts with a name (T45): Big Sister, Big Brother, Big Cousin | $29.99 | name inside the front print, not the wrist; confirm cost about $19.89; name field tested on the Mac first |
+| 3 | Big Cousin tee, front print only (T40) | $19.99 | if a sweatshirt is not ready |
