@@ -1725,3 +1725,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Built the matching Big Sister flower tee for Dec 30 (6b33d136dc7b484d1d09a120, $19.99, unpublished) with photos and video. Printify has no girl model for this shirt, so the photos show the shirt only.
 - Built the front-only photo set for the Big Brother toddler sweatshirt 4645778550. Two upload rows are open in `docs/uploads-2026-12-29.md` (5 and 6).
 - Costs without a back print: toddler tee $11.02, kids tee $7.36. No live tee was changed.
+
+## Dec 29, 2026 (Bob, Mack's run, second job)
+- The owner chose "Yes, front print only" for 6 sibling tees. All six are live without the back print: toddler $19.99 (cost $11.02), kids $16.99 (cost $7.36). Checked on Etsy.
+- New photos and videos are built; until rows 7 to 12 of `docs/uploads-2026-12-29.md` are uploaded, the listings still show the old back print.
