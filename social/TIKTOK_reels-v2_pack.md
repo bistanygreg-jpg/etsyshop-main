@@ -327,7 +327,7 @@ Owner, Dec 28: "Go". All three listings are live at $28.99 in Printify (checked 
 
 - About 11 s each. Covers `<name>-cover.jpg`, contact sheets `<name>-contact.jpg`, how they were made: `labad/README.md`.
 
-**Gate, all three:** 1 action and the search phrase on screen from the start ✓ · 2 moment first, product by 3.3 to 3.5 s ✓ · 3 cb-2 voice, captions ✓ · 4 search phrase on screen at 0 s, spoken first and first in the caption ✓ · 5 no freeze of 0.7 s or more ✓ · 6 10.9 to 11.2 s, but the end card doesn't lead back into the first frame ✗ · 7 one next step: Etsy ✓ · 8 AI lines, price as in Printify, no sale ✓ → **7/8 each**. Checked in still frames and sound levels; the owner watched them. Read each at 48 h against `snackad` and the cartoon videos.
+**Gate, all three:** 1 action and the search phrase on screen from the start ✓ · 2 moment first, product by 3.3 to 3.5 s ✓ · 3 cb-2 voice, captions ✓ · 4 search phrase on screen at 0 s, spoken first and first in the caption ✓ · 5 no freeze of 0.7 s or more ✓ · 6 10.9 to 11.2 s, but the end card doesn't lead back into the first frame ✗ · 7 one next step: Etsy ✓ · 8 AI lines, price as in Printify, no sale ✓ → **7/8 each**. Checked in still frames and sound levels only; posted on the owner's "Go". Read each at 48 h against `snackad` and the cartoon videos.
 
 ## Dec 28 build (Reel): Big Brother acorn tee for Thu Jan 7, 7 PM, READY TO POST only once the listing is live at $26.99
 
