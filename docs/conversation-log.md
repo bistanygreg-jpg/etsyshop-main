@@ -4,9 +4,16 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-29: Wedding couple tube people live on eBay
+
+- Owner approved drafting and publishing the pair on eBay, showing only what the maker can make. Live: https://www.ebay.com/itm/860274781859, $257.99, free shipping, no returns, no ads, 15 days handling. Spec: `listings/tube-people-wedding-couple-ebay.md`.
+- Pictures were redrawn to match the maker's own custom 5.5 ft examples: printed sleeves, cuffs, skin-colored hands, hair-colored streamers (`design/tube-people/accurate/wedding.py`).
+- **On an order:** get both photos and the outfits by eBay message, then the owner orders from LookOurWay. It is not a Printify product, so nothing happens automatically.
+- Still open: whether the supplier's cartoon art is free. If not, raise the price.
+
 ## 2026-12-29: Custom face tube people, pair and group mock-ups
 
-- Owner chose eBay and Etsy only (eBay first, no Facebook Marketplace). Research and drafts only: nothing is listed, ordered or paid for.
+- Owner chose eBay and Etsy only (eBay first, no Facebook Marketplace). At this point: research and drafts only.
 - Owner liked all of the pair and group ideas, so all 11 were drawn as cartoon mock-ups with made-up faces: `design/tube-people/mockups/` (rebuild with `python3 design/tube-people/build.py`).
 - Working prices for a pair of 5.5 ft tubes: $257.99 on eBay, $240.99 on Etsy, only if the supplier's cartoon art is free. Still open: that art cost, and the owner's OK to list.
 

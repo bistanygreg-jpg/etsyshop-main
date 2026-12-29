@@ -1,10 +1,10 @@
 # Wedding couple tube people, pair (eBay)
 
-Owner approved drafting and publishing on eBay, Dec 29, 2026. Made and shipped per order by LookOurWay. **No ads on this one**: at 5% the 20% margin needs $281.
+**Live since Dec 29, 2026: https://www.ebay.com/itm/860274781859** (owner's OK, same day). Made and shipped per order by LookOurWay. **No ads on this one**: at 5% the 20% margin needs $281.
 
 - **Title:** Custom Face Inflatable Tube Man Couple 5.5 ft Bride Groom Engagement Party Decor
 - **Price:** $257.99, free US shipping, quantity 1, no offers, no returns. Cost about $168 (2 x $62.93 + 8% tax + $32 shipping), if the cartoon art is free.
-- **Handling:** 15 business days, its own shipping policy. Never move it to #101267 (7 days).
+- **Handling:** 15 business days, its own shipping policy "Free US shipping, tube people, 15 days" (lower 48 only, free Standard Shipping, item location Stockton, CA). Never move it to #101267 (7 days).
 - **Photos:** `listings/images/tube-people/wedding-pair.jpg` and `wedding-pair-close.jpg`: 70 x 6.3 in tube, printed sleeves, cuffs, skin-colored hand ends and hair-colored streamers, the same detail as the maker's own custom 5.5 ft examples (football player, wizard) on the page the owner sent Dec 29. **Owner, Dec 29: never show more than the maker can make.** Don't use the original Canva pictures (tube too wide).
 - **Open with the supplier:** art cost, use of the real photo as photo 2.
 

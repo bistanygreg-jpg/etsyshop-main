@@ -9,7 +9,7 @@ Finish approved publishes, and any row in `listings/etsy-upload-queue.md` that n
 **Publish only what the owner approved for eBay.** Before publishing, search Seller Hub (Active, Drafts, Scheduled) so nothing is listed twice.
 
 After every publish or republish from Printify:
-1. Move the listing to the free shipping policy **#101267** (Printify makes a new paid or worldwide one each time). Its handling time is **7 business days** (owner's OK, Dec 26; it was 15). If Printify puts it back to 15, reset it to 7.
+1. Move the listing to the free shipping policy **#101267** (Printify makes a new paid or worldwide one each time). Its handling time is **7 business days** (owner's OK, Dec 26; it was 15). If Printify puts it back to 15, reset it to 7. **Exception:** the wedding couple tube people (https://www.ebay.com/itm/860274781859) is not a Printify item. It keeps its own 15-day policy, no ads, and its orders must be placed by hand with the maker (`listings/tube-people-wedding-couple-ebay.md`).
 2. General ad at **5%** (eBay pre-fills 12 or 13%, so retype it). Priority stays off.
 3. Fill the item specifics.
 4. Photos (owner, Dec 23): the existing main photo stays in slot 1; person-wearing-it photos are backups in slots 2+, with no text added. If any photo is an AI scene, add "Some lifestyle photos were made with AI tools" to the description. Upload with "Upload from web".
