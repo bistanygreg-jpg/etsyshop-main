@@ -1692,4 +1692,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 28, 2026 (owner thread "Make commercials for our products", 8:30 PM)
 - Owner: "Go" on three 11-second commercials for TikTok at 7 PM: Black Lab Mama tee (Mon Jan 4), Winter Rules crewneck (Tue Jan 5), Love Letter crewneck (Wed Jan 6). Rows added to Milo's TikTok table and `social/TIKTOK_reels-v2_pack.md`; videos in `social/reels-v2/labad`, `golfad` and `letterad`.
 - The lab ad opens on the owner's new clip of the muddy lab sitting. The first walking shot was dropped because its paw prints didn't match the dog's steps.
-- 10:41 PM: the shop's first Etsy review arrived, 5 stars with a photo. It shows children, so never save it in this repo or use it on social, pins or listing photos without the buyer's yes. The shirts in it have the old Santa wording.
+- 10:41 PM: the shop's first two Etsy reviews arrived, 5 stars each, on 4617297824 and 4618717339 (seen on the public pages; shipping scored 4). The buyer's photo shows children, so never save it in this repo or use it on social, pins or listing photos without the buyer's yes. The shirts in it have the old Santa wording.

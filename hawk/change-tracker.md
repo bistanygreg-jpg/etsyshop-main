@@ -193,4 +193,4 @@
 | Dec 28 | Review request sent to the first Etsy buyer (owner's OK) | shop | Reviews (0 today), conversion | |
 | Dec 28 | Santa off print, title, text and tags; prices unchanged (owner: "not urgent enough", moved up from Dec 30) | 4617297824, 4613415513, 4615009290, 4615800114 | Etsy search (promoted to big sister / brother / cousin), conversion; judge Jan 11 | |
 | Dec 28 | Four sibling pins with Etsy links: one live Dec 28, then noon ET Dec 30, Dec 31 and Jan 2 (owner's yes) | 4648470200, 4618717339, 4645778550, 4617297824 | Pinterest visits (0 in the last 30 days); read Jan 11 | |
-| Dec 28 (evening) | First Etsy review: 5 stars with a buyer photo, a few hours after the review request | shop; Big Sister and Big Cousin toddler sweatshirts | Conversion on the sibling listings; read Jan 11 | |
+| Dec 28 (evening) | First two Etsy reviews, both 5 stars (shipping 4), a few hours after the review request | 4617297824, 4618717339 | Conversion on the sibling listings; read Jan 11 | |
