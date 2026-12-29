@@ -1,5 +1,5 @@
 # lookout: Big Brother acorn crest toddler tee (Reach rec, Dec 28). 9.2 s. A toddler's view through paper-tube binoculars scans the
-# living room for the baby; the tee's back print answers; the bundle in the crib turns out to be a watermelon; binoculars come back up to loop.
+# living room for the baby; the tee's front print answers (rebuilt Dec 29: front print only, plain back, $19.99); the bundle in the crib turns out to be a watermelon; binoculars come back up to loop.
 # Writes video.tpl.html; render with nts/render_all.sh (IDS=lookout). Tees are real Printify renders cut out.
 import os
 H=os.path.dirname(os.path.abspath(__file__)); D=9200
@@ -32,24 +32,24 @@ page=f'''<!doctype html><html><head><meta charset="utf-8">
 .a{{position:absolute}} em{{color:{GO}}}
 .h{{position:absolute;left:40px;right:40px;font-family:Fraunces;font-weight:800;color:{CR};text-align:center;line-height:1.04}}
 .wg{{display:inline-block;animation:wig 500ms ease-in-out infinite alternate}} @keyframes wig{{from{{transform:rotate(-1.6deg)}}to{{transform:rotate(1.6deg) scale(1.04)}}}}
-#shop{{inset:0;background:radial-gradient(circle at 50% 42%,#FBF6EC,#E6D6B8 78%)}}
+#shop{{inset:0;background:radial-gradient(circle at 50% 46%,#4d8a6c,#204D39 80%)}}
 .ph img{{width:100%;display:block;filter:drop-shadow(0 22px 20px rgba(60,40,10,.35))}}
 .leaf{{animation:fall linear infinite}}
 </style></head><body data-duration="{D}">
 <div class="a" id="world" style="inset:0;overflow:hidden">{room}</div>
 <div class="a" id="shop">
  {''.join(f'<svg class="a leaf" style="left:{x}px;top:0;animation-duration:2300ms;animation-delay:-{d}ms" width="{s}" height="{s}" viewBox="0 0 60 60"><path d="M12 26 Q30 6 48 26Z" fill="#8a5a2b"/><path d="M15 28 H45 Q44 48 30 56 Q16 48 15 28Z" fill="#C9A24A"/><path d="M30 16 Q32 8 38 5" stroke="#8a5a2b" stroke-width="4" fill="none"/></svg>' for x,d,s in[(24,200,64),(96,1500,44),(950,900,50),(1000,2000,48),(30,1250,52)])}
- <div class="a ph" id="back" style="left:-10px;top:590px;width:1100px;transform-origin:50% 0"><img src="../assets/oak-back-cut.png"></div>
+ <div class="a ph" id="front" style="left:-10px;top:560px;width:1100px;transform-origin:50% 45%"><img src="../assets/oak-bigfront-white-cut.png"></div>
  <div class="a" id="pair" style="left:0;top:0;width:1080px;height:1920px">
-  <div class="a ph" style="left:20px;top:365px;width:800px;animation:drift 2300ms infinite ease-in-out"><img src="../assets/oak-back-cut.png"></div>
-  <div class="a ph" style="left:510px;top:770px;width:560px;animation:drift 1840ms infinite ease-in-out reverse"><img src="../assets/oak-front-cut.png"></div></div>
+  <div class="a ph" style="left:270px;top:345px;width:760px;animation:drift 2300ms infinite ease-in-out reverse"><img src="../assets/oak-bigfront-heather-cut.png"></div>
+  <div class="a ph" style="left:10px;top:620px;width:760px;animation:drift 1840ms infinite ease-in-out"><img src="../assets/oak-bigfront-white-cut.png"></div></div>
 </div>
 <div class="a" id="bw" style="inset:0">{binoc}</div>
 <div class="h" id="h1" style="top:262px;font-size:112px">He’s on<br><em class="wg" style="font-size:132px">lookout duty.</em></div>
-<div class="h" id="h2" style="top:262px;font-size:100px;color:{FG}">For someone<br><span class="wg" style="color:#8D1B1B;font-size:128px">small.</span></div>
+<div class="h" id="h2" style="top:262px;font-size:100px">For someone<br><span class="wg" style="color:{GO};font-size:128px">small.</span></div>
 <div class="h" id="h3" style="top:262px;font-size:92px">Baby sightings<br><em class="wg" style="font-size:150px">0</em></div>
-<div class="h" id="h4" style="top:250px;font-size:84px;color:{FG}">Big Brother toddler tee</div>
-<div class="a" id="end" style="left:0;top:1315px;width:1080px;text-align:center"><div style="font:800 50px Figtree;color:{INK};margin-bottom:22px">2T to 5T · front + back · $26.99</div><span class="cta" style="background:{FG};color:#fff;font-size:49px">Find MilestoneAndMeaning on Etsy</span></div>
+<div class="h" id="h4" style="top:250px;font-size:84px">Big Brother toddler tee</div>
+<div class="a" id="end" style="left:0;top:1315px;width:1080px;text-align:center"><div style="font:800 50px Figtree;color:{CR};margin-bottom:22px">2T to 5T · front print · $19.99</div><span class="cta" style="background:{GO};color:{INK};font-size:49px">Find MilestoneAndMeaning on Etsy</span></div>
 <div class="chip" style="background:{GO};color:{INK}">big brother announcement</div>
 <div id="caps"></div>
 <script>
@@ -66,14 +66,14 @@ an($('#bw'),[[0,b(0,0),io],[450,b(-14,-1.2,10),io],[950,b(12,1.1,-10),io],[1450,
 // tee stage sits over the room only while the binoculars are down
 an($('#shop'),[[0,op(0)],[1720,op(0)],[1820,op(1)],[4110,op(1)],[4180,op(0)],[6370,op(0)],[6470,op(1)],[8620,op(1)],[8690,op(0)],[9200,op(0)]]);
 const z=(s,y,r)=>({{transform:`translateY(${{y}}px) scale(${{s}}) rotate(${{r}}deg)`}});
-an($('#back'),[[0,z(.9,60,-1)],[1720,z(.86,90,-2),'ease-out'],[2250,z(1.0,0,.8),io],[3100,z(1.3,0,-.6),io],[4180,z(1.4,0,.5)],[9200,z(1,0,0)]]);
-an($('#back').firstChild,[[0,op(1)],[4300,op(1)],[4301,op(0)],[9200,op(0)]]);
+an($('#front'),[[0,z(.9,60,-1)],[1720,z(.86,90,-2),'ease-out'],[2200,z(.98,0,.8),io],[2850,z(1.06,0,-.5),io],[3300,z(1.75,60,-.8),io],[4180,z(1.95,70,.9)],[9200,z(1,0,0)]]);
+an($('#front').firstChild,[[0,op(1)],[4300,op(1)],[4301,op(0)],[9200,op(0)]]);
 an($('#pair'),[[0,op(0)],[4300,op(0)],[4301,op(1)],[9200,op(1)]]);
 // the bundle wriggles, then the blanket slides off the watermelon
 an($('#blanket'),[[0,b(0,0)],[4700,b(0,0),io],[4850,b(0,3),io],[5000,b(0,-3),io],[5150,b(0,0),'ease-in'],[5550,b(210,34,150)],[9200,b(210,34,150)]]);
 an($('#melon'),[[0,b(0,0)],[5350,b(0,0),io],[5550,b(-26,-7),io],[5750,b(0,7),io],[5950,b(0,-5),io],[6150,b(0,4),io],[6400,b(0,0)],[9200,b(0,0)]]);
 an($('#h1'),[[0,op(1)],[1700,op(1)],[1790,op(0)],[8700,op(0)],[8790,op(1)],[9200,op(1)]]);
-fade('#h2',1900,3900);fade('#h3',4200,6400);fade('#h4',6560,8400);fade('#end',6560,8400);
+fade('#h2',1900,3000);fade('#h3',4200,6400);fade('#h4',6560,8400);fade('#end',6560,8400);
 const C=__CAPS__;
 document.getElementById('caps').innerHTML=C.map(([a,z,t])=>`<div class="cap" style="animation:show ${{z-a}}ms ${{a}}ms both"><span>${{t}}</span></div>`).join('');
 </script></body></html>'''

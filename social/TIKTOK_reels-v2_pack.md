@@ -331,15 +331,28 @@ Owner, Dec 28: "Go". All three listings are live at $28.99 in Printify (checked 
 
 **Gate, all three:** 1 action and the search phrase on screen from the start ✓ · 2 moment first, product by 3.3 to 3.5 s ✓ · 3 cb-2 voice, captions ✓ · 4 search phrase on screen at 0 s, spoken first and first in the caption ✓ · 5 no freeze of 0.7 s or more ✓ · 6 10.9 to 11.2 s, but the end card doesn't lead back into the first frame ✗ · 7 one next step: Etsy ✓ · 8 AI lines, price as in Printify, no sale ✓ → **7/8 each**. Checked in still frames and sound levels only; posted on the owner's "Go". Read each at 48 h against `snackad` and the cartoon videos.
 
-## Dec 28 build (Reel): Big Brother acorn tee for Thu Jan 7, 7 PM, READY TO POST only once the listing is live at $26.99
+## Rebuilt Dec 29 (Reel): Big Brother acorn tee for Thu Jan 7, 7 PM, READY TO POST
 
-Mack: Bob lists Printify 6b2abec41902acb66406b9e2 on Thu Dec 31. Put the listing number in place of `[NUMBER]`, check $26.99, then copy this row into the TikTok table in `docs/muse-tasks.md`. A row that still says `[NUMBER]` is not posted. TikTok @milestonemeaning only, Milo posts, AI-generated label on. Reach's Dec 28 promotion rec, Shout's idea.
+The tee is live at $19.99, front print only, plain back (checked in Printify Dec 29). This replaces the Dec 28 version at the same link; the old one showed a back print and $26.99. Mack: copy this row into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, Milo posts, AI-generated label on.
 
 | When (ET) | Video | Caption, exactly as written | Check first |
 |---|---|---|---|
-| Thu Jan 7, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/lookout/lookout-tiktok.mp4 | Big brother announcement: he's on lookout duty. 🌰 Baby sightings so far: 0. Watermelons: 1. The Big Brother toddler tee, acorn crest on the front, oak leaf and acorn on the back, 2T to 5T, made to order, $26.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bigbrother #bigbrotherannouncement #pregnancyannouncement #toddlermom #bigbrothershirt | Post only once the listing is live at $26.99: Etsy listing [NUMBER, live Dec 31] shows $26.99. If not, don't post |
+| Thu Jan 7, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/lookout/lookout-tiktok.mp4 | Big brother announcement: he's on lookout duty. 🌰 Baby sightings so far: 0. Watermelons: 1. The Big Brother toddler tee, oak leaf and little acorn on the front, 2T to 5T, made to order, $19.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bigbrother #bigbrotherannouncement #pregnancyannouncement #toddlermom #bigbrothershirt | Etsy listing 4651075880 shows $19.99, and the video ends on $19.99. If not, don't post |
 
-- 9.2 s, cover `lookout-cover.jpg`, contact sheet `lookout-contact.jpg`, source `lookout/build.py`. A toddler's paper-tube binoculars scan the living room, drop to show the tee's back print, then find a bundle in the crib: a watermelon in a knit hat. The tees (Athletic Heather, back and front) are today's Printify renders with the fixed chest crest.
+- 9.2 s, cover `lookout-cover.jpg`, contact sheet `lookout-contact.jpg`, source `lookout/build.py`. Tees (White, Athletic Heather) are today's Printify front renders, cut out. The room, the paper-tube binoculars and the hands are drawn; no AI scene and nobody wears the shirt (owner, Dec 28).
 
-**Gate, lookout:** 1 "He's on lookout duty." readable, view panning from frame 1 ✓ · 2 the lookout first, tee from about 2 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "big brother announcement" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 no near-still run longer than 1 frame ✓ · 6 9.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no Christmas, no sale ✓ → **8/8**. All 276 frames viewed on a frame sheet.
+**Gate, lookout:** 1 "He's on lookout duty." readable, view panning from frame 1 ✓ · 2 the lookout first, tee from about 2 s, print large from 3.3 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "big brother announcement" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 2 frames ✓ · 6 9.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no back print, no year, no sale ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
 **Read at 48 h:** Sat Jan 9, 7 PM, views and average watch time from Milo.
+
+## Dec 29 build (Reel): humor test for Wed Dec 30, 7 PM, READY TO POST
+
+Mack's TikTok test: pure humor, no product, price or shop name in the video. Mack: copy this row into the TikTok table in `docs/muse-tasks.md` today. TikTok @milestonemeaning only, Milo posts, AI-generated label on.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Wed Dec 30, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/partyover/partyover-tiktok.mp4 | New Year's Eve with kids, the full schedule. 😴 Asleep: 8:41. Party: 8:42. Over: 8:43. For the rest of the family calendar, find MilestoneAndMeaning on Etsy. Drawn with AI tools; AI voice. #newyearseve #newyearsevewithkids #parenthumor #momhumor #toddlermom | Post Dec 30, 7 PM, or Dec 31 before 5 PM if missed. After that, drop it |
+
+- 10.4 s, cover `partyover-cover.jpg`, contact sheet `partyover-contact.jpg`, source `partyover/build.py`. Two parents drop onto the couch at 8:41, throw a party at 8:42 and are asleep at 8:43, with the party blower unrolling on each snore. At 8:44 a small person asks "Is it next year yet?" Everything is drawn.
+
+**Gate, partyover:** 1 "Kids asleep 8:41" readable, the parents dropping onto the couch from frame 1 ✓ · 2 the moment throughout; no product, as the test asks ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "new year's eve with kids" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 no near-still frames ✓ · 6 10.4 s, last frame leads into the first ✓ · 7 one soft next step, in the caption only ✓ · 8 AI line, no claims, no price ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
+**Read at 48 h:** Fri Jan 1, 7 PM, views and average watch time from Milo, next to `winterrules` (product, Tue Dec 29, also 7 PM). The holiday can lift or sink it, so one pair is a hint, not proof.

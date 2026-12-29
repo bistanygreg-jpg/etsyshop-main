@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-29: Reel, daily video (Mack's run)
+
+- **Built:** `social/reels-v2/partyover/`, humor test for Wed Dec 30, 7 PM (New Year's Eve with kids: asleep 8:41, party 8:42, over 8:43). No product, price or shop name in the video. 8/8.
+- **Rebuilt:** `lookout` for Thu Jan 7, 7 PM: front print only, $19.99, listing 4651075880, real Printify renders, drawn room. 8/8.
+- **Plan J** (Jan 4) now has the $19.99 text and the new photo pack. Plans F, G and `snackad` are marked on hold until the Snack crewneck is live (Jan 17).
+
 ## 2026-12-28: Reel, daily video (Mack's run)
 
 - **Built:** `social/reels-v2/lookout/`, Big Brother acorn tee, 9.2 s, 8/8, for Thu Jan 7, 7 PM. Posts only once the listing is live at $26.99 (due Dec 31); the row in `social/TIKTOK_reels-v2_pack.md` waits for its number.

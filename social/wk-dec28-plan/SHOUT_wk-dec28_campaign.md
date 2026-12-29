@@ -111,6 +111,8 @@ Somebody said "let's walk every morning this year" today. 🌅 The Morning Walk 
 https://www.etsy.com/listing/4643554285
 The first photo is an AI-generated scene. AI design tools were used in creating this design.
 
+**ON HOLD (Dec 29): the Snack crewneck lists Jan 17, so Plans F and G and the `snackad` TikTok do not post Jan 2. New dates after it is live.**
+
 ### F. Department of Snack Distribution crewneck (only if live, due Dec 30) | Instagram Sat Jan 2, 7:00 PM
 Images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/snack-crew/01-worn-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/snack-crew/00-front-on-model.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/snack-crew/03-colours.jpg
 Check: the Etsy listing shows $28.99.
@@ -146,31 +148,33 @@ Send this to the friend who has had your book since spring. The Book Swap Societ
 https://www.etsy.com/listing/4647798993
 AI design tools were used in creating this design.
 
-**ON HOLD since Dec 28: the tee changes to a large front print, plain back, $19.99 before it goes live Dec 31. Don't use the text or images below until they are updated (due Dec 30).**
+**Updated Dec 29 (Reel): the tee is live, front print only, plain back, $19.99. The old worn kit `listings/worn-kit/big-brother-oak/` shows a back print: don't use it.**
 
-### J. Big Brother acorn crest toddler tee (only if live, due Dec 31) | Instagram Mon Jan 4, 12:00 PM | Facebook Mon Jan 4, 7:00 PM
-Images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/big-brother-oak/01-worn-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/big-brother-oak/02-back.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/big-brother-oak/03-colours.jpg
-Check: the Etsy listing shows $26.99.
+### J. Big Brother acorn toddler tee (live) | Instagram Mon Jan 4, 12:00 PM | Facebook Mon Jan 4, 7:00 PM
+Still images only, no video. All are Printify's own product photos of the real design, no AI scenes.
+Instagram images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/01-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/02-front.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/06-colours.jpg
+Facebook image: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/01-hero.jpg
+Check: Etsy 4651075880 shows $19.99.
 
 **Instagram:**
 Somebody small is coming, and he has already taken the lookout shift. 🌰
-The Big Brother tee, Est. 2027: an acorn crest on the front, a big oak leaf and a little acorn on the back. A toddler tee, printed to order, 2T to 5T, $26.99. Link in bio.
-Tag a family with a new big brother this year.
+The Big Brother tee: an oak leaf for him, a little acorn for the baby, "on lookout duty for someone small" underneath. Printed on the front, made to order, 2T to 5T, $19.99. Link in bio.
+Tag a family with a new big brother on the way.
 AI design tools were used in creating this design.
-#bigbrother #bigbrothershirt #pregnancyannouncement #babyannouncement #siblingannouncement #babynumber2 #toddlermom #babyarriving2027 #promotedtobigbrother
+#bigbrother #bigbrothershirt #pregnancyannouncement #babyannouncement #siblingannouncement #babynumber2 #toddlermom #secondbaby #bigbrotherannouncement
 
 **Facebook:**
-How do you tell a toddler there's a baby coming? Give him the lookout job first. 🌰 The Big Brother tee, Est. 2027: an acorn crest on the front, a big oak leaf and a little acorn on the back. Toddler sizes 2T to 5T, printed to order, $26.99.
-https://www.etsy.com/listing/[NUMBER]
+How do you tell a toddler there's a baby coming? Give him the lookout job first. 🌰 The Big Brother tee: an oak leaf for him and a little acorn for the baby, printed on the front. Toddler sizes 2T to 5T, made to order, $19.99.
+https://www.etsy.com/listing/4651075880
 AI design tools were used in creating this design.
 
 ## TikTok rows (Reel's pack; Milo posts, AI-generated label on)
 | When (ET) | Video | Caption, exactly as written | Check first |
 |---|---|---|---|
 | Tue Dec 29, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/winterrules/winterrules-tiktok.mp4 | Golf gift for dad, because the course is my living room rug. ⛳ The mug is the hole. The coffee is a water hazard. The Winter Rules Society crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #golf #golfhumor #golfgifts #golfdad #golfsweatshirt | Etsy listing 4649665973 shows $28.99. If not, don't post |
-| Sat Jan 2, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/snackad/snackad-tiktok.mp4 | Funny mom sweatshirt for anyone who just wanted one hot coffee. ☕ The snack department is closed, and there are no refunds on crumbs. The Department of Snack Distribution crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people and voice. #momhumor #momlife #toddlermom #funnymomsweatshirt #momtok | Listing [NUMBER, live Dec 30] shows $28.99. If not, don't post |
+| ON HOLD until the listing is live (Jan 17), was Sat Jan 2, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/snackad/snackad-tiktok.mp4 | Funny mom sweatshirt for anyone who just wanted one hot coffee. ☕ The snack department is closed, and there are no refunds on crumbs. The Department of Snack Distribution crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people and voice. #momhumor #momlife #toddlermom #funnymomsweatshirt #momtok | Listing [NUMBER, live Dec 30] shows $28.99. If not, don't post |
 
-**Idea for Reel, week of Jan 4 (Reach decides):** the Big Brother acorn tee. First frame: a toddler-height view through paper-tube binoculars, "He's on lookout duty." Product by 2 s. Phrase: "big brother announcement".
+**Built (Reel, Dec 29), Thu Jan 7, 7 PM, row in `social/TIKTOK_reels-v2_pack.md`:** the Big Brother acorn tee. First frame: a toddler-height view through paper-tube binoculars, "He's on lookout duty." Product by 2 s. Phrase: "big brother announcement".
 
 ## Pinterest
 Already set or listed: golf humor Dec 28, Love Letter pair Dec 29 (scheduled); Black Lab Dec 30, Keeper Jan 2, Heron Jan 3 (upload rows 1 to 3). New: rows 7 to 9 in `docs/uploads-2026-12-27.md`, one a day. The two "Moments" pins this week are Morning Walk (Jan 1) and the Big Sister poster (Jan 4).
