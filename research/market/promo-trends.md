@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 29 | All 5 searches | 80 of 99 on sale, 12 free shipping, 56 with video | Shout read Dec 29, Reach count | High |
+| Dec 29 | Sibling announcement | Order 2 to 3 weeks before the photo; use as an honest order-by line | Milo R-1229 (one seller) | Low-medium |
 | Dec 28 | TikTok | No New Year or Valentine tag in any top 3; mostly Christmas. Top Products page no longer opens | HQ (Shout) | Medium |
 | Dec 28 | Pinterest (ours) | 14 saves: 7 telling a big sister, 7 love letter keepsakes; 0 visits from Pinterest in 7 days | HQ (Shout) | High (small numbers) |
 | Dec 27 | Etsy | 80 of 99 results (ours left out) show a sale; Easter clues only 9 of 20. We don't copy it | Shout read Dec 27, Reach count | High |

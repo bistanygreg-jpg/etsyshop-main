@@ -4,6 +4,11 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 29 | Embroidered big sister sweatshirts | $10.39-40.00, median $25.35 | Badged $20.99-29.99; ours $29.99, printed | Shout read Dec 29, Reach count | Medium |
+| Dec 29 | Big brother toddler sweatshirts | $6.98-30.52, median $17.90 | Printed $7-25, stitched $22-31; ours $29.99, lowest allowed $28.99 | Shout read Dec 29 | Medium |
+| Dec 29 | Big sister toddler shirts | $6.37-26.39, median $12.40 | Ours $26.99 with a back print; $19.99 front-only earns more | Shout read Dec 29; Printify | Medium |
+| Dec 29 | Matching couple / rest day / kids Valentine / coach with name | medians $14.18 / $15.99 / $13.89 / $17.30 | Ours $28.99 / $28.99 / $20.99 / $34.99 | Shout read Dec 29, Reach count | Medium |
+| Dec 29 | Our toddler tee cost | $18.14 front and back, $11.02 front only (blueprint 580, SwiftPOD) | Lowest allowed $26.99 and $16.99 | Printify API | High |
 | Dec 28 | Big brother toddler tops | $7.99-28.26, median $10.53 | Badged median $11.70; ours $26.99 is above 19 of 20 | Shout read Dec 28, Reach count | Medium |
 | Dec 28 | Big sister announcement | $7.34-29.89, median $13.95 | Badged $7.99-26.39; includes 2 digital items | Shout read Dec 28, Reach count | Medium |
 | Dec 28 | Basketball coach gifts | $7.47-34.99, median $23.21 | Badged median $19.99; our poster $34.99 is the top of the page | Shout read Dec 28, Reach count | Medium |

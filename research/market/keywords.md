@@ -4,6 +4,9 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 29 | Read phrases used: matching couple shirts · gym rest day shirt · kids valentine shirt · embroidered big sister sweatshirt · coach gift with name | Etsy read | Shout read Dec 29 | High |
+| Dec 29 | Google completes "big brother shirt" with toddler, near me, 2t, 3t, 18 months, target, in store; "big brother sweatshirt" with embroidered | Google suggestions | Reach | High (that people type it), no counts |
+| Dec 29 | Searches for Dec 30: personalized big sister shirt toddler · big brother sweatshirt toddler · big cousin shirt toddler · little brother shirt · 100th day of school shirt teacher | daily-pick.md | Reach | – |
 | Dec 28 | Read phrases used: big brother shirt toddler · big sister announcement · coach gift basketball · scavenger hunt clues printable · book club sweatshirt | Etsy read | Shout read Dec 28 | High |
 | Dec 28 | Searches for Dec 29: matching couple shirts · gym rest day shirt · kids valentine shirt · embroidered big sister sweatshirt · coach gift with name | daily-pick.md | Reach | – |
 | Dec 28 | Check in Insights: matching couple sweatshirts · valentines gift for him · book club shirt | – | Reach | – |

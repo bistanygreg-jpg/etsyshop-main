@@ -4,6 +4,7 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 29 | Sibling sweatshirts | Folded flat lay, print filling the frame. Ours: Printify photos only, never AI scenes (owner) | Shout read Dec 29 (top 8-12) | Medium |
 | Dec 28 | Big brother tees | Flat mockup on white with large front lettering. Ours (acorn tee) hides it on the back: lead with back beside front | Shout read Dec 28 (top 8-12) | Medium |
 | Dec 28 | Clue printables | Number of clues in a badge, age range, grid of cards | Shout read Dec 28 (top 8-12) | Medium |
 | Dec 27 | Tooth fairy printables | Miniature envelope, letter and receipt held in an open hand; pink or blue | Shout read Dec 27 (top 8-12) | Medium |

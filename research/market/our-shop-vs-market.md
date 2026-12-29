@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 29 | Sibling tees (6 live) | $26.99 toddler, $20.99 kids, back prints | Tees mostly $7-17, front print only | Front print only at $19.99 / $16.99 earns more per shirt; needs the owner's yes | Bob / Penny |
+| Dec 29 | Sibling sweatshirts | $29.99 printed, no name | Badged $20.99-29.99 have stitching or a name | Keep the price, add the name inside the front print | Bob |
 | Dec 28 | Couples titles | Keeper crewneck led with a 7-search phrase | "Matching couple shirts" 3k | New titles on Keeper crewneck, Keeper tee, Date Night Chair; read views Jan 11 | Penny |
 | Dec 28 | Coach poster draft | No name field; marker on paper unconfirmed | Nearly all carry the coach's name | Add a name layer, pass both checks, or hold past Jan 8 | Bob / Penny |
 | Dec 28 | Big Brother acorn tee draft | Small badge in photo 1, large print on the back | Large lettering first | Back beside front as photo 1 before Dec 31 | Bob |

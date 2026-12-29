@@ -4,6 +4,8 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 29 | Big sister sweatshirts | Block BIG over a script "sister", or a small script with a bow; oatmeal, cream, pink | Shout read Dec 29 (top 8-12) | Medium |
+| Dec 29 | Kids Valentine | Child's name in or under a heart, stitched or doodle hearts; boys get humor | Shout read Dec 29 (top 8-12) | Medium |
 | Dec 28 | Big brother tees | Large centered BIG BROTHER in muted retro colors or blue; diggers, dump trucks, tractors | Shout read Dec 28 | Medium |
 | Dec 28 | Big sister sweatshirts | Embroidered BIG in floral or pink over a script 'sister'; custom name or year | Shout read Dec 28 | Medium |
 | Dec 28 | Coach gifts | Small basketball, COACH plus the name, on navy or green; tumblers and clipboards too | Shout read Dec 28 | Medium |
