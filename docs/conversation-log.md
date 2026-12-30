@@ -1762,3 +1762,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Milo's T-1229: no restriction shown, but the four videos since Dec 27 show "Video currently unavailable" on their own pages. 3-a-day test on hold until a new video plays; the Dec 30 videos are the check.
 - Read Milo's hub page (the owner's link). It is a Dec 24 snapshot with old dates and prices; Milo is asked to update it (X-1230). It says replies, messages and deletions are pre-approved, which differs from our list; the owner is asked.
 - The owner says the Dec 29 golf video plays in their own app and sent the saved file. That is the owner's own view, so it doesn't show whether others can see it. Account status screenshot still open. Nobody changed the eBay payment policy: checked, Buy It Now needs immediate payment, 22 listings.
+
+## Dec 30, 2026 (Shout, Mack's run, first pass)
+- Pinterest: today's noon Big Cousin pin is live with the right link. 8 pins are scheduled, one at 8 PM each day through Jan 4 plus noon on Dec 31 and Jan 2. None from Jan 5 on; the Jan 5 image is ready (row 1 of `docs/uploads-2026-12-28.md`).
+- Doubles: none in the scheduled list. Pins with Instagram captions ("link in bio") appear on our board "Social", so the Love Letter pair and golf posts are on Pinterest twice. It looks like an automatic copy from Instagram; the setting was not checked. Nothing deleted.
+- Etsy dashboard: yesterday 8 views, 6 visits, 0 orders (the Stats page says 5 visits, 1 of them from Pinterest). Last 7 days: 63 views, 37 visits, 0 orders, 1 visit from Etsy search.
+- Bestseller read, 100 of 100, on HQ (`2026-12-30-shout-bestsellers`). Big cousin, little brother and big brother searches have 5 badges each; 100th day has 1.
+- For Bob: the first photo of 4618717339 is a wide card, and Etsy search cuts its words in half.
+- 12 Pinterest saves, no warnings. One 100th-day pin went to the sibling board by mistake and is still there.
