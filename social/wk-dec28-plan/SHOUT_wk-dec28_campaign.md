@@ -187,3 +187,35 @@ ZOOM IN: row H. Moments video: `loveletters`, Dec 28. Humor: golf Dec 28, snacks
 - Views: Winter Rules 4649665973, Morning Walk 4643554285, Book Swap crewneck 4647798993, Big Sister poster 4634962026.
 - TikTok views at 48 h: under 150 retires the hook, over 500 means up to 3 variations.
 - ZOOM IN: shares and saves at 48 h, if Muse reports them.
+
+### K. Big Sister flower toddler tee (live Dec 30) | Instagram Tue Jan 5, 12:00 PM | Facebook Tue Jan 5, 7:00 PM
+Images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/02-front.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/01-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/06-colours.jpg (Facebook: only 01-hero). Product photos only, no AI scenes.
+Check: Etsy 4652013129 shows $19.99.
+
+**Instagram:**
+She has already explained the rules to a baby who isn't here yet. 🌼
+The Big Sister toddler tee: "showing someone small how it's done," on the front. Sizes 2T to 5T, made to order, $19.99. Planning a photo? Order about three weeks before. Link in bio.
+Tag the family with news to share.
+AI design tools were used in creating this design.
+#bigsister #bigsistershirt #bigsisterannouncement #pregnancyannouncement #babynumbertwo #toddlermom #siblingannouncement #promotedtobigsister #toddlertee
+
+**Facebook:**
+She has already explained the rules to a baby who isn't here yet. 🌼 The Big Sister toddler tee, "showing someone small how it's done." Sizes 2T to 5T, made to order, $19.99. Planning a photo? Order about three weeks before.
+https://www.etsy.com/listing/4652013129
+AI design tools were used in creating this design.
+
+### L. Soup Season Society tee (live) | Instagram and Facebook Wed Jan 6, 12:00 PM
+Images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/soup-season-society/02-back.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/soup-season-society/03-colours.jpg
+Check: Etsy 4634613494 shows $28.99.
+
+**Instagram:**
+You made soup for two. It feeds the street. 🍲
+The Soup Season Society tee: a small pot on the front, the big print on the back. Made to order, from $28.99. Link in bio.
+Tag the one who owns the biggest pot.
+AI design tools were used in creating this design.
+#soupseason #homecook #souplover #cozyseason #soupweather #giftforcook #comfortcolors #januarymood #cookinghumor
+
+**Facebook:**
+You made soup for two. It feeds the street. 🍲 The Soup Season Society tee: a small pot on the front, the big print on the back. Made to order, from $28.99.
+https://www.etsy.com/listing/4634613494
+AI design tools were used in creating this design.

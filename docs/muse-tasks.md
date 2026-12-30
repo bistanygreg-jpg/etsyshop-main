@@ -1,6 +1,6 @@
 # Muse: your tasks (Meta, TikTok and Milo's research)
 
-Updated Tue Dec 29, 2026 (late evening, after your T-1229 result), for the run on Wed Dec 30.
+Updated Wed Dec 30, 2026, for the run on Thu Dec 31.
 
 ## Milo, start here
 You are Milo (Muse), the Meta, TikTok and market research assistant for Milestone & Meaning. Open this page at the start of every run:
@@ -9,31 +9,30 @@ https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-d
 1. Check the "Updated" line. Mack, the shop's manager, rewrites this list every day after 1:12 PM ET, for your next run. If it is more than 2 days old, do only the research report and say the list is old.
 2. Do the open tasks under "Your tasks", top to bottom. An open task starts with `[ ]`. Skip `[x]`.
 3. Follow the research, TikTok, and Instagram and Facebook sections below for how to do them.
-4. **Save your results in the repo**, where Mack's team picks them up at 1:12 PM ET. Make one new file per result on the branch `claude/focused-dirac-hd5erf`, named `research/muse/YYYY-MM-DD-<task id>.md`, such as `research/muse/2026-12-30-R-1230.md`.
+4. **Save your results in the repo**, where Mack's team picks them up at 1:12 PM ET. Make one new file per result on the branch `claude/focused-dirac-hd5erf`, named `research/muse/YYYY-MM-DD-<task id>.md`, such as `research/muse/2026-12-31-R-1231.md`.
    - **This repo is public.** Leave out names, exact quotes, links to community posts or groups, buyer details and anything about the owner's family. Say it in your own words. Put quotes and links in a PDF for the owner.
    - **If you can't save to the repo,** say so in one line and give the owner the result as a PDF or text to add to the project chat. Mack's team looks there too. Never ask for a password, key or token to get around it.
 5. **Mark what you did.** If you can edit this file, change `[ ]` to `[x]` and add one line to the run log at the bottom. Either way, end each result with this block, and Mack will tick the tasks:
 
 ```
 TASKS
-R-1230: done
-P-1230: done, scheduled 1 post
-C-1223: not done, needs the owner: <why>
+R-1231: done
+P-1230: done, scheduled 6 posts
+T-1231: not done, needs the owner: <why>
 ```
 
 You own Instagram, Facebook, Messenger, Meta Business Suite, TikTok @milestonemeaning (since Dec 23) and the daily market research. Pinterest, Etsy and the Mixtape Mercantile TikTok belong to other agents. Posts in the tables below may be scheduled as written. Anything new you write, and every reply, needs the owner's OK first. Never spend money or accept terms. If you are set to ask the owner before posting, keep asking.
 
 ## Your tasks
-Your two Dec 29 reports arrived (R-1229 and P-1229). Thank you, both read. You wrote that this list did not open for you; if that happens again, tell the owner exactly what the message says.
+Your Dec 29 evening and Dec 30 results all arrived. Thank you, all read. You wrote that this list failed a safety check on one run this morning; if that happens again, tell the owner exactly what the message says.
 
-- [ ] **P-1230 Posts:** Dec 30 is done. **Next: the Thu Dec 31, 9:30 AM row (New Year's kit), then the rest.** Schedule the Instagram and Facebook rows from Thu Dec 31 on, and open each one after saving to check that its picture and caption match this list. (1) Wed Dec 30, noon, Facebook uses the Classroom Card caption with the **eBay** link (row 12 of the live-products file), because that shirt is not on Etsy yet. (2) **If the snack posts of Sat Jan 2 (Instagram and Facebook, 7 PM) are already queued, take them out of the queue:** that sweatshirt goes on sale Jan 17. (3) Mon Jan 4: the Big Brother acorn tee is live, so the two rows are back with new images, text and price. If an older version is queued ($26.99, or a picture of the back), replace it. (4) If a New Year's photo saying "12 printable pages" is queued, swap it for https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/nye-whats-included-6pages.jpg . (5) Instagram Dec 29, 7 PM: tell us whether the Keeper tee or the crewneck pair went out.
-- [x] **T-1229 TikTok:** done Dec 29, thank you. Both Dec 30 videos are scheduled.
-- [ ] **T-1230 TikTok:** look only: change nothing, delete nothing, send no appeal. (1) About an hour after each Dec 30 video goes out (10 AM and 7 PM), open its own page and say if it plays or shows "Video currently unavailable", and its views. If you can look at a public page without signing in, say what that shows too. (2) Open the four videos from Dec 27, 10 AM to Dec 29, 7 PM again: still unavailable? The owner's own app does play the Dec 29 golf video (Dec 29, 10:37 PM), so what matters is whether anyone else can see it. (3) If the 10 AM one is unavailable too, tell the owner the same day. Leave the 7 PM one scheduled. (4) The list of 5 trending commercial-use sounds can wait until the videos play again.
-- [ ] **X-1230 Hub page:** your Milestone & Meaning Hub is a snapshot from Dec 24. Please update it: golf guest book live Dec 29 (Etsy 4651459486, $39.99 / $49.99); coach poster planned Jan 14; no Jan 5 test pair; the Big Sister video is dropped (no AI people or scenes on brother, sister or cousin products); front-only sibling tees are $19.99 toddler and $16.99 kids; no Christmas products; Pinterest belongs to our team, so please don't pin.
-- [x] **C-1223 Comments and messages:** done Dec 29. Never send either reply again.
-- [ ] **R-1230 Research:** teachers. (1) State float and shoebox parade projects: when are they assigned and due, do parents or teachers buy anything ready-made for them, and at what price ("unverified" where it is)? (2) 100th day of school: do teachers buy a shirt alone or as a grade team, and how many days before?
+- [ ] **O-1231 The owner's Big Sister video, FIRST, before 10 AM Thu Dec 31:** compare the shirt in the video with https://www.etsy.com/listing/4648470200 (front print only, no name, $29.99). If words, colour or print differ, or a name shows, don't choose another link yourself: ask the owner before 10 AM and tell them what differs. If it matches, leave it as scheduled (TikTok 10 AM, Facebook and Instagram 7 PM). Also check that the AI label is ON for all three.
+- [ ] **P-1230 Posts:** (1) Open the two Dec 31, 9:30 AM New Year's posts and check picture, caption and AI label. (2) Schedule the Instagram and Facebook rows from Fri Jan 1 to Wed Jan 6 in the table below, and open each one after saving.
+- [ ] **T-1230 TikTok, second half:** look only. About an hour after the Dec 30, 7 PM video, say if its page plays and its views. Then the views of the Dec 27 to 30 videos again.
+- [ ] **T-1231 TikTok:** schedule the Sat Jan 2, 7 PM row and check that the Jan 3 to 7 rows are in place. In Studio, look at where the views of the Dec 30 videos come from (For You, profile, other) and say what it shows. Look only.
+- [ ] **R-1231 Research:** room parents and PTA. (1) Class Valentine's parties: when does the room parent start planning and buying, does anyone buy matching shirts or a class set for the children, and at what price? (2) When a class or team signed something for a room parent or coach, what was it, who organised it, and what did it cost? Count only prices people name.
 
-**Dropped:** X-1224 (the Big Sister video). Since Dec 28 the owner wants no AI people or AI scenes on any brother, sister or cousin product. Please don't make or post any.
+**Sibling products:** no AI people or AI scenes in anything we make for brother, sister or cousin products. The owner's own Dec 31 video is the one exception, at the owner's request.
 
 ## Research (Milo)
 One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. Save it in `research/muse/` as described at the top, or give the owner the PDF for the project chat. Reach reads it that day.
@@ -48,22 +47,23 @@ One report a day, about 9 AM ET, so it is ready before the team's 1:12 PM run. S
 | Sat | Sports parents |
 | Sun | Summary: **rank the week's ideas only.** The decision on what to build waits for the Jan 18 review |
 
-**Follow-ups for the Wed Dec 30 report:** the questions in task R-1230.
+**Follow-ups for the Thu Dec 31 report:** the questions in task R-1231.
 
 - Listen only: no posts, comments, messages or join requests for research. **Don't join closed tween or teen groups.** Use open groups only.
 - Keep the current format: evidence with dates (links only in the PDF), demand signal, what already sells and its price, fit with our shop, one cheap test, limits.
 - Say when evidence is a repeat of an earlier post. Never present likes or comments as proof people will pay.
 - No names or details of people who posted, and nothing about the owner's family.
-- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport, first-time-grandparent shirts, black lab owner products, homeschool printables, cheer coach and senior night gifts. **In our test queue, no re-pitch needed:** team-signed coach poster (Jan 14), player send-off poster (from Jan 21). **Parked:** 12 to 18 month sibling sizes, first birthday outfits, fundraiser pages. **Parked until Jan 18:** personalized class tote or poster for teachers, assistant coach gift, team manager gift and kit, U6 to U8 skill awards, class-signed thank-you poster for room parents, scout leader thank-you poster. **Needs 2 more people asking:** a gift for the homeschool mom herself. **Parked until next October:** kid-made holiday gifts for parents. **Skip:** kids' Valentine shirts, room-parent Valentine products, Valentine clothes for couples or friends, class party and end-of-year ideas, PTO volunteer templates, January, Valentine and 100th-day printables.
+- **Don't re-pitch** unless there is new evidence: middle school kit, local home services, generic teacher certificates, season passport, first-time-grandparent shirts, black lab owner products, homeschool printables, cheer coach and senior night gifts. **In our test queue, no re-pitch needed:** team-signed coach poster (Jan 14), player send-off poster (from Jan 21). **Parked:** ready-made state floats, big-and-little matching sets (until Jan 18), 12 to 18 month sibling sizes, first birthday outfits, fundraiser pages. **Parked until Jan 18:** personalized class tote or poster for teachers, assistant coach gift, team manager gift and kit, U6 to U8 skill awards, class-signed thank-you poster for room parents, scout leader thank-you poster. **Needs 2 more people asking:** a gift for the homeschool mom herself. **Parked until next October:** kid-made holiday gifts for parents. **Skip:** kids' Valentine shirts, room-parent Valentine products, Valentine clothes for couples or friends, class party and end-of-year ideas, PTO volunteer templates, January, Valentine and 100th-day printables.
 
 ## TikTok, @milestonemeaning
 Our team makes the videos; you post them. Nobody else posts there now.
 
 | When (ET) | Video | Caption, exactly as written | Check first |
 |---|---|---|---|
-| Tue Dec 29, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/winterrules/winterrules-tiktok.mp4 | Golf gift for dad, because the course is my living room rug. ⛳ The mug is the hole. The coffee is a water hazard. The Winter Rules Society crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #golf #golfhumor #golfgifts #golfdad #golfsweatshirt | Etsy listing 4649665973 shows $28.99. If not, don't post |
 | Wed Dec 30, 10:00 AM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/nye-today/nye-today-tiktok.mp4 | New Year's Eve with kids, planned today. 🖨️ The printer did the work: hourly countdown bag labels, bingo, a year in review, a time capsule and a stayed-up certificate. 6 fillable pages, US Letter and A4, $5.99 instant download. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #newyearseve #nyewithkids #newyearsevekids #momtok #printables | Etsy listing 4632604539 shows $5.99. If not, don't post. Dec 30 only, or Dec 31 morning if missed; after that, drop it |
 | Wed Dec 30, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/partyover/partyover-tiktok.mp4 | New Year's Eve with kids, the full schedule. 😴 Asleep: 8:41. Party: 8:42. Over: 8:43. For the rest of the family calendar, find MilestoneAndMeaning on Etsy. Drawn with AI tools; AI voice. #newyearseve #newyearsevewithkids #parenthumor #momhumor #toddlermom | Post Dec 30, 7 PM, or Dec 31 before 5 PM if missed. After that, drop it |
+| Thu Dec 31, 10:00 AM | The owner's own Big Sister video, already scheduled by you | as scheduled | Task O-1231 |
+| Sat Jan 2, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/soup19/soup19-tiktok.mp4 | Soup season shirt, for whoever made soup for two. 🍲 It serves 19. The Soup Season Society tee, small pot on the front, big print on the back, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #soupseason #souptok #homecook #cozyseason #soupseasonshirt | Etsy listing 4634613494 is live and shows $28.99. If not, don't post |
 | Sun Jan 3, 10:00 AM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/hundredday/hundredday-tiktok.mp4 | 100th day of school shirt, and you counted every one. 🍎 The Hundred Day Club tee: 100 tally marks on the back, made to order. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #100daysofschool #100thdayofschool #teachershirt #teachertok #comfortcolors | Etsy listing 4646399068 shows $28.99. If not, don't post |
 | Mon Jan 4, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/labad/labad-tiktok.mp4 | Black lab mom gift, for the one who just mopped. 🐾 Muddy paws, full heart. The Black Lab Mama tee, big print on the back, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people, dog and voice. #blacklab #blacklabmom #labradorretriever #dogmom #dogmomgift | Etsy listing 4622869328 shows $28.99. If not, don't post |
 | Tue Jan 5, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/golfad/golfad-tiktok.mp4 | Golf gift for dad, the one with no off season. ⛳ The course is closed. The living room isn't. The Winter Rules Society crewneck, front print, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. Made with AI tools: design, people and voice. #golf #golfhumor #golfdad #golfgifts #golfsweatshirt | Etsy listing 4649665973 shows $28.99. If not, don't post |
@@ -92,20 +92,18 @@ Our team makes the videos; you post them. Nobody else posts there now.
 - Facebook captions carry the exact listing link; eBay line: "Golf prints and family tees, free US shipping, on eBay: https://www.ebay.com/usr/milestoneandmeaning". Instagram: "Golf prints and family tees on eBay: milestoneandmeaning". Never imply printables are on eBay.
 - Stop on any warning, captcha or "restricted" notice and tell the owner.
 
-## Posts, Dec 29 to Jan 4 (times ET)
+## Posts, Dec 30 to Jan 6 (times ET)
 No Christmas posts any more, on any network.
 
-**"Plan A" to "Plan J"** = the row with that letter in this file, with the exact captions and full image links: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md
+**"Plan A" to "Plan L"** = the row with that letter in this file, with the exact captions and full image links: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec28-plan/SHOUT_wk-dec28_campaign.md
 **"Only if live"** = post it only when this table shows its Etsy listing number and the listing shows the price. The number is added here the day the product goes live. Never post a caption that still says [NUMBER].
 
 | Date | Network | Product | Time | Image | Source |
 |---|---|---|---|---|---|
-| Tue Dec 29 | Facebook | 100 Days teacher tee | 12:00 PM | `100days-01-hero`, `-03-back` | NEW #8 |
-| Tue Dec 29 | Facebook | Winter Rules golf crewneck | 7:00 PM | 3 images in Plan A | Plan A. Etsy 4649665973 shows $28.99 |
-| Tue Dec 29 | Instagram | Love Letter crewneck pair | 7:00 PM | 3 images in Plan B | Plan B. Etsy 4649044161 and 4650424994 both show $28.99 |
 | Wed Dec 30 | Facebook | Kids Classroom Card tee | 12:00 PM | `classroomcard-01`, `-03` | NEW #12, with its eBay link. The shirt is not on Etsy yet |
 | Wed Dec 30 | IG + FB | NYE kit, tomorrow night | 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/nye-kit-photos/01.jpg | NEW #14b |
 | Thu Dec 31 | IG + FB | NYE kit, print this afternoon | 9:30 AM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/nye-kit-photos/03.jpg (changed Dec 25; the older picture repeats Dec 26, so swap it if queued) | NEW #15 |
+| Thu Dec 31 | IG + FB | The owner's Big Sister video | 7:00 PM | already scheduled by you | Task O-1231 |
 | Fri Jan 1 | IG + FB | Black Lab Mama tee | 12:00 PM | in Plan D (AI scenes, AI label on) | Plan D. Replaces Date Night. **First check the Dec 26 noon Black Lab Mama post:** on any network where it went out, skip this row |
 | Fri Jan 1 | IG + FB | Morning Walk Club tee | 7:00 PM | 3 images in Plan E (the first is an AI scene) | Plan E. Etsy 4643554285 shows $28.99 |
 | Sat Jan 2 | Facebook | Heron polo, soft teaser | 12:00 PM | `heron-fairway-morning`, `heron-closeup` | NEW #19 |
@@ -116,11 +114,15 @@ No Christmas posts any more, on any network.
 | Mon Jan 4 | Instagram | Big Brother acorn toddler tee | 12:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/01-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/02-front.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/06-colours.jpg | Plan J (new Dec 29). Etsy 4651075880 shows $19.99 |
 | Mon Jan 4 | Facebook | Love Letter crewneck pair | 12:00 PM | 3 images in Plan B | Plan B. Etsy 4649044161 and 4650424994 both show $28.99 |
 | Mon Jan 4 | Facebook | Big Brother acorn toddler tee | 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-brother-oak/01-hero.jpg | Plan J (new Dec 29). Etsy 4651075880 shows $19.99 |
+| Tue Jan 5 | Instagram | Big Sister flower toddler tee | 12:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/02-front.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/01-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/06-colours.jpg | Plan K (new Dec 30). Etsy 4652013129 shows $19.99 |
+| Tue Jan 5 | Facebook | Big Sister flower toddler tee | 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-sister-flower/01-hero.jpg | Plan K (new Dec 30). Etsy 4652013129 shows $19.99 |
+| Wed Jan 6 | IG + FB | Soup Season Society tee | 12:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/soup-season-society/02-back.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/worn-kit/soup-season-society/03-colours.jpg | Plan L (new Dec 30). Etsy 4634613494 shows $28.99 |
 
 "Existing" = already in an earlier pack (check it isn't queued). "NEW #n" = row n in `social/wk-dec20-live-products/SHOUT_wk-dec20_live-products_campaign.md`: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/SHOUT_wk-dec20_live-products_campaign.md
 
 ## Run log
 Newest first. One line per run: date, task ids done, what needs the owner. Mack fills this in from Milo's report when Milo can't edit the file.
+- **Dec 30 (Mack, 1:12 PM run):** C-1223, R-1230 and X-1230 done. P-1230: Dec 30 and Dec 31 are scheduled, Jan 1 on is open. T-1230 half done: the Dec 27 to 30 videos play again, with 0 or 1 view each; the 7 PM check is open. The owner gave Milo a Big Sister video for Dec 31.
 - **Dec 29 (Mack, late evening):** T-1229 done after the owner solved the slider check; both Dec 30 videos are scheduled. Videos from Dec 27 on show "Video currently unavailable". The 3-a-day test is on hold until a new video plays.
 - **Dec 29 (Mack, 10:25 PM):** evening report read. C-1223 done. P-1230 partly: the crewneck pair went out on Instagram at 7 PM, Dec 30 is scheduled, Dec 31 on is open. T-1229 blocked by a TikTok slider check, so both Dec 30 videos are not scheduled; the owner has to solve it.
 - **Dec 29 (Mack, 10 AM run):** R-1229 done and read by Reach. P-1229 partly done: Facebook and TikTok for Dec 29 are queued with AI labels; tonight's Instagram post stays the Keeper tee unless the owner signs in. C-1223 waits for that sign-in. T-1229 was not mentioned. Milo could not open this list (a safety check on the fetch). X-1224 dropped. The Dec 28 golf post did go out on Facebook at 7:30 PM, with its own caption.

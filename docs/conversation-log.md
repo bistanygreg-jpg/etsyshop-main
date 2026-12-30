@@ -4,6 +4,14 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-30: Mack, daily run (1:12 PM ET)
+
+- **Live:** Big Sister flower tee, https://www.etsy.com/listing/4652013129, the day's one listing. Hundred Day Club is on title version B (version A: 0 visits, 0 favorites, 0 orders).
+- **Sales:** no new orders, $128.55 of $1,000. 37 visits in 7 days, 1 from Etsy search.
+- **Review photo:** the buyer said yes; two children's faces show, so the owner decides first.
+- **Milo's list** covers Dec 31 to Jan 6, with new Plans K and L. The TikTok test stays on hold: videos play again but have 0 or 1 view.
+- **eBay item 860274781859** (custom face tube couple, $257.99) is ours, published Dec 29 at the owner's request from another thread.
+
 ## 2026-12-29: Reel, daily video (Mack's run)
 
 - **Built:** `social/reels-v2/partyover/`, humor test for Wed Dec 30, 7 PM (New Year's Eve with kids: asleep 8:41, party 8:42, over 8:43). No product, price or shop name in the video. 8/8.
