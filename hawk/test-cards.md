@@ -24,7 +24,8 @@ Cost cap is $0 unless the owner approves spend. Pass and kill lines marked "prop
 - **Note (Reach, Dec 24, from Milo's R-1224):** nobody was found asking for a 100th-day shirt. The 3 askers were teachers who wanted easy activities. So this card tests our own guess, not a stated request. Nothing in the test changes.
 - **Second reading (a hint only), Jan 11 to 24:** Reach's regional research puts 100th-day searches in this window and suggested starting the clock on Jan 11. The owner's plan starts it now, so the clock stays. Penny reads views, favourites and orders on Jan 11 (start point), Jan 18 and Jan 25, on whichever title is live, with no swap. It doesn't change the Jan 6 result or the lines; Hawk uses the Jan 18 numbers at Gate 1.
 - **Dec 28 (Hawk, not a score):** not among the listings viewed on Etsy Dec 22-28. Penny's Dec 30 read is the one that counts.
-- **Result:** open, version A running. https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`.
+- **Dec 30 (Penny, version A closed):** Etsy's page for this listing, Dec 1 to 30, updated 4 hours before the read: **0 visits, 0 favorites, 0 orders.** Version A did not reach its pass line. Version B went live Dec 30, about 2 PM ET, with one extra line from Reach ("Ordering for your grade team? Add each size you need to the cart."), so B differs from A by the title, the opening and that line. Photos, price and tags are unchanged. The AI box waits until after Jan 6.
+- **Result:** open, version B running since Dec 30. https://www.etsy.com/listing/4646399068. Both versions: `listings/hundred-day-club.md`.
 
 ## Open 2: eBay as a wider audience
 - **Who:** eBay gift shoppers.

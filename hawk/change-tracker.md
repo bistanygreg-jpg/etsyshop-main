@@ -207,3 +207,9 @@
 | Dec 29 | Golf wedding guest book print live, $39.99 / $49.99 (test start) | 4651459486 | Etsy search; pass and kill lines from Hawk | |
 | Dec 29 | Returns turned off (reported by the threads that did it) | 4651459486, 4639971342 | None expected; protects margin on personalized items | |
 | Dec 30 | New listing: Big Sister flower toddler tee, front print only, plain back, $19.99 (Bob) | 4652013129 | Etsy search (big sister shirt toddler); views, favorites, orders Jan 11 and 18 | |
+| Dec 30 | New listing gate: shorter title with "Sizes 2T to 5T", tag "big sister tee" to "sister announcement", Graphic, production partner, AI box (Penny) | 4652013129 | Etsy search (big sister shirt toddler); read Jan 11 and 18 | |
+| Dec 30 | Title test: version B (teachers) in, plus "Ordering for your grade team? Add each size you need to the cart." Version A closed at 0 visits, 0 favorites, 0 orders (Penny) | 4646399068 | Etsy search (100th day of school teacher shirt); read Jan 6 | |
+| Dec 30 | Photo 1 is now the flat front of the sweatshirt; the card with words is photo 2 (Penny) | 4618717339 | Clicks from Etsy search; read Jan 11 | |
+| Dec 30 | Size line corrected: XS is a kids' size 4, up to XL 18-20 (was "ages 2 to 8" on the first two) (Penny) | 4609448036, 4615009470, 4613415513 | Fewer wrong sizes; no search effect expected | |
+| Dec 30 | "Planning a photo? Order about three weeks before." added (Penny) | 4617297514, 4639971342 | Conversion; read Jan 11 | |
+| Dec 30 | Titles rewritten: "Galentines Day Gift Shirt for Best Friends..." and "Funny Pickleball Shirt for Men and Women..."; tag "christmas gift him" to "pickleball birthday" on the second (Penny) | 4640218575, 4619536629 | Etsy search; read Jan 13 | |

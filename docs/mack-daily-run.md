@@ -73,13 +73,13 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Jan 20 | Moved from Jan 3. Publish the Egg Hunt kids tee 6b1b6243c72db32beb0fce22 only if its print was moved to the front first; otherwise no listing (Reach, Dec 28) | Bob |
 | Jan 16 | Moved from Jan 4. List Easter Egg Hunt Clues (moved up from Jan 18 on Dec 27, Reach's evidence in `research/daily/2026-12-27.md`; one $0.20 fee). Files: `/mnt/project-files/bob/easter-clues/`, never the Dec 11 copies, never in the repo. Needs the Mac session for the upload | Bob, Penny, Mack |
 | After Jan 6 | Tick the AI generator box on Hundred Day Club 4646399068, the only one left (90 of 91 done Dec 29) | Penny |
-| Dec 30 | Full listing audit (moved from Dec 29), and the photo-timing line on the last two sibling sweatshirts, 4617297514 and 4639971342. Change 4639971342 in the Etsy editor, with its Printify text to match; never touch its print areas. The rest of the Dec 29 list is done | Penny |
+| Done Dec 30 | Full audit of 93 (clean), the photo-timing line on 4617297514 and 4639971342, size line on the three kids tees. The keepsake 4639971342 was changed in Etsy only: its Printify text lacks the line, so never republish it with `description: true` | Penny |
 | Before the next sibling photo upload | **The three kids tees say "check the size chart in the photos", but their size photo has no measurements** (only "XS to XL, between sizes? size up"). Bob: make a real chart photo from the shirt maker's sizes (Gildan 5000B) for 4609448036, 4615009470 and 4613415513 | Bob, Mack |
 | Dec 29 (done) | Photos and videos are live on 4645778550, 4651075880 and the 6 front-only sibling tees. Printify republishes of these use `images: false` | Mack |
 | Dec 29 (done) | Black Lab Mama 4622869328 shows Jan 4 to 13 | Penny |
 | Done Dec 29 | Printify answered about eBay. Cause: toddler sizes 5/6 Years and 7T. Both sweatshirts are live on eBay in 2T to 4T. Order steps: `docs/team-run/ebay.md`. **Never publish the old copy 6b2a727c4ba992c3f6088a1a** | - |
 | Every day | Any eBay order for the Personalized Big Sister (860275978941): check at once that Printify is holding it, get the name from the buyer's eBay message, enter it, then approve (`docs/team-run/ebay.md`) | Tally, Cora |
-| Dec 30 | Hundred Day Club 4646399068: read version A's views, favourites and orders, then swap in version B (`listings/hundred-day-club.md`) | Penny |
+| Done Dec 30 | Hundred Day Club 4646399068: version A read (0 visits, 0 favorites, 0 orders), version B is live | Penny |
 | Dec 31 | Final count against the $1,000 goal, and targets to propose for January | Hawk |
 | Jan 1 | eBay limit resets (`docs/team-run/ebay.md`) | Bob, Penny |
 | Jan 4 | Close and score the eBay test card (`hawk/test-cards.md`) | Hawk |

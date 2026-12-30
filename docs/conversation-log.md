@@ -1790,3 +1790,14 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Drafted the front-only Big Sister sweatshirt with a name (6b35512599b30b347d03c0e9, $29.99). The name field still has to be switched on in Printify's editor.
 - For Penny: the Big Brother kids tee text says "made for ages 2 to 8"; Gildan's sheet gives sizes 4, 6-8, 10-12, 14-16 and 18-20 for XS to XL. Check all three kids tees.
 - Uploads for the Mac: `docs/uploads-2026-12-30.md`.
+
+## Dec 30, 2026 (Penny, Mack's run: weekly check and Etsy search upkeep)
+- 10 of 10 listing edits. Big Sister flower tee 4652013129 finished (title, 1 tag, Graphic, production partner, AI box; Holiday empty; no shop sections exist). Photos and video wait for the Mac.
+- Hundred Day Club: version A closed at 0 visits, 0 favorites, 0 orders. Version B is live, with Reach's grade-team line.
+- 4618717339 shows the flat front photo first; 4614211984 already did.
+- Kids tees: "ages 2 to 8" was wrong on 4609448036 and 4615009470. All three now give the maker's sizes, 4 to 18-20.
+- Photo-timing line on 4617297514 and 4639971342. Printify text matches on every edited listing except 4639971342: its name fields sit in a settings block that no unpublished product has, so the write could not be tested safely. Etsy only, as on Dec 25.
+- Audit of 93 listings: no hard gaps. Two keyword-list titles rewritten (4640218575, 4619536629).
+- Prices: all 109 Etsy products in Printify clear the 20% floor. Prices in the coming week's captions match the live ones. No price changed.
+- Insights: "big brother sweatshirt" is the strongest sweatshirt phrase; "mardi gras shoebox float" had 3 searches in 30 days.
+- Etsy, last 7 days: 37 visits, 1 from Etsy search, 0 orders.
