@@ -356,3 +356,16 @@ Mack's TikTok test: pure humor, no product, price or shop name in the video. Mac
 
 **Gate, partyover:** 1 "Kids asleep 8:41" readable, the parents dropping onto the couch from frame 1 ✓ · 2 the moment throughout; no product, as the test asks ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "new year's eve with kids" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 no near-still frames ✓ · 6 10.4 s, last frame leads into the first ✓ · 7 one soft next step, in the caption only ✓ · 8 AI line, no claims, no price ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
 **Read at 48 h:** Fri Jan 1, 7 PM, views and average watch time from Milo, next to `winterrules` (product, Tue Dec 29, also 7 PM). The holiday can lift or sink it, so one pair is a hint, not proof.
+
+## Dec 30 build (Reel): Soup Season tee for Sat Jan 2, 7 PM, READY TO POST
+
+Fills the slot `snackad` left. The tee is live at $28.99 to $33.99 in Printify (checked Dec 30; Etsy's page can't be read from here, so Milo checks it). Mack: copy this row into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, Milo posts, AI-generated label on.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Sat Jan 2, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/soup19/soup19-tiktok.mp4 | Soup season shirt, for whoever made soup for two. 🍲 It serves 19. The Soup Season Society tee, small pot on the front, big print on the back, made to order, from $28.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #soupseason #souptok #homecook #cozyseason #soupseasonshirt | Etsy listing 4634613494 is live and shows $28.99. If not, don't post |
+
+- 9.6 s, cover `soup19-cover.jpg`, contact sheet `soup19-contact.jpg`, source `soup19/build.py`. One pot fills 19 bowls, then the tee rises out of it. Tees (Ivory and Butter backs, Bay front) are Printify's own renders, cut out. The kitchen is drawn; no people.
+
+**Gate, soup19:** 1 "Soup for two." readable, pot rattling and ladle stirring from frame 1 ✓ · 2 the overflowing soup first, tee from 3.1 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "soup season shirt" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 1 frame ✓ · 6 9.6 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no sale ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
+**Read at 48 h:** Mon Jan 4, 7 PM, views and average watch time from Milo. The Dec 26 to 28 videos (0 to 1 view) are not judged: TikTok wasn't serving them.

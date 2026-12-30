@@ -1801,3 +1801,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Prices: all 109 Etsy products in Printify clear the 20% floor. Prices in the coming week's captions match the live ones. No price changed.
 - Insights: "big brother sweatshirt" is the strongest sweatshirt phrase; "mardi gras shoebox float" had 3 searches in 30 days.
 - Etsy, last 7 days: 37 visits, 1 from Etsy search, 0 orders.
+
+## Dec 30, 2026 (Reel, Mack's run)
+- Built `social/reels-v2/soup19/` (Soup Season Society tee, 9.6 s, 8/8) for Sat Jan 2, 7 PM, the slot `snackad` left. Row READY TO POST in `social/TIKTOK_reels-v2_pack.md`. The 3-a-day test stays on hold (videos play, 0 to 1 view); no hook judged. Reach's promotion rec was not used: it is a listing line.

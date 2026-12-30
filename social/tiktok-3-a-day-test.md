@@ -10,6 +10,8 @@
 
 - **On hold since Milo's answer (Dec 29, 10:27 PM).** Milo found no warning or restriction, but every video from Dec 27, 10 AM on shows "Video currently unavailable" on its own page, with 0 views in analytics. The Dec 23 and Dec 26 videos open. TikTok isn't serving the new ones, so 42 more would test nothing. **New start rule, replacing the lines above:** the test starts when a new video opens on its own page and gets views. First check: the two Dec 30 videos. Until then the start slides a day at a time, the normal table stands, and Reel doesn't build ahead for the test.
 
+- **Dec 30 (T-1230, 10:25 AM):** the Dec 27 to 30 videos play again but have 0 to 1 view each. The start rule needs views too, so the test stays on hold and nothing is built for it.
+
 ## Every day
 | Slot (ET) | Rotates daily |
 |---|---|
