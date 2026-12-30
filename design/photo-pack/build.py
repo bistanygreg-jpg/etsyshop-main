@@ -94,12 +94,12 @@ slides["05-detail"] = f"""<div style="position:absolute;inset:0;overflow:hidden"
 <div style="position:absolute;left:0;right:0;bottom:70px;text-align:center"><span class="k" style="font-size:52px;background:{P['bg']};padding:14px 40px;border-radius:60px">Up close: crisp, soft-hand print</span></div>"""
 # 06 colours
 n = len(img["colours"])
-slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:90px;text-align:center;font-size:100px">{n} colour{'s' if n > 1 else ''} to choose from</div>
+slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:90px;text-align:center;font-size:100px">{n} color{'s' if n > 1 else ''} to choose from</div>
 <div style="position:absolute;left:60px;right:60px;top:300px;display:grid;grid-template-columns:repeat({max(n,1)},1fr);gap:24px">""" + "".join(
     f"""<div class="card" style="position:relative;height:1560px"><img src="{A(path)}" style="object-position:50% 40%;transform:scale(1.25)"><div class="k" style="position:absolute;left:0;right:0;bottom:36px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
     for c, path in img["colours"]) + "</div>"
 if cfg.get("colour_grid") and n == 4:  # wide prints: 2x2 of whole shirts, so no colour's print is cropped
-    slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:100px">4 colours to choose from</div>
+    slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:100px">4 colors to choose from</div>
 <div style="position:absolute;left:60px;right:60px;top:240px;display:grid;grid-template-columns:1fr 1fr;gap:28px">""" + "".join(
         f"""<div class="card" style="position:relative;height:836px"><img src="{A(path)}" style="object-position:50% 30%"><div class="k" style="position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
         for c, path in img["colours"]) + "</div>"
@@ -114,6 +114,8 @@ slides["08-details"] = f"""<div class="card" style="left:80px;top:200px;width:90
 <div style="position:absolute;left:1060px;right:90px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:50px">
 <div class="h" style="font-size:100px">Made for<br><span class="i">{cfg['audience']}</span></div>""" + "".join(
     f'<div class="k" style="font-size:48px;color:{P["ink"]};letter-spacing:.06em">— {t}</div>' for t in cfg["details"]) + "</div>"
+if cfg.get("first_flat"):  # search thumbnail: the whole flat shirt edge to edge, no label
+    slides["00-first"] = f"""<img src="{A(img['front'])}" style="position:absolute;inset:0;width:2000px;height:2000px;object-fit:cover;background:#fff;transform:scale(1.13);transform-origin:50% 48%">"""
 # 09 size chart (Printify's) or sizing note
 if img.get("size"):
     slides["09-size"] = f"""<img src="{A(img['size'])}" style="position:absolute;inset:0;width:2000px;height:2000px;object-fit:contain;background:#fff">"""
@@ -122,6 +124,10 @@ else:
 <div class="h" style="font-size:120px">Finding the right size</div>
 <div class="k" style="font-size:54px;color:{P['ink']};line-height:1.5;letter-spacing:.06em">{cfg['size_note']}</div>
 <div class="i" style="font-size:72px">Not sure? Message us your child's height and we'll help you pick.</div></div>"""
+if cfg.get("size_table"):  # maker's measurements, for blanks without a Printify size-chart camera
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import size_chart
+    slides["09-size"] = size_chart.body(cfg["size_table"], A(img.get("plain", img["back"])), P["ink"], P["accent"], P["bg"])
 # 10 order note (honest dates only)
 slides["10-order"] = f"""<div style="position:absolute;inset:0;background:{P['ink']}"></div>
 <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:70px;text-align:center;padding:0 160px">
