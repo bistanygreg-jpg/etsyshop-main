@@ -1770,3 +1770,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Bestseller read, 100 of 100, on HQ (`2026-12-30-shout-bestsellers`). Big cousin, little brother and big brother searches have 5 badges each; 100th day has 1.
 - For Bob: the first photo of 4618717339 is a wide card, and Etsy search cuts its words in half.
 - 12 Pinterest saves, no warnings. One 100th-day pin went to the sibling board by mistake and is still there.
+
+## Dec 30, 2026 (Archie, Mack's run)
+- Dropbox and Metricool's calendar are empty. Yesterday's Facebook, Instagram and Pinterest posts went out.
+- Fixed lines that went against the sibling block or the no-AI-scenes rule: Bob's and Reel's job files and skills, `social/creative-standard.md`. Coach poster is Jan 14 in every current list.
+- CLAUDE.md: Milo says TikTok videos play again but still have 0 or 1 view. The 3-a-day test stays on hold for Mack to settle.
+- For Mack: Milo scheduled the owner's Big Sister AI video for Dec 31 (TikTok 10 AM, Facebook and Instagram 7 PM), linking to 4648470200. The file is not in the repo. If it is the video held on Dec 23, it shows the $43.99 name sweatshirt, so the link should be 4639971342, and its print differs from the real one. Milo should check before 10 AM.

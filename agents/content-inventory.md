@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-12-29 (newest entries at the bottom).
+Last checked: 2026-12-30 (newest entries at the bottom).
 
 ## By product
 
@@ -401,3 +401,12 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Ready today:** Big Brother acorn tee pack, `listings/photo-pack/toddler-tee-big-brother-oak/` (10 photos, video). Hero checked: large front print, on-model, no AI scene. Don't use `listings/worn-kit/big-brother-oak/`.
 - **On hold until live:** `snack-crew/` and `snackad` (Jan 17), `kitchen-crew/` (Jan 18). `lookout` needs its back-print shot rebuilt.
 - **Gaps:** no TikTok for Sat Jan 2, 7 PM (snack video held). No pins after Jan 5. The Easter pin needs new images before Jan 16.
+
+## Dec 30 (Archie)
+- Dropbox: nothing new; `shirts-and-posters/` still empty. Metricool Dec 28 to Jan 14: nothing scheduled.
+- **Went out Dec 29 (Metricool):** Facebook: 100 Days tee, Winter Rules crewneck. Instagram: Love Letter crewneck pair. Pinterest: Love Letter tees pin.
+- **Pinterest copies:** Metricool shows three pins that link to our Instagram posts, two of them about 35 minutes after the post. This looks automatic; the setting was not checked.
+- **TikTok:** Metricool shows the four videos from Dec 26 to Dec 28, 10 AM, at 0 or 1 view.
+- **Ready:** Big Sister flower tee pack, `listings/photo-pack/toddler-tee-big-sister-flower/` (10 photos, video). `lookout` is rebuilt (plain back) for Jan 7; `partyover` runs tonight.
+- **Owner's Big Sister AI video (Dec 31, three networks, posted by Milo):** the file is not in the repo, so its print was not checked. An earlier AI video, held Dec 23, shows the $43.99 name sweatshirt; the caption links to 4648470200 ($29.99, no name).
+- **Gaps:** no TikTok for Sat Jan 2, 7 PM. No pins from Jan 5 (one image ready). Easter pin needs new images before Jan 16.

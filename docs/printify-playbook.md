@@ -30,7 +30,7 @@ Before trying a new blueprint (mugs, ornaments, sweatshirts, onesies), check its
 
 1. **Pick:** take the top unbuilt item from `listings/printify/backlog.md` (Reach keeps it filled). It must be IP-safe: original wording, no characters, brands, sports teams or famous quotes, and no real golf course names. Don't re-pitch an idea the owner rejected on HQ.
 2. **Design:**
-   - **Follow `docs/design-system.md` (v2, Nov 22).** Build in `design/apparel-kit/`, score the 6-line rubric (each line 4 or more) and put the scores on the HQ card. Front and back art for every shirt; any dog is a black lab.
+   - **Follow `docs/design-system.md` (v2, Nov 22).** Build in `design/apparel-kit/`, score the 6-line rubric (each line 4 or more) and put the scores on the HQ card. Front and back art for every shirt, except brother, sister and cousin items (front only, owner, Dec 28); any dog is a black lab.
    - Make it with free tools (HTML plus Playwright, or PIL) as a transparent PNG.
    - **Crop tight to the artwork** before uploading. Big empty margins print tiny.
    - Shirts: front at x 0.5, y about 0.36–0.42, scale 0.85–1.0 (near-square art); tall art needs a lower y or a smaller scale: run the cut-off check (step 4); back at x 0.5, y 0.24, scale up to 0.95.
