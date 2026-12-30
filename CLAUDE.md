@@ -10,7 +10,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 **Owner, Dec 22 2026: one scheduled run.** Mack's daily run in the Milestone and Meaning project (1:12 PM ET) starts every other agent. Order, days and job files: `docs/mack-daily-run.md`. No agent has its own schedule any more, in the cloud or on the Mac, and no one creates another one. Any older time, "workspace session" or separate run named below is history.
 
-**Owner, Dec 29 2026: TikTok test on @milestonemeaning, 3 videos a day for two weeks** (planned Jan 4 to 17, after Milo explains the 0 to 1 view videos), mixing trend, product commercial and comedy, with sounds cleared for commercial use only. Plan and pass lines: `social/tiktok-3-a-day-test.md`.
+**Owner, Dec 29 2026: TikTok test on @milestonemeaning, 3 videos a day for two weeks** (planned Jan 4 to 17; **on hold since Dec 29**, because videos since Dec 27 show "Video currently unavailable" and get no views; it starts once a new video plays), mixing trend, product commercial and comedy, with sounds cleared for commercial use only. Plan and pass lines: `social/tiktok-3-a-day-test.md`.
 
 ## What's at stake (owner, Nov 19, 2026): read this first, every run
 

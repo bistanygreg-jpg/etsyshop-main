@@ -8,6 +8,8 @@
 - Planned **Mon Jan 4 to Sun Jan 17, 2027** (14 days, 42 videos).
 - **It starts only after Milo's T-1229 answer is in** (why the videos since Dec 26 sit at 0 or 1 view). If Milo finds a cause, fix it first. If Milo looks and finds none, start anyway. If there is no answer by Sun Jan 3, the start moves one day at a time and Mack puts it under "Needs you". Until then the normal TikTok table stands.
 
+- **On hold since Milo's answer (Dec 29, 10:27 PM).** Milo found no warning or restriction, but every video from Dec 27, 10 AM on shows "Video currently unavailable" on its own page, with 0 views in analytics. The Dec 23 and Dec 26 videos open. TikTok isn't serving the new ones, so 42 more would test nothing. **New start rule, replacing the lines above:** the test starts when a new video opens on its own page and gets views. First check: the two Dec 30 videos. Until then the start slides a day at a time, the normal table stands, and Reel doesn't build ahead for the test.
+
 ## Every day
 | Slot (ET) | Rotates daily |
 |---|---|
