@@ -206,3 +206,4 @@
 | Dec 29 | eBay: Personalized Big Sister sweatshirt live, $51.99, sizes 2T to 4T, free shipping, no ad | eBay 860275978941 | eBay search | |
 | Dec 29 | Golf wedding guest book print live, $39.99 / $49.99 (test start) | 4651459486 | Etsy search; pass and kill lines from Hawk | |
 | Dec 29 | Returns turned off (reported by the threads that did it) | 4651459486, 4639971342 | None expected; protects margin on personalized items | |
+| Dec 30 | New listing: Big Sister flower toddler tee, front print only, plain back, $19.99 (Bob) | 4652013129 | Etsy search (big sister shirt toddler); views, favorites, orders Jan 11 and 18 | |

@@ -1782,3 +1782,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Our sibling prints are small next to the badged ones, so the next one goes bigger. On 4618717339 the flat front photo should be first.
 - Milo's teacher report: no demand for ready-made state floats; Mardi Gras shoebox kits do sell, which fits our Jan 12 kit. 100th day shirts are also bought by grade teams.
 - Two questions set for Milo's Dec 31 report on room parents.
+
+## Dec 30, 2026 (Bob, Mack's run)
+- Published the Big Sister flower toddler tee: https://www.etsy.com/listing/4652013129 ($19.99, front print only). The one listing of the day.
+- Built the Big Cousin acorn tee for Dec 31 (6b355051288e1ce8aa0f3932, $19.99, unpublished) with a print as large as the shirt takes, photos and video.
+- Real size chart photos for the 3 kids tees, from Gildan's spec sheet, because Printify's API has no measurements for that shirt.
+- Drafted the front-only Big Sister sweatshirt with a name (6b35512599b30b347d03c0e9, $29.99). The name field still has to be switched on in Printify's editor.
+- For Penny: the Big Brother kids tee text says "made for ages 2 to 8"; Gildan's sheet gives sizes 4, 6-8, 10-12, 14-16 and 18-20 for XS to XL. Check all three kids tees.
+- Uploads for the Mac: `docs/uploads-2026-12-30.md`.
