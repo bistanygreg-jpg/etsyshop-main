@@ -1790,3 +1790,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Drafted the front-only Big Sister sweatshirt with a name (6b35512599b30b347d03c0e9, $29.99). The name field still has to be switched on in Printify's editor.
 - For Penny: the Big Brother kids tee text says "made for ages 2 to 8"; Gildan's sheet gives sizes 4, 6-8, 10-12, 14-16 and 18-20 for XS to XL. Check all three kids tees.
 - Uploads for the Mac: `docs/uploads-2026-12-30.md`.
+
+## Dec 30, 2026 (Greg's idea: groomsmen rope golf hat)
+- Mockups and costs only, nothing published. Three original birds (goose, flamingo, mallard) on the Comfort Colors rope cap, printed: $19.57 + $4.59 shipping, 20% floor $34.99 with free shipping. Files, costs and the 3 unpublished draft ids: `design/groomsmen-hat/README.md`. No new non-sibling listing before Jan 12, and only with the owner's OK.
