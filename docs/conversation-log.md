@@ -1761,3 +1761,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 ## Dec 29, 2026 (Mack, late evening)
 - Milo's T-1229: no restriction shown, but the four videos since Dec 27 show "Video currently unavailable" on their own pages. 3-a-day test on hold until a new video plays; the Dec 30 videos are the check.
 - Read Milo's hub page (the owner's link). It is a Dec 24 snapshot with old dates and prices; Milo is asked to update it (X-1230). It says replies, messages and deletions are pre-approved, which differs from our list; the owner is asked.
+- The owner says the Dec 29 golf video plays in their own app and sent the saved file. That is the owner's own view, so it doesn't show whether others can see it. Account status screenshot still open. Nobody changed the eBay payment policy: checked, Buy It Now needs immediate payment, 22 listings.
