@@ -204,3 +204,5 @@
 | Dec 29 | The two Love Letter crewnecks link to each other (Penny) | 4649044161, 4650424994 | Views on both, pairs ordered; read Jan 12 | |
 | Dec 29 | eBay: front-only Big Brother toddler sweatshirt live, $37.99, sizes 2T to 4T, free shipping, no ad | eBay 860275861772 | eBay search | |
 | Dec 29 | eBay: Personalized Big Sister sweatshirt live, $51.99, sizes 2T to 4T, free shipping, no ad | eBay 860275978941 | eBay search | |
+| Dec 29 | Golf wedding guest book print live, $39.99 / $49.99 (test start) | 4651459486 | Etsy search; pass and kill lines from Hawk | |
+| Dec 29 | Returns turned off (reported by the threads that did it) | 4651459486, 4639971342 | None expected; protects margin on personalized items | |

@@ -1753,3 +1753,7 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - With only 2T, 3T and 4T it published: https://www.ebay.com/itm/860275861772 ($37.99, free shipping, no returns, no ad). Adding 7T or 5/6 Years brought the error back, so those sizes are the cause.
 - Deleted the 2 failed test copies in Printify. One Big Brother listing on eBay, checked in Seller Hub.
 - Personalized Big Sister not published on eBay: 1-hour production vs name by message, and thin profit. Owner then chose eBay at a higher price; prepared at $51.99 with Printify's personalization hold on, then the owner OK'd publishing: https://www.ebay.com/itm/860275978941 (2T to 4T, free shipping, no ad). eBay's name box didn't show for buyers, so the description asks for the name by message.
+
+## Dec 29, 2026 (Mack, 9:45 PM)
+- Merged the eBay notes. Guest book print live on Etsy (checked in Printify), so the coach poster moves to Jan 14 and Jan 15 is open.
+- The owner said Milo finished. Nothing new from Milo was in the repo at 9:39 PM; last results are from 9:54 AM.
