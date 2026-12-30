@@ -1804,3 +1804,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## Dec 30, 2026 (Reel, Mack's run)
 - Built `social/reels-v2/soup19/` (Soup Season Society tee, 9.6 s, 8/8) for Sat Jan 2, 7 PM, the slot `snackad` left. Row READY TO POST in `social/TIKTOK_reels-v2_pack.md`. The 3-a-day test stays on hold (videos play, 0 to 1 view); no hook judged. Reach's promotion rec was not used: it is a listing line.
+
+## Dec 30, 2026 (second browser pass, Mack's run)
+- Shout: three free pins ready for Jan 6 (flower tee), Jan 7 (Hundred Day Club) and Jan 8 (Soup Season), rows 8 to 10 of `docs/uploads-2026-12-30.md`; the Jan 5 pin is a go. Upload queue triaged: stale rows closed, five real ones for Dec 31.
+- Bob: name fields on and tested for the Big Sister name sweatshirt and the coach poster. Both unpublished.
+- Tally: no new orders on Etsy or eBay.

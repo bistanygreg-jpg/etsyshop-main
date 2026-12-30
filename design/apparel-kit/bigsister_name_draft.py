@@ -4,7 +4,7 @@ Turning the layer into a buyer field needs Printify's editor (Mac). After that, 
 Usage: python3 design/apparel-kit/bigsister_name_draft.py create <art.png>  |  sample <product_id> <name>"""
 import base64, json, os, subprocess, sys, tempfile
 A = 'https://api.printify.com/v1/'; S = 'shops/29591075/products'
-COLOURS = ('Natural Heather', 'Heather', 'Pink'); PROTECTED = {'6b1fdac25b4473afa3021587', '6b30881ebe8c0cf8b305f42c'}
+COLOURS = ('Natural Heather', 'Heather', 'Pink'); PROTECTED = {'6b1fdac25b4473afa3021587', '6b30881ebe8c0cf8b305f42c', '6b35512599b30b347d03c0e9'}  # last: name field on since Dec 30
 def call(m, p, b=None):
     c = ['curl', '-sS', '-X', m, '-H', 'Authorization: Bearer proxy-injected', '-H', 'Content-Type: application/json', A + p]
     if b is not None:

@@ -3,6 +3,7 @@ The sample text is COACH, so the print still reads right if the field is left un
 Usage: python3 design/apparel-kit/coach_field.py <dir with coach_18x24.jpg and coach_24x36.jpg> [sample text]
 Printify stretches the text to the layer width, so a very short name alone ("AL") prints huge: ask buyers to type "COACH AL"."""
 import base64, json, subprocess, sys, tempfile, os
+sys.exit('Stop: the name field has been on since Dec 30, 2026; running this would wipe it.')
 A = 'https://api.printify.com/v1/'; P = 'shops/29591075/products/6b2b248e864e3d8c7b067925.json'
 def call(m, p, b=None):
     c = ['curl', '-sS', '-X', m, '-H', 'Authorization: Bearer proxy-injected', '-H', 'Content-Type: application/json', A + p]
