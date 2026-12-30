@@ -1752,4 +1752,4 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Tried support's two fixes on the front-only Big Brother toddler sweatshirt with all 5 sizes: a duplicate, then a new product. Both failed with the same "Unexpected error".
 - With only 2T, 3T and 4T it published: https://www.ebay.com/itm/860275861772 ($37.99, free shipping, no returns, no ad). Adding 7T or 5/6 Years brought the error back, so those sizes are the cause.
 - Deleted the 2 failed test copies in Printify. One Big Brother listing on eBay, checked in Seller Hub.
-- Personalized Big Sister not published on eBay: 1-hour production vs name by message, and thin profit. Owner to decide.
+- Personalized Big Sister not published on eBay: 1-hour production vs name by message, and thin profit. Owner then chose eBay at a higher price; prepared at $51.99 with Printify's personalization hold on, unpublished until the owner OKs the price and name step.
