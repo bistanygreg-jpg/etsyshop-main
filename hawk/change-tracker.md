@@ -203,3 +203,4 @@
 | Dec 29 | Tag test: "pregnancy announce" to "announcement sign" (Penny) | 4634962026 | Etsy search; read Jan 12 | |
 | Dec 29 | The two Love Letter crewnecks link to each other (Penny) | 4649044161, 4650424994 | Views on both, pairs ordered; read Jan 12 | |
 | Dec 29 | eBay: front-only Big Brother toddler sweatshirt live, $37.99, sizes 2T to 4T, free shipping, no ad | eBay 860275861772 | eBay search | |
+| Dec 29 | eBay: Personalized Big Sister sweatshirt live, $51.99, sizes 2T to 4T, free shipping, no ad | eBay 860275978941 | eBay search | |
