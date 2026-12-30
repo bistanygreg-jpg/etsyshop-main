@@ -1747,3 +1747,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Owner's yes to a two-week TikTok test, 3 a day: `social/tiktok-3-a-day-test.md`.
 - Printify billing name and city corrected on Dec 28 with the owner's yes.
 - Open: size chart photo for the 3 kids tees (Bob, then upload), Printify request on eBay (tell the owner Dec 30), Mixtape sign-in.
+
+## Dec 29, 2026 (evening, owner shared Printify support's reply about eBay)
+- Tried support's two fixes on the front-only Big Brother toddler sweatshirt with all 5 sizes: a duplicate, then a new product. Both failed with the same "Unexpected error".
+- With only 2T, 3T and 4T it published: https://www.ebay.com/itm/860275861772 ($37.99, free shipping, no returns, no ad). Adding 7T or 5/6 Years brought the error back, so those sizes are the cause.
+- Deleted the 2 failed test copies in Printify. One Big Brother listing on eBay, checked in Seller Hub.
+- Personalized Big Sister not published on eBay: 1-hour production vs name by message, and thin profit. Owner to decide.
