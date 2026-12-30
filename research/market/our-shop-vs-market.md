@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 30 | Big Cousin sweatshirt 4618717339 | Photo 1 is a wide card, cut off in search | Flat shirt filling the frame | Move `02-front.jpg` to slot 1; read clicks and views Jan 11 | Penny / Mack |
+| Dec 30 | Sibling prints | Lettering about a quarter to a third of the shirt width | Most of the chest | Larger print on the new cousin tee, then the others after Jan 11 | Bob |
+| Dec 30 | Hundred Day Club | $28.99, above all 20 | Median about $17, names and humor | Grade-team line, no price cut | Penny |
 | Dec 29 | Sibling tees (6 live) | $26.99 toddler, $20.99 kids, back prints | Tees mostly $7-17, front print only | Front print only at $19.99 / $16.99 earns more per shirt; needs the owner's yes | Bob / Penny |
 | Dec 29 | Sibling sweatshirts | $29.99 printed, no name | Badged $20.99-29.99 have stitching or a name | Keep the price, add the name inside the front print | Bob |
 | Dec 28 | Couples titles | Keeper crewneck led with a 7-search phrase | "Matching couple shirts" 3k | New titles on Keeper crewneck, Keeper tee, Date Night Chair; read views Jan 11 | Penny |

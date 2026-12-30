@@ -4,6 +4,10 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 30 | Big cousin toddler tops | $6.99-34.95, median about $10 | Badged $8.41-14.07; ours $16.99 / $19.99 / $29.99 | Shout read Dec 30 | Medium |
+| Dec 30 | Big brother toddler sweatshirts | $10.65-28.26, median $22.40 | Ours $29.99, lowest allowed $28.99 | Shout read Dec 30 | Medium |
+| Dec 30 | Little brother / personalized big sister | $4.49-21.70 (about $10) / $4.41-28.95 (about $11) | Ours: none / $43.99 | Shout read Dec 30 | Medium |
+| Dec 30 | 100th day teacher tees | $7.44-23.99, median about $17 | Ours $28.99, the lowest allowed on that blank | Shout read Dec 30 | Medium |
 | Dec 29 | Embroidered big sister sweatshirts | $10.39-40.00, median $25.35 | Badged $20.99-29.99; ours $29.99, printed | Shout read Dec 29, Reach count | Medium |
 | Dec 29 | Big brother toddler sweatshirts | $6.98-30.52, median $17.90 | Printed $7-25, stitched $22-31; ours $29.99, lowest allowed $28.99 | Shout read Dec 29 | Medium |
 | Dec 29 | Big sister toddler shirts | $6.37-26.39, median $12.40 | Ours $26.99 with a back print; $19.99 front-only earns more | Shout read Dec 29; Printify | Medium |

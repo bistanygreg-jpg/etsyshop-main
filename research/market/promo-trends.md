@@ -4,6 +4,8 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 30 | Big cousin search | 15 of 16 other sellers show a markdown; we don't copy it | Shout read Dec 30, Reach count | High |
+| Dec 30 | 100th day teams | Sellers ask for team orders 3-4 weeks ahead, single shirts 2-3; discounts from about 6 shirts | Milo R-1230 (seller pages) | Low-medium |
 | Dec 29 | All 5 searches | 80 of 99 on sale, 12 free shipping, 56 with video | Shout read Dec 29, Reach count | High |
 | Dec 29 | Sibling announcement | Order 2 to 3 weeks before the photo; use as an honest order-by line | Milo R-1229 (one seller) | Low-medium |
 | Dec 28 | TikTok | No New Year or Valentine tag in any top 3; mostly Christmas. Top Products page no longer opens | HQ (Shout) | Medium |

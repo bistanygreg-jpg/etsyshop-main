@@ -4,6 +4,8 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 30 | Big cousin tees | One big chest print filling most of a cream tee; wavy retro or varsity letters. Ours look small beside them | Shout read Dec 30 | Medium |
+| Dec 30 | 100th day teacher tees | Humor animals (dachshund, raccoon) and the teacher's own name | Shout read Dec 30 | Medium |
 | Dec 29 | Big sister sweatshirts | Block BIG over a script "sister", or a small script with a bow; oatmeal, cream, pink | Shout read Dec 29 (top 8-12) | Medium |
 | Dec 29 | Kids Valentine | Child's name in or under a heart, stitched or doodle hearts; boys get humor | Shout read Dec 29 (top 8-12) | Medium |
 | Dec 28 | Big brother tees | Large centered BIG BROTHER in muted retro colors or blue; diggers, dump trucks, tractors | Shout read Dec 28 | Medium |

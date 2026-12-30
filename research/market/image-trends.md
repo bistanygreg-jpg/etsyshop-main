@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 30 | Big cousin tees | Flat shirt on white filling the frame. Our card with words at the side is cut off in search: put the flat front first | Shout read Dec 30; our photo packs | High (seen) |
+| Dec 30 | Little brother | Big and little shirts together in one photo | Shout read Dec 30 | Medium |
 | Dec 29 | Sibling sweatshirts | Folded flat lay, print filling the frame. Ours: Printify photos only, never AI scenes (owner) | Shout read Dec 29 (top 8-12) | Medium |
 | Dec 28 | Big brother tees | Flat mockup on white with large front lettering. Ours (acorn tee) hides it on the back: lead with back beside front | Shout read Dec 28 (top 8-12) | Medium |
 | Dec 28 | Clue printables | Number of clues in a badge, age range, grid of cards | Shout read Dec 28 (top 8-12) | Medium |

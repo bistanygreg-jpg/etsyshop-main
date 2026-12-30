@@ -2,17 +2,22 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 29)
-- **Rising:** embroidered big sister sweatshirts (10 of 20 badged Dec 29); kids Valentine shirts (0 badges Dec 25, 5 on Dec 29); big brother toddler shirts (8 of 20 badged Dec 28, plus strong Insights numbers); golf gifts for dad (14 of 20 badged Dec 25, partly Christmas buying); book club sweatshirts (13 of 20 badged Dec 23, 7 on Dec 28); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23, 13 Dec 26, 15 Dec 27, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
+## Summary (updated Dec 30)
+- **Rising:** big cousin toddler shirts (5 of 16 other sellers badged Dec 30, Very high conversion in Insights); embroidered big sister sweatshirts (10 of 20 badged Dec 29); kids Valentine shirts (0 badges Dec 25, 5 on Dec 29); big brother toddler shirts (8 of 20 badged Dec 28, plus strong Insights numbers); golf gifts for dad (14 of 20 badged Dec 25, partly Christmas buying); book club sweatshirts (13 of 20 badged Dec 23, 7 on Dec 28); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23, 13 Dec 26, 15 Dec 27, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
 - **Testing:** Hundred Day Club parent vs teacher; embroidered crest gifts on eBay (Heron polo live Dec 18; 15 drafts wait for Jan 1).
 - **Steady:** tooth fairy letters (11 of 20 badged Dec 27, median $2.70); funny mom sweatshirts (5 of 20, median $14.99); family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
-- **Fading:** "Santa" reveal wording (Dec 25: badged cousin tees are all year-round); shirts for Christmas delivery; Christmas printables since HOLIDAY20 ended Dec 23. 100th day (Dec 22), classroom Valentine and black lab dad (Dec 23) show no badges yet; Galentine's also none on Dec 25. Funny golf sweatshirts, teacher Valentine, big brother announcement and Easter kids shirts: none on Dec 26; Easter clue printables none on Dec 27 (early season).
+- **Fading:** "Santa" reveal wording (Dec 25: badged cousin tees are all year-round); shirts for Christmas delivery; Christmas printables since HOLIDAY20 ended Dec 23. 100th day has 1 badge of 20 (Dec 30; 0 on Dec 22); classroom Valentine and black lab dad (Dec 23) show no badges yet; Galentine's also none on Dec 25. Funny golf sweatshirts, teacher Valentine, big brother announcement and Easter kids shirts: none on Dec 26; Easter clue printables none on Dec 27 (early season).
 - **Weak:** gym rest day shirts (1 of 20 badged Dec 29).
 - **Confirmed (2+ weeks):** family-role and sibling items sell on Etsy; coach and couples items sell on a name, initials or a matched pair (Dec 12-29); Etsy Search brings us almost nothing (Dec 1–22); visits come from social, Google, direct and eBay.
 
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Dec 30 | Big cousin toddler shirts | 5 of 16 other sellers badged, at $8.41-14.07 | Shout read Dec 30 | Medium |
+| Dec 30 | Little brother shirts | 5 badged, nearly all matching big-and-little sets | Shout read Dec 30 | Medium |
+| Dec 30 | Big brother toddler sweatshirts | 5 badged; small neutral stitching, varsity, excavators | Shout read Dec 30 | Medium |
+| Dec 30 | Personalized big sister / 100th day teacher shirts | 2 badged / 1 badged | Shout read Dec 30 | Medium |
+| Dec 30 | Shoebox floats | Mardi Gras kits $4.00-9.47; nobody asked for a ready-made state float | Milo R-1230 | Low-medium |
 | Dec 29 | Embroidered big sister sweatshirts | 10 of 20 Bestseller / Popular now at $20.99-29.99; name, year or stitching on nearly all | Shout read Dec 29, Reach count | Medium |
 | Dec 29 | Matching couple shirts; coach gifts with a name | 12 and 10 of 20 badged; coach items again sell on the name | Shout read Dec 29, Reach count | Medium |
 | Dec 29 | Kids Valentine shirts | 5 of 20 badged (none on Dec 25); name in or under a heart | Shout read Dec 29, Reach count | Medium |

@@ -1776,3 +1776,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Fixed lines that went against the sibling block or the no-AI-scenes rule: Bob's and Reel's job files and skills, `social/creative-standard.md`. Coach poster is Jan 14 in every current list.
 - CLAUDE.md: Milo says TikTok videos play again but still have 0 or 1 view. The 3-a-day test stays on hold for Mack to settle.
 - For Mack: Milo scheduled the owner's Big Sister AI video for Dec 31 (TikTok 10 AM, Facebook and Instagram 7 PM), linking to 4648470200. The file is not in the repo. If it is the video held on Dec 23, it shows the $43.99 name sweatshirt, so the link should be 4639971342, and its print differs from the real one. Milo should check before 10 AM.
+
+## Dec 30, 2026 (Reach, Mack's run)
+- Pick for Dec 31: Big Cousin acorn toddler tee, front print only, $19.99 (lowest allowed $16.99). The sweatshirt with a name waits for the Printify name field to be tested on the Mac.
+- Our sibling prints are small next to the badged ones, so the next one goes bigger. On 4618717339 the flat front photo should be first.
+- Milo's teacher report: no demand for ready-made state floats; Mardi Gras shoebox kits do sell, which fits our Jan 12 kit. 100th day shirts are also bought by grade teams.
+- Two questions set for Milo's Dec 31 report on room parents.
