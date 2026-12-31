@@ -180,7 +180,7 @@ AI design tools were used in creating this design.
 Already set or listed: golf humor Dec 28, Love Letter pair Dec 29 (scheduled); Black Lab Dec 30, Keeper Jan 2, Heron Jan 3 (upload rows 1 to 3). New: rows 7 to 9 in `docs/uploads-2026-12-27.md`, one a day. The two "Moments" pins this week are Morning Walk (Jan 1) and the Big Sister poster (Jan 4).
 
 ## Recurring formats
-ZOOM IN: row H. Moments video: `loveletters`, Dec 28. Humor: golf Dec 28, snacks Jan 2. Worn pins: Winter Rules and Morning Walk. **Compliments** on other accounts belong to Muse and need the owner's OK, so none are planned here.
+ZOOM IN: row H. Moments video: `loveletters`, Dec 28. Humor: golf Dec 28, snacks Jan 2. Worn pins: Winter Rules and Morning Walk. **Compliments** on other accounts: Milo, daily since Dec 31 (`docs/muse-tasks.md`).
 
 ## Metrics for Hawk (Mon Jan 4 and Jan 11)
 - Etsy visits from Facebook, Instagram and Pinterest, against 2, 1 and 0 for Dec 21 to 27.

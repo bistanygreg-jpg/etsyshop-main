@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-31: Compliment campaign goes to Milo
+
+- **Owner:** has seen no compliments lately; Milo should do them on TikTok, Instagram and Facebook.
+- **Why they stopped:** the last ones were 4 on TikTok on Dec 23. When Meta and TikTok moved to Milo, the campaign was never put on Milo's list.
+- **Changed:** `docs/muse-tasks.md` has a daily compliments section and task C-1231. Mack must write a `C-` task every day and report the counts in the brief. TikTok restarts at 5 a day because of the captcha on Dec 29 and the near-zero views.
+
 ## 2026-12-30: Mack, daily run (1:12 PM ET)
 
 - **Live:** Big Sister flower tee, https://www.etsy.com/listing/4652013129, the day's one listing. Hundred Day Club is on title version B (version A: 0 visits, 0 favorites, 0 orders).

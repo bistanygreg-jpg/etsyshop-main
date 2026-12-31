@@ -1,4 +1,6 @@
-# Compliment campaign (owner request Dec 6; Shout owns it, the Mac posts it)
+# Compliment campaign (owner request Dec 6; Milo runs it since Dec 31)
+
+**Since Dec 31, 2026 Milo (Muse) runs this every day on TikTok @milestonemeaning, Instagram and Facebook.** The rules and daily numbers Milo follows are in `docs/muse-tasks.md`, "Compliments, every day"; where they differ from this file, they win. The last compliments before that were 4 on TikTok on Dec 23. The campaign stopped when Meta (Dec 22) and TikTok (Dec 23) moved to Milo and it was not put on Milo's list. Pinterest saves and the Mixtape comments below stay with our team. The rest is background and history.
 
 **Goal:** more profile visits and follows from the right people by leaving genuine, specific compliments on other accounts' posts every day.
 
