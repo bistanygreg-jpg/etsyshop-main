@@ -440,3 +440,41 @@ Not confirmed in Metricool: TikToks of Dec 27 (both) and Dec 28, 10 AM (Archie h
 **Top 3:** (1) Bob and Penny: acorn tee front-only at $19.99 for Dec 31. (2) Bob, then Penny: Santa off the two toddler sweatshirts that sold. (3) Mack: replace the three videos that still show Santa.
 
 Digest: `hawk/digests/2026-12-28.md`.
+
+## Final count, Thu Dec 31, 2026 (Hawk, in Mack's run)
+
+**$128.55 of $1,000 (13%), from 2 orders. The goal is missed by $871.45.** All four marks were missed: $200, $550, $900 and $1,000.
+
+**Money:** $128.55 in, about $143.88 out, **about -$15.33 net since launch**. Since Dec 13: at most about -$7.23 of the $60 loss limit. Estimated: November fees and ads, and the Mega Bundle boost. The Claude subscription is not included. Lines: `hawk/ledger.md`.
+
+**What brought the two orders**
+- **Etsy, Dec 6, $89.56:** two matching toddler sweatshirts, Big Cousin and Big Sister, in one cart. Etsy's ads page credits it to an Etsy ad. That is one order, so it does not prove ads pay. It left about $16 after its own costs, before the ad spend.
+- **eBay, Dec 13, $38.99:** the Black Lab Mama tee. eBay shows no ad fee on it. How the buyer found it was not read. It left about $9.
+
+**What didn't work**
+- **Etsy search:** 1 visit in each of the last two 7-day reads, with about 90 listings live. Nov 29 to Dec 28: 3 of 157 visits.
+- **Printables:** 0 orders, including through the 20% off sale to Dec 23. One printable view in the last 7 days.
+- **Social:** 47 of those 157 visits, no order traced to them. Now nearly nothing: 1 Pinterest visit and 0 from Instagram and Facebook in Dec 25-31. TikTok fell from 807 views (Dec 8-14) to 125 (Dec 22-28); the Dec 30 videos had 0 views this morning.
+- **Paid boosts:** $4.89 plus up to $8.00, no order traced to them.
+- **eBay after the first sale:** 5 views in the 7 days to Dec 28, 0 sold.
+
+**Encouraging:** sibling items had 32 of the 51 Etsy views in Dec 25-31, and both reviews (5 stars) are on them.
+
+**January targets (PROPOSED, the owner decides)**
+
+| | Last read | Proposed for Jan 1-31 | How it was derived |
+|---|---|---|---|
+| Orders, all shops | 2 since launch, 0 since Dec 13 | **2** | 200 Etsy visits at our rate of 1 order per 157 is about 1; plus 1 on eBay, which has sold 1 since Dec 11. Doing nothing new points to about 1 |
+| Etsy visits | 33 in 7 days, about 146 a month at that pace | **200** (about 45 a week) | About a third above today's pace; our best 7 days had 70 |
+| Visits from Etsy search | 1 a week | **10**, reaching 3 a week by month end | A judgment, not a forecast: the new sibling titles and prices need time to show |
+| Spend | $7.80 listing fees in December | **At most $7, listing fees only** | 31 listings x $0.20 = $6.20, plus renewals on sales. No ads or boosts. Leaves about $45 of the loss limit for February to mid-March |
+
+Two $19.99 sibling tees would bring about $13.50 after costs, enough to cover January's listing fees.
+
+**The one change most likely to bring an order: sell the pair.** Our only Etsy order was two matching siblings' shirts. In today's "big sister little brother matching shirts" search, every other seller checked shows two or more pieces in one photo; ours show one. Make the new photo of the acorn and flower tees together **photo 1 on the Big Sister flower tee (4652013129)**, marked "Each shirt sold separately". Change nothing else there, compare on Jan 11 and 18. Free. Bob and Penny. No promise it sells.
+
+**Gates**
+- **Jan 18:** the plan asks for 3 orders in the sibling line. We have 1 so far, so expect a miss on that line. Proposal: score it as written, then reset the Feb 15 (10 orders) and Mar 22 (25 orders) numbers from January's real figures.
+- **Due Jan 1:** read the TikTok humor test at 48 hours. Not judged today.
+
+**Not read:** Pinterest Ads spend, the Mega Bundle boost's real cost, eBay views since Dec 28, visits for all of December.

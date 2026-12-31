@@ -1860,3 +1860,8 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Coach poster: "how to personalize" and "A team of 12?" lines added on Printify's product page. Print areas and name field compared before and after: unchanged. Several of its selected mockups are Christmas scenes (Bob, before Jan 14).
 - Name nudge on the Big Sister sweatshirt skipped: its photo pack is finished and it goes live Jan 1.
 - Upload queue: nothing open today without a file upload. eBay: nothing due. No new orders on Etsy or eBay.
+
+## Dec 31, 2026 (Hawk, final goal count in Mack's run)
+- $128.55 of $1,000 (13%), 2 orders. Net about -$15.33 since launch; at most about -$7.23 since Dec 13 against the $60 limit. Ledger matched to Etsy's December fees ($7.60 listing, plus $0.20 for today's listing).
+- January targets proposed, waiting for the owner: 2 orders, 200 Etsy visits, 10 from Etsy search, at most $7 in listing fees, no ads.
+- One change proposed: the acorn and flower tees together as photo 1 on 4652013129. Our only Etsy order was a matching pair. Details: `hawk/Hawk-log.md`.

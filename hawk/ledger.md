@@ -82,6 +82,34 @@ Rebuilt from Etsy's own December fee read, which replaces the capped ad estimate
 
 **Loss limit, counted from Dec 13:** at most about -$6.43 ($38.99 in; out $29.97 eBay order, ~$2.80 for 14 listings, up to $4.65 ads, up to $8.00 boost). Limit $60.
 
+## As of Thu Dec 31, 2026 (Hawk, year-end count)
+
+No new orders since Dec 13. Fees read in Etsy and eBay today (Tally, Shout).
+
+| | Item | Amount | Basis |
+|---|---|---|---|
+| In | Etsy order Dec 6 | $89.56 | Confirmed |
+| In | eBay order Dec 13 | $38.99 | Confirmed; $32.86 of it (after fees) still held by eBay |
+| Out | Printify, both orders | $88.02 | Confirmed ($64.18 + $23.84) |
+| Out | Etsy transaction + processing, December | $8.89 | Confirmed ($5.81 + $3.08) |
+| Out | eBay fees | $6.13 | Confirmed; no separate ad fee shown |
+| Out | Etsy listing fees, December | $7.80 | $7.60 confirmed, plus $0.20 for today's listing (see below) |
+| Out | Etsy listing fees, November | ~$11.40 | Estimate: 93 listings + 2 renewals, less December's 38 = 57 x $0.20 (was $11.60) |
+| Out | Etsy Ads, December | $4.65 | Confirmed; paused since Dec 24 |
+| Out | Etsy Ads, November | ~$4.10 | Read to Nov 29. Later 30-day reads don't fit it exactly; could be up to about $1 more |
+| Out | Instagram boost, Black Lab Mama | $4.89 | Confirmed |
+| Out | Instagram boost, Mega Bundle Reel | ~$8.00 | Estimate = the approved cap |
+| Out | Pinterest Ads test | not read | Never confirmed switched on; counted as $0 |
+| Out | Etsy Offsite Ads | $0 | Confirmed |
+| Out | Claude subscription | not counted | Owner to give the monthly amount |
+| | **Total in** | **$128.55** | |
+| | **Total out** | **~$143.88** | |
+| | **Net since launch** | **~-$15.33** | Was ~-$14.53: 4 new listing fees plus one from Dec 28, less a $0.20 correction |
+
+**Why today's listing is added:** the $6.80 was read on Dec 28 before that day's listing. Four more by Dec 30 make $7.60, and Dec 25-31 shows 7 fees for the 7 listings of Dec 25-30. So the Dec 31 listing was not in yet.
+
+**Loss limit, counted from Dec 13:** at most about **-$7.23** ($38.99 in; out $29.97 eBay order, ~$3.60 for 18 listings, up to $4.65 ads, up to $8.00 boost). Limit $60, so at least about $52 of room to mid-March.
+
 ## Weekly update (Hawk, Mondays)
 1. Add each new order to Money in (Etsy amount excl. tax) and its Printify cost (`GET /v1/shops/29591075/orders.json`, `total_price` + `total_shipping`, in cents).
 2. Etsy fees: use the Mac's read of Shop Manager → Finances → Payment account (fees and taxes) when available; otherwise the estimate formula above.
