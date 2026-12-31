@@ -1843,3 +1843,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Coach poster: the last two current files that said Jan 15 (`social/keyword-library.md`, the Dec 29 brief) now say Jan 14.
 - The owner's 8 Grok clips are in `agents/content-inventory.md`, on hold until the owner decides.
 - Canva's AI allowance was due to reset today; not checked.
+
+## Dec 31, 2026 (Bob, Mack's run)
+- Published the Big Cousin acorn toddler tee: https://www.etsy.com/listing/4652737279 ($19.99, front print only). The one listing of the day.
+- Photo pack and video for the Big Sister sweatshirt with a name (6b35512599b30b347d03c0e9). Ready for Jan 1.
+- Drafted the Big Brother toddler tee with a name (6b36a21b956d909d2a037598, $19.99) for Jan 2. Its name field has to be switched on and tested in Printify's editor first, or nothing goes live that day.
+- One photo of the acorn and flower tees together for slot 3 on both listings. Uploads: `docs/uploads-2026-12-31.md`.

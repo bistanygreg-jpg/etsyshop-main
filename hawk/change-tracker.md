@@ -213,3 +213,4 @@
 | Dec 30 | Size line corrected: XS is a kids' size 4, up to XL 18-20 (was "ages 2 to 8" on the first two) (Penny) | 4609448036, 4615009470, 4613415513 | Fewer wrong sizes; no search effect expected | |
 | Dec 30 | "Planning a photo? Order about three weeks before." added (Penny) | 4617297514, 4639971342 | Conversion; read Jan 11 | |
 | Dec 30 | Titles rewritten: "Galentines Day Gift Shirt for Best Friends..." and "Funny Pickleball Shirt for Men and Women..."; tag "christmas gift him" to "pickleball birthday" on the second (Penny) | 4640218575, 4619536629 | Etsy search; read Jan 13 | |
+| Dec 31 | New listing: Big Cousin acorn toddler tee, front print only, plain back, $19.99 (Bob) | 4652737279 | Etsy search (big cousin shirt toddler); views, favorites, orders Jan 11 and 18 | |
