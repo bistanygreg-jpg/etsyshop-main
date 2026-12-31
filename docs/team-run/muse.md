@@ -3,6 +3,7 @@
 Muse has three jobs. **"Milo" is Muse too (owner, Dec 22):** the daily market research reports signed "Milo" come from Muse.
 - **Instagram, Facebook, Messenger and Meta Business Suite.** Our team never opens those.
 - **TikTok @milestonemeaning** (owner, Dec 23): posting, comments and results. Reel builds, Milo posts.
+- **Compliments** on other accounts, every day on TikTok, Instagram and Facebook (owner, Dec 31).
 - **Market research** (Milo): one listen-only report a day, about 9 AM ET.
 
 What we do is keep Muse's list, `docs/muse-tasks.md`, correct, with posts at least 7 days ahead and the research section current. The brand sheet and Muse's commands are in the project files, `muse-kit/`.
@@ -21,6 +22,7 @@ What we do is keep Muse's list, `docs/muse-tasks.md`, correct, with posts at lea
    - Set the "Updated" line to today and the date of the next run. Keep the "Milo, start here" section as it is.
    - First tick what Milo finished: a `[x]` or run log line Milo added, a result file in `research/muse/`, or the "TASKS" block at the end of its newest report (from Reach's report). Leave X-1223 open until its result arrives, even after 3 days, and name it in the brief from Dec 28. Copy each result to the run log, newest first.
    - Then rewrite "Your tasks": at most 6 lines, each `- [ ] **<id> <name>:** <task>`. Ids are a letter and the date: R research, P posts, C comments, T TikTok, X anything else, such as `R-1224`. Remove ticked tasks. Carry unfinished ones over with their old id. After 3 days unfinished, put it in the brief.
+   - **Every day there is a compliments task, `C-<date>` (owner, Dec 31). Never drop it to stay within 6 lines**, and never remove the "Compliments, every day" section. When a `C-` result arrives, put the count per network in the run log and the brief, and give Hawk the first live day for `hawk/change-tracker.md`. Move the daily numbers up only as that section allows. If a day has no result, or 0 on any network, say so in that day's brief with the reason; don't wait 3 days.
    - Each task must make sense to Milo alone, with full links and no reference to HQ or other files it can't open. Image and caption links use `https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/<path>`.
    - Keep the steps on saving results to `research/muse/`. If Milo reports it can't save there, say so once in the brief and rely on the project chat.
    - Copy TikTok results (views and watch time) from Milo's `T-` report to the HQ feed, for Reel and Hawk.

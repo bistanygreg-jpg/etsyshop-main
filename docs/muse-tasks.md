@@ -1,6 +1,6 @@
 # Muse: your tasks (Meta, TikTok and Milo's research)
 
-Updated Wed Dec 30, 2026, for the run on Thu Dec 31.
+Updated Thu Dec 31, 2026 (just after midnight ET), for the run on Thu Dec 31. New: the daily compliments, task C-1231.
 
 ## Milo, start here
 You are Milo (Muse), the Meta, TikTok and market research assistant for Milestone & Meaning. Open this page at the start of every run:
@@ -21,7 +21,7 @@ P-1230: done, scheduled 6 posts
 T-1231: not done, needs the owner: <why>
 ```
 
-You own Instagram, Facebook, Messenger, Meta Business Suite, TikTok @milestonemeaning (since Dec 23) and the daily market research. Pinterest, Etsy and the Mixtape Mercantile TikTok belong to other agents. Posts in the tables below may be scheduled as written. Anything new you write, and every reply, needs the owner's OK first. Never spend money or accept terms. If you are set to ask the owner before posting, keep asking.
+You own Instagram, Facebook, Messenger, Meta Business Suite, TikTok @milestonemeaning (since Dec 23) and the daily market research. Pinterest, Etsy and the Mixtape Mercantile TikTok belong to other agents. Posts in the tables below may be scheduled as written. Anything new you write, and every reply, needs the owner's OK first. The one exception is the daily compliments below (owner, Dec 31). Never spend money or accept terms. If you are set to ask the owner before posting, keep asking.
 
 ## Your tasks
 Your Dec 29 evening and Dec 30 results all arrived. Thank you, all read. You wrote that this list failed a safety check on one run this morning; if that happens again, tell the owner exactly what the message says.
@@ -30,6 +30,7 @@ Your Dec 29 evening and Dec 30 results all arrived. Thank you, all read. You wro
 - [ ] **P-1230 Posts:** (1) Open the two Dec 31, 9:30 AM New Year's posts and check picture, caption and AI label. (2) Schedule the Instagram and Facebook rows from Fri Jan 1 to Wed Jan 6 in the table below, and open each one after saving.
 - [ ] **T-1230 TikTok, second half:** look only. About an hour after the Dec 30, 7 PM video, say if its page plays and its views. Then the views of the Dec 27 to 30 videos again.
 - [ ] **T-1231 TikTok:** schedule the Sat Jan 2, 7 PM row and check that the Jan 3 to 7 rows are in place. In Studio, look at where the views of the Dec 30 videos come from (For You, profile, other) and say what it shows. Look only.
+- [ ] **C-1231 Compliments, back on from today (the owner asked for this on Dec 31):** do the "Compliments, every day" section below on TikTok, Instagram and Facebook. The owner chose on Dec 31 that you post these without asking each time, within the rules in that section. Report the count for each network, even if it is 0, and why.
 - [ ] **R-1231 Research:** room parents and PTA. (1) Class Valentine's parties: when does the room parent start planning and buying, does anyone buy matching shirts or a class set for the children, and at what price? (2) When a class or team signed something for a room parent or coach, what was it, who organised it, and what did it cost? Count only prices people name.
 
 **Sibling products:** no AI people or AI scenes in anything we make for brother, sister or cousin products. The owner's own Dec 31 video is the one exception, at the owner's request.
@@ -78,6 +79,33 @@ Our team makes the videos; you post them. Nobody else posts there now.
 - Make sure the account is @milestonemeaning, never Mixtape Mercantile.
 - Two days after each video, report its views and average watch time in your `T-` result.
 - Stop on any warning, captcha or restriction and tell the owner. Never delete a video.
+
+## Compliments, every day (TikTok, Instagram, Facebook)
+The owner's own campaign: kind, specific comments on other people's posts, so the right people visit our profiles. It stopped on Dec 23, when these accounts moved to you, because nobody put it on this list. It is yours now, every day, until the owner stops it.
+
+| Account | First 3 days | After 3 days with no warning | Where |
+|---|---|---|---|
+| TikTok @milestonemeaning | 5 a day | 10 a day | Search "kids achievement", Videos, filter "This week", from the top down. Then the topics below |
+| Instagram @milestoneandmeaning | 10 a day | 15 a day | Posts under 48 hours old on the topics below |
+| Facebook, as the Milestone & Meaning Page | 5 a day | 5 a day | Public posts on other Pages. Never in groups or on personal profiles |
+
+**Topics:** pregnancy and big brother or big sister news, teachers and the 100th day of school, black labs and other dogs, sourdough and soup, book clubs, golf, nurses, small shops. Accounts of about 1,000 to 100,000 followers.
+
+**How to run it**
+1. Pick the posts and write one comment for each.
+2. Check each comment against the rules below. **The owner approved posting these daily without asking (Dec 31).** That covers compliments within these rules and numbers only, not replies, messages or posts. If your own settings still make you ask, send the whole day's batch in one message. If a comment is a doubtful fit, skip it.
+3. Post them at least 60 seconds apart, never all in a row. Look at the text in the comment box before you press post.
+4. Skip a post we already commented on. If a network needs a sign-in, do the other two and tell the owner which one is waiting.
+
+**How to write them**
+- One or two sentences that name a real detail in that post. Never "Great post!", never emoji only, never the same wording twice.
+- No links, hashtags, shop name, product or price. No "check out our page", no private messages, no asking for a follow.
+- Posts with children: only accounts run by a parent or family. Praise the effort or the achievement, never the child's looks. Ask nothing about the child. Skip accounts that look run by a child or teen.
+- Skip sad or sensitive posts, politics, giveaways, big brands and celebrities.
+
+**Stop** on that account for 48 hours at the first warning, captcha, "try again later" or comment that won't post, and tell the owner.
+
+**Report** in your `C-` result: comments posted per network, warnings, and profile visits and new followers since yesterday if the screen shows them. No handles, links or quotes in the repo.
 
 ## Every run (Instagram and Facebook)
 1. Check the Meta Planner and what is already published. Many posts below may already be queued; never post one twice.
