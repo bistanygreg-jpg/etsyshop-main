@@ -113,6 +113,8 @@ Still missing worn kits (Bob builds them; Penny queues them once built): Hot Coc
 
 **Triage Dec 30 (Shout, files only; no listing opened). For Thu Dec 31, in this order, skipping any row a Mac session has already marked done:** 1) flower tee 4652013129 photos and video; 2) size chart on 4609448036; 3) size chart on 4615009470; 4) size chart on 4613415513 (all in `docs/uploads-2026-12-30.md`, rows 1 to 4); 5) Big Cousin acorn tee photos and video, once Bob has published it. Open but dated later: float kit Jan 12, Snack crewneck Jan 17, Kitchen Rules crewneck Jan 18, Hundred Day photos after Jan 6.
 
+**Triage Dec 31 (Penny):** the four Dec 30 rows above are done. Nothing open today can be done without a file upload. For the Mac session today: rows 1 to 3 of `docs/uploads-2026-12-31.md` (cousin tee photos and video, pair photo on 4651075880 and 4652013129). Dated later: float kit Jan 12, Snack crewneck Jan 17, Kitchen Rules crewneck Jan 18, Hundred Day photos after Jan 6.
+
 ## CLOSED Dec 30 (Shout): superseded, do nothing in this section. It was for the Dec 8 cutoff; the listing rows are done, Metricool and TikTok steps are over, and Meta (step 4) is Muse's since Dec 22. Old title: TODAY FIRST (owner, Dec 1: "We're running out of time." Do these before anything else in this file, in this order)
 
 The Dec 8 shirt cutoff is a week away. Printables sell until Dec 24, and Etsy search sends us 0 visits, so these are the fastest free levers.

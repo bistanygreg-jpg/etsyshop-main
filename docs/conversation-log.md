@@ -1852,3 +1852,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 
 ## Dec 31, 2026 (Reel, Mack's run)
 - Built `social/reels-v2/nodiapers/` (Big Cousin acorn toddler tee, 10.2 s, 8/8) for Fri Jan 8, 7 PM. Row READY TO POST in `social/TIKTOK_reels-v2_pack.md`. Drawn acorns and real Printify renders only. The 3-a-day test stays on hold; no hook judged; the owner's Grok clips not used. Reach's promotion rec was not used: it is listing text.
+
+## Dec 31, 2026 (second browser pass, Mack's run)
+- Penny: Big Cousin acorn tee 4652737279 finished except photos and video (title, 1 tag, Graphic, production partner, AI box; Holiday empty; no shop sections). Same title and tags in Printify.
+- Name field on and tested on the Big Brother name tee 6b36a21b956d909d2a037598: "His name", required, 10 characters. Leo, Benjamin, Maximilian and Montgomery fit on one line. Saved as a draft, ready for Jan 2 once its photos exist.
+- Big Sister poster 4634962026: "Want a shirt too? The Big Sister flower tee is $19.99" with the link. "Want it on a shirt?" was changed because the tee has a different design. On Etsy and in Printify.
+- Coach poster: "how to personalize" and "A team of 12?" lines added on Printify's product page. Print areas and name field compared before and after: unchanged. Several of its selected mockups are Christmas scenes (Bob, before Jan 14).
+- Name nudge on the Big Sister sweatshirt skipped: its photo pack is finished and it goes live Jan 1.
+- Upload queue: nothing open today without a file upload. eBay: nothing due. No new orders on Etsy or eBay.

@@ -214,3 +214,5 @@
 | Dec 30 | "Planning a photo? Order about three weeks before." added (Penny) | 4617297514, 4639971342 | Conversion; read Jan 11 | |
 | Dec 30 | Titles rewritten: "Galentines Day Gift Shirt for Best Friends..." and "Funny Pickleball Shirt for Men and Women..."; tag "christmas gift him" to "pickleball birthday" on the second (Penny) | 4640218575, 4619536629 | Etsy search; read Jan 13 | |
 | Dec 31 | New listing: Big Cousin acorn toddler tee, front print only, plain back, $19.99 (Bob) | 4652737279 | Etsy search (big cousin shirt toddler); views, favorites, orders Jan 11 and 18 | |
+| Dec 31 | New listing gate: title now starts "Big Cousin Shirt Toddler", tag "big cousin tee" to "promoted to cousin", Graphic, production partner, AI box (Penny) | 4652737279 | Etsy search (big cousin shirt toddler, cousin pregnancy announcement); read Jan 14 and 18 | |
+| Dec 31 | One line linking to the Big Sister flower tee; nothing else touched, tag test runs on (Penny) | 4634962026 | Views on 4652013129; read Jan 12 | |
