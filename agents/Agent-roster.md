@@ -304,3 +304,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-30 Bob (Mack's run): Big Sister flower tee live (4652013129, $19.99); Big Cousin acorn tee built for Dec 31; size chart photos for the 3 kids tees; Big Sister name sweatshirt drafted, name field open; uploads in `docs/uploads-2026-12-30.md`.
 - 2026-12-30 Penny (Mack's run): 10 edits; flower tee gate, Hundred Day version B, cousin sweatshirt photo order, kids tee sizes, photo-timing lines; audit of 93 clean; prices clear the floor; Insights on cousin sweatshirts and the float kit.
 - 2026-12-30 Reel (Mack's run): `soup19` (Soup Season tee) for Sat Jan 2, 7 PM, 8/8; 3-a-day test still on hold.
+- 2026-12-31 Shout (Mack's run, first pass): noon Big Brother pin live; 6 pins scheduled through Jan 4; Etsy 7 days 33 visits, 51 views, 0 orders; bestsellers 111; 12 saves; no messages; Mixtape not posted.
