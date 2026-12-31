@@ -1865,3 +1865,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - $128.55 of $1,000 (13%), 2 orders. Net about -$15.33 since launch; at most about -$7.23 since Dec 13 against the $60 limit. Ledger matched to Etsy's December fees ($7.60 listing, plus $0.20 for today's listing).
 - January targets proposed, waiting for the owner: 2 orders, 200 Etsy visits, 10 from Etsy search, at most $7 in listing fees, no ads.
 - One change proposed: the acorn and flower tees together as photo 1 on 4652013129. Our only Etsy order was a matching pair. Details: `hawk/Hawk-log.md`.
+
+## Dec 31, 2026 (Mack, 1:12 PM run)
+- Big Cousin acorn tee live (4652737279, $19.99). Jan 1: Big Sister name sweatshirt, ready. Jan 2: Big Brother name tee; field tested, photos to build.
+- Final goal count: $128.55 of $1,000, 2 orders. January targets proposed to the owner.
+- Milo's list written for Jan 1: Plan M (Big Cousin tee, Jan 7), `nodiapers` TikTok (Jan 8), Black Lab Mama price question answered. TikTok captcha and an Instagram sign-in stopped its compliments there; Facebook 5 of 5.
+- Pins for Jan 5 to 8 and the cropped review photo still wait for the owner's yes.
+- Uploads: `docs/uploads-2026-12-31.md`, rows 1 to 3, sent to the Mac.

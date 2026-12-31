@@ -169,6 +169,24 @@ How do you tell a toddler there's a baby coming? Give him the lookout job first.
 https://www.etsy.com/listing/4651075880
 AI design tools were used in creating this design.
 
+### M. Big Cousin acorn toddler tee (live) | Instagram and Facebook Thu Jan 7, 12:00 PM (added Dec 31)
+Still images only, no video. All are Printify's own product photos of the real design, no AI scenes.
+Instagram images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-cousin-acorn/02-front.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-cousin-acorn/01-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-cousin-acorn/06-colours.jpg
+Facebook image: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-tee-big-cousin-acorn/01-hero.jpg
+Check: Etsy 4652737279 shows $19.99.
+
+**Instagram:**
+Your sister has news, and your toddler just got a job title. 🌰
+The Big Cousin tee: two acorns on one twig, "Same tree. New acorn." underneath. Printed on the front, made to order, 2T to 5T, $19.99. Link in bio.
+Tag the aunt or uncle who gets to break the news.
+AI design tools were used in creating this design.
+#bigcousin #bigcousinshirt #pregnancyannouncement #babyannouncement #cousins #cousincrew #toddlermom #auntlife #growingfamily
+
+**Facebook:**
+All the cuddles, none of the night feeds. Somebody is about to be a big cousin. 🌰 The Big Cousin tee: two acorns on one twig and "Same tree. New acorn." on the front. Toddler sizes 2T to 5T, made to order, $19.99.
+https://www.etsy.com/listing/4652737279
+AI design tools were used in creating this design.
+
 ## TikTok rows (Reel's pack; Milo posts, AI-generated label on)
 | When (ET) | Video | Caption, exactly as written | Check first |
 |---|---|---|---|
