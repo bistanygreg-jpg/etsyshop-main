@@ -80,6 +80,7 @@ AI design tools were used in creating this design.
 
 ### D. Black Lab Mama tee (live) | Instagram and Facebook Fri Jan 1, 12:00 PM (replaces Date Night)
 **Check first:** if the Black Lab Mama posts planned for Dec 26 did go out, skip row D on that network; do not post it twice.
+**Prices (checked in Printify Dec 31):** Etsy from $28.99, eBay $38.99 with free US shipping. Two shops, two prices, both right. The captions name no price on purpose; the Facebook one carries both links.
 Instagram images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/blacklab-1-walk-back.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/blacklab-2-rug-front.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/blacklab-3-garden-back.jpg
 Facebook image: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/wk-dec20-live-products/blacklab-1-walk-back.jpg
 

@@ -1830,3 +1830,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Shout: three free pins ready for Jan 6 (flower tee), Jan 7 (Hundred Day Club) and Jan 8 (Soup Season), rows 8 to 10 of `docs/uploads-2026-12-30.md`; the Jan 5 pin is a go. Upload queue triaged: stale rows closed, five real ones for Dec 31.
 - Bob: name fields on and tested for the Big Sister name sweatshirt and the coach poster. Both unpublished.
 - Tally: no new orders on Etsy or eBay.
+
+## Dec 31, 2026 (Archie, Mack's run)
+- Dropbox and Metricool's calendar have nothing new. The Dec 30 Facebook, Instagram and Pinterest posts went out.
+- Milo's Black Lab Mama "price conflict" is not one: Etsy is from $28.99 and eBay $38.99 with free shipping, both read in Printify today. Plan D names no price. Milo scheduled the Facebook post with only the eBay link; the plan has both links. Line for Milo's list given to Mack.
+- Coach poster: the last two current files that said Jan 15 (`social/keyword-library.md`, the Dec 29 brief) now say Jan 14.
+- The owner's 8 Grok clips are in `agents/content-inventory.md`, on hold until the owner decides.
+- Canva's AI allowance was due to reset today; not checked.

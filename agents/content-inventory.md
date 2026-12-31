@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-12-30 (newest entries at the bottom).
+Last checked: 2026-12-31 (newest entries at the bottom).
 
 ## By product
 
@@ -410,3 +410,23 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 - **Ready:** Big Sister flower tee pack, `listings/photo-pack/toddler-tee-big-sister-flower/` (10 photos, video). `lookout` is rebuilt (plain back) for Jan 7; `partyover` runs tonight.
 - **Owner's Big Sister AI video (Dec 31, three networks, posted by Milo):** the file is not in the repo, so its print was not checked. An earlier AI video, held Dec 23, shows the $43.99 name sweatshirt; the caption links to 4648470200 ($29.99, no name).
 - **Gaps:** no TikTok for Sat Jan 2, 7 PM. No pins from Jan 5 (one image ready). Easter pin needs new images before Jan 16.
+
+## Dec 31 (Archie)
+- Dropbox: nothing new (newest file Dec 5); no `shirts-and-posters/` files. Metricool Dec 30 to Jan 14: nothing scheduled.
+- **Went out Dec 30 (Metricool):** Facebook: Classroom Card tee (noon), NYE kit (7 PM). Instagram: NYE kit (7 PM). Pinterest: Big Cousin sweatshirt (noon), Black Lab Dad (8 PM). Today's posts don't show there yet; Shout saw the noon pin live.
+- **Black Lab Mama prices, read in Printify today:** Etsy 4622869328 $28.99 / $30.99 / $33.99; eBay 860226208915 $38.99 / $40.99 / $43.99. No conflict, two shops. Plan D names no price and stands as written.
+- **New: the owner's 8 Grok video clips, ON HOLD. Do not use until the owner decides.** Team folder `/mnt/project-files/grok-2026-12/task-5/`, not in this repo: `originals/` (8 clips), `trimmed/` (8 silent clips from 7 of them, 1080x1920, 24 fps), `usable-clips.jpg` (contact sheet) and a README. AI-made: AI label and AI caption line needed. Milestone & Meaning only, never Mixtape. None shows a product or a print.
+
+| Clip | Length | Fits | State |
+|---|---|---|---|
+| `1-letter-fold` | 3.9 s | Love Letter Society | usable |
+| `2-shoebox-envelope` | 4.5 s | Love Letter Keeper | usable |
+| `3a-lab-shake-start`, `3b-lab-shake-end` | 1.2 s, 1.9 s | Muddy Paws, Black Lab Mama | short cuts only |
+| `4-muddy-paws-towel` | 6 s | Muddy Paws | usable |
+| `5-chalk-tally` | 6 s | Hundred Day Club (social only until Jan 6) | usable |
+| `7-seed-placing` | 1.9 s | Seed Starting Society | first part only |
+| `8-golf-rolling` | 1.2 s | golf prints, Winter Rules | short cut only |
+| `6-takeout-boxes` (original only) | | Date Night pair | rejected, boxes change shape |
+
+- **Ready:** `soup19` for Sat Jan 2, 7 PM; Big Cousin acorn tee pack, `listings/photo-pack/toddler-tee-big-cousin-acorn/`.
+- **Gaps:** no pins scheduled from Jan 5 (Jan 5 to 8 are ready and wait for the owner's yes). Easter pin needs new images before Jan 16.

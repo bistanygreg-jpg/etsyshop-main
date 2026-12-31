@@ -117,7 +117,7 @@ No printable was viewed Dec 22-28 (Shout) and none has ever had an order. **NYE 
 - **Came up more than once:** something the whole group signs (coach 3 people, send-off 3, room parent 3). Nobody has said what they paid.
 - **Sunday's ranking and ours agree** at the top: coach poster, then send-off poster. The build decision waits for Jan 18.
 - **We differ on siblings:** Milo ranks them 13th on 0 askers. We rank them first, because our own order, reviews and Etsy badges say so.
-- Dates in Milo's reports are not our record: the coach poster is Jan 15.
+- Dates in Milo's reports are not our record: the coach poster is Jan 14 (moved up from Jan 15 on Dec 29).
 
 ## 9. Growth actions
 | # | Action | Owner | When |

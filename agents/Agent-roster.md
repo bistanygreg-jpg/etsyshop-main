@@ -305,3 +305,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-30 Penny (Mack's run): 10 edits; flower tee gate, Hundred Day version B, cousin sweatshirt photo order, kids tee sizes, photo-timing lines; audit of 93 clean; prices clear the floor; Insights on cousin sweatshirts and the float kit.
 - 2026-12-30 Reel (Mack's run): `soup19` (Soup Season tee) for Sat Jan 2, 7 PM, 8/8; 3-a-day test still on hold.
 - 2026-12-31 Shout (Mack's run, first pass): noon Big Brother pin live; 6 pins scheduled through Jan 4; Etsy 7 days 33 visits, 51 views, 0 orders; bestsellers 111; 12 saves; no messages; Mixtape not posted.
+- 2026-12-31 Archie (Mack's run): Dec 30 posts confirmed; Black Lab Mama price question settled (Etsy $28.99, eBay $38.99, both right); last two Jan 15 coach poster dates now Jan 14; owner's Grok clips inventoried, on hold.
