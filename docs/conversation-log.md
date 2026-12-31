@@ -7,7 +7,7 @@ A dated record of each working session with Claude: what was asked, what was dec
 ## 2026-12-31: Shout, first pass (Mack's run)
 
 - **Pinterest:** noon Big Brother sweatshirt pin live and linked to 4645778550. 6 pins scheduled through Jan 4. Jan 5 to 8 wait for the owner's yes. 12 saves, no messages.
-- **Etsy, Dec 25 to 31:** 33 visits, 51 views, 0 orders, 1 visit from Etsy search. Sibling items got 31 of the 51 views.
+- **Etsy, Dec 25 to 31:** 33 visits, 51 views, 0 orders, 1 visit from Etsy search. Sibling items got 32 of the 51 views.
 - **Bestsellers:** 111 read. Name sweatshirts at $19.60 and up are nearly all embroidered; printed ones run $5.88 to about $20. Full lists are on HQ.
 
 ## 2026-12-31: Compliment campaign goes to Milo
