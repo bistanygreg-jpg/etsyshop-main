@@ -31,6 +31,11 @@ Configs are in `story-configs/`. Build them for every family-reveal listing: Gra
 ## Front-only shirts
 Set `"front_only": true` and `cams.plain_back` in the config: slide 03 shows a second colour and slide 04 reads "Printed on the front" with the plain back, so the pack never claims a back print the shirt doesn't have (Dec 9).
 
+## Items with a name, and pairs (Dec 31)
+- `"name_card"` in the config adds 11-name (the name up close) and 12-how ("How to add her name"). The letter limit on the card must match the field in Printify. Examples: `configs/toddler-sweatshirt-big-sister-name.json`, `configs/toddler-tee-big-brother-name.json`. Build the pack only after the field is on, so the photos show the final name size.
+- `"video_order"` picks the video's slides; `"both_square"` and `"first_scale"` suit sweatshirts.
+- `pair.py` puts two Printify fronts side by side with "Each shirt sold separately".
+
 ## Model-photo mix (owner, Dec 9)
 **Model-photo mix (owner decision, Dec 9; recorded by Archie Dec 10 from Mack's HQ line because the Mac's commit couldn't push):** Etsy adult listings lead with **Printify's real on-model shot**, then a chest close-up and the back. Print-checked AI lifestyle scenes (e.g. Grandma, Black Lab Mama) may fill photo slots **2–6, never first**, and the description then carries one line saying some lifestyle photos were made with AI tools. Keep at least 3 real Printify renders. Social: rotate Printify model shots and AI scenes weekly, with 1+ worn pin a week. First listings done Dec 9: Room Parent, Black Lab Mama, Grandma crewneck (republish these with images:false).
 

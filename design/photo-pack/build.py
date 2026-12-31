@@ -89,6 +89,8 @@ slides["03-back"] = f"""<img src="{A(img['back'])}" style="position:absolute;ins
 slides["04-both"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:90px;text-align:center;font-size:110px">{'Printed on the <span class="i">front</span>' if FRONT_ONLY else 'Printed front <span class="i">&amp;</span> back'}</div>
 <div class="card" style="left:80px;top:330px;width:900px;height:1500px"><img src="{A(img['front'])}"></div>
 <div class="card" style="left:1020px;top:330px;width:900px;height:1500px"><img src="{A(img.get('plain', img['back']) if FRONT_ONLY else img['back'])}"></div>"""
+if cfg.get("both_square"):  # sweatshirts: whole garment, sleeves included
+    slides["04-both"] = slides["04-both"].replace("top:330px;width:900px;height:1500px", "top:480px;width:900px;height:1040px").replace('"></div>', '" style="transform:scale(1.18)"></div>')
 # 05 detail close-up
 slides["05-detail"] = f"""<div style="position:absolute;inset:0;overflow:hidden"><img src="{A(img['front'])}" style="width:2000px;height:2000px;object-fit:cover;transform:scale(2.1);transform-origin:50% 38%"></div>
 <div style="position:absolute;left:0;right:0;bottom:70px;text-align:center"><span class="k" style="font-size:52px;background:{P['bg']};padding:14px 40px;border-radius:60px">Up close: crisp, soft-hand print</span></div>"""
@@ -98,11 +100,11 @@ slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:
 <div style="position:absolute;left:60px;right:60px;top:300px;display:grid;grid-template-columns:repeat({max(n,1)},1fr);gap:24px">""" + "".join(
     f"""<div class="card" style="position:relative;height:1560px"><img src="{A(path)}" style="object-position:50% 40%;transform:scale(1.25)"><div class="k" style="position:absolute;left:0;right:0;bottom:36px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
     for c, path in img["colours"]) + "</div>"
-if cfg.get("colour_grid") and n == 4:  # wide prints: 2x2 of whole shirts, so no colour's print is cropped
-    slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:100px">4 colors to choose from</div>
+if cfg.get("colour_grid") and n in (3, 4):  # wide prints: 2x2 of whole shirts, so no colour's print is cropped
+    slides["06-colours"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:100px">{"Three" if n == 3 else "Four"} colors to choose from</div>
 <div style="position:absolute;left:60px;right:60px;top:240px;display:grid;grid-template-columns:1fr 1fr;gap:28px">""" + "".join(
-        f"""<div class="card" style="position:relative;height:836px"><img src="{A(path)}" style="object-position:50% 30%"><div class="k" style="position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
-        for c, path in img["colours"]) + "</div>"
+        f"""<div class="card" style="position:relative;height:836px"><img src="{A(path)}" style="height:760px;object-fit:contain;transform:scale(1.12);transform-origin:50% 45%"><div class="k" style="position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:46px;color:{P['ink']}">{c}</div></div>"""
+        for c, path in img["colours"]) + (f"""<div style="height:836px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 70px"><div class="i" style="font-size:96px;line-height:1.1">{cfg.get('grid_note', '')}</div></div>""" if n == 3 else "") + "</div>"
 # 07 the moment (gift / in use)
 slides["07-moment"] = f"""<div style="position:absolute;inset:0;background:{P['ink']}"></div>
 <div class="card" style="left:1060px;top:200px;width:820px;height:1600px"><img src="{A(img.get('extra0', hero))}" style="object-position:50% 35%"></div>
@@ -115,7 +117,17 @@ slides["08-details"] = f"""<div class="card" style="left:80px;top:200px;width:90
 <div class="h" style="font-size:100px">Made for<br><span class="i">{cfg['audience']}</span></div>""" + "".join(
     f'<div class="k" style="font-size:48px;color:{P["ink"]};letter-spacing:.06em">— {t}</div>' for t in cfg["details"]) + "</div>"
 if cfg.get("first_flat"):  # search thumbnail: the whole flat shirt edge to edge, no label
-    slides["00-first"] = f"""<img src="{A(img['front'])}" style="position:absolute;inset:0;width:2000px;height:2000px;object-fit:cover;background:#fff;transform:scale(1.13);transform-origin:50% 48%">"""
+    slides["00-first"] = f"""<img src="{A(img['front'])}" style="position:absolute;inset:0;width:2000px;height:2000px;object-fit:cover;background:#fff;transform:scale({cfg.get("first_scale", 1.13)});transform-origin:50% 48%">"""
+if cfg.get("name_card"):  # personalized items: the name up close, and how to add it. Text must match the field in Printify.
+    N = cfg["name_card"]; zx, zy, zs = N["zoom"]  # name's centre in the front render (0 to 1) and zoom
+    pic = lambda w, h, s: f'<img src="{A(img["front"])}" style="position:absolute;width:{w * s:.0f}px;height:{w * s:.0f}px;left:{w / 2 - zx * w * s:.0f}px;top:{h * N.get("drop", .6) - zy * w * s:.0f}px">'
+    slides["11-name"] = f"""<div style="position:absolute;inset:0;overflow:hidden">{pic(2000, 2000, zs)}</div>
+<div style="position:absolute;left:0;right:0;bottom:70px;text-align:center"><span class="k" style="font-size:60px;background:{P['bg']};padding:16px 44px;border-radius:60px">{N['pill']}</span></div>"""
+    slides["12-how"] = f"""<div class="h" style="position:absolute;left:0;right:0;top:100px;text-align:center;font-size:124px">{N['title']}</div>
+<div class="card" style="left:90px;top:340px;width:860px;height:1540px">{pic(860, 1540, zs * 1.02)}</div>
+<div style="position:absolute;left:1030px;right:90px;top:340px;height:1540px;display:flex;flex-direction:column;justify-content:space-around">""" + "".join(
+        f"""<div style="display:flex;gap:44px;align-items:flex-start"><div style="flex:0 0 130px;height:130px;border-radius:50%;background:{P['ink']};color:#fff;font-family:'Barlow Condensed';font-weight:700;font-size:92px;display:flex;align-items:center;justify-content:center">{i}</div><div><div class="h" style="font-size:80px">{a}</div><div style="font-weight:600;font-size:58px;line-height:1.2;color:{P['ink']};margin-top:18px">{b}</div></div></div>"""
+        for i, (a, b) in enumerate(N["steps"], 1)) + "</div>"
 # 09 size chart (Printify's) or sizing note
 if img.get("size"):
     slides["09-size"] = f"""<img src="{A(img['size'])}" style="position:absolute;inset:0;width:2000px;height:2000px;object-fit:contain;background:#fff">"""
@@ -143,7 +155,7 @@ for name, body in slides.items():
 subprocess.run(["node", os.path.join(here, "shots.js"), hdir, out], check=True)
 
 # 10 s square video for the Etsy listing (Etsy plays it muted): slow push-ins across the strongest frames
-order = ["01-hero", "03-back", "05-detail", "06-colours", "07-moment", "10-order"]
+order = cfg.get("video_order") or ["01-hero", "03-back", "05-detail", "06-colours", "07-moment", "10-order"]
 dur = 10000; step = dur // len(order)
 frames = "".join(
     f'<img src="{A(os.path.join(out, n + ".jpg"))}" style="position:absolute;inset:0;width:1080px;height:1080px;opacity:0;animation:show {step + 300}ms {i * step}ms forwards">'

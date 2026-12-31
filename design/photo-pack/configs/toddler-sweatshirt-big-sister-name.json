@@ -1,0 +1,82 @@
+{
+ "name": "Big Sister sweatshirt with her name",
+ "kicker": "Big sister, by name",
+ "feel": [
+  "Her new title,",
+  "with her name on it."
+ ],
+ "moment": "A flower for her. A tiny acorn for the baby.",
+ "back_line": "Front: Big sister + her name · plain back",
+ "audience": "the newest big sister",
+ "details": [
+  "Soft Rabbit Skins fleece crewneck",
+  "Her name on the front, plain back",
+  "Toddler sizes 2T to 7T",
+  "No year, no holiday: wear it any month"
+ ],
+ "size_note": "",
+ "order_line": "Printed after you order, then shipped to you.",
+ "palette": {
+  "ink": "#204D39",
+  "accent": "#8A6420",
+  "bg": "#F3ECDD"
+ },
+ "cams": {
+  "front": 110548,
+  "back": 110549,
+  "model": 110554,
+  "size": 110556,
+  "extra": [
+   110550,
+   110554
+  ],
+  "plain_back": 110549
+ },
+ "front_only": true,
+ "colours": [
+  "Natural Heather",
+  "Heather",
+  "Pink"
+ ],
+ "colour_grid": true,
+ "grid_note": "Her name goes on whichever one you pick.",
+ "both_square": true,
+ "first_flat": true,
+ "first_scale": 1.22,
+ "name_card": {
+  "zoom": [
+   0.5,
+   0.585,
+   2.1
+  ],
+  "drop": 0.74,
+  "pill": "Your little one's name goes here",
+  "title": "How to add <span class=\"i\">her name</span>",
+  "steps": [
+   [
+    "Pick size and color",
+    "Sizes 2T to 7T, three colors."
+   ],
+   [
+    "Type her name",
+    "In the personalization box, up to 10 letters."
+   ],
+   [
+    "Check the spelling",
+    "We print it exactly as you type it."
+   ],
+   [
+    "Add to cart",
+    "Printed just for her, then shipped."
+   ]
+  ]
+ },
+ "video_order": [
+  "01-hero",
+  "11-name",
+  "12-how",
+  "06-colours",
+  "07-moment",
+  "10-order"
+ ]
+}
