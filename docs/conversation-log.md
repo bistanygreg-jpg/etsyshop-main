@@ -1849,3 +1849,6 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Photo pack and video for the Big Sister sweatshirt with a name (6b35512599b30b347d03c0e9). Ready for Jan 1.
 - Drafted the Big Brother toddler tee with a name (6b36a21b956d909d2a037598, $19.99) for Jan 2. Its name field has to be switched on and tested in Printify's editor first, or nothing goes live that day.
 - One photo of the acorn and flower tees together for slot 3 on both listings. Uploads: `docs/uploads-2026-12-31.md`.
+
+## Dec 31, 2026 (Reel, Mack's run)
+- Built `social/reels-v2/nodiapers/` (Big Cousin acorn toddler tee, 10.2 s, 8/8) for Fri Jan 8, 7 PM. Row READY TO POST in `social/TIKTOK_reels-v2_pack.md`. Drawn acorns and real Printify renders only. The 3-a-day test stays on hold; no hook judged; the owner's Grok clips not used. Reach's promotion rec was not used: it is listing text.

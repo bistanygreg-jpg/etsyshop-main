@@ -369,3 +369,16 @@ Fills the slot `snackad` left. The tee is live at $28.99 to $33.99 in Printify (
 
 **Gate, soup19:** 1 "Soup for two." readable, pot rattling and ladle stirring from frame 1 ✓ · 2 the overflowing soup first, tee from 3.1 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "soup season shirt" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 1 frame ✓ · 6 9.6 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no sale ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
 **Read at 48 h:** Mon Jan 4, 7 PM, views and average watch time from Milo. The Dec 26 to 28 videos (0 to 1 view) are not judged: TikTok wasn't serving them.
+
+## Dec 31 build (Reel): Big Cousin acorn tee for Fri Jan 8, 7 PM, READY TO POST
+
+The tee went live today at $19.99, front print only, plain back (price read in Printify Dec 31; Milo checks Etsy's page). Mack: copy this row into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, Milo posts, AI-generated label on.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Fri Jan 8, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/nodiapers/nodiapers-tiktok.mp4 | Big cousin announcement: all the cuddles, none of the diapers. 🌰 Okay, one diaper. The Big Cousin toddler tee, two acorns on one twig, "Same tree. New acorn." on the front, 2T to 5T, made to order, $19.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bigcousin #pregnancyannouncement #babyannouncement #toddlermom #bigcousinshirt | Etsy listing 4652737279 is live and shows $19.99, and the video ends on $19.99. If not, don't post |
+
+- 10.2 s, cover `nodiapers-cover.jpg`, contact sheet `nodiapers-contact.jpg`, source `nodiapers/build.py`. A big acorn and a baby acorn share a twig, like the print. He gets the cuddle, dodges a falling diaper, then one lands on his head. Tees (Natural, Pink, Athletic Heather) are the listing's own Printify front renders, cut out. The tree is drawn; no AI scene, no people.
+
+**Gate, nodiapers:** 1 "All the cuddles. None of the diapers." readable, acorns swinging and a diaper falling from frame 1 ✓ · 2 the cuddle and the dodge first, tee from about 3.2 s, print large from 4.4 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "big cousin announcement" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 7 frames (0.23 s) ✓ · 6 10.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no back print, no sale ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
+**Read at 48 h:** Sun Jan 10, 7 PM, views and average watch time from Milo, next to `lookout` (Big Brother tee, Thu Jan 7, also 7 PM).
