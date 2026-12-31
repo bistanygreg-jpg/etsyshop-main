@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2026-12-31: Reach, daily read (Mack's run)
+
+- **Name sweatshirt ($29.99):** worth one slot on Jan 1, not a series. Printed rivals cost less, but our only Etsy order was two printed sweatshirts.
+- **Next build, Jan 2:** Big Brother toddler tee with a custom name, $19.99 (lowest allowed $16.99). Its name field needs a test on the Mac.
+- **Milo:** four files handled. No sign that anyone buys Valentine shirts for a whole class. One short group quote was removed from R-1231.
+
 ## 2026-12-31: Shout, first pass (Mack's run)
 
 - **Pinterest:** noon Big Brother sweatshirt pin live and linked to 4645778550. 6 pins scheduled through Jan 4. Jan 5 to 8 wait for the owner's yes. 12 saves, no messages.

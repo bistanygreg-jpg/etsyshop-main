@@ -4,6 +4,10 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Dec 31 | Read phrases used: big sister little brother matching shirts · big cousin sweatshirt toddler · personalized big brother shirt toddler · mardi gras shoebox float · kids valentine shirt classroom · personalized big sister sweatshirt toddler | Etsy read | Shout read Dec 31 | High |
+| Dec 31 | Searches for Jan 1: big brother shirt with name · big sister shirt toddler · cousin crew shirt · new baby gift for big brother · soccer coach gift team signatures | daily-pick.md | Reach | – |
+| Dec 31 | Check in Insights: personalized big brother shirt · big brother shirt with name · cousin crew shirt kids | – | Reach | – |
+| Dec 31 | Name items: lead with the plain phrase ("big sister sweatshirt" 2.2k, High) and put "custom name" second; "personalized big sister sweatshirt" has 8 searches | Insights | Penny, Dec 29-30 | High |
 | Dec 30 | Read phrases used: personalized big sister shirt toddler · big brother sweatshirt toddler · big cousin shirt toddler · little brother shirt · 100th day of school shirt teacher | Etsy read | Shout read Dec 30 | High |
 | Dec 30 | Searches for Dec 31: big sister little brother matching shirts · big cousin sweatshirt toddler · personalized big brother shirt toddler · mardi gras shoebox float · kids valentine shirt classroom | daily-pick.md | Reach | – |
 | Dec 30 | Check in Insights: big cousin shirt toddler · mardi gras shoebox float · grade level 100 days shirt | – | Reach | – |

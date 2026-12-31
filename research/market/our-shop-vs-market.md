@@ -4,6 +4,9 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Dec 31 | Boys' name item | None | 5 of 19 badged, median $22 | Big Brother name tee, $19.99, for Jan 2 | Bob |
+| Dec 31 | Name sweatshirt draft | $29.99 printed | Printed ones up to about $20 | One slot, Jan 1; no brother or cousin version until a favorite or order | Bob / Penny |
+| Dec 31 | Sibling tees shown alone | One shirt per photo | Pairs in one photo | Acorn tee beside flower tee, slot 3 on both | Bob / Penny |
 | Dec 30 | Big Cousin sweatshirt 4618717339 | Photo 1 is a wide card, cut off in search | Flat shirt filling the frame | Move `02-front.jpg` to slot 1; read clicks and views Jan 11 | Penny / Mack |
 | Dec 30 | Sibling prints | Lettering about a quarter to a third of the shirt width | Most of the chest | Larger print on the new cousin tee, then the others after Jan 11 | Bob |
 | Dec 30 | Hundred Day Club | $28.99, above all 20 | Median about $17, names and humor | Grade-team line, no price cut | Penny |

@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 31 | Matching sibling shirts | Every other seller in the first 16 shows two or more pieces in one photo; ours show one | Shout read Dec 31 | Medium-high |
+| Dec 31 | Name sweatshirts | Folded sweatshirt filling the frame, or a child outdoors (we use Printify photos only) | Shout read Dec 31 | Medium |
 | Dec 30 | Big cousin tees | Flat shirt on white filling the frame. Our card with words at the side is cut off in search: put the flat front first | Shout read Dec 30; our photo packs | High (seen) |
 | Dec 30 | Little brother | Big and little shirts together in one photo | Shout read Dec 30 | Medium |
 | Dec 29 | Sibling sweatshirts | Folded flat lay, print filling the frame. Ours: Printify photos only, never AI scenes (owner) | Shout read Dec 29 (top 8-12) | Medium |

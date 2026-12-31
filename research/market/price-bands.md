@@ -4,6 +4,9 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Dec 31 | Personalized big sister sweatshirts | $5.88-34.50, median about $25 | Printed $5.88 to about $20; stitched from $19.60. Ours $29.99 printed, lowest allowed $28.99 | Shout read Dec 31 | Medium |
+| Dec 31 | Personalized big brother toddler tops | $7.99-59.00, median $22 | Printed about $8-21; ours would be $19.99 tee, lowest allowed $16.99 | Shout read Dec 31; Printify | Medium |
+| Dec 31 | Big cousin sweatshirts / matching sets / kids Valentine shirts | medians about $20 / $20 / $15.50 | Ours $29.99 / singles $16.99-29.99 / $20.99 planned | Shout read Dec 31 | Medium |
 | Dec 30 | Big cousin toddler tops | $6.99-34.95, median about $10 | Badged $8.41-14.07; ours $16.99 / $19.99 / $29.99 | Shout read Dec 30 | Medium |
 | Dec 30 | Big brother toddler sweatshirts | $10.65-28.26, median $22.40 | Ours $29.99, lowest allowed $28.99 | Shout read Dec 30 | Medium |
 | Dec 30 | Little brother / personalized big sister | $4.49-21.70 (about $10) / $4.41-28.95 (about $11) | Ours: none / $43.99 | Shout read Dec 30 | Medium |

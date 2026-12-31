@@ -4,6 +4,8 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Dec 31 | Sibling name items | Printed: name large in the chest print, or on the sleeve cuff. Stitched: pink script and a bow. Our sample name is small | Shout read Dec 31; our Printify photo | Medium |
+| Dec 31 | Big cousin sweatshirts | Varsity arch and club wording carry the badges; print fills the chest | Shout read Dec 31 | Medium |
 | Dec 30 | Big cousin tees | One big chest print filling most of a cream tee; wavy retro or varsity letters. Ours look small beside them | Shout read Dec 30 | Medium |
 | Dec 30 | 100th day teacher tees | Humor animals (dachshund, raccoon) and the teacher's own name | Shout read Dec 30 | Medium |
 | Dec 29 | Big sister sweatshirts | Block BIG over a script "sister", or a small script with a bow; oatmeal, cream, pink | Shout read Dec 29 (top 8-12) | Medium |

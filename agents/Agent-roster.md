@@ -306,3 +306,4 @@ Merging the two tooth fairy kits into one listing is an Etsy edit: Penny writes 
 - 2026-12-30 Reel (Mack's run): `soup19` (Soup Season tee) for Sat Jan 2, 7 PM, 8/8; 3-a-day test still on hold.
 - 2026-12-31 Shout (Mack's run, first pass): noon Big Brother pin live; 6 pins scheduled through Jan 4; Etsy 7 days 33 visits, 51 views, 0 orders; bestsellers 111; 12 saves; no messages; Mixtape not posted.
 - 2026-12-31 Archie (Mack's run): Dec 30 posts confirmed; Black Lab Mama price question settled (Etsy $28.99, eBay $38.99, both right); last two Jan 15 coach poster dates now Jan 14; owner's Grok clips inventoried, on hold.
+- 2026-12-31 Reach (Mack's run): daily read; Big Brother name tee ($19.99) to Bob for Jan 2; Big Sister name sweatshirt keeps Jan 1 as a single try, no brother or cousin version yet; paired photo for the acorn and flower tees; Milo's four files handled.
