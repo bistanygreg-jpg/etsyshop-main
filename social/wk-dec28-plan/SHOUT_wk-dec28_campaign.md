@@ -180,11 +180,29 @@ Your sister has news, and your toddler just got a job title. 🌰
 The Big Cousin tee: two acorns on one twig, "Same tree. New acorn." underneath. Printed on the front, made to order, 2T to 5T, $19.99. Link in bio.
 Tag the aunt or uncle who gets to break the news.
 AI design tools were used in creating this design.
-#bigcousin #bigcousinshirt #pregnancyannouncement #babyannouncement #cousins #cousincrew #toddlermom #auntlife #growingfamily
+#bigcousin #bigcousinshirt #pregnancyannouncement #babyannouncement #cousins #cousinlove #toddlermom #auntlife #growingfamily
 
 **Facebook:**
 All the cuddles, none of the night feeds. Somebody is about to be a big cousin. 🌰 The Big Cousin tee: two acorns on one twig and "Same tree. New acorn." on the front. Toddler sizes 2T to 5T, made to order, $19.99.
 https://www.etsy.com/listing/4652737279
+AI design tools were used in creating this design.
+
+### N. Big Sister sweatshirt with a name (live) | Instagram and Facebook Fri Jan 8, 12:00 PM (added Jan 1)
+Still images only, no video. All are Printify's own product photos of the real design, no AI scenes.
+Instagram images: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-sweatshirt-big-sister-name/11-name.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-sweatshirt-big-sister-name/01-hero.jpg , https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-sweatshirt-big-sister-name/06-colours.jpg
+Facebook image: https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/listings/photo-pack/toddler-sweatshirt-big-sister-name/01-hero.jpg
+Check: Etsy 4653312975 shows $29.99 and the box for her name.
+
+**Instagram:**
+The baby's name is still under discussion. Hers is settled, and it goes right on the front. 🌸
+The Big Sister sweatshirt: a flower for her, a little acorn for the baby, and her own name underneath, up to 10 letters. Made to order, 2T to 7T, $29.99. Link in bio.
+Tag the parents who are on name list number four.
+AI design tools were used in creating this design.
+#bigsister #bigsisterannouncement #pregnancyannouncement #bigsistersweatshirt #personalizedgifts #toddlermom #secondbaby #babyannouncement #growingfamily
+
+**Facebook:**
+Everyone keeps asking about the baby's name. This one has hers on it. 🌸 The Big Sister sweatshirt: a flower, a little acorn and her name printed on the front, up to 10 letters. Toddler sizes 2T to 7T, made to order, $29.99.
+https://www.etsy.com/listing/4653312975
 AI design tools were used in creating this design.
 
 ## TikTok rows (Reel's pack; Milo posts, AI-generated label on)
