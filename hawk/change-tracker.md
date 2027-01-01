@@ -217,3 +217,4 @@
 | Dec 31 | New listing gate: title now starts "Big Cousin Shirt Toddler", tag "big cousin tee" to "promoted to cousin", Graphic, production partner, AI box (Penny) | 4652737279 | Etsy search (big cousin shirt toddler, cousin pregnancy announcement); read Jan 14 and 18 | |
 | Dec 31 | One line linking to the Big Sister flower tee; nothing else touched, tag test runs on (Penny) | 4634962026 | Views on 4652013129; read Jan 12 | |
 | Dec 31 | Daily compliments on other accounts back on (Milo): Facebook 5, TikTok 0 (captcha), Instagram 0 (signed out) | - | Social visits by network, new followers; read weekly on Mondays | |
+| Jan 1 | New listing: Big Sister toddler sweatshirt with a name, front print only, $29.99 (Bob) | 4653312975 | Etsy search (big sister sweatshirt with name); views, favorites, orders Jan 11 and 18 | |

@@ -1893,3 +1893,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Etsy, Dec 26 to Jan 1: 26 visits, 1 from Etsy search, 0 orders.
 - 100 bestsellers for Reach (HQ feed `2027-01-01-shout-bestsellers`): "cousin crew shirt" is the strongest, 15 of 20 are Bestsellers, mostly matching shirts shown together. The coach search shows pieces already signed by the team.
 - Mixtape not posted (no built-in browser). No new uploads.
+
+## Jan 1, 2027 (Bob, Mack's daily run)
+- Live: Big Sister toddler sweatshirt with a name, 4653312975, $29.99. Name field unchanged in Printify after publishing; the public page still needs a look in the browser.
+- Ready for Jan 2: photo pack and video for the Big Brother name tee. Built for Jan 3: matching cousin shirt for kids, 6b37f27bfbaff7058a081109, $16.99.
+- Photos: brother and cousin acorn tees together (4652737279, slot 3), coach poster with example signatures (Jan 14). Six Christmas mockups to unselect on the coach poster are listed by camera in `docs/uploads-2027-01-01.md`.
+- eBay: 15 stitched drafts checked, read only. Stock, cost and prices are fine, but every description still says orders "will arrive after Christmas". That line comes out first. Publish order in `docs/team-run/ebay.md`.
