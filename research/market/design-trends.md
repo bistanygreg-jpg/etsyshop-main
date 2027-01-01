@@ -4,6 +4,8 @@
 
 | Date | Niche | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Jan 1 | Cousin shirts | Words fill the chest; groovy, varsity, retro stripes; many offer a name | Shout read Jan 1 | Medium |
+| Jan 1 | Big brother with name | Diggers and "Under Construction" in 4 of 20; name under the title, in a swoosh or on the back | Shout read Jan 1 | Medium |
 | Dec 31 | Sibling name items | Printed: name large in the chest print, or on the sleeve cuff. Stitched: pink script and a bow. Our sample name is small | Shout read Dec 31; our Printify photo | Medium |
 | Dec 31 | Big cousin sweatshirts | Varsity arch and club wording carry the badges; print fills the chest | Shout read Dec 31 | Medium |
 | Dec 30 | Big cousin tees | One big chest print filling most of a cream tee; wavy retro or varsity letters. Ours look small beside them | Shout read Dec 30 | Medium |

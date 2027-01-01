@@ -2,8 +2,8 @@
 
 > Part of the market research library (`research/market/README.md`). Reach adds dated rows on every daily run; newest first. Source and confidence on every row.
 
-## Summary (updated Dec 31)
-- **Rising:** personalized big brother and big sister toddler tops (5 of 19 and 5 of 18 badged Dec 31); big cousin toddler shirts (5 of 16 other sellers badged Dec 30, Very high conversion in Insights); embroidered big sister sweatshirts (10 of 20 badged Dec 29); kids Valentine shirts (0 badges Dec 25, 5 on Dec 29); big brother toddler shirts (8 of 20 badged Dec 28, plus strong Insights numbers); golf gifts for dad (14 of 20 badged Dec 25, partly Christmas buying); book club sweatshirts (13 of 20 badged Dec 23, 7 on Dec 28); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23, 13 Dec 26, 15 Dec 27, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
+## Summary (updated Jan 1)
+- **Rising:** matching cousin shirts (15 of 20 badged Jan 1, Very high conversion in Insights, but 28.3k listings); personalized big brother and big sister toddler tops (5 of 19 and 5 of 18 badged Dec 31); big cousin toddler shirts (5 of 16 other sellers badged Dec 30, Very high conversion in Insights); embroidered big sister sweatshirts (10 of 20 badged Dec 29); kids Valentine shirts (0 badges Dec 25, 5 on Dec 29); big brother toddler shirts (8 of 20 badged Dec 28, plus strong Insights numbers); golf gifts for dad (14 of 20 badged Dec 25, partly Christmas buying); book club sweatshirts (13 of 20 badged Dec 23, 7 on Dec 28); couples items with initials or puzzle hearts (sweatshirts 14 of 20 Dec 23, 13 Dec 26, 15 Dec 27, date night shirts 9 of 18 Dec 24); embroidered / personalized sibling sweatshirts; Valentine's and Galentine's (pivot Dec 26; Feb 14, 2027 is also Super Bowl Sunday; husband humor tees, "social club" sweatshirts, pairs); NYE kids printables (peak Dec 20–31).
 - **Testing:** Hundred Day Club parent vs teacher; embroidered crest gifts on eBay (Heron polo live Dec 18; 15 drafts wait for Jan 1).
 - **Steady:** tooth fairy letters (11 of 20 badged Dec 27, median $2.70); funny mom sweatshirts (5 of 20, median $14.99); family-role and sibling items (**confirmed**); black lab / dog-mom for our own sales; identity "club" / "society" tees.
 - **Fading:** "Santa" reveal wording (Dec 25: badged cousin tees are all year-round); shirts for Christmas delivery; Christmas printables since HOLIDAY20 ended Dec 23. 100th day has 1 badge of 20 (Dec 30; 0 on Dec 22); classroom Valentine and black lab dad (Dec 23) show no badges yet; Galentine's also none on Dec 25. Funny golf sweatshirts, teacher Valentine, big brother announcement and Easter kids shirts: none on Dec 26; Easter clue printables none on Dec 27 (early season).
@@ -13,6 +13,8 @@
 ## Log
 | Date | Niche | Signal | Source | Confidence |
 |---|---|---|---|---|
+| Jan 1 | Matching cousin shirts | 15 of 20 Bestsellers; 1.8k searches, 28.3k listings, Very high conversion for the crew phrase (Dec 30) | Shout read Jan 1; Insights | Medium |
+| Jan 1 | Brother with name / sister toddler / new baby gift / coach signatures | 5 / 4 / 10 / 0 of 20 badged | Shout read Jan 1 | Medium |
 | Dec 31 | Personalized big brother / big sister toddler tops | 5 of 19 and 5 of 18 other sellers badged; stitched at $25-28, printed near $8 | Shout read Dec 31 | Medium |
 | Dec 31 | Big cousin sweatshirts / big-and-little matching sets | 2 of 14 and 1 of 12 badged | Shout read Dec 31 | Medium |
 | Dec 31 | Mardi Gras shoebox float | 4 of 12 badged, none on a float; one float printable seen; 3 searches in 30 days | Shout read Dec 31, Insights Dec 30 | Medium |

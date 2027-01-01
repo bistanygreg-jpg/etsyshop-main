@@ -4,6 +4,8 @@
 
 | Date | Product type | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Jan 1 | Cousin shirts | Two or more shirts or children together in almost every first photo | Shout read Jan 1 | Medium-high |
+| Jan 1 | Coach signature gifts | Shown already signed, often with a team photo. Ours: scribbles marked "Example signatures" | Shout read Jan 1 | Medium |
 | Dec 31 | Matching sibling shirts | Every other seller in the first 16 shows two or more pieces in one photo; ours show one | Shout read Dec 31 | Medium-high |
 | Dec 31 | Name sweatshirts | Folded sweatshirt filling the frame, or a child outdoors (we use Printify photos only) | Shout read Dec 31 | Medium |
 | Dec 30 | Big cousin tees | Flat shirt on white filling the frame. Our card with words at the side is cut off in search: put the flat front first | Shout read Dec 30; our photo packs | High (seen) |

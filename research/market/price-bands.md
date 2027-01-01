@@ -4,6 +4,8 @@
 
 | Date | Product type | Band | Notes | Source | Confidence |
 |---|---|---|---|---|---|
+| Jan 1 | Cousin crew shirts | $4.20-19.99, median $9.65 | New kids cousin shirt $16.99, lowest allowed $10.99 | Shout read Jan 1; Printify | Medium |
+| Jan 1 | Brother with name / sister toddler / new baby gift / coach signatures | medians $14.69 / $12.40 / $15.19 / about $24 | Ours $19.99 / $19.99 / $19.99 / $34.99 planned | Shout read Jan 1 | Medium |
 | Dec 31 | Personalized big sister sweatshirts | $5.88-34.50, median about $25 | Printed $5.88 to about $20; stitched from $19.60. Ours $29.99 printed, lowest allowed $28.99 | Shout read Dec 31 | Medium |
 | Dec 31 | Personalized big brother toddler tops | $7.99-59.00, median $22 | Printed about $8-21; ours would be $19.99 tee, lowest allowed $16.99 | Shout read Dec 31; Printify | Medium |
 | Dec 31 | Big cousin sweatshirts / matching sets / kids Valentine shirts | medians about $20 / $20 / $15.50 | Ours $29.99 / singles $16.99-29.99 / $20.99 planned | Shout read Dec 31 | Medium |

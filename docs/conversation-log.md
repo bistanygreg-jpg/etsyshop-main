@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2027-01-01: Reach, daily market read (Mack's run)
+
+- **Market:** cousin shirts are the strongest of five searches (15 of 20 Bestsellers, median $9.65). We had 26 visits in 7 days, 1 from Etsy search, 0 orders.
+- **To Bob for Jan 3:** a matching cousin shirt for kids, front print only, $16.99. "Cousin Crew" stays out of print, title and tags: it is a clothing trademark in Australia, and the US is not ruled out.
+- **Milo:** no new report. Subject for Jan 2 is sports parents, with two follow-ups in `research/daily/2027-01-01.md`.
+
 ## 2027-01-01: Archie, content check (Mack's run)
 
 - **Dec 31 posts all went out:** New Year's kit (Facebook and Instagram, 9:30 AM) and the owner's Big Sister video (TikTok 10 AM, 2 views; Facebook and Instagram reels 7 PM, 0 views on Facebook). AI labels can't be seen in Metricool; the caption says AI-generated.

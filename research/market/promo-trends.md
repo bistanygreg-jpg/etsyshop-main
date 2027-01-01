@@ -4,6 +4,7 @@
 
 | Date | Channel | Pattern | Source | Confidence |
 |---|---|---|---|---|
+| Jan 1 | Cousin search | 18 of 19 other sellers show a markdown; we do not copy it | Shout read Jan 1, Reach count | High |
 | Dec 31 | Team gifts | Guides put a team coach gift at $10-20 per family; use the per-player price of the poster in the text | Milo R-1231 (guides, not purchases) | Low-medium |
 | Dec 31 | Pinterest (ours) | 12 saves, all sibling announcement ideas; 1 visit from Pinterest in 7 days | HQ (Shout) | High (small numbers) |
 | Dec 30 | Big cousin search | 15 of 16 other sellers show a markdown; we don't copy it | Shout read Dec 30, Reach count | High |

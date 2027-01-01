@@ -4,6 +4,8 @@
 
 | Date | Area | Us | Market | Gap / action | Owner |
 |---|---|---|---|---|---|
+| Jan 1 | Group shirt for cousins | None | 15 of 20 Bestsellers, median $9.65 | Kids tee, $16.99, for Jan 3; one try | Bob |
+| Jan 1 | Coach poster photos | Unsigned | Shown signed | One photo marked "Example signatures" before Jan 14 | Bob / Penny |
 | Dec 31 | Boys' name item | None | 5 of 19 badged, median $22 | Big Brother name tee, $19.99, for Jan 2 | Bob |
 | Dec 31 | Name sweatshirt draft | $29.99 printed | Printed ones up to about $20 | One slot, Jan 1; no brother or cousin version until a favorite or order | Bob / Penny |
 | Dec 31 | Sibling tees shown alone | One shirt per photo | Pairs in one photo | Acorn tee beside flower tee, slot 3 on both | Bob / Penny |

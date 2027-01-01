@@ -4,6 +4,11 @@
 
 | Date | Phrase / pattern | Where seen | Source | Confidence |
 |---|---|---|---|---|
+| Jan 1 | Read phrases used: big brother shirt with name · big sister shirt toddler · cousin crew shirt · new baby gift for big brother · soccer coach gift team signatures | Etsy read | Shout read Jan 1 | High |
+| Jan 1 | Searches for Jan 2: matching cousin shirts kids · personalized big sister shirt · big brother big cousin matching shirts · easter egg hunt clues printable · senior player gift from team | daily-pick.md | Reach | – |
+| Jan 1 | Check in Insights: matching cousin shirts · cousin shirts for kids · big brother shirt with name | – | Reach | – |
+| Jan 1 | **Do not use "Cousin Crew"** in prints, titles or tags: registered for clothing in Australia (2534903); no US registration found, not ruled out | Web search | Reach | Medium |
+| Jan 1 | "New baby gift for big brother" shows books, plush and sets: not a shirt phrase | Etsy read | Shout read Jan 1 | Medium |
 | Dec 31 | Read phrases used: big sister little brother matching shirts · big cousin sweatshirt toddler · personalized big brother shirt toddler · mardi gras shoebox float · kids valentine shirt classroom · personalized big sister sweatshirt toddler | Etsy read | Shout read Dec 31 | High |
 | Dec 31 | Searches for Jan 1: big brother shirt with name · big sister shirt toddler · cousin crew shirt · new baby gift for big brother · soccer coach gift team signatures | daily-pick.md | Reach | – |
 | Dec 31 | Check in Insights: personalized big brother shirt · big brother shirt with name · cousin crew shirt kids | – | Reach | – |
