@@ -1905,3 +1905,12 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Ready for Jan 2: photo pack and video for the Big Brother name tee. Built for Jan 3: matching cousin shirt for kids, 6b37f27bfbaff7058a081109, $16.99.
 - Photos: brother and cousin acorn tees together (4652737279, slot 3), coach poster with example signatures (Jan 14). Six Christmas mockups to unselect on the coach poster are listed by camera in `docs/uploads-2027-01-01.md`.
 - eBay: 15 stitched drafts checked, read only. Stock, cost and prices are fine, but every description still says orders "will arrive after Christmas". That line comes out first. Publish order in `docs/team-run/ebay.md`.
+
+## Jan 1, 2027 (Penny, second browser pass in Mack's run)
+- Big Sister name sweatshirt 4653312975: public page shows $29.99 and the "Her name" box (10 letters; required in the editor). Title, 1 tag, Graphic, production partner (Fulfill Engine), AI box and returns off are done; Holiday empty. Photos and video wait for the Mac. Its Etsy title and tag are not in Printify, so never republish it with `title` or `tags` on.
+- Flower tee 4652013129: pair photo is photo 1, checked on the public page. It and the acorn tee 4651075880 now link to each other, and 4648470200 links to the name version. Same text in Printify.
+- Coach poster: six Christmas mockups off, ten left, saved as a draft. Name field and design positions unchanged; Printify now marks 18 x 24 as the default size instead of 24 x 36. Prices unchanged.
+- Cousin shirt draft 6b37f27bfbaff7058a081109: title "Matching Cousin Shirts for Kids, Family Reunion Tee, Youth Sizes XS to XL", 5 tags changed. Nobody on Etsy's first page uses "kids' table regulars".
+- Etsy's red "2" on Finances is two "New" labels (QuickBooks, TurboTax). Nothing due; balance -$0.20, today's listing fee.
+- Mistake, fixed: two titles (4645616401, 4643554285) were rewritten from old Printify copies inside their 14 days, then put back word for word. Printify now has the live titles.
+- Audit of 95 clean. 10 of 10 saves used. Second look: no new orders on Etsy or eBay. eBay: 32 views in total on 22 listings.
