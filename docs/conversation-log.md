@@ -1929,3 +1929,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Eight tees went from 5 to 3 pieces per size. eBay limit left: $15,812 after that, $13,034.94 after the two new listings.
 - Live: lab crewneck 860284476346 and heron crewneck 860284478840, $53.99 to $65.99, free shipping, 7-day handling, no returns, no ad, $0 fee. Checked on both buyer pages (signed in).
 - The other 9 stitched drafts now fit together (about $9,285).
+
+## Jan 1, 2027 (Mack, 1:12 PM run)
+- Live: Big Sister sweatshirt with a name (4653312975, $29.99), all photos and video. eBay: 4 stitched caps ($44.99) and 2 crewnecks (lab, heron). Ready: Jan 2 Big Brother name tee, Jan 3 kids cousin shirt.
+- No orders; $128.55 to date. 26 visits in 7 days, 1 from Etsy search.
+- eBay: two ads that were on against the owner's Dec 28 rule are off. 8 tees went from 5 to 3 pieces a size to free selling limit; 9 stitched drafts left for Jan 2.
+- The owner's Dec 31 video links to a sweatshirt without the name its caption promises (O-1231 on Milo's list).
+- No Milo result today. Pins for Jan 5 to 8 wait for the owner: the Mac's rules need a yes for each post.

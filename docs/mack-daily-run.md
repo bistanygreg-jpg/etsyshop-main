@@ -87,7 +87,8 @@ Read the HQ `todo` collection. For each `kind: "approval"` that is approved or r
 | Every day | Any eBay order for the Personalized Big Sister (860275978941): check at once that Printify is holding it, get the name from the buyer's eBay message, enter it, then approve (`docs/team-run/ebay.md`) | Tally, Cora |
 | Done Dec 30 | Hundred Day Club 4646399068: version A read (0 visits, 0 favorites, 0 orders), version B is live | Penny |
 | Jan 4 | Final count is done (Dec 31, `hawk/Hawk-log.md`). Put January targets in the Monday digest: the proposal is 2 orders, 200 Etsy visits, 10 visits from Etsy search, at most $7 in listing fees, no ads. If the owner changed them, use theirs | Hawk |
-| From Jan 1 | eBay: 4 stitched caps live. Publish the other 11 as the selling limit allows (`docs/team-run/ebay.md`) | Bob, Penny |
+| Jan 2 | eBay: 4 stitched caps and 2 crewnecks are live. Publish the other 9 drafts, lab quarter-zip first; they all fit under the selling limit (`docs/team-run/ebay.md`) | Bob |
+| By Jan 4, 8 PM | Pins for Jan 5 to 8: schedule once the owner says yes (card in the Jan 1 run thread) | Mack |
 | Jan 4 | Close and score the eBay test card (`hawk/test-cards.md`) | Hawk |
 | Jan 12 | Moved from Jan 5; first after the sibling block, because Mardi Gras is Feb 9. List the Shoebox Parade Float Kit (`listings/shoebox-parade-float-kit.md`) as the one listing, if not already live. Needs the Mac session for the upload | Bob, Penny, Mack |
 | Jan 6 | Hundred Day Club: read version B's numbers, then score the card | Penny, Hawk |
