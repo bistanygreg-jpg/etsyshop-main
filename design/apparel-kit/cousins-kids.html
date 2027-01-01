@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Bob, Jan 1 2027: matching cousin shirt for kids, front print only (Reach pick for Jan 3). One cream ink on Red, Royal, Navy, Forest Green.
+     COUSINS arched the full width of the print, "kids' table regulars" in script, one small acorn (our family-tree mark). Never "Cousin Crew". No year, no holiday. Plain back. -->
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Yellowtail&display=swap" rel="stylesheet">
+<style>body{margin:0;background:transparent}.wrap{padding:30px}.ln{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <g id="acorn" class="ln"><path d="M-94 56 C -90 135 -48 201 0 230 C 48 201 90 135 94 56" stroke-width="28"/><path d="M-120 30 C -130 -60 -60 -100 0 -100 C 60 -100 130 -60 120 30 C 60 52 -60 52 -120 30 Z" stroke-width="26" fill="currentColor"/><path d="M0 -100 C 0 -140 20 -170 52 -182" stroke-width="28"/></g>
+</defs></svg>
+<div class="wrap" id="cousins"><svg width="3000" height="1800" viewBox="0 100 1000 600" style="color:#FBF1DC" fill="#FBF1DC">
+ <g id="arch"></g>
+ <text id="script" x="500" y="516" text-anchor="middle" font-family="Yellowtail" font-size="190" textLength="850" lengthAdjust="spacingAndGlyphs" stroke="#FBF1DC" stroke-width="4">kids’ table regulars</text>
+ <path class="ln" d="M130 626 H430 M870 626 H570" stroke-width="11" stroke-dasharray="28 20"/>
+ <use href="#acorn" transform="translate(500 618) scale(.27)"/>
+</svg></div>
+<script>
+// COUSINS: letters set along a gentle arc (never stretched), with equal gaps between the real letter shapes.
+document.fonts.load('200px Graduate').then(()=>document.fonts.ready).then(()=>{
+ const NS='http://www.w3.org/2000/svg',g=document.getElementById('arch'),W='COUSINS',R=1900,base=318,gap=17;
+ const c=document.createElement('canvas').getContext('2d');c.font='1000px Graduate';
+ const m=[...W].map(ch=>{const t=c.measureText(ch);return[t.actualBoundingBoxLeft/1000,t.actualBoundingBoxRight/1000]});
+ const fs=(900-gap*6)/m.reduce((s,[l,r])=>s+l+r,0);let x=-450;
+ [...W].forEach((ch,i)=>{const[l,r]=m[i],w=(l+r)*fs,a=(x+w/2)/R,t=document.createElementNS(NS,'text');t.textContent=ch;
+  for(const[k,v]of Object.entries({'font-family':'Graduate','font-size':fs,x:l*fs-w/2,y:0,stroke:'#FBF1DC','stroke-width':13,'stroke-linejoin':'round',
+   transform:`translate(${500+R*Math.sin(a)} ${base+R-R*Math.cos(a)}) rotate(${a*180/Math.PI})`}))t.setAttribute(k,v);g.appendChild(t);x+=w+gap;});
+});
+</script></body></html>

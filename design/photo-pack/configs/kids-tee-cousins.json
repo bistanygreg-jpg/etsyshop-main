@@ -1,0 +1,18 @@
+{
+ "name": "Matching cousin shirts for kids",
+ "kicker": "Every cousin, one photo",
+ "feel": ["The kids' table", "has regulars."],
+ "moment": "One color for everyone, or one color each.",
+ "back_line": "Front: Cousins, kids' table regulars · plain back",
+ "audience": "cousins who show up",
+ "details": ["Soft cotton kids tee", "Large print on the front, plain back", "Kids sizes XS to XL", "Each shirt sold separately"],
+ "size_note": "Kids sizes XS to XL. Between sizes? Size up so it lasts.",
+ "order_line": "Printed after you order, then shipped to you.",
+ "palette": {"ink": "#204D39", "accent": "#8D1B1B", "bg": "#F3ECDD"},
+ "cams": {"front": 105377, "back": 105378, "plain_back": 105378, "model": 109408, "extra": [108626]},
+ "front_only": true,
+ "colours": ["Red", "Royal", "Navy", "Forest Green"],
+ "colour_grid": true,
+ "size_table": "gildan-5000b",
+ "video_order": ["01-hero", "05-detail", "06-colours", "07-moment", "03-back", "10-order"]
+}
