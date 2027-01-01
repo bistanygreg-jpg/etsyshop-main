@@ -1922,3 +1922,10 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Christmas sentence out of 34 Printify descriptions, not published. Cap text corrected from "left chest of the cap front" to "front of the cap". The 19 live pages were already clean.
 - Found, not changed: ads at 11% and 13% on the two Dec 29 toddler sweatshirts, logged as having none.
 - eBay traffic for Hawk is in `hawk/test-cards.md`.
+
+## Jan 1, 2027 (Bob, second eBay step in Mack's run)
+
+- Ads off on the two toddler sweatshirts logged as having none (860275978941, 860275861772). Older listings keep 5%.
+- Eight tees went from 5 to 3 pieces per size. eBay limit left: $15,812 after that, $13,034.94 after the two new listings.
+- Live: lab crewneck 860284476346 and heron crewneck 860284478840, $53.99 to $65.99, free shipping, 7-day handling, no returns, no ad, $0 fee. Checked on both buyer pages (signed in).
+- The other 9 stitched drafts now fit together (about $9,285).

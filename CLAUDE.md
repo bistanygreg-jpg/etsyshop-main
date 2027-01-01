@@ -39,7 +39,7 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 **Owner, Dec 24 2026: Etsy Ads are paused** (off in Etsy since Dec 24, checked). Turning them on again needs a new owner OK. This overrides every older line about Etsy Ads being on. Offsite Ads stay on.
 
-**Jan 1, 2027: the 4 stitched caps are live on eBay** ($44.99, no ad; links in `docs/team-run/ebay.md`). The other 11 drafts wait: eBay's $50,000 limit also counts stock on live listings, and $392.30 is left.
+**Jan 1, 2027: 6 stitched items are live on eBay,** the 4 caps ($44.99) and the lab and heron crewnecks ($53.99 to $65.99), no ads (links in `docs/team-run/ebay.md`). Eight tees went from 5 to 3 pieces per size to free eBay's $50,000 limit; $13,034.94 is left, enough for the other 9 drafts.
 
 ## Growth plan (owner, Dec 21): Koerner and Priestley frameworks
 

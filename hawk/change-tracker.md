@@ -224,3 +224,6 @@
 | Jan 1 | Title: "Women" to "for Women", otherwise the same (Penny) | 4637999108 | Etsy search (valentines day shirt); read Jan 15 | |
 | Jan 1 | No lasting change: titles swapped and put back word for word within minutes, because they were inside their 14 days (Penny) | 4645616401, 4643554285 | None | |
 | Jan 1 | eBay: 4 stitched caps live (lab, heron, pheasant, stag), $44.99, free shipping, no ad, no fee (Bob) | eBay 860284421097, 860284429827, 860284433580, 860284437592 | eBay search; impressions and views Jan 11 and 18 | |
+| Jan 1 | eBay: 2 stitched crewnecks live (lab, heron), $53.99 to $65.99, free shipping, no ad, no fee (Bob) | eBay 860284476346, 860284478840 | eBay search; impressions and views Jan 11 and 18 | |
+| Jan 1 | eBay: general ads off (were 11% and 13%) (Bob) | eBay 860275978941, 860275861772 | Impressions may fall; read Jan 11 | |
+| Jan 1 | eBay: 5 to 3 pieces per size on 8 tees, to free the selling limit (Bob) | eBay 860226277147, 860234788350, 860234792810, 860234791450, 860234790519, 860234789570, 860226270426, 860226265579 | None expected | |
