@@ -1872,3 +1872,9 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Milo's list written for Jan 1: Plan M (Big Cousin tee, Jan 7), `nodiapers` TikTok (Jan 8), Black Lab Mama price question answered. TikTok captcha and an Instagram sign-in stopped its compliments there; Facebook 5 of 5.
 - Pins for Jan 5 to 8 and the cropped review photo still wait for the owner's yes.
 - Uploads: `docs/uploads-2026-12-31.md`, rows 1 to 3, sent to the Mac.
+
+## Jan 1, 2027 (Shout, first browser pass in Mack's run)
+- Pinterest: 5 pins scheduled through Jan 4, none doubled (Morning Walk tonight 8 PM). Jan 5 to 8 left for Mack. No messages or new comments. 12 saves, no warnings. Pinterest changes the preselected board from pin to pin, so check the board name before each save: 4 went to the Christmas Countdown board and 1 to the profile.
+- Etsy, Dec 26 to Jan 1: 26 visits, 1 from Etsy search, 0 orders.
+- 100 bestsellers for Reach (HQ feed `2027-01-01-shout-bestsellers`): "cousin crew shirt" is the strongest, 15 of 20 are Bestsellers, mostly matching shirts shown together. The coach search shows pieces already signed by the team.
+- Mixtape not posted (no built-in browser). No new uploads.
