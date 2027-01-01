@@ -1914,3 +1914,11 @@ The owner asked for new products, even unpublished, to test demand from the Muse
 - Etsy's red "2" on Finances is two "New" labels (QuickBooks, TurboTax). Nothing due; balance -$0.20, today's listing fee.
 - Mistake, fixed: two titles (4645616401, 4643554285) were rewritten from old Printify copies inside their 14 days, then put back word for word. Printify now has the live titles.
 - Audit of 95 clean. 10 of 10 saves used. Second look: no new orders on Etsy or eBay. eBay: 32 views in total on 22 listings.
+
+## Jan 1, 2027 (Bob, eBay step in Mack's run)
+
+- Four stitched caps live on eBay at $44.99: lab 860284421097, heron 860284429827, pheasant 860284433580, stag 860284437592. No fee, no ad. Each was checked on its buyer page (signed in).
+- The other 11 drafts don't fit: eBay's limit counts live stock, and $392.30 of $50,000 is left. Suggested fix in `docs/team-run/ebay.md`: fewer pieces per size on 8 tees.
+- Christmas sentence out of 34 Printify descriptions, not published. Cap text corrected from "left chest of the cap front" to "front of the cap". The 19 live pages were already clean.
+- Found, not changed: ads at 11% and 13% on the two Dec 29 toddler sweatshirts, logged as having none.
+- eBay traffic for Hawk is in `hawk/test-cards.md`.

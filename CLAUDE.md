@@ -39,6 +39,8 @@ Claude reads this file at the start of every session in this repo. Keep it curre
 
 **Owner, Dec 24 2026: Etsy Ads are paused** (off in Etsy since Dec 24, checked). Turning them on again needs a new owner OK. This overrides every older line about Etsy Ads being on. Offsite Ads stay on.
 
+**Jan 1, 2027: the 4 stitched caps are live on eBay** ($44.99, no ad; links in `docs/team-run/ebay.md`). The other 11 drafts wait: eBay's $50,000 limit also counts stock on live listings, and $392.30 is left.
+
 ## Growth plan (owner, Dec 21): Koerner and Priestley frameworks
 
 **`docs/growth-plan-2026-12-21.md`** is the new plan: one lead audience, a test card with pass and kill lines for every new idea (max 2 open), Hawk's Monday digest, a teardown of the 10 best sellers, and gates on Jan 18, Feb 15 and Mar 22. **Owner decisions Dec 21:** test parent vs teacher with the already-queued Hundred Day Club (two title versions), published sooner than Jan 20 (next daily listing, target Dec 22–23), no new printable; a free email tool for sign-ups (free tier only, never linked from Etsy, no ID or bank details); broader buyer and community outreach inside Etsy's and each group's rules, honest, no repeats; the 48-hour default applies only to free, reversible items. **Nothing pauses TikTok, golf, eBay or the queue.**

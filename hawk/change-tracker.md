@@ -223,3 +223,4 @@
 | Jan 1 | One line linking to the version with a custom name; title and tags untouched (Penny) | 4648470200 | Views on 4653312975; read Jan 11 | |
 | Jan 1 | Title: "Women" to "for Women", otherwise the same (Penny) | 4637999108 | Etsy search (valentines day shirt); read Jan 15 | |
 | Jan 1 | No lasting change: titles swapped and put back word for word within minutes, because they were inside their 14 days (Penny) | 4645616401, 4643554285 | None | |
+| Jan 1 | eBay: 4 stitched caps live (lab, heron, pheasant, stag), $44.99, free shipping, no ad, no fee (Bob) | eBay 860284421097, 860284429827, 860284433580, 860284437592 | eBay search; impressions and views Jan 11 and 18 | |
