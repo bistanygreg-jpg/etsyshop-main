@@ -382,3 +382,26 @@ The tee went live today at $19.99, front print only, plain back (price read in P
 
 **Gate, nodiapers:** 1 "All the cuddles. None of the diapers." readable, acorns swinging and a diaper falling from frame 1 ✓ · 2 the cuddle and the dodge first, tee from about 3.2 s, print large from 4.4 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "big cousin announcement" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 7 frames (0.23 s) ✓ · 6 10.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no back print, no sale ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
 **Read at 48 h:** Sun Jan 10, 7 PM, views and average watch time from Milo, next to `lookout` (Big Brother tee, Thu Jan 7, also 7 PM).
+
+## Jan 1 build (Reel): Big Sister sweatshirt with a name for Sat Jan 9, 7 PM, READY TO POST
+
+7 PM slots are filled Jan 2 and Jan 4 to 8 (Sun Jan 3 has its video at 10 AM), so this takes Jan 9. The sweatshirt went live today at $29.99 in all 15 sizes and colors, front print only (read in Printify Jan 1; Milo checks Etsy's page). Mack: copy this row into the TikTok table in `docs/muse-tasks.md`. TikTok @milestonemeaning only, Milo posts, AI-generated label on.
+
+| When (ET) | Video | Caption, exactly as written | Check first |
+|---|---|---|---|
+| Sat Jan 9, 7:00 PM | https://raw.githubusercontent.com/bistanygreg-jpg/etsyshop-main/claude/focused-dirac-hd5erf/social/reels-v2/noname/noname-tiktok.mp4 | Big sister announcement: the baby still has no name. 📝 Hers is already on the sweatshirt. Her suggestion for the baby: Evelyn 2. The Big Sister toddler sweatshirt with her name on the front, 2T to 7T, made to order, $29.99. Find MilestoneAndMeaning on Etsy. AI design tools were used in creating this design; AI voice. #bigsister #bigsisterannouncement #pregnancyannouncement #toddlermom #personalizedgifts | Etsy listing 4653312975 is live, shows $29.99 and has the box for her name, and the video ends on $29.99. If not, don't post |
+
+- 10.2 s, cover `noname-cover.jpg`, contact sheet `noname-contact.jpg`, source `noname/build.py`. A baby-name list on the fridge: a pencil crosses out every name, her sweatshirt already has hers, and her crayon vote is "Evelyn 2". Sweatshirts (Natural Heather, Pink, Heather) are the listing's own Printify front renders, cut out; "Evelyn" is the listing's example name. The fridge is drawn; no AI scene, no people.
+
+**Gate, noname:** 1 "The baby still has no name." readable, pencil crossing out a name from frame 1 ✓ · 2 the name list first, sweatshirt from about 3.3 s, print large from 4.5 s ✓ · 3 cb-2 voice, transcript matches the script, captions ✓ · 4 "big sister announcement" on screen at 0 s, in the first sentence and the first caption line ✓ · 5 longest near-still run 3 frames ✓ · 6 10.2 s, last frame leads into the first ✓ · 7 one next step: Etsy ✓ · 8 AI lines, price matches Printify, no back print, no sale ✓ → **8/8**. Frame sheet (every 8th frame) viewed.
+**Read at 48 h:** Mon Jan 11, 7 PM, views and average watch time from Milo.
+
+**Next week's A/B hook pair:** none. A fair pair needs a second render, and no hook can be judged while new videos get 0 to 2 views.
+
+**Humor test, early read (Metricool, Fri Jan 1, afternoon; `partyover` reaches 48 h at 7 PM tonight):**
+| Video | Posted | Views | Likes | Seconds watched, all views |
+|---|---|---|---|---|
+| `partyover` (humor) | Wed Dec 30, 7 PM | 0 | 0 | 17 |
+| `winterrules` (product) | Tue Dec 29, 7 PM | 1 | 0 | 17 |
+
+No winner: neither video was shown to people. All 8 videos from Dec 26 to 31 have 0 to 2 views. Seconds watched with 0 views means Metricool's counts don't fully agree, so Milo's numbers decide.

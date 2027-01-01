@@ -4,6 +4,12 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2027-01-01: Reel, daily video (Mack's run)
+
+- **Built:** `social/reels-v2/noname/`, Big Sister toddler sweatshirt with a name (4653312975, $29.99), 10.2 s, 8/8, for Sat Jan 9, 7 PM. The baby still has no name; hers is already on the sweatshirt. Mack copies the row to Milo's list.
+- **Humor test, early read:** `partyover` 0 views, `winterrules` 1. No winner, because new videos still aren't being shown.
+- **3-a-day test:** on hold, Jan 5 at the earliest. No A/B pair this week (it needs a second render).
+
 ## 2027-01-01: Reach, daily market read (Mack's run)
 
 - **Market:** cousin shirts are the strongest of five searches (15 of 20 Bestsellers, median $9.65). We had 26 visits in 7 days, 1 from Etsy search, 0 orders.
