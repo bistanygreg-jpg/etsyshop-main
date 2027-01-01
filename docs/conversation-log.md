@@ -4,6 +4,15 @@ A dated record of each working session with Claude: what was asked, what was dec
 
 ---
 
+## 2027-01-01: Archie, content check (Mack's run)
+
+- **Dec 31 posts all went out:** New Year's kit (Facebook and Instagram, 9:30 AM) and the owner's Big Sister video (TikTok 10 AM, 2 views; Facebook and Instagram reels 7 PM, 0 views on Facebook). AI labels can't be seen in Metricool; the caption says AI-generated.
+- **Problem for Milo and the owner:** that video's caption promises a name on the front and a sleeve print, but links to 4648470200 (front print only, no name, $29.99). The name sweatshirt is 4639971342 ($43.99). Nothing was changed. The video itself was not opened.
+- **Jan 1 posts:** the two noon Black Lab Mama posts did not show in Metricool at about 1:35 PM (may be lag). Morning Walk Club is due at 7 PM. No TikTok was planned.
+- **From Milo:** no new file since the four of Dec 31; R-0101 has not arrived. The four Dec 31 uploads in the team folder are zips of the owner's 8 Grok clips, already inventoried and on hold.
+- **Canva:** its help page says Free allowances reset at 12:00 AM UTC on the 1st of each month, so it should be back. The balance was not seen.
+- Dropbox `shirts-and-posters/` and the Metricool calendar (to Jan 15) are empty. CLAUDE.md: four facts corrected.
+
 ## 2026-12-31: Reach, daily read (Mack's run)
 
 - **Name sweatshirt ($29.99):** worth one slot on Jan 1, not a series. Printed rivals cost less, but our only Etsy order was two printed sweatshirts.

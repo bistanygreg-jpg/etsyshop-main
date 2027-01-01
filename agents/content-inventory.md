@@ -1,6 +1,6 @@
 # Content inventory (kept by Archie)
 
-Last checked: 2026-12-31 (newest entries at the bottom).
+Last checked: 2027-01-01 (newest entries at the bottom).
 
 ## By product
 
@@ -430,3 +430,4 @@ Shared pack sources: `social/packs-src/` (`build.py`, `render.js`, `img/` with r
 
 - **Ready:** `soup19` for Sat Jan 2, 7 PM; Big Cousin acorn tee pack, `listings/photo-pack/toddler-tee-big-cousin-acorn/`.
 - **Gaps:** no pins scheduled from Jan 5 (Jan 5 to 8 are ready and wait for the owner's yes). Easter pin needs new images before Jan 16.
+- **Jan 1, 2027:** no new assets. The four Dec 31 zips in the team uploads folder are the same 8 Grok clips (still on hold).
